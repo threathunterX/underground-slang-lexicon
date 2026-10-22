@@ -716,7 +716,8 @@
    "giftcard",
    "gongqun",
    "japri",
-   "mache"
+   "mache",
+   "ra_tl"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
@@ -734,7 +735,7 @@
   "lang": "tl",
   "region": "菲律宾转卖圈",
   "definition": "checkout 的缩写，即结账下单；「open for CO」指 booker 开放代人结账。",
-  "mechanism": "折扣账号代下的核心动作：买家备好购物车（ready cart / cart link）交给 booker，由其用带折扣券的账号结账并收取 COF；「CO first」指先结账、买家后付款，是卖方展示可信度的条款，「solo / bundle」区分单件与组合结账的价位。此前版本释作 collective order（拼单），与语境不符。",
+  "mechanism": "折扣账号代下的核心动作：买家备好购物车（ready cart / cart link）交给 booker，由其用带折扣券的账号结账并收取 COF；「CO first」指先结账、买家后付款，是卖方展示可信度的条款，「solo / bundle」区分单件与组合结账的价位。结账后卖家可以把账号整个交给买家（surrender acc after CO），这同样被当作防骗条款：「checkout first and surrender acc bago pay」即先结账、交出账号，买家再付款；注明账号不交（not surrenderable）的，就只代结账。此前版本释作 collective order（拼单），与语境不符。",
   "example": "OPEN FOR CO · 60% 428c · CO first",
   "ambiguity": "CO 是菲律宾网购圈对 checkout 的通用简写，普通买家也这么写，单独出现零判别力；英文里还可指 cash out（提现）或公司。只有「open for CO」与折扣规格（428c、205c）、COF 等组合出现才构成信号。",
   "related": [
@@ -744,7 +745,8 @@
    "checkout_vi",
    "cod",
    "cof_tl",
-   "gc_tl"
+   "gc_tl",
+   "ra_tl"
   ],
   "confidence": "to-verify",
   "frequency": "较常见",
@@ -1409,7 +1411,8 @@
    "cod",
    "cof_tl",
    "forrent",
-   "frozen"
+   "frozen",
+   "ra_tl"
   ],
   "confidence": "to-verify",
   "frequency": "较常见",
@@ -1611,6 +1614,28 @@
    "capped_tl",
    "noaccess_tl",
    "sureprocessing_tl"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "ra_tl",
+  "term": "RA",
+  "aka": [
+   "real account"
+  ],
+  "category": "交易与担保行话",
+  "lang": "tl",
+  "region": "菲律宾转卖圈",
+  "definition": "折扣账号交易里对交易者真实社交主号的简称（real account），区别于发帖用、随时可弃的小号，被当作可信度背书。",
+  "mechanism": "卖家发帖的账号未必是主号，常另留「pm my RA」把买家引到主号上谈；对买家也设同样的门槛：「account first sa naka RA」指用真实主号来谈的买家可以先拿账号后付款，「RA to RA」指双方都用主号交易。与「have gc」（有成交群）、「CO first」（先结账后付款）一样，是这个没有担保方的圈子里互相证明「不会跑」的手段。",
+  "example": "can do RA to RA ｜ account first sa naka RA",
+  "ambiguity": "RA 在菲律宾语境里最常见的是 Republic Act（共和国法案，法律编号的标准写法），英文里还可指研究助理、住宿助理等；作 real account 讲也是菲律宾网络买卖的通用说法，没有语义偏移，单独命中零判别力。需与折扣规格（428c、205c）、open for CO、COF 等共现，属生态交易词而非语义偏移黑话。",
+  "related": [
+   "booker",
+   "co_tl",
+   "gc_tl"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
