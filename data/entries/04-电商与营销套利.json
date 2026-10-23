@@ -113,7 +113,7 @@
   ],
   "category": "电商与营销套利",
   "definition": "指平台的风控拦截被绕开或暂时失效，此时可以下单成功。",
-  "mechanism": "“盾”指风控拦截，“砍”指订单被取消；社群中由先行者试单，一旦“破盾”即广播通知他人跟进，是风控强度的实时探测机制。报单里的「不砍不盾」「不盾车」即标注这批链接下单不会被拦截或砍单。",
+  "mechanism": "“盾”指风控拦截，“砍”指订单被取消；社群中由先行者试单，一旦“破盾”即广播通知他人跟进，是风控强度的实时探测机制。报单里的「不砍不盾」「不盾车」即标注这批链接下单不会被拦截或砍单。「送礼破盾」则指改用送礼方式下单来避开拦截，常与切换收货地区写在同一条报单里。",
   "example": "破盾了，速度试试 / 0 点试试破盾",
   "ambiguity": "游戏语境中“破盾”指击破护盾，属常见正常用法。",
   "related": [
@@ -126,6 +126,7 @@
    "lamang",
    "laohuohao",
    "loudong",
+   "luoxia",
    "method",
    "miaobo",
    "puhaokexia",
@@ -278,6 +279,7 @@
    "huishouqun",
    "jianlou",
    "kaikaili",
+   "liusu",
    "miaomai",
    "puwu",
    "quanmianzhi",
@@ -312,6 +314,7 @@
    "gouwujin",
    "hongdian",
    "huishou",
+   "liusu",
    "xiankuanhuishou",
    "xiaofeiquan",
    "xingqing",
@@ -3416,7 +3419,8 @@
    "anyu",
    "baodan",
    "gufan",
-   "lingyuan"
+   "lingyuan",
+   "luoxia"
   ],
   "confidence": "medium",
   "frequency": "少见",
@@ -3665,6 +3669,7 @@
    "chaoshika",
    "gouwujin",
    "kaikaili",
+   "luoxia",
    "xingqing"
   ],
   "confidence": "medium",
@@ -4298,6 +4303,41 @@
    "baodan",
    "rouemoji",
    "zhujiaofan"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "liusu",
+  "term": "流速",
+  "aka": [],
+  "category": "电商与营销套利",
+  "definition": "指报单商品在回收端出手、回笼资金的快慢，「流速快」即到货后很快能被收走变现。",
+  "mechanism": "写在下单价、行情、🥩 之后，作为报单的流动性标注：同一型号里不同颜色、配置的流速不同，组织者会提示「最好下某色，其他颜色流速慢」；「次日达，流速快」则把平台到货速度与回收端出手速度合在一起，说明资金周转周期短。与「秒卖」同属出手速度的说法，秒卖是极端一档，流速是可快可慢的刻度。",
+  "example": "平板行情 2300 流速快 ｜ 最好下红色，其他颜色流速慢",
+  "ambiguity": "本义是流体、水文中的流动速度，也常见于网络带宽、直播流量等语境；只有与下单价、行情、回收同现时才是出手速度的说法。",
+  "related": [
+   "miaomai",
+   "xingqing"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "luoxia",
+  "term": "裸下",
+  "aka": [],
+  "category": "电商与营销套利",
+  "definition": "指按页面价直接下单，不叠加自己手里的券、卡、会员或补贴资格。",
+  "mechanism": "报单用它标出成本口径：「裸下成本」「裸下付款……返……」即不做任何叠加时的实付与返款，手里有超市卡、E 卡的成员还能再叠卡把成本压低；也用来说明这单门槛低，「裸下，一号无限下」即不需要特殊资格、普通账号就能反复下。常与「直下」「破盾」写在同一条报单里。",
+  "example": "裸下付款 248.5，返 262 ｜ 裸下，一号无限下",
+  "ambiguity": "正常电商语境有「裸价」（不含赠品与服务的价格）的说法，「裸下」与之同源、偏字面；判定需与下单、返款、成本等同现。",
+  "related": [
+   "eka",
+   "podun",
+   "zhixia"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
