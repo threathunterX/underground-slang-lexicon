@@ -983,8 +983,8 @@
 <circle cx="514.9" cy="714.7" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="574.0" cy="668.4" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="477.7" cy="734.7" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
-<circle cx="529.9" cy="694.8" r="6.5" fill="#7DCFFF" fill-opacity="0.9"/>
-<circle cx="590.2" cy="650.1" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
+<circle cx="529.9" cy="694.8" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
+<circle cx="590.2" cy="650.1" r="6.5" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="489.7" cy="716.4" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="556.3" cy="668.3" r="6.5" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="615.3" cy="627.4" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
@@ -1055,9 +1055,9 @@
 <circle cx="540.7" cy="538.9" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="424.1" cy="551.1" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="498.3" cy="539.8" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
-<circle cx="569.6" cy="530.2" r="6.5" fill="#7DCFFF" fill-opacity="0.9"/>
-<circle cx="457.6" cy="539.4" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
-<circle cx="518.9" cy="531.3" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
+<circle cx="569.6" cy="530.2" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
+<circle cx="457.6" cy="539.4" r="6.5" fill="#7DCFFF" fill-opacity="0.9"/>
+<circle cx="518.9" cy="531.3" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="411.7" cy="539.0" r="3.8" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="475.0" cy="530.9" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
 <circle cx="549.9" cy="523.6" r="5.0" fill="#7DCFFF" fill-opacity="0.9"/>
@@ -1305,7 +1305,7 @@
 <text x="790" y="264" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">招学徒</text>
 <circle cx="800" cy="506" r="142" fill="#11151d" stroke="#232b3a"/>
 <text x="800" y="452" fill="#dce3ec" font-size="30" font-weight="700" text-anchor="middle">黑灰产黑话图谱</text>
-<text x="800" y="482" fill="#8b96a5" font-size="13" text-anchor="middle">777 词条 · 5457 关联 · 9 分类 · 18 词根</text>
+<text x="800" y="482" fill="#8b96a5" font-size="13" text-anchor="middle">777 词条 · 5458 关联 · 9 分类 · 18 词根</text>
 <rect x="708" y="519" width="26" height="31" rx="3" fill="#3a4557" fill-opacity="0.8"/>
 <text x="721" y="564" fill="#8b96a5" font-size="11" text-anchor="middle">v0.1</text>
 <text x="721" y="577" fill="#8b96a5" font-size="11" text-anchor="middle">348</text>
