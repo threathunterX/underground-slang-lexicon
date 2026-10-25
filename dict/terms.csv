@@ -228,7 +228,7 @@ guok,过K,质保过K,zh,,身份与认证绕过,通过平台 KYC 实名审核，�
 guokyc,过消费法,过kyc|已过核验,zh,跨境电商卖家账号交易,身份与认证绕过,账号已通过平台依据当地消费者保护法规要求的卖家资质核验。,,chufashipin|dianpuguige|guokongting|guou|houtaizaishou|jixiao|jusi|kyc|kycvendor|wufukuanzhengce|xieyisan|xuni,high,较常见
 guorenlian,过人脸,过活体|人脸破解|过脸,zh,,身份与认证绕过,绕过平台人脸识别或活体检测的服务与手法的统称。,用户抱怨“过不了人脸”属正常反馈，风险信号在于以服务形式按次报价。,aihuanlian|aprovador|bo|burla|burladordeselfie|chufashipin|dailshiming|datouzhao|editveis|facial|facialqueimada|fantasma|guokongting|guou|jiefeng|kitbico|kyc|kycvendor|laras|loginnovo|mesclo|puxada|selfieverif|semrastro|shouchi|shualian|siyaosu|subindoconta|vcam|xieyisan|xuni|yanzhenghao,high,常见
 haiwaihao,海外号,,zh,,身份与认证绕过,海外注册的账号或手机号，按国别标价。专业号铺按国家分区供货，用于绕开境内平台的实名与地域限制。,,beianhao|dinghao|huiliulaohao|jingyanghao|lengmenhao|lengremenzhanghao|naiyonghao|qihao|sanrenhao|shanghao|shoucihao|smhao|xieyihao|xinghao|yanzhenghao|yuyinhao,to-verify,少见
-heihao,黑号,,zh,,身份与认证绕过,被平台风控标记、降了权的账号，领不到券、拿不到专属价，下单容易被砍。,「黑号」在部分语境指黑名单号码或骚扰电话号码，需与下单、价格、领券语境共现。,baihao|puhaokexia,medium,少见
+heihao,黑号,,zh,,身份与认证绕过,被平台风控标记、降了权的账号，领不到券、拿不到专属价，下单容易被砍。,「黑号」在部分语境指黑名单号码或骚扰电话号码，需与下单、价格、领券语境共现。,baihao|laohuohao|puhaokexia,medium,少见
 heihu,黑户,白户|网黑|案底,zh,,身份与认证绕过,"两种用法：一指征信记录不良、无法通过正常审批的人；二指无不良记录可查的""白户""的反面。在招募语境中则指有案底者。","""黑户""在户籍语境中指未登记户口的人，社会新闻中常见。",baihao|chengpinhao|dailshiming|danbai|difangyinhang|kaihu|kashang|kouzi|lajihu|miaopi|plcgehu|readymade|rentou|shiminka|shuangbai|wangbai|wuxuyanjing|zhengxin,high,少见
 houtaizaishou,后台在售,后台专业在售|空号|上过数据,zh,跨境电商卖家账号交易,身份与认证绕过,"账号后台当前有正在销售的商品，与之相对的""空号""指从未上架。",,daiche|dianpuguige|guokyc|jixiaofen|wuqinquan|yanzhenghao,high,少见
 huanbang,换绑,,zh,,身份与认证绕过,把账号绑定的手机号换成另一个。,「换绑」本身是正常的账号维护动作。指向本义时与「接码」「注册」「复接」并列，出现在号商的业务清单里。,huanzhuti,to-verify,常见
@@ -548,7 +548,7 @@ kuaihuangniu,快递黄牛,,zh,,电商与营销套利,倒卖快递运力、账号
 lamang,拉满,必拉满|拉爆,zh,,电商与营销套利,把某个标的的下单量或可叠加优惠用到上限。,游戏、健身与日常口语中“拉满”泛指到极限，使用极广。,daequan|fangshui|gouwujin|haoche|haoyangmao|lajingzi|lijin|lingwumenkan|loudong|podun|qifei|songdingjin|suoha|weikuanbanjia,high,常见
 laoche,老车,新车|专车|包养|小车,zh,,电商与营销套利,"把长期稳定的供需合作关系称作""车""，按合作时长与专属程度分为老车、新车、专车。","二手车、专车出行等正常语境大量使用，须结合""保量""""吃量""等共现词。",baox|bufazhan|chedui|chirou|daxiaoche|fache|gongxu|haoche|mache|makache|naxianche|shangche|shouliang|shouxusuiche|sihua|uche|xianjinche|xiaoche|zhaoche,medium,少见
 laochou,老抽,,zh,,电商与营销套利,"〔某电商平台〕""老抽奖""（互助换码）",「老抽」的字面义是酱油，日常语境里几乎只有这个意思。本义是电商互助活动的简称，必须与「京豆」「农场」「挖宝」等活动名共现才成立。,guobu|jingxidou|pengyipeng|pinshouqi|xiaochengxushui,to-verify,常见
-laohuohao,老货号,老号|养号,zh,,电商与营销套利,注册时间久、历史行为正常的账号，被认为更容易通过风控、拿到更高优惠额度。,商品货号、老客户等正常表述会命中相似字面。,baihao|baodeng|bufenghao|chengpinhao|chuanhao|jingyang2|podun|puhaokexia|qiangla|suoha|yanzhenghao,medium,较常见
+laohuohao,老货号,老号|养号,zh,,电商与营销套利,注册时间久、历史行为正常的账号，被认为更容易通过风控、拿到更高优惠额度。,商品货号、老客户等正常表述会命中相似字面。,baihao|baodeng|bufenghao|chengpinhao|chuanhao|heihao|jingyang2|podun|puhaokexia|qiangla|suoha|yanzhenghao,medium,较常见
 lianzuo,连座,连坐,zh,,电商与营销套利,关联账号被平台连坐封禁的风险，「连座」为「连坐」的异写。,「连坐」为古代刑罚及其现代引申义的正常用词。,fanxin|guale|quantiziliao,to-verify,少见
 lijianjin,立减金,刷卡金|新户礼|银行权益,zh,,电商与营销套利,银行发放的支付立减额度与消费返现，是银行营销权益套利的主要标的。,银行权益活动面向公众，普通用户领取与分享属正常行为，占相关文本的绝大多数。,daequan|difangyinhang|fangshui|gaibang|haoyangmao|hexiao|huishou|majiaodan|manchong|taoxian|tie|xiaochengxushui|yaosanren|yileika,high,较常见
 lijin,礼金,天降礼金|预售礼金|双倍礼金,zh,,电商与营销套利,平台或商家发放的、可直接抵扣的赠送金额，按活动命名各异。,「礼金」是商家与平台的正规营销赠额，正常的购物优惠分享里大量出现。本词条收录它是因为它构成套利作业的一个步骤，判定时看是否与多账号、叠加手法共现。,daequan|gouwujin|guobu|haoyangmao|lamang|lingwumenkan|songdingjin|weikuanbanjia|xiaofeiquan,high,较常见
@@ -835,9 +835,9 @@ abbrev_en,首字母缩写规避,xyk|vx|zfb,en,,混淆与规避手法,把敏感�
 cijian,拆字与插符,字中插符|分词书写|超.市,zh,,混淆与规避手法,在词语中间插入空格、标点或换行，把一个词拆成多段书写。,排版换行、复制错误会产生同样效果，需看是否系统性出现在敏感词内部。,cunnei|d|emoji|fangfengkong|gongjijin|huatizimu|laimalv2|niunai|rukouzhiyin|sm|xiepin|yitizi|zerowidth|zhuceji,high,较常见
 diaohao,掉号,,zh,,混淆与规避手法,账号在使用中掉出登录状态。与顶号不同，掉号多因平台风控或设备异常触发，广告以「不封号不掉号」作为稳定性承诺。,,guale|shaihao,to-verify,少见
 dingdan,订丹,丹,zh,,混淆与规避手法,“订单”的谐音写法，“丹”替代“单”。,“丹”作为人名、药名、地名极常见，须以“订丹”整词检索。,juanyu|qiyuan|shifu|xiepin,high,较常见
-emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。,cijian|cunnei|gongjijin|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,high,
+emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。,cijian|cunnei|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,high,
 fangfengkong,防风控操作,至少间隔|防止被风控|慢慢来,zh,,混淆与规避手法,为避免触发平台风控而对操作节奏与顺序做的刻意控制。,"""循序渐进""""慢慢来""是日常用语，语料中大量出现在育儿、健身与行业评论文本里，单独命中无判别力。",amannotif|chenglv|cijian|method|podun|rukouzhiyin|yihaoliangdan|zerowidth,high,少见
-huatizimu,花体与同形字母,数学字母符号|同形字母|𝗖𝗛𝗘𝗖𝗞.𝗢𝗨𝗧|𝒑𝒍𝒖𝒔|cαpped,zh,,混淆与规避手法,用 Unicode 里外形像拉丁字母和数字的加粗、斜体等数学字母符号，或希腊字母等同形字符，替换关键词里的字母与数字。,花体字母在社交平台的个人简介和标题排版中大量用于装饰，单独出现不构成信号；需看它是否集中落在品牌名、交易动作与价格这些易被检测的位置，并与其他规避手法同时出现。,abbrev_en|cijian|xiepin|yitizi|zerowidth,medium,较常见
+huatizimu,花体与同形字母,数学字母符号|同形字母|𝗖𝗛𝗘𝗖𝗞.𝗢𝗨𝗧|𝒑𝒍𝒖𝒔|cαpped,zh,,混淆与规避手法,用 Unicode 里外形像拉丁字母和数字的加粗、斜体等数学字母符号，或希腊字母等同形字符，替换关键词里的字母与数字。,花体字母在社交平台的个人简介和标题排版中大量用于装饰，单独出现不构成信号；需看它是否集中落在品牌名、交易动作与价格这些易被检测的位置，并与其他规避手法同时出现。,abbrev_en|cijian|emoji|xiepin|yitizi|zerowidth,medium,较常见
 jiancexinlao,检测新老,,zh,,混淆与规避手法,检测号码/账号是新号还是老号的筛查流程,,0weigui|baihao|chengpinhao|ganglao|guangdian|jingyang|lanbiao|laobai|lengmenhao|mannian|manyue|naiyonghao|qishou|ruwang|shiminka|shoucuo|sihao|wushiip|xieyihao|yanzhenghao|yimazhideng|zhibohao|zhideng|ziti,to-verify,少见
 jianjie,简届,简阶|看简届|看我简阶,zh,,混淆与规避手法,“简介”的谐音变形写法，用于把联系方式藏在账号资料页而非正文。,“简届”“简阶”在规范中文里不成词，命中即高度可疑，是判别力最强的特征词之一。,banzhuan|d|duidao|fangxinling|goutui|heiu|hutui|setui|shangan|shangche|xiepin|yewuyuan|yinliu|zerowidth,high,常见
 juanyu,卷,劵|优惠卷|领劵|神劵,zh,,混淆与规避手法,“券”的形近替代写法，常见“优惠卷”“领劵”。,“卷”本身是高频常用字（卷子、卷入），须结合“优惠卷、领劵、神劵”等组合检索。,daequan|dingdan|lingkuan|qiyuan|shifu|xiepin,high,

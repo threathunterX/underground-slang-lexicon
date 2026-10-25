@@ -20,7 +20,7 @@
 [![词条数](https://img.shields.io/badge/词条-777-blue)](dict/黑话词典.md)
 [![分类](https://img.shields.io/badge/分类-9-green)](dict/黑话词典.md)
 [![语种](https://img.shields.io/badge/语种-6-yellow)](dict/黑话词典.md#非中文词条索引)
-[![关联边](https://img.shields.io/badge/关联边-5458-orange)](dict/黑话词典.md)
+[![关联边](https://img.shields.io/badge/关联边-5460-orange)](dict/黑话词典.md)
 [![许可](https://img.shields.io/badge/数据-CC%20BY%204.0-lightgrey)](LICENSE)
 
 **👉 [直接查看词典](dict/黑话词典.md)** ｜ [CSV 下载](dict/terms.csv) ｜ [结构化数据](data/entries/) ｜ [字段规范](data/schema.json) ｜ **[词条关系图谱](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)**
@@ -151,7 +151,7 @@ graph LR
 
 **按语种**（[非中文词条索引](dict/黑话词典.md#非中文词条索引)）：<!--langs-->中文 674 ｜ 英文 38 ｜ 葡萄牙语 36 ｜ 印尼语 10 ｜ 越南语 7 ｜ 他加禄语 12<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
 
-<!--n_edge-->5458<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1839<!--/n_cross--> 条跨越分类，没有孤立词条。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**公群**、**协议号**、**人头**<!--/hubs-->。
+<!--n_edge-->5460<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1840<!--/n_cross--> 条跨越分类，没有孤立词条。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**公群**、**协议号**、**人头**<!--/hubs-->。
 
 同一套行话横跨电商、金融、本地生活、社交多个行业，也横跨语言——担保交易在中文叫"走担保"、英文叫 escrow、越南语叫 trung gian；落地账户在中文叫"公户/车队"、英文叫 drop、越南语叫 cho thuê bank、印尼语叫 jasa rekening。
 
