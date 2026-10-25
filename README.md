@@ -19,7 +19,7 @@
 [![Entries](https://img.shields.io/badge/entries-777-blue)](dict/黑话词典.md)
 [![Categories](https://img.shields.io/badge/categories-9-green)](dict/黑话词典.md)
 [![Languages](https://img.shields.io/badge/languages-6-yellow)](dict/黑话词典.md#非中文词条索引)
-[![Relations](https://img.shields.io/badge/relations-5458-orange)](dict/黑话词典.md)
+[![Relations](https://img.shields.io/badge/relations-5460-orange)](dict/黑话词典.md)
 [![License](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 **👉 [Browse the lexicon](dict/黑话词典.md)** ｜ [CSV](dict/terms.csv) ｜ [Structured data](data/entries/) ｜ [Schema](data/schema.json) ｜ **[Relation graph](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)**
@@ -146,7 +146,7 @@ There is also a **[morphological family index](dict/黑话词典.md#构词法词
 
 **By language** ([non-Chinese index](dict/黑话词典.md#非中文词条索引)): <!--langs-->Chinese 674 · English 38 · Brazilian Portuguese 36 · Indonesian 10 · Vietnamese 7 · Tagalog 12<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
 
-Of the <!--n_edge-->5458<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1839<!--/n_cross--> cross categories, and no entry is isolated. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **公群**, **协议号**, **人头**<!--/hubs-->.
+Of the <!--n_edge-->5460<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1840<!--/n_cross--> cross categories, and no entry is isolated. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **公群**, **协议号**, **人头**<!--/hubs-->.
 
 The same jargon spans e-commerce, finance, local services and social platforms, and it spans languages too. Escrow is 走担保 in Chinese, escrow in English and trung gian in Vietnamese. Accounts that receive the money are 公户 / 车队 in Chinese, drop in English, cho thuê bank in Vietnamese and jasa rekening in Indonesian.
 

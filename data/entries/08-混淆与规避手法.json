@@ -258,6 +258,7 @@
    "cijian",
    "cunnei",
    "gongjijin",
+   "huatizimu",
    "laimalv2",
    "niunai",
    "qiyuan",
@@ -567,6 +568,7 @@
   "related": [
    "abbrev_en",
    "cijian",
+   "emoji",
    "xiepin",
    "yitizi",
    "zerowidth"
