@@ -65,7 +65,7 @@ gue,固额,,zh,,资金通道与洗钱,按固定金额档位承接资金的支付
 guitaika,柜台卡,,zh,,资金通道与洗钱,适合柜台存取现、柜面转入转出的银行卡资源，多用于线下资金出入。,,bangka|cunzhenka|dongka|ercika|fangka|gangka|jiaka|jiesuanka|liuka|mianbaka|shangka|shika|shikaxuka|shouka|xiaka|xuka|yaliaoka|yileika|yunzhuanka|yuyinka|zhuanka,to-verify,少见
 guou,过U,,zh,,资金通道与洗钱,指在承兑流程中把 USDT 回给上家/对手方，完成“先款后U”的交割动作。,,guokongting|guokyc|guorenlian,to-verify,少见
 guzhuan,股转,,zh,,资金通道与洗钱,指借股票/证券转账场景包装入金或过账，常作为特殊报备料型和回U场景。,,abwushi|buu|chengdui|daifu|didinaxian|dongka|gongqun|gongqunbaobei|huilv|huilvcha|huiu|jingwaikakou|kache|kahuiu|kakou|kesu|kuaidihuangjin|paofen|shangya|ushang|ushangnaxian|zhaomache,to-verify,少见
-hangtao,某行套,套卡|招商套|农信套,zh,,资金通道与洗钱,"针对特定银行打包出售的一整套账户资料与凭证，以""银行名+套""命名，按套计价。",,difangyinhang|dongka|feigui|gangka|jiesuanka|kashang|poe|rentou|shouka|sihu|taoxian|wushi|yileika|zhanghutaojian,high,少见
+hangtao,某行套,套卡|招商套|农信套,zh,,资金通道与洗钱,"针对特定银行打包出售的一整套账户资料与凭证，以""银行名+套""命名，按套计价。",「套卡」在优惠套利报单里另有所指：下单时套用手里的超市卡、E卡等折扣卡支付来压低成本（见「E卡」），与银行账户套件无关；判定看是否与银行名、结算卡、额度同现。,difangyinhang|dongka|feigui|gangka|jiesuanka|kashang|poe|rentou|shouka|sihu|taoxian|wushi|yileika|zhanghutaojian,high,少见
 haoduan,号段,,zh,,资金通道与洗钱,某运营商或某地区的号码前缀段。号段决定能注册哪些平台，稳定可用的号段被当作独家渠道宣传。,「号段」也用于快递单号段、靓号段等无关场景。,shika,to-verify,少见
 heidan,黑单,,zh,,资金通道与洗钱,吞单赖账、拿到结果却不结佣金的行为。广告以「永不黑单」自证信用，支付类社群里也用「防止黑单」指防范这种违约。,,ankou|baochirou|buhuabing|chirou|feilv|luodifei|zongdai,to-verify,少见
 heiu,黑U,黑u|脏U,zh,,资金通道与洗钱,来源不合法的 USDT 等稳定币，与之相对的“白资”指来源可解释的资金。,“U”在正常语境是 USDT 的简称，也可能指 U 盘、单位等，需看是否与“承兑/回U/走担保”同现。,baizi|banzhuan|chengdui|duidao|gonghu|heizi|huilv|huiu|jianjie|paofen|shangan|shuifang|ushang|zoudanbao,high,常见
@@ -477,6 +477,7 @@ baodan,报单,报单机器人|提单表|自助报单,zh,,电商与营销套利,�
 bentudian,本土店,,zh,,电商与营销套利,"跨境平台的""本土店""（在目标国注册的实体店）",「本土店」是跨境电商的正规店铺类型（在目标国注册的实体店），正常的选品与履约讨论里常见。指向本义时与账号估值、过户等交易属性共现。,haiwaicang,to-verify,较常见
 bgbiao,BG标,Brand Gating,zh,,电商与营销套利,亚马逊品牌门槛（Brand Gating）标识，号称可终身买断、用于拦截跟卖。,品牌保护体系的正常商业概念。,gaipinpai|genmai,to-verify,少见
 bianguo,变狗,变🐶,zh,,电商与营销套利,跨境平台的商品链接被下架、打开只剩带狗图的报错页。,「变狗」在日常口语可指人累得像狗或网络梗，需与链接、ASIN、店铺、申诉共现。,fanxin|insider|suocang,to-verify,少见
+buchai,不拆,不拆封|不拆不激,zh,,电商与营销套利,报单里用来标明某些地区或链接的补贴订单签收时不用当面拆封验机，货能保持原封转手。,字面就是「不拆开」，日常语境（不拆包装、不拆单、不拆迁）大量出现；只有和补贴、地区、行情、激活同现时才是这里的意思。少数报单把它写成对成员的要求（到货别拆），指向的同样是保住原封价。,dibu|guobu|huishou|xingqing|yuanxiang,to-verify,较常见
 budan,补单,刷量|补量,zh,,电商与营销套利,通过虚假交易为店铺或商品补充订单量、评价与销量。,“补单”在供应链与零售中指补发订单、补货，正常用法常见。,abdan|buhu|cdian|daifapinglun|fanxin|gangenmai|gufan|hejia|jintuikuan|kongbao|liuping|orderanfiktif|shuadan|suocang|tiaopinglun|tiyanfen|xianyuxihuo|yuli|zhiping|zhongcaobutie|zishua|zituizimai|zuodan,high,较常见
 bufenghao,不封号,,zh,,电商与营销套利,黑产软文承诺账号不会被平台封禁,,chuanhao|laohuohao,to-verify,较常见
 buhu,不互,,zh,,电商与营销套利,不参与互助（互助群里标识不帮别人点助力的人）,,abdan|budan|cdian|chadan|daifapinglun|fanxin|gangenmai|hejia|kongbao|liuping|shaitu|shuadan|suocang|tiyanfen|xianyuxihuo|yuli|zhiping|zishua|zituizimai,to-verify,少见
@@ -502,7 +503,7 @@ danhao,单号,购买单号,zh,,电商与营销套利,快递运单号，可脱离
 dianfu,垫付,,zh,,电商与营销套利,代客户先行付款以促成交易，集中出现在租机、融担场景，以「无责垫付」「见单就垫」招揽单量。,「垫付」是电商退款、代购场景的常见正当用法；本词在租机、融担语境下才指向本义，需按上下文判定。,yewuyuan,to-verify,较常见
 dianpuruhui,店铺入会,先店铺入会|入会领券,zh,,电商与营销套利,先加入店铺会员以解锁仅会员可见的优惠，再下单。,,baihao|coudantui|daequan|huangniu|lingwumenkan|rukouzhiyin,high,少见
 dibao,低保,,zh,,电商与营销套利,借「最低生活保障」的说法，指利润薄但行情稳定、可以天天反复下的报单。,本义是最低生活保障，民生新闻与个人自述里绝大多数是本义；只有与下单价、行情、🥩、走量同现时才是利润档位说法。,baodan|rouemoji|zhujiaofan,to-verify,少见
-dibu,地补,换新补贴,zh,,电商与营销套利,地方政府发放的消费补贴，与国家补贴并列作为可叠加的优惠层级。,政府惠民补贴的正常简称，消费者正常使用占绝大多数。,chaoshika|guobu|haoyangmao,high,常见
+dibu,地补,换新补贴,zh,,电商与营销套利,地方政府发放的消费补贴，与国家补贴并列作为可叠加的优惠层级。,政府惠民补贴的正常简称，消费者正常使用占绝大多数。,buchai|chaoshika|guobu|haoyangmao,high,常见
 eka,E卡,套E卡,zh,,电商与营销套利,平台电子礼品卡形成的储值支付资产；「套E卡」指下单时套用 E卡支付，或按 E卡的折扣价计算成本。,各平台官方礼品卡的正常名称，正常消费语境占多数。,chaoshika|gouwujin|kaikaili|luoxia|xingqing,medium,较常见
 esquemalindo,Esquema Lindo,Esquema,pt,巴西外卖与网约车生态,电商与营销套利,黑产推销薅羊毛或折扣代下教程时的惯用词，强调方案无需自掏腰包、轻松获利。中文圈对应说法：完美方案、欺诈套路。,,50on|comerdegraca|cupim|drop|drop2|esquema|golpe|haoyangmao|huashu|jintuikuan|mandacarrinhoedrop|method|pv|trampar|trampo|tropa,to-verify,少见
 estorno,Estorno,,pt,巴西外卖与网约车生态,电商与营销套利,银行/平台层面的退款冲销操作，黑产设计分成模式引导退款欺诈。中文圈对应说法：冲销、退款撤销。,,1x1|abbrev_en|cashout|chk|consultaveis|cvv|dumps|esquemadeaprovacao|gg|goldcomsaldo|nonvbv|pvcs|refunding|viradadesaldo,to-verify,少见
@@ -521,7 +522,7 @@ gongzuoji,工作机,,zh,,电商与营销套利,黑产用的多账号工作手机
 gouwujin,购物金,店铺购物金|储值金,zh,,电商与营销套利,预先充值、按面值溢价赠送的店铺储值额度，是体量最大的套利标的。,店铺储值与会员预充是正常营销工具，消费者正当使用占多数。,chaoshika|daequan|dangkou|eka|gaibang|haoche|haoyangmao|hexiao|huangniu|huishou|lamang|lijin|miaomai|quanmianzhi|taoxian|xiaofeiquan|xingqing,high,常见
 guabi,挂壁,,zh,,电商与营销套利,卡农老哥自嘲：穷人/失业者/吃低保的,,banzhuan|daix|jiucai|nvpin|shangan|xuxie,to-verify,少见
 gufan,固返,固定返款|固反|固回|定价收,zh,,电商与营销套利,约定不论到货时行情如何，回收方都按事先锁定的固定价向下单人打款的结算方式。,「返」在刷单、返利语境里很常见，「固返」需与下单价、行情、到货、地址等回收语境共现。单独的「定价」是常见词，只有写成「N定价收」「+N定价」并与下单价、到货时限、定金共现时才是锁价。,baodan|budan|chaobu|feilv|huikuan|lingyuan|shuadan|shunshoumai|yongbu|zhixia|zuodan,high,少见
-guobu,国补,GB,zh,,电商与营销套利,"政府消费补贴，与平台补贴（""百补""等）一同作为可叠加的优惠层级看待。",国家补贴是公开惠民政策，消费者正常使用与讨论占绝大多数。「GB」在商品规格里绝大多数是存储容量单位（12GB+256GB），只有与学生认证、名额、下单价并列时才指政府补贴。,daequan|dibu|dingwei|haoche|haoyangmao|huangniu|jingxidou|laochou|lijin|loudong|pengyipeng|qiyehao|rukouzhiyin|xiaochengxushui|xiaofeiquan|zhuanji,high,常见
+guobu,国补,GB,zh,,电商与营销套利,"政府消费补贴，与平台补贴（""百补""等）一同作为可叠加的优惠层级看待。",国家补贴是公开惠民政策，消费者正常使用与讨论占绝大多数。「GB」在商品规格里绝大多数是存储容量单位（12GB+256GB），只有与学生认证、名额、下单价并列时才指政府补贴。,buchai|daequan|dibu|dingwei|haoche|haoyangmao|huangniu|jingxidou|laochou|lijin|loudong|pengyipeng|qiyehao|rukouzhiyin|xiaochengxushui|xiaofeiquan|zhuanji,high,常见
 haiwaicang,海外仓,,zh,,电商与营销套利,卖家在目标国设的海外仓（影响流量分配）,「海外仓」是跨境电商的标准物流概念，履约模式、库存前置、FBA调拨等正常讨论里大量出现，与黑产无关。本词条指的是它作为账号属性影响流量分配的那层含义，必须结合账号交易语境判定。,bantuoguan|bentudian|sifang,to-verify,常见
 hangqing,杭清,,zh,,电商与营销套利,「行情」的同音写法，指商品当前的回收报价，写在到手价、下单价之后用来算利润。,字面无常见正常含义；「杭」单独作杭州简称时与此无关，判定需与到手价、下单价等报价语境共现。,xingqing|huishou|xiepin,medium,少见
 haoche,豪车,,zh,,电商与营销套利,指利润空间大、值得大量下单的商品链接或优惠组合，是“上车”隐喻体系中的高价值标的。,“豪车”在汽车、二手车与奢侈品语境中是常见正常用法，属高误报词，需结合“拉满、货号、到手、预售”等共现词判定。,aisi|daequan|daiche|dangmian|daxiaoche|fache|gouwujin|guobu|haoyangmao|hongdian|lamang|laoche|loudong|mache|makache|naxianche|podun|qifei|rukouzhiyin|shangche|shifu|shouxusuiche|songdingjin|suoha|uche|xianjinche|xiankuanhuishou|xingqing|zulinji,high,常见
@@ -529,7 +530,7 @@ haoyangmao,薅羊毛,羊毛|撸|线报|线报群|播报群,zh,,电商与营销�
 hejia,核价,,zh,,电商与营销套利,"〔某电商平台〕 等跨境平台的""平台核价""机制（卖家无自主定价权）",,abdan|budan|buhu|cdian|chadan|daifapinglun|fanxin|gangenmai|kongbao|liuping|shaitu|shuadan|suocang|tiyanfen|xianyuxihuo|yuli|zhiping|zishua|zituizimai,to-verify,少见
 hongdian,红电,,zh,,电商与营销套利,"iPhone 电池""红色警告""状态（电池健康度过低）",,aisi|dangmian|haoche|huishou|miaomai|xiankuanhuishou|xingqing|zulinji,to-verify,少见
 huangniu,黄牛,黄牛代下|低价代下,zh,,电商与营销套利,利用优惠、权益或渠道差价替他人下单并收取差价的中间人。,「黄牛」有「老黄牛」这类褒义用法，也常用于批评平台变相售卖资格。本义指靠渠道差价替他人下单抽成的中间人，需与「代抢」「加价」「资格」等共现。,baodan|bianma|bulk_tl|capped_tl|chaobu|daequan|daifu|daix|dangkou|dianpuruhui|gouwujin|guobu|huishou|kuaihuangniu|maoliao|noaccess_tl|puhaokexia|xiaoche|zhuanji,high,较常见
-huishou,回收,收货|♻,zh,,电商与营销套利,以低于市价的价格批量收购套利所得商品、卡券或账号的环节。,二手回收、环保回收等正常业务大量使用该词。,aisi|chushou|dangkou|dangmian|gouwujin|hangqing|haoyangmao|hexiao|hongdian|huangniu|huiliulaohao|huima|huimalv|huishouqun|huiu|huixiang|jiaodan|kaikaili|lijianjin|ludhuo|miaomai|pts_tl|puwu|shouliang|xiankuanhuishou|xingqing|yuanxiang|zhuanji|zouyu|zulinji,high,常见
+huishou,回收,收货|♻,zh,,电商与营销套利,以低于市价的价格批量收购套利所得商品、卡券或账号的环节。,二手回收、环保回收等正常业务大量使用该词。,aisi|buchai|chushou|dangkou|dangmian|gouwujin|hangqing|haoyangmao|hexiao|hongdian|huangniu|huiliulaohao|huima|huimalv|huishouqun|huiu|huixiang|jiaodan|kaikaili|lijianjin|ludhuo|miaomai|pts_tl|puwu|shouliang|xiankuanhuishou|xingqing|yuanxiang|zhuanji|zouyu|zulinji,high,常见
 huishouqun,回收群,回收♻️群,zh,,电商与营销套利,回收商发布收购行情的社群，与线报群构成上下游。,二手回收、环保回收等正常语境同样使用该词。,haoyangmao|huishou|sijia|xingqing|zouyu,medium,较常见
 huozhong,火种,,zh,,电商与营销套利,"黑产群组/项目代号（""火种""系列）",「火种」是常用意象词，也有同名歌曲与影视作品；在跨境圈还被用作某交友应用的中文绰号。作为群组或项目代号时通常与「号商」「刷粉」等共现。,heipingtai,to-verify,常见
 huzhu,互助,,zh,,电商与营销套利,互助群核心：互相帮点助力/砍一刀，按助力链次数兑换,「互助」是平台的正规社交玩法（砍价互助、好友助力），也是日常词「互帮互助」。本义特指以助力链次数为计价单位的刷量互助，需与「换码」「次数」「群」共现。,gongqun|yinliu,to-verify,较常见
@@ -605,7 +606,7 @@ xianyuxihuo,闲鱼洗货,,zh,,电商与营销套利,〔某电商平台〕洗货�
 xiaoche,核销车,销车|卡料车,zh,,电商与营销套利,"专门承接卡券核销的渠道方，按""车""的说法招募与结算。",,baodan|chedui|dangkou|daxiaoche|hexiao|huangniu|laoche|mache|makache|naxianche|shangdan|shouxusuiche|uche|xianjinche|zhaoche,high,少见
 xiaochengxushui,小程序水,有水|挖宝|农场,zh,,电商与营销套利,"平台小程序与小游戏里可提取的额度；""水""在此指可薅出来的收益量。","单字""水""完全不可检索；须用""X水＋金额""的模式，或结合挖宝、农场、能量等共现词。此外""水""在去水印语境中指水印，含义无关。",fangshui|gaibang|guobu|haoyangmao|jingxidou|laochou|lijianjin|pengyipeng|pinshouqi|qushuiyin|xiaoshuangwai|xieyihao|yaosanren,high,较常见
 xiaofeiquan,消费券到手,到手价|到手,zh,,电商与营销套利,叠加全部优惠与补贴后实际支付的金额，是套利可行性的计算基准。,普通消费者比价时广泛使用“到手价”。,chaoshika|coudantui|daequan|gouwujin|guobu|lijin|lingwumenkan|loot|miaomai|songdingjin|suoha|weikuanbanjia|xingqing,high,常见
-xingqing,行情,今天行情|参考行情|色号行情|行清|航清|杭情,zh,,电商与营销套利,指某商品在回收市场上的当前收购价，是判断套利空间的另一端价格。,金融与商品市场语境中“行情”为标准用词，误报率高。,aisi|chaoshika|chouma|daequan|dangkou|dangmian|eka|feizhi|gouwujin|hangqing|haoche|hongdian|huishou|huishouqun|jianlou|kaikaili|liusu|miaomai|puwu|quanmianzhi|run|xiankuanhuishou|xiaofeiquan|xiepin|yuanxiang|zhang|zulinji,high,常见
+xingqing,行情,今天行情|参考行情|色号行情|行清|航清|杭情,zh,,电商与营销套利,指某商品在回收市场上的当前收购价，是判断套利空间的另一端价格。,金融与商品市场语境中“行情”为标准用词，误报率高。,aisi|buchai|chaoshika|chouma|daequan|dangkou|dangmian|eka|feizhi|gouwujin|hangqing|haoche|hongdian|huishou|huishouqun|jianlou|kaikaili|liusu|miaomai|puwu|quanmianzhi|run|xiankuanhuishou|xiaofeiquan|xiepin|yuanxiang|zhang|zulinji,high,常见
 xueshenghao,学生号,,zh,,电商与营销套利,完成学生认证、享学生专享价的账号，被当作套利资产买卖。,「学生号」可指学号、学生账号等正常含义。,haoyangmao|qiyehao|xianhao,medium,较常见
 xunicang,虚拟仓,,zh,,电商与营销套利,伪装成本地发货的境外转运仓，用于规避平台本地发货考核。,仓储与物流行业的正常技术概念。,danhao|kongbao|yushangwang,medium,少见
 xuxie,续写,,zh,,电商与营销套利,给已有小说写续集（多为 AI+人工拼接）,,banzhuan|daix|guabi|jiucai|nvpin|shangan,to-verify,少见
@@ -616,7 +617,7 @@ yijiwangdian,一级网点,,zh,,电商与营销套利,快递一级代理网点，
 yipeishi,假一赔十,一赔十|退一赔三,zh,,电商与营销套利,商家的假货赔付承诺；在黑灰产中有两种用法：恶意索赔的索赔依据，以及数据卖家的质量背书。,商家正常的品质承诺同样使用该表述，监管宣传与消费者维权也频繁提及；判定须看它是作为索赔依据（配合批量投诉）还是作为数据卖家的质量背书。,baozhenbubaolou|daiweiquan|esuopei|jintuikuan|liao|mailei|mianche|refunding|zoudanbao,high,较常见
 yongbu,佣补,返佣|佣金补贴,zh,,电商与营销套利,任务报酬的两个来源：推广佣金加上额外补贴，常分别标价后相加。,「佣补」是返利类应用的正常计价写法（佣金加补贴分别标价）。本词条收录它是因为它构成任务报价结构，判定时看是否与批量作业共现。,baodan|chaobu|chirou|gufan|rouemoji|shaitu|yihaoliangdan|zhongcaobutie|zituizimai|zuodan|zuodanqun,high,较常见
 yuansu,元素周期表,,zh,,电商与营销套利,在收货地址末尾追加化学元素用字，批量生成「唯一」地址的手法。,化学教育的标准名词，需与地址、下单语境共现，单独出现不构成信号。,anyu|baodan|zibian,medium,少见
-yuanxiang,原箱,原件,zh,,电商与营销套利,未拆封整箱商品的行情口径，与单瓶、散瓶相对，原箱通常溢价。,酒类与收藏品行业的正常交易用语。,huishou|puwu|xingqing,medium,较常见
+yuanxiang,原箱,原件,zh,,电商与营销套利,未拆封整箱商品的行情口径，与单瓶、散瓶相对，原箱通常溢价。,酒类与收藏品行业的正常交易用语。,buchai|huishou|puwu|xingqing,medium,较常见
 yuli,鱼力,,zh,,电商与营销套利,〔某电商平台〕账号信用分（鱼力 420+/500+/600+ 等价档）,,abdan|budan|buhu|cdian|chadan|daifapinglun|fanxin|gangenmai|hejia|kongbao|liuping|shaitu|shuadan|suocang|tiyanfen|xianyuxihuo|zhiping|zishua|zituizimai,to-verify,少见
 yushangwang,预上网,假上网,zh,,电商与营销套利,让物流轨迹先于实际揽收注册上网，制造已发货假象。,物流系统预录入的正常技术表述，需与虚拟仓、时效考核语境共现。,danhao|kongbao|xunicang,to-verify,少见
 yushouche,预售车,,zh,,电商与营销套利,以预售形式成团组织的套利活动，「车」喻指可上车的成团玩法。,「车」类黑话字面义极泛；预售本身是正常商业模式。,fache|shangche|weikuan,medium,少见
@@ -846,7 +847,7 @@ noelsa,no elsa,elsa|walang elsa,tl,菲律宾转卖圈,混淆与规避手法,"用
 qiyuan,亓,员|兀,zh,,混淆与规避手法,“元”的形近替代字，用于金额表述。,“亓”是罕用姓氏与古字，正常文本中极少出现，判别力高。,dingdan|emoji|juanyu|lingkuan|rouemoji|shifu|xiepin|yitizi|zhang,high,常见
 rouemoji,🥩 作金额单位,肉|一个肉|小本大肉,zh,,混淆与规避手法,"用牛排表情符号替代""元""""利润""等金额单位，直接跟在数字后面。","该表情在餐饮、食谱与日常聊天中正常使用；虽然与风险内容的伴随度已很高，仍须结合""数字＋表情""紧邻的格式判定，单独出现不作为信号。「大肉」在北方口语里指猪肉，因此不收作别名。",chirou|dibao|emoji|feizhi|kawei|qiyuan|run|xiepin|yihaoliangdan|yitizi|yongbu|zerowidth|zhang|zhujiaofan,high,常见
 shaihao,筛号,,zh,,混淆与规避手法,批量预检号码状态，剔除空号、已注册号，提高后续接码或群发的有效率。有专门的筛号软件与平台承接。,,diaohao|shailao,to-verify,少见
-xiepin,谐音替字,同音替代|形近替代|利闰|超柿卡|构券|窽|年咔|打咔|荬|荟員|领荭|鸿苞|苞雨|陶宝|裙|纪念bi|shen忦|饭粒|E咔|直b间|构物车|抢构|桃宝|成奔|箪|兔单|Tao装|支附|值接|呛购|秒鲨|返粒|移冻|块冲|大开|ke服|奍|圿|值播間,zh,,混淆与规避手法,用同音或形近字替换关键词中的某个字，使语义对人可读、对机器不可匹配。,方言用字、繁简混用、输入法错字会产生相似现象，判定应看替换是否稳定复现于同一类表达。,abbrev_en|cijian|cunnei|dingdan|emoji|gongjijin|hangqing|huatizimu|jianjie|juanyu|laimalv2|lingkuan|niunai|noelsa|pingtaidaicheng|qiyuan|rouemoji|shifu|sm|xingqing|yitizi|zerowidth|zituizimai,high,常见
+xiepin,谐音替字,同音替代|形近替代|利闰|超柿卡|构券|窽|年咔|打咔|荬|荟員|领荭|鸿苞|苞雨|陶宝|裙|纪念bi|shen忦|饭粒|E咔|直b间|构物车|抢构|桃宝|成奔|箪|兔单|Tao装|支附|值接|呛购|秒鲨|返粒|移冻|块冲|大开|ke服|奍|圿|值播間|包U,zh,,混淆与规避手法,用同音或形近字替换关键词中的某个字，使语义对人可读、对机器不可匹配。,方言用字、繁简混用、输入法错字会产生相似现象，判定应看替换是否稳定复现于同一类表达。,abbrev_en|cijian|cunnei|dingdan|emoji|gongjijin|hangqing|huatizimu|jianjie|juanyu|laimalv2|lingkuan|niunai|noelsa|pingtaidaicheng|qiyuan|rouemoji|shifu|sm|xingqing|yitizi|zerowidth|zituizimai,high,常见
 yitizi,异体字与日文汉字替代,単|啇|寳|桃寳|美団|湊單|外賣|津貼|靈魂|寶|亰東|歀,zh,,混淆与规避手法,用日文汉字、异体字或生僻变形字替换关键字，字形几乎无差别但编码完全不同。,日文、繁体中文的正常文本会自然使用这些字形，须结合是否出现在简体中文句子内部判定。,cijian|cunnei|emoji|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|sm|xiepin|zerowidth,high,常见
 zerowidth,零宽字符混淆,隐形字符|不可见字符|字符插空,zh,,混淆与规避手法,在词语内部插入零宽空格、零宽连接符等不可见字符，使关键词在视觉上完整但在文本层被切断。,部分正常文本会因复制粘贴、排版工具或富文本编辑器引入零宽字符，不能仅凭存在即判风险，应看是否密集且位于关键词内部。,cijian|d|emoji|fangfengkong|huatizimu|jianjie|noelsa|rouemoji|rukouzhiyin|setui|shifu|xiepin|yitizi,high,常见
 banzhuan,搬砖,搬砖项目|U搬砖,zh,,招募与话术,本指低技术含量的体力劳动或加密货币的跨市场套利；在招募话术中泛指来钱快的灰色项目。,程序员自嘲、加密货币套利讨论中为常见正常用法，误报率高。,daiyunying|duidao|guabi|heiu|jianjie|nvpin|paofen|shangan|xuxie|yewuyuan|yuanqu|zhaoxuetu,high,常见
