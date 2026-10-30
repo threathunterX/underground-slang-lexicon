@@ -288,6 +288,7 @@
    "puwu",
    "quanmianzhi",
    "run",
+   "tiaojihuo",
    "xiankuanhuishou",
    "xiaofeiquan",
    "xiepin",
@@ -366,6 +367,7 @@
    "pts_tl",
    "puwu",
    "shouliang",
+   "tiaojihuo",
    "xiankuanhuishou",
    "xingqing",
    "yuanxiang",
@@ -2689,6 +2691,7 @@
    "pingtaifenqiji",
    "shebeizhiwen",
    "shuaji",
+   "tiaojihuo",
    "xiankuanhuishou",
    "xingqing",
    "yinhangji"
@@ -4375,11 +4378,32 @@
    "dibu",
    "guobu",
    "huishou",
+   "tiaojihuo",
    "xingqing",
    "yuanxiang"
   ],
   "confidence": "to-verify",
   "frequency": "较常见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "tiaojihuo",
+  "term": "跳激活",
+  "aka": [],
+  "category": "电商与营销套利",
+  "lang": "zh",
+  "definition": "数码回收报单里指新机在拆封或联网后被系统自动激活，回收价从「未激活」档掉到「激活」档。",
+  "mechanism": "回收方对同一型号常按未激活、激活两档报价（「激活行情 N，未激活 M」），两档差价直接决定一单还有没有利润。报单因此会注明某款机器拆封后会不会被动触发激活（「不会跳激活」「还不跳激活，速度冲」），或提示某些品牌的机器联网后容易跳激活，与「不拆」一起用来判断这一单能否按高档行情出手；利润足够厚时也会写「跳激活也赚钱」，意思是即使掉到激活档仍有差价。",
+  "example": "下单 N，行情 M，不会跳激活 ｜ 激活行情 N，未激活 M，还不跳激活，速度冲",
+  "ambiguity": "日常与刷机语境里「跳激活」多指跳过激活步骤或绕过激活锁，方向正好相反；黄牛圈里也偶见按字面「不要跳过激活」使用的报单（回收方要求到货正常激活），要结合是否同现「行情」「拆封」「联网」判断。",
+  "related": [
+   "buchai",
+   "huishou",
+   "xingqing",
+   "zulinji"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
   "first_seen": "v0.4"
  }
 ]
