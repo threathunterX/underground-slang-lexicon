@@ -32,7 +32,7 @@
       "gloss": "New account or login",
       "definition": "A new login or account. Advertisements use novo/antigo to distinguish new and old accounts; antigo means old.",
       "ambiguity": "New and old accounts are ordinary business categories. Account age does not itself establish risk, reputation or weaker controls; examine its source and intended use.",
-      "source_sha256": "3e91a81a94df39bb13e08d4af4936a48650d2df1ea4dc64a5d9e76235501bb63"
+      "source_sha256": "73dbc5685953f58952cf91d99d5fe2efbdca4a03ade7d791d321fc13f6aa0738"
     },
     "semrastro": {
       "gloss": "Without a trace",

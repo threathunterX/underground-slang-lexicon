@@ -5090,9 +5090,7 @@
  {
   "id": "loginnovo",
   "term": "Login Novo",
-  "aka": [
-   "Antigo"
-  ],
+  "aka": [],
   "category": "身份与认证绕过",
   "definition": "指新登录账号或新账号，广告中的 novo/antigo 用来区分新旧账号。中文圈对应说法：新账号；antigo 为旧账号。",
   "confidence": "to-verify",
