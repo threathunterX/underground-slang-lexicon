@@ -17,29 +17,27 @@
   <sub><a href="https://www.threathunter.cn">中文站</a> ｜ <a href="https://www.threathunter.com">English</a></sub>
 </p>
 
-[![词条数](https://img.shields.io/badge/词条-779-blue)](dict/黑话词典.md)
-[![分类](https://img.shields.io/badge/分类-9-green)](dict/黑话词典.md)
-[![语种](https://img.shields.io/badge/语种-6-yellow)](dict/黑话词典.md#非中文词条索引)
-[![关联边](https://img.shields.io/badge/关联边-5469-orange)](dict/黑话词典.md)
+[![词条数](https://img.shields.io/badge/词条-779-blue)](https://lexicon.threathunter.com/?lang=zh#browse)
+[![分类](https://img.shields.io/badge/分类-9-green)](https://lexicon.threathunter.com/?lang=zh#panorama)
+[![语种](https://img.shields.io/badge/语种-6-yellow)](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi)
+[![关联边](https://img.shields.io/badge/关联边-5469-orange)](https://lexicon.threathunter.com/?lang=zh#network)
 [![许可](https://img.shields.io/badge/数据-CC%20BY%204.0-lightgrey)](LICENSE)
 
-**👉 [直接查看词典](dict/黑话词典.md)** ｜ [CSV 下载](dict/terms.csv) ｜ [结构化数据](data/entries/) ｜ [字段规范](data/schema.json) ｜ **[词条关系图谱](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)**
+**👉 [直接查看词典](https://lexicon.threathunter.com/?lang=zh#browse)** ｜ **[词条关系图谱](https://lexicon.threathunter.com/?lang=zh#network)** ｜ [Markdown 版](dict/黑话词典.md) ｜ [CSV 下载](dict/terms.csv) ｜ [结构化数据](data/entries/) ｜ [字段规范](data/schema.json)
 
 ---
 
 ## 词条关系图谱
 
-三个视图理解整部词典：**产业链总览**——九大分类各占一个扇区，弧线粗细表示跨类关联强度，中心是版本生长统计；**分类下钻**——点击扇区进入该类子图，外环半透明节点是跨类关联词条；**构词法词族**——词根太阳图，一图看清黑话的构词规律。描黄圈的词条来自最新收录批次。
+**[官网可视化词典](https://lexicon.threathunter.com/?lang=zh#network)** 集中提供分类全景、词条检索、关系网络和构词法词族。可以搜索主词与别名，按分类、语种和置信度筛选，并查看完整释义、链条作用、脱敏示例及歧义说明。
 
-![词条关系图谱](docs/graph.svg)
+[![仓库生成的关系总览图，点击打开官网可视化](docs/graph.svg)](https://lexicon.threathunter.com/?lang=zh#network)
 
-**[打开交互版](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)**——支持主词与别名搜索、同形词义选择、分类下钻、关联边密度调节和节点拖拽。详情展示完整释义，以及已填写的机制、脱敏例句、歧义说明和置信度；关联可展开查看全部。数据内联、离线可用（克隆仓库后直接打开 `docs/index.html` 亦可）。
+**[打开关系网络](https://lexicon.threathunter.com/?lang=zh#network)**——支持平移缩放、定位词条、按产业链段显示或隐藏节点，以及聚焦分类。**[查看构词法词族](https://lexicon.threathunter.com/?lang=zh#families)**，了解相关说法如何沿着词根形成。
 
-金圈和 `first_seen` 表示**首次收录批次**，不表示最近修订时间。已有词条补充的字段会随重建更新到详情中；分类外环默认展示关联最多的一部分跨类词，并标出总数，可展开全部。
+官网随本仓库已发布的数据同步，页面显示数据版本和更新日期。词条的 `first_seen` 表示首次收录批次，不表示最近修订时间。
 
-> 交互版经第三方 raw 代理 htmlpreview 访问，内容随仓库每次提交同步。
-
-图谱由 [`tools/build_viz.py`](tools/build_viz.py) 从词条数据自动重建：布局种子固定、构建结果确定，词根表与 `build_dict.py` 共用同一来源；提交词条时把重新生成的 `docs/` 一并提交即可。
+上方静态总览图和独立的离线图谱 `docs/index.html` 由 [`tools/build_viz.py`](tools/build_viz.py) 从词条数据生成；克隆仓库后可在本地打开该文件。构建结果确定，词根表与 `build_dict.py` 共用同一来源；提交词条时仍需一并提交重新生成的 `docs/`。
 
 ---
 
@@ -139,19 +137,19 @@ graph LR
 
 | 分类 | 词条 | 链条位置 |
 | --- | --- | --- |
-| [数据与隐私侵害](dict/黑话词典.md#数据与隐私侵害) | <!--cat:数据与隐私侵害-->118<!--/cat:数据与隐私侵害--> | 上游：身份与通信数据原料 |
-| [身份与认证绕过](dict/黑话词典.md#身份与认证绕过) | <!--cat:身份与认证绕过-->170<!--/cat:身份与认证绕过--> | 把数据加工成可用账号 |
-| [终端与设备破解](dict/黑话词典.md#终端与设备破解) | <!--cat:终端与设备破解-->23<!--/cat:终端与设备破解--> | 为账号提供可信设备环境 |
-| [电商与营销套利](dict/黑话词典.md#电商与营销套利) | <!--cat:电商与营销套利-->168<!--/cat:电商与营销套利--> | 变现：平台补贴与权益 |
-| [流量与引流](dict/黑话词典.md#流量与引流) | <!--cat:流量与引流-->39<!--/cat:流量与引流--> | 变现：把流量导向赌诈色 |
-| [资金通道与洗钱](dict/黑话词典.md#资金通道与洗钱) | <!--cat:资金通道与洗钱-->179<!--/cat:资金通道与洗钱--> | 下游：收益落地与洗白 |
-| [交易与担保行话](dict/黑话词典.md#交易与担保行话) | <!--cat:交易与担保行话-->52<!--/cat:交易与担保行话--> | 支撑：资源交易的市场规则 |
-| [混淆与规避手法](dict/黑话词典.md#混淆与规避手法) | <!--cat:混淆与规避手法-->18<!--/cat:混淆与规避手法--> | 支撑：对抗检测 |
-| [招募与话术](dict/黑话词典.md#招募与话术) | <!--cat:招募与话术-->12<!--/cat:招募与话术--> | 支撑：人力供给 |
+| [数据与隐私侵害](https://lexicon.threathunter.com/?lang=zh#cat=0) | <!--cat:数据与隐私侵害-->118<!--/cat:数据与隐私侵害--> | 上游：身份与通信数据原料 |
+| [身份与认证绕过](https://lexicon.threathunter.com/?lang=zh#cat=1) | <!--cat:身份与认证绕过-->170<!--/cat:身份与认证绕过--> | 把数据加工成可用账号 |
+| [终端与设备破解](https://lexicon.threathunter.com/?lang=zh#cat=2) | <!--cat:终端与设备破解-->23<!--/cat:终端与设备破解--> | 为账号提供可信设备环境 |
+| [电商与营销套利](https://lexicon.threathunter.com/?lang=zh#cat=3) | <!--cat:电商与营销套利-->168<!--/cat:电商与营销套利--> | 变现：平台补贴与权益 |
+| [流量与引流](https://lexicon.threathunter.com/?lang=zh#cat=4) | <!--cat:流量与引流-->39<!--/cat:流量与引流--> | 变现：把流量导向赌诈色 |
+| [资金通道与洗钱](https://lexicon.threathunter.com/?lang=zh#cat=5) | <!--cat:资金通道与洗钱-->179<!--/cat:资金通道与洗钱--> | 下游：收益落地与洗白 |
+| [交易与担保行话](https://lexicon.threathunter.com/?lang=zh#cat=6) | <!--cat:交易与担保行话-->52<!--/cat:交易与担保行话--> | 支撑：资源交易的市场规则 |
+| [混淆与规避手法](https://lexicon.threathunter.com/?lang=zh#cat=7) | <!--cat:混淆与规避手法-->18<!--/cat:混淆与规避手法--> | 支撑：对抗检测 |
+| [招募与话术](https://lexicon.threathunter.com/?lang=zh#cat=8) | <!--cat:招募与话术-->12<!--/cat:招募与话术--> | 支撑：人力供给 |
 
-另有按语素组织的 **[构词法词族索引](dict/黑话词典.md#构词法词族)**（18 个词根：`料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`）——按分类看的是产业链位置，按词根看的是语言的生成规则。后者对持续使用更有用：新词往往沿着同样的构词法出现，看它属于哪个词根，就能大致判断它在链条上的位置。
+另有按语素组织的 **[构词法词族索引](https://lexicon.threathunter.com/?lang=zh#families)**（18 个词根：`料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`）——按分类看的是产业链位置，按词根看的是语言的生成规则。后者对持续使用更有用：新词往往沿着同样的构词法出现，看它属于哪个词根，就能大致判断它在链条上的位置。
 
-**按语种**（[非中文词条索引](dict/黑话词典.md#非中文词条索引)）：<!--langs-->中文 676 ｜ 英文 38 ｜ 葡萄牙语 36 ｜ 印尼语 10 ｜ 越南语 7 ｜ 他加禄语 12<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
+**按语种**（[非中文词条索引](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi)）：<!--langs-->中文 676 ｜ 英文 38 ｜ 葡萄牙语 36 ｜ 印尼语 10 ｜ 越南语 7 ｜ 他加禄语 12<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
 
 <!--n_edge-->5469<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1840<!--/n_cross--> 条跨越分类，没有孤立词条。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**公群**、**协议号**、**人头**<!--/hubs-->。
 
@@ -203,7 +201,7 @@ graph LR
 
 ## 怎么用
 
-**查词**：读 [`dict/黑话词典.md`](dict/黑话词典.md)，按分类或词根浏览，或全文搜索。
+**查词**：打开[官网可视化词典](https://lexicon.threathunter.com/?lang=zh#browse)，搜索主词与别名、筛选词条或按词根浏览。仓库仍提供 [Markdown 版](dict/黑话词典.md)。
 
 **接入系统**：用 [`dict/terms.csv`](dict/terms.csv) 或直接读 [`data/entries/`](data/entries/) 下的 JSON。建议按 `confidence`、`ambiguity` 与 `frequency` 分层部署——
 

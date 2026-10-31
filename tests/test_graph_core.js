@@ -47,6 +47,8 @@ const node = {id:'synthetic', term:'<term>', aka:['an alias'], color:'#fff', cat
 const neighbors = Array.from({length:43}, (_, i) => 'related-' + i);
 const byId = Object.fromEntries(neighbors.map(id => [id, {term:id}]));
 const partial = tools.detailHtml(node, neighbors, byId, 'https://example.invalid/dict');
+assert.ok(partial.includes('href="https://example.invalid/dict#w=synthetic"'));
+assert.ok(partial.includes('在官网查看词条'));
 assert.ok(partial.includes('UNIQUE_TAIL'));
 for (const text of ['MECHANISM', 'EXAMPLE_NOTE', 'AMBIGUITY', '首次收录 v0.4', '不代表最近修订时间']) assert.ok(partial.includes(text));
 assert.ok(partial.includes('&lt;script&gt;'));
