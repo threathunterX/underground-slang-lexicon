@@ -30,7 +30,7 @@ import build_dict  # noqa: E402  仅取模块层 FAMILIES / CATS
 from markdown_anchors import heading_anchors, slug as gh_slug
 
 REPO_URL = 'https://github.com/threathunterX/underground-slang-lexicon'
-DICT_MD = REPO_URL + '/blob/main/dict/%E9%BB%91%E8%AF%9D%E8%AF%8D%E5%85%B8.md'
+OFFICIAL_SITE = 'https://lexicon.threathunter.com/?lang=zh'
 
 W, H = 1600, 1000
 CX, CY = W / 2, H / 2 + 6
@@ -518,7 +518,7 @@ canvas{display:block;width:100%;height:100%;cursor:default}
       <canvas id="cv"></canvas>
       <div id="tip"></div>
       <div id="hud">由 <a href="__REPO__/blob/main/tools/build_viz.py" target="_blank">tools/build_viz.py</a> 自动生成 ·
-        词典全文见 <a href="__DICTMD__" target="_blank">dict/黑话词典.md</a></div>
+        在线查词见 <a href="__OFFICIAL_SITE__#browse" target="_blank" rel="noopener">官网可视化词典</a></div>
     </div>
     <aside id="side"></aside>
   </div>
@@ -904,7 +904,7 @@ let hoverFamNote = null;
 // ---------- 详情面板 ----------
 function esc(s){ return GraphTools.esc(s); }
 function showSide(id, expanded = false){
-  side.innerHTML = GraphTools.detailHtml(byId[id], adj[id] || [], byId, '__DICTMD__', expanded);
+  side.innerHTML = GraphTools.detailHtml(byId[id], adj[id] || [], byId, '__OFFICIAL_SITE__', expanded);
   side.style.display = 'block';
   side.scrollTop = 0;
   side.querySelectorAll('.rel button').forEach(b =>
@@ -1072,7 +1072,7 @@ def main():
     # Escape script terminators in data while preserving the original field values.
     graph_json = json.dumps(g, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
     html = (HTML.replace('__GRAPH_CORE__', graph_core).replace('__GRAPH__', graph_json)
-                .replace('__REPO__', REPO_URL).replace('__DICTMD__', DICT_MD))
+                .replace('__REPO__', REPO_URL).replace('__OFFICIAL_SITE__', OFFICIAL_SITE))
     with open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(html)
     with open(os.path.join(DOCS, 'graph.svg'), 'w', encoding='utf-8') as f:

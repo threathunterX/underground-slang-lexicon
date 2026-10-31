@@ -392,6 +392,8 @@ def render(entries):
     L.append('')
     L.append('本文件由 `tools/build_dict.py` 生成，请勿直接编辑；词条源文件在 `data/entries/`。')
     L.append('')
+    L.append('**[在线查词](https://lexicon.threathunter.com/?lang=zh#browse) ｜ [关系网络](https://lexicon.threathunter.com/?lang=zh#network) ｜ [构词法词族](https://lexicon.threathunter.com/?lang=zh#families)**')
+    L.append('')
     L.append('> 本词典用于风险识别、内容审核与安全研究。词条只描述表达方式与手法机制，不提供实施步骤。示例均来自公开渠道监测语料并已脱敏。')
     L.append('')
     # 图例：栏目名与下方逐条渲染用的是同一组标签

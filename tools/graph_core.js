@@ -90,7 +90,7 @@ const GraphTools = (() => {
       <h3>关联（${neighbors.length}）</h3>
       <div class="rel">${shown.map(id => `<button data-id="${esc(id)}">${esc(byId[id].term)}</button>`).join('') || '<p>无</p>'}</div>
       ${neighbors.length > 40 ? `<p class="relation-count">已显示 ${shown.length} / ${neighbors.length} 条</p><button class="more-rel">${expanded ? '收起关联' : '展开其余 ' + (neighbors.length - shown.length) + ' 条关联'}</button>` : ''}
-      <h3>词典条目</h3><p><a href="${esc(dictionaryUrl)}#${encodeURIComponent(node.anchor)}" target="_blank" rel="noopener">在黑话词典.md 中查看 ↗</a></p>
+      <h3>词典条目</h3><p><a href="${esc(dictionaryUrl)}#w=${encodeURIComponent(node.id)}" target="_blank" rel="noopener">在官网查看词条 ↗</a></p>
       <p class="version-note">首次收录版本不代表最近修订时间；以上字段展示当前词条内容。</p>`;
   }
   return {esc, languages, searchNodes, familyGeometry, familyAt, edgeCount, drillSelection, detailHtml};
