@@ -21,6 +21,7 @@
 python3 tools/build_dict.py    # 校验词条并重新生成词典
 python3 tools/check_links.py   # 检查文档内部链接与锚点
 python3 tools/build_viz.py     # 重建 docs/ 下的词条图谱
+python3 -B -m unittest discover -s tests  # 回归测试；图谱测试另需 Node.js，无需 npm 包
 ```
 
 校验通过会重新生成 `dict/黑话词典.md` 与 `dict/terms.csv`，并自动同步英文 `README.md` 与中文 `README.zh-CN.md` 里的统计数字（徽章、词条数、分类计数、歧义覆盖率、两批词条的补齐进度、按语种分布、关联边与枢纽词）——**这些数字不要手改**，改了也会被下次构建覆盖。`build_viz.py` 会按新数据重建 `docs/` 下的图谱。请把生成结果一并提交。
@@ -38,6 +39,8 @@ python3 tools/build_viz.py     # 重建 docs/ 下的词条图谱
 - **未脱敏内容** —— 见下
 
 另有几项只提示、不拦提交：释义不足 15 字（一句话也要说清是什么，而不是只给个同义词）、释义以词条本身开头、缺 `mechanism`、缺 `ambiguity`、`example` 与 `example_note` 都空、没有任何关联。
+
+增量词条若带有已有词族的明显词根，构建还会提醒核对 `tools/build_dict.py` 中的 `FAMILIES`。按实际语义补充归属；字面相似但词义不同的，在 `FAMILY_REVIEW_EXCEPTIONS` 写明原因，不要自动归类。词族表由词典和图谱共用。
 
 ### 脱敏是硬门禁
 

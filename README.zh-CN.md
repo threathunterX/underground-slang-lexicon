@@ -33,7 +33,9 @@
 
 ![词条关系图谱](docs/graph.svg)
 
-**[打开交互版](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)**——支持搜索定位、分类下钻、点击节点查看释义与关联词条、关联边密度调节、节点拖拽；数据内联、离线可用（克隆仓库后直接打开 `docs/index.html` 亦可）。
+**[打开交互版](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)**——支持主词与别名搜索、同形词义选择、分类下钻、关联边密度调节和节点拖拽。详情展示完整释义，以及已填写的机制、脱敏例句、歧义说明和置信度；关联可展开查看全部。数据内联、离线可用（克隆仓库后直接打开 `docs/index.html` 亦可）。
+
+金圈和 `first_seen` 表示**首次收录批次**，不表示最近修订时间。已有词条补充的字段会随重建更新到详情中；分类外环默认展示关联最多的一部分跨类词，并标出总数，可展开全部。
 
 > 交互版经第三方 raw 代理 htmlpreview 访问，内容随仓库每次提交同步。
 

@@ -29,6 +29,11 @@ jobs:
       - name: 构建词条图谱
         run: python3 tools/build_viz.py
 
+      - name: 词典与图谱回归测试
+        run: |
+          node --version
+          python3 -B -m unittest discover -s tests
+
       - name: 确认生成物已同步提交
         run: |
           if ! git diff --quiet; then
