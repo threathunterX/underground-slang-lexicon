@@ -6,25 +6,21 @@
 零第三方依赖。有断链时以非零状态退出。
 """
 import re, os, sys, glob, urllib.parse, collections
+from markdown_anchors import heading_anchors
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LINK = re.compile(r'\[([^\]]*)\]\(([^)]+)\)')
-HEAD = re.compile(r'^(#{1,6})\s+(.+?)\s*$', re.M)
 
 
 def anchors(path):
     """GitHub 锚点：标题去 markdown 标记、小写、空格转连字符、去多数标点。"""
     out = set()
     try:
-        s = open(path, encoding='utf-8').read()
+        with open(path, encoding='utf-8') as handle:
+            s = handle.read()
     except OSError:
         return out
-    for _, t in HEAD.findall(s):
-        t = re.sub(r'`([^`]*)`', r'\1', t)
-        t = re.sub(r'\*\*?([^*]*)\*\*?', r'\1', t)
-        t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', t)
-        a = re.sub(r'[^\w一-鿿\- ]', '', t.strip().lower()).replace(' ', '-')
-        out.add(a)
+    out.update(anchor for _, _, anchor in heading_anchors(s))
     return out
 
 
@@ -33,7 +29,8 @@ def main():
     mds = glob.glob('**/*.md', recursive=True)
     cache, bad, total = {}, collections.defaultdict(list), 0
     for md in mds:
-        s = open(md, encoding='utf-8').read()
+        with open(md, encoding='utf-8') as handle:
+            s = handle.read()
         base = os.path.dirname(md)
         for text, href in LINK.findall(s):
             href = href.strip()
@@ -53,8 +50,8 @@ def main():
             if frag:
                 if tgt not in cache:
                     cache[tgt] = anchors(tgt)
-                f = re.sub(r'[^\w一-鿿\- ]', '', frag.lower()).replace(' ', '-')
-                if f not in cache[tgt]:
+                # A link's fragment is an exact ID, not another heading to slugify.
+                if frag not in cache[tgt]:
                     bad[md].append('锚点不存在: %s  ←「%s」' % (href, text))
     print('检查 %d 个 Markdown 文件，%d 个内部链接' % (len(mds), total))
     if not bad:

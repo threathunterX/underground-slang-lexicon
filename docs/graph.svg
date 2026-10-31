@@ -1294,17 +1294,18 @@
 <text x="594" y="198" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">走担保</text>
 <text x="473" y="331" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">盘口</text>
 <text x="723" y="175" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">检测新老</text>
-<text x="744" y="243" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">谐音替字</text>
-<text x="788" y="282" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">上岸</text>
-<text x="645" y="355" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">改机</text>
-<text x="655" y="272" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">免测</text>
-<text x="566" y="280" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">fantasma</text>
-<text x="530" y="237" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">虚拟定位</text>
-<text x="721" y="138" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">简届</text>
-<text x="736" y="199" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">拆字与插符</text>
-<text x="777" y="121" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">园区</text>
-<text x="746" y="224" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">emoji 代字</text>
-<text x="786" y="154" fill="#dce3ec" font-size="13" paint-order="stroke" stroke="#0d1017" stroke-width="4">搬砖</text>
+<text x="744" y="243" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">谐音替字</text>
+<text x="788" y="282" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">上岸</text>
+<text x="645" y="355" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">改机</text>
+<text x="655" y="272" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">免测</text>
+<text x="566" y="280" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">fantasma</text>
+<text x="530" y="237" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">虚拟定位</text>
+<text x="721" y="138" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">简届</text>
+<text x="736" y="199" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">拆字与插符</text>
+<text x="777" y="121" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">园区</text>
+<text x="635" y="336" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">刷机</text>
+<text x="746" y="224" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">emoji 代字</text>
+<text x="786" y="154" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">搬砖</text>
 <text x="611" y="307" fill="#dce3ec" font-size="12" paint-order="stroke" stroke="#0d1017" stroke-width="4">外挂</text>
 <circle cx="800" cy="506" r="142" fill="#11151d" stroke="#232b3a"/>
 <text x="800" y="452" fill="#dce3ec" font-size="30" font-weight="700" text-anchor="middle">黑灰产黑话图谱</text>

@@ -19,7 +19,6 @@ import json
 import math
 import os
 import random
-import re
 import sys
 from collections import Counter, defaultdict
 
@@ -28,6 +27,7 @@ ENTRY_DIR = os.path.join(ROOT, 'data', 'entries')
 DOCS = os.path.join(ROOT, 'docs')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_dict  # noqa: E402  仅取模块层 FAMILIES / CATS
+from markdown_anchors import heading_anchors, slug as gh_slug
 
 REPO_URL = 'https://github.com/threathunterX/underground-slang-lexicon'
 DICT_MD = REPO_URL + '/blob/main/dict/%E9%BB%91%E8%AF%9D%E8%AF%8D%E5%85%B8.md'
@@ -53,7 +53,8 @@ def load_entries():
     entries = []
     for fn in sorted(os.listdir(ENTRY_DIR)):
         if fn.endswith('.json'):
-            entries.extend(json.load(open(os.path.join(ENTRY_DIR, fn), encoding='utf-8')))
+            with open(os.path.join(ENTRY_DIR, fn), encoding='utf-8') as handle:
+                entries.extend(json.load(handle))
     return entries
 
 
@@ -61,27 +62,14 @@ def polar(cx, cy, r, ang):
     return cx + r * math.cos(ang), cy + r * math.sin(ang)
 
 
-def gh_slug(text):
-    """GitHub 标题锚点：小写、去掉标点与 emoji、空格换连字符（与 tools/check_links.py 同一口径）。"""
-    return re.sub(r'[^\w一-鿿\- ]', '', text.strip().lower()).replace(' ', '-')
-
-
 def dict_anchors(entries):
     """词典正文里每个词条标题的实际锚点，供图谱「在词典中查看」直达。
 
     不能直接拿词条名当锚点：GitHub 会转小写、去 emoji 与标点（「黑U」→ 黑u、「not VM made」→ not-vm-made），
-    重名标题还会按出现顺序加 -1、-2（drop 与 DROP 是 drop / drop-1），所以按词典的标题顺序逐个算。
+    同形标题还会按出现顺序加 -1、-2，所以按词典的标题顺序逐个算。
     """
-    seen, out = {}, {}
-    for level, text in re.findall(r'^(#{1,6})\s+(.+?)\s*$', build_dict.render(entries), re.M):
-        base = slug = gh_slug(text)
-        while slug in seen:
-            seen[base] += 1
-            slug = '%s-%d' % (base, seen[base])
-        seen[slug] = 0
-        if level == '###':
-            out[text] = slug
-    return out
+    return {title: anchor for level, title, anchor in heading_anchors(build_dict.render(entries))
+            if level == 3}
 
 
 def label_poly(lx, ly, w, rot_deg, h=30):
@@ -116,10 +104,9 @@ def build_graph(entries):
     for e in entries:
         for r in e.get('related') or []:
             edge_set.add(tuple(sorted((e['id'], r))))
-            deg[e['id']] += 1
-            deg[r] += 1
     by_id = {e['id']: e for e in entries}
     edges = [p for p in sorted(edge_set) if p[0] in by_id and p[1] in by_id]
+    deg.update(node for edge in edges for node in edge)
 
     scored = sorted(edges, key=lambda p: -(deg[p[0]] + deg[p[1]]))
     backbone = set(scored[:BACKBONE_N])
@@ -170,10 +157,14 @@ def build_graph(entries):
                 'color': color[c], 'lang': e.get('lang', 'zh'),
                 'region': e.get('region', ''), 'conf': e['confidence'],
                 'freq': e.get('frequency', ''), 'first': e.get('first_seen', ''),
-                # 别名全量下发：搜索要覆盖全部别名（此前截到前 6 个，谐音替字等词条的后续别名搜不到）；展示时再截断
+                # 搜索与详情保留全部别名；只有悬停摘要缩短展示。
                 'deg': deg[e['id']], 'aka': e.get('aka') or [],
                 'anchor': anchors.get(e['term'], gh_slug(e['term'])),
-                'def': (e.get('definition') or '')[:160],
+                'def': e.get('definition') or '',
+                'mechanism': e.get('mechanism') or '',
+                'example': e.get('example') or '',
+                'example_note': e.get('example_note') or '',
+                'ambiguity': e.get('ambiguity') or '',
                 'x': x, 'y': y,
             })
 
@@ -485,6 +476,14 @@ canvas{display:block;width:100%;height:100%;cursor:default}
 .tag.cat{color:#0d1017;font-weight:600}
 #side h3{font-size:12px;color:var(--dim);margin:14px 0 3px;font-weight:600;letter-spacing:.05em}
 #side p{margin:0;font-size:13.5px}
+#side .prose{white-space:pre-wrap;overflow-wrap:anywhere}
+#side .ambiguity{border-left:2px solid var(--gold);padding-left:9px}
+#side .version-note,#side .relation-count{font-size:11.5px;color:var(--dim);margin-top:9px}
+#side .more-rel,#side .result{border:1px solid var(--line);border-radius:6px;background:none;
+  color:var(--text);padding:7px 10px;cursor:pointer;margin-top:8px;text-align:left}
+#side .result{display:block;width:100%}
+#side .result span{display:block;font-size:12px;color:var(--dim);margin-top:3px}
+#side .result:hover,#side .more-rel:hover{border-color:#7dcfff}
 #side a{color:#7dcfff;text-decoration:none}
 #side .rel{display:flex;flex-wrap:wrap;gap:5px}
 #side .rel button{font-size:12px;padding:2px 9px;border-radius:6px;border:1px solid var(--line);
@@ -525,6 +524,7 @@ canvas{display:block;width:100%;height:100%;cursor:default}
   </div>
 </div>
 <script>
+__GRAPH_CORE__
 const G = __GRAPH__;
 const byId = {}; G.nodes.forEach(n => byId[n.id] = n);
 const catOf = {}; G.meta.categories.forEach(c => catOf[c.name] = c);
@@ -568,8 +568,8 @@ function draw(){
 
 // ---------- 总览：径向扇区 ----------
 function drawOverview(){
-  const show = Math.round(G.meta.n_backbone * (edgeSlider.value / 100));
-  const edges = G.edges.filter(e => e[2] === 1).slice(0, Math.max(show, 60));
+  const show = GraphTools.edgeCount(G.meta.n_backbone, edgeSlider.value);
+  const edges = G.edges.filter(e => e[2] === 1).slice(0, show);
   // 类间弧线（Top26，样式预计算）
   G.meta.arcs.forEach(a => {
     ctx.beginPath(); ctx.moveTo(a.x0, a.y0);
@@ -660,13 +660,9 @@ function roundRect(x, y, w, h, r){
 }
 
 // ---------- 下钻：单类子图 ----------
-function enterDrill(catName, flash){
-  const members = G.nodes.filter(n => n.cat === catName);
-  const memberIds = new Set(members.map(n => n.id));
-  const ghosts = [];
-  members.forEach(n => (adj[n.id] || []).forEach(r => {
-    if (!memberIds.has(r) && ghosts.length < 120 && !ghosts.find(g => g.id === r)) ghosts.push(byId[r]);
-  }));
+function enterDrill(catName, flash, allNeighbors = false){
+  const {members, ghosts, totalExternal} = GraphTools.drillSelection(
+    G.nodes, G.edges, catName, allNeighbors ? Infinity : 120);
   const nodes = members.map(n => ({...n, ghost: false})).concat(ghosts.map(n => ({...n, ghost: true})));
   const idx = {}; nodes.forEach((n, i) => idx[n.id] = i);
   const sub = [];
@@ -696,18 +692,25 @@ function enterDrill(catName, flash){
     n.vx = 0; n.vy = 0;
   });
   view.mode = 'drill'; view.cat = catName; view.nodes = nodes; view.sub = sub; view.flash = flash || null;
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.mode === 'overview'));
   crumb.style.display = 'flex';
-  crumb.innerHTML = '<button id="backOv">← 总览</button><span>' + catName +
-    '（' + members.length + ' 词条' + (ghosts.length ? ' + 外环 ' + ghosts.length + ' 个跨类关联' : '') + '）</span>';
+  crumb.innerHTML = '<button id="backOv">← 总览</button><span>' + esc(catName) +
+    '（' + members.length + ' 词条' + (ghosts.length ? ' + 外环 ' + ghosts.length + '/' + totalExternal + ' 个跨类词' : '') + '）</span>' +
+    (totalExternal > 120 ? '<button id="allNeighbors">' + (allNeighbors ? '收起跨类词' : '显示全部跨类词') + '</button>' : '');
+  crumb.title = totalExternal > ghosts.length ? '外环按与本分类的关联数量选取；可展开查看全部。' : '';
   document.getElementById('backOv').onclick = e => { e.stopPropagation(); exitDrill(); };
+  const expand = document.getElementById('allNeighbors');
+  if (expand) expand.onclick = e => { e.stopPropagation(); enterDrill(catName, view.flash, !allNeighbors); };
   edgeCtl.style.display = 'flex';
+  updateEdgeLabel();
   startSim();
   draw();
 }
 function exitDrill(){
+  cancelAnimationFrame(view._tick); view._tick = null;
   view.mode = 'overview'; view.cat = null; view.nodes = null;
   crumb.style.display = 'none'; edgeCtl.style.display = 'none';
-  edgeSlider.value = 60; draw();
+  edgeSlider.value = 60; updateEdgeLabel(); draw();
 }
 function startSim(){
   cancelAnimationFrame(view._tick);
@@ -776,8 +779,8 @@ function startSim(){
 }
 
 function drawDrill(){
-  const show = Math.round(view.sub.length * (edgeSlider.value / 100));
-  view.sub.slice(0, Math.max(show, 40)).forEach(([a, b]) => {
+  const show = GraphTools.edgeCount(view.sub.length, edgeSlider.value);
+  view.sub.slice(0, show).forEach(([a, b]) => {
     const na = view.nodes[a], nb = view.nodes[b];
     ctx.beginPath(); ctx.moveTo(na.x, na.y); ctx.lineTo(nb.x, nb.y);
     ctx.strokeStyle = na.ci === nb.ci ? 'rgba(43,54,72,0.42)' : 'rgba(60,72,96,0.22)';
@@ -833,16 +836,7 @@ function drawDrill(){
 
 // ---------- 词族太阳图 ----------
 function famGeom(){
-  const fams = G.families;
-  const total = fams.reduce((s, f) => s + f.terms.length, 0);
-  let a = -Math.PI / 2;
-  const gap = 0.012;
-  const span = 2 * Math.PI - gap * fams.length;
-  return fams.map(f => {
-    const w = span * f.terms.length / total;
-    const a0 = a, a1 = a + w; a = a1 + gap;
-    return Object.assign({}, f, {a0, a1});
-  });
+  return GraphTools.familyGeometry(G.families);
 }
 function drawFamilies(){
   const geo = famGeom();
@@ -908,54 +902,44 @@ function drawFamilies(){
 let hoverFamNote = null;
 
 // ---------- 详情面板 ----------
-function esc(s){ return String(s).replace(/[&<>"]/g, c =>
-  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-function showSide(id){
-  const n = byId[id];
-  const rel = (adj[id] || []).slice(0, 40);
-  side.innerHTML = `
-    <button class="close">✕</button>
-    <h2>${esc(n.term)}</h2>
-    ${n.aka.length ? `<div class="aka">又作：${n.aka.slice(0, 12).map(esc).join('、')}${n.aka.length > 12 ? '　等 ' + n.aka.length + ' 个' : ''}</div>` : ''}
-    <div class="tagline">
-      <span class="tag cat" style="background:${n.color}">${n.cat}</span>
-      ${n.lang !== 'zh' ? `<span class="tag">${n.lang}</span>` : ''}
-      ${n.region ? `<span class="tag">${esc(n.region)}</span>` : ''}
-      <span class="tag">${{high:'高',medium:'中','to-verify':'待核实'}[n.conf] || n.conf}置信</span>
-      ${n.freq ? `<span class="tag">${n.freq}</span>` : ''}
-      ${n.first ? `<span class="tag">${n.first}</span>` : ''}
-    </div>
-    <h3>释义</h3><p>${esc(n.def)}</p>
-    <h3>关联（${rel.length}）</h3>
-    <div class="rel">${rel.map(r => `<button data-id="${r}">${esc(byId[r].term)}</button>`).join('') ||
-      '<p style="color:var(--dim)">无</p>'}</div>
-    <h3>词典条目</h3>
-    <p><a href="__DICTMD__#${encodeURIComponent(n.anchor)}" target="_blank">在黑话词典.md 中查看 ↗</a></p>`;
+function esc(s){ return GraphTools.esc(s); }
+function showSide(id, expanded = false){
+  side.innerHTML = GraphTools.detailHtml(byId[id], adj[id] || [], byId, '__DICTMD__', expanded);
   side.style.display = 'block';
+  side.scrollTop = 0;
   side.querySelectorAll('.rel button').forEach(b =>
     b.onclick = () => { showSide(b.dataset.id); locate(b.dataset.id); });
+  const more = side.querySelector('.more-rel');
+  if (more) more.onclick = () => {
+    const scroll = side.scrollTop;
+    showSide(id, !expanded); side.scrollTop = scroll;
+  };
   side.querySelector('.close').onclick = () => side.style.display = 'none';
 }
 function locate(id){
   const n = byId[id];
-  if (view.mode === 'overview' || view.mode === 'drill'){
-    if (view.mode === 'overview' || view.cat !== n.cat) enterDrill(n.cat, id);
-    else view.flash = id;
-    draw();
-  }
+  if (view.mode !== 'drill' || view.cat !== n.cat) enterDrill(n.cat, id);
+  else view.flash = id;
+  draw();
 }
 
 // ---------- 搜索 ----------
 const search = document.getElementById('search');
 search.addEventListener('keydown', e => {
   if (e.key !== 'Enter') return;
-  const q = search.value.trim().toLowerCase();
+  const q = search.value.trim();
   if (!q) return;
-  const m = G.nodes.find(n => n.term.toLowerCase() === q) ||
-            G.nodes.find(n => n.term.toLowerCase().includes(q) ||
-              n.aka.some(a => a.toLowerCase().includes(q)));
-  if (m){ showSide(m.id); locate(m.id); }
-  else { search.style.borderColor = '#f7768e'; setTimeout(() => search.style.borderColor = '', 900); }
+  const matches = GraphTools.searchNodes(G.nodes, q);
+  if (matches.length === 1){ showSide(matches[0].node.id); locate(matches[0].node.id); return; }
+  const labels = ['主词精确匹配', '别名精确匹配', '主词忽略大小写匹配', '别名忽略大小写匹配', '主词包含', '别名包含'];
+  side.innerHTML = '<button class="close" aria-label="关闭搜索结果">✕</button><h2>搜索结果（' + matches.length + '）</h2>' +
+    '<p>' + (matches.length ? '“' + esc(q) + '”有多个匹配，请选择词义。' : '没有找到“' + esc(q) + '”。') + '</p>' +
+    matches.map(({node: n, rank}) => '<button class="result" data-id="' + esc(n.id) + '"><strong>' + esc(n.term) + '</strong>' +
+      '<span>' + esc(GraphTools.languages[n.lang] || n.lang) + ' · ' + esc(n.cat) + ' · ' + labels[rank] + '</span>' +
+      '<span>' + esc(n.def.slice(0, 140)) + (n.def.length > 140 ? '…' : '') + '</span></button>').join('');
+  side.style.display = 'block'; side.scrollTop = 0;
+  side.querySelector('.close').onclick = () => side.style.display = 'none';
+  side.querySelectorAll('.result').forEach(b => b.onclick = () => { showSide(b.dataset.id); locate(b.dataset.id); });
 });
 
 // ---------- 命中检测与交互 ----------
@@ -980,17 +964,7 @@ function secAt(wx, wy){
   return null;
 }
 function famAt(wx, wy){
-  const dx = wx - CX, dy = wy - CY, r = Math.hypot(dx, dy);
-  if (r < 108 || r > 408) return null;
-  const a = Math.atan2(dy, dx);
-  for (const f of famGeom()){
-    if (a >= f.a0 && a <= f.a1){
-      const n = f.terms.length;
-      const i = Math.floor((a - f.a0) / ((f.a1 - f.a0) / n));
-      return {fam: f, term: f.terms[Math.min(i, n - 1)]};
-    }
-  }
-  return null;
+  return GraphTools.familyAt(G.families, wx, wy, CX, CY);
 }
 cv.addEventListener('mousemove', e => {
   const rc = cv.getBoundingClientRect();
@@ -1054,16 +1028,19 @@ cv.addEventListener('click', e => {
 });
 window.addEventListener('keydown', e => { if (e.key === 'Escape' && view.mode === 'drill') exitDrill(); });
 
-edgeSlider.addEventListener('input', () => {
-  document.getElementById('edgeVal').textContent =
-    Math.round((view.mode === 'drill' ? view.sub.length : G.meta.n_backbone) * edgeSlider.value / 100) + ' 条';
-  draw();
-});
+function updateEdgeLabel(){
+  const total = view.mode === 'drill' ? view.sub.length : G.meta.n_backbone;
+  document.getElementById('edgeVal').textContent = GraphTools.edgeCount(total, edgeSlider.value) + ' / ' + total + ' 条';
+}
+edgeSlider.addEventListener('input', () => { updateEdgeLabel(); draw(); });
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
   t.classList.add('on');
   const m = t.dataset.mode;
-  if (m === 'families'){ view.mode = 'families'; crumb.style.display = 'none'; edgeCtl.style.display = 'none'; }
+  if (m === 'families'){
+    cancelAnimationFrame(view._tick); view._tick = null;
+    view.mode = 'families'; crumb.style.display = 'none'; edgeCtl.style.display = 'none';
+  }
   else exitDrill();
   draw();
 });
@@ -1090,16 +1067,21 @@ def main():
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, 'graph.json'), 'w', encoding='utf-8') as f:
         json.dump(g, f, ensure_ascii=False, separators=(',', ':'))
-    html = (HTML.replace('__GRAPH__', json.dumps(g, ensure_ascii=False, separators=(',', ':')))
+    with open(os.path.join(ROOT, 'tools', 'graph_core.js'), encoding='utf-8') as f:
+        graph_core = f.read()
+    # Escape script terminators in data while preserving the original field values.
+    graph_json = json.dumps(g, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+    html = (HTML.replace('__GRAPH_CORE__', graph_core).replace('__GRAPH__', graph_json)
                 .replace('__REPO__', REPO_URL).replace('__DICTMD__', DICT_MD))
     with open(os.path.join(DOCS, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(html)
     with open(os.path.join(DOCS, 'graph.svg'), 'w', encoding='utf-8') as f:
         f.write(render_svg(g))
 
-    fam_terms = sum(len(f['terms']) for f in g['families'])
+    fam_terms = {term['id'] for family in g['families'] for term in family['terms']}
+    fam_memberships = sum(len(f['terms']) for f in g['families'])
     print(f'图谱：{g["meta"]["n_entries"]} 节点 / {g["meta"]["n_edges"]} 边（骨干 {g["meta"]["n_backbone"]}）'
-          f'/ 词族 {len(g["families"])} 个覆盖 {fam_terms} 词条')
+          f'/ 词族 {len(g["families"])} 个覆盖 {len(fam_terms)} 词条（{fam_memberships} 次归属）')
     print('已生成 docs/index.html、docs/graph.svg、docs/graph.json')
 
 

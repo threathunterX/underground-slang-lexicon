@@ -34,7 +34,9 @@ Three views of the whole lexicon. The **supply-chain overview** gives each of th
 
 ![Relation graph](docs/graph.svg)
 
-**[Open the interactive version](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)** — search, drill down by category, click a node to see its definition and related entries, tune edge density, and drag nodes around. The data is inlined and works offline: after cloning, just open `docs/index.html`.
+**[Open the interactive version](https://htmlpreview.github.io/?https://raw.githubusercontent.com/threathunterX/underground-slang-lexicon/main/docs/index.html)** — search headwords and aliases, choose between ambiguous matches, drill down by category, tune edge density, and drag nodes around. Details show the full definition and any available mechanism, sanitized example, ambiguity note, and confidence. Related entries can be expanded in full. The data is inlined and works offline: after cloning, just open `docs/index.html`.
+
+Yellow rings and `first_seen` indicate the **release in which an entry was first added**, not its last revision. Enriched fields on existing entries appear in the rebuilt detail view. Category views initially show the most connected cross-category neighbors, with a displayed total and an option to expand them all.
 
 > The interactive page is served through htmlpreview, a third-party proxy for raw files in this repository, so it follows every commit.
 

@@ -6,10 +6,12 @@
 """
 import json, csv, os, re, sys
 from collections import OrderedDict, Counter
+from markdown_anchors import heading_anchors
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENTRY_DIR = os.path.join(ROOT, 'data', 'entries')
-SCHEMA = json.load(open(os.path.join(ROOT, 'data', 'schema.json'), encoding='utf-8'))
+with open(os.path.join(ROOT, 'data', 'schema.json'), encoding='utf-8') as schema_file:
+    SCHEMA = json.load(schema_file)
 CATS = SCHEMA['categories']
 CONF_LABEL = {'high': '高', 'medium': '中', 'to-verify': '待核实'}
 # 置信度口径：README.zh-CN.md「词条质量口径」、README.md「Quality standards」与 data/schema.json 用的是同一套说法，改一处要四处一起改
@@ -176,7 +178,8 @@ def load():
     for fn in sorted(os.listdir(ENTRY_DIR)):
         if not fn.endswith('.json'):
             continue
-        data = json.load(open(os.path.join(ENTRY_DIR, fn), encoding='utf-8'))
+        with open(os.path.join(ENTRY_DIR, fn), encoding='utf-8') as handle:
+            data = json.load(handle)
         if not isinstance(data, list):
             sys.exit(f'{fn}: 顶层必须是数组')
         for e in data:
@@ -281,6 +284,7 @@ def validate(entries, warns=None):
             warns.append(f"释义以词条本身开头|{e['id']} {e.get('term')}")
         if not (e.get('example') or '').strip() and not (e.get('example_note') or '').strip():
             warns.append(f"没有 example 也没写 example_note|{e['id']} {e.get('term')}")
+    warns.extend(family_review_warnings(entries))
     return errs
 
 # 构词法词族：词根 + 构词逻辑 + 已收词条 id。render 与 tools/build_viz.py 共用，
@@ -289,7 +293,7 @@ FAMILIES = [
     ('料', '数据与凭证的统称，按来源、用途与新鲜度派生',
      ['liao', 'yuliao', 'maoliao', 'neimuliao', 'daikuanshuju', 'liaoshang', 'baozhenbubaolou',
       'duankouliao', 'gaojingzhiliao', 'pingguoimzhuanyongliao', 'wangzhaxinliao',
-      'liaoziduiwei', 'rongdan']),
+      'liaoziduiwei', 'rongdan', 'quantiziliao']),
     ('鱼', '钓鱼产业的词根，从手法到产物到服务全覆盖',
      ['diaoyu', 'yuliao', 'daidiao', 'jiechi']),
     ('码', '收款码、券码与验证码三条线，按资质、时效与防护派生',
@@ -302,16 +306,17 @@ FAMILIES = [
       'lengmenhao', 'yanzhenghao', 'chenmohao', 'sanrenhao', 'smhao', 'naiyonghao',
       'jingyanghao', 'huiliulaohao', 'shoucihao', 'haiwaihao', 'beianhao', 'xinghao',
       'lengremenzhanghao', 'sihao', 'bufenghao', 'yuyinhao', 'haoduan',
-      'shanghao', 'dinghao', 'diaohao', 'qihao', 'shaihao', 'heihao']),
+      'shanghao', 'dinghao', 'diaohao', 'qihao', 'shaihao', 'heihao',
+      'xianhao', 'xueshenghao', 'qiyehao']),
     ('卡', '账户与卡资源，按等级、归属地与风控状态派生',
      ['yileika', 'shouka', 'zhanghutaojian', 'gangka', 'shiminka', 'jiesuanka', 'zhuanka',
       'kashang', 'dongka', 'shika', 'xuka', 'shikaxuka', 'ercika', 'cunzhenka', 'guitaika',
       'yuyinka', 'yaliaoka', 'bangka', 'kawang', 'yunzhuanka', 'kahuiu', 'kakou',
-      'jingwaikakou', 'shangka', 'fangka', 'xiaka', 'jiaka', 'liuka']),
+      'jingwaikakou', 'shangka', 'fangka', 'xiaka', 'jiaka', 'liuka', 'chaoshika', 'eka']),
     ('车', '把机会、通道与合作关系都隐喻为"车"',
      ['haoche', 'shangche', 'chedui', 'laoche', 'zhaoche', 'fache', 'xiaoche', 'daiche',
       'mache', 'kache', 'makache', 'zhaomache', 'xianjinche', 'naxianche', 'daxiaoche',
-      'uche']),
+      'uche', 'yushouche']),
     ('粉', '流量线索的生产、分级与承接',
      ['gufen', 'fenzhi', 'dafen', 'jiefen', 'baofen', 'followers', 'shuijun',
       'shangfen', 'zhangfen', 'feijishangfen', 'qianfen', 'wanfen', 'daiqianfen']),
@@ -321,7 +326,7 @@ FAMILIES = [
      ['gonghu', 'sihu', 'heihu', 'jiabai', 'jinjian', 'lajihu', 'kaihu']),
     ('单', '任务与订单的流转环节',
      ['baodan', 'shangdan', 'chadan', 'zuodan', 'budan', 'huidan', 'zuodanqun',
-      'chudan', 'yuantouchudan', 'jingjiapaidan', 'abdan', 'paodan', 'heidan']),
+      'chudan', 'yuantouchudan', 'jingjiapaidan', 'abdan', 'paodan', 'heidan', 'jiaodan']),
     ('商', '供给侧的角色分工',
      ['kashang', 'mashang', 'liaoshang', 'ushang', 'caishang', 'dingjihaoshang']),
     ('代X', '把每个需要真人出面的动作都外包出去',
@@ -334,7 +339,7 @@ FAMILIES = [
      ['wushi', 'feigui', 'poe', 'jiabai', 'difangyinhang', 'wushiip', 'abwushi']),
     ('群', '社群既是组织形式，也是被仿冒的"品牌"',
      ['gongqun', 'jiagongqun', 'zuodanqun', 'shangya', 'hutui', 'ruqunyanzheng',
-      'gongqunbaobei', 'qunzukelong']),
+      'gongqunbaobei', 'qunzukelong', 'huishouqun']),
     ('水', '同字两义：名词指可薅额度，动词短语指平台放宽；去水印里又指水印',
      ['xiaochengxushui', 'fangshui', 'qushuiyin', 'liushui', 'shualiushui', 'shuifang',
       'tingjiliushui']),
@@ -344,6 +349,28 @@ FAMILIES = [
     ('反X', '由一项已知信息倒查另一项，"A反B"是可售商品',
      ['fancha', 'mohu', 'gongwangbuqi', 'mingxia', 'fancuishou', 'doufan']),
 ]
+
+# 词形只能提醒人工复核，不能证明词族归属。早期两批保留原有人工索引；
+# 后续增量遇到明显词根而未归类时提示，避免新词仅出现在总览里。
+FAMILY_REVIEW_EXCEPTIONS = {
+    'danhao': '这里是物流运单标识，不是「号」族的账号/号码资源。',
+    'chaoshimian': '重点是超时赔付机制，不是「单」族的任务流转环节。',
+    'fanlu': '反向亏损，不是「反X」族的倒查服务。',
+    'chouma': '以筹码比喻囤货，不是「码」族的收款码/券码/验证码。',
+}
+
+
+def family_review_warnings(entries):
+    assigned = {eid for _, _, ids in FAMILIES for eid in ids}
+    warnings = []
+    for entry in entries:
+        if (entry.get('first_seen') in ('v0.1', 'v0.2')
+                or entry['id'] in assigned or entry['id'] in FAMILY_REVIEW_EXCEPTIONS):
+            continue
+        term = entry.get('term', '')
+        if re.search(r'[料鱼码号卡车粉盘户单商群水口]$', term) or re.match(r'^(代|保|包|无视|反)', term):
+            warnings.append(f"新增词根待核对词族（仅提醒，不自动归类）|{entry['id']} {term}")
+    return warnings
 
 
 def render(entries):
@@ -409,7 +436,7 @@ def render(entries):
                 continue
             items.sort(key=lambda x: x['term'].lower())
             L.append(f"**{LANG_SHORT.get(lg, lg)}**（{len(items)} 条）：" +
-                     '、'.join(f"[{e['term']}](#{e['term'].lower().replace(' ', '-')})" for e in items))
+                     '、'.join(f"[{e['term']}](#__entry_{e['id']}__)" for e in items))
             L.append('')
     # 构词法词族索引（词根表定义在模块层 FAMILIES）
     rows = []
@@ -474,7 +501,12 @@ def render(entries):
                 meta.append(f"收录版本：{e['first_seen']}")
             L.append('<sub>' + ' ｜ '.join(meta) + '</sub>')
             L.append('')
-    return '\n'.join(L) + '\n'
+    markdown = '\n'.join(L) + '\n'
+    # Use the final heading order, including duplicate case-folded titles.
+    anchors = {title: anchor for level, title, anchor in heading_anchors(markdown) if level == 3}
+    for entry in nz:
+        markdown = markdown.replace('#__entry_' + entry['id'] + '__', '#' + anchors[entry['term']])
+    return markdown
 
 # 两份 README：英文 README.md 是仓库首页，中文 README.zh-CN.md 与词典正文同语言，两份共用同一套同步键。
 # 数字一律用 <!--key-->数字<!--/key--> 标记回填；成段内容（按语种分布、枢纽词）用同名块标记整段重写。
@@ -605,6 +637,9 @@ def main():
         print('提示（不拦提交）：')
         for k, v in sorted(buckets.items(), key=lambda x: -len(x[1])):
             print('  - %s：%d 条' % (k, len(v)))
+            if k.startswith('新增词根待核对词族'):
+                for warning in v:
+                    print('    ' + warning.split('|', 1)[1])
 
 if __name__ == '__main__':
     main()
