@@ -615,7 +615,7 @@
   "term": "Facial Queimada",
   "aka": [],
   "category": "终端与设备破解",
-  "definition": "'queimada'=烧掉。人脸已被平台识别/拒绝，但仍用于绕过活体检测的高风险操作。中文圈对应说法：已废人脸。",
+  "definition": "字面为“烧掉的人脸”。在账号服务广告中可能指被拒绝、被标记或已无法正常用于认证的人脸材料，具体状态仍待核实。中文圈对应说法：失效或受限的人脸材料。",
   "confidence": "to-verify",
   "first_seen": "v0.2",
   "lang": "pt",
@@ -642,7 +642,8 @@
    "subindoconta"
   ],
   "region": "巴西外卖与网约车生态",
-  "frequency": "少见"
+  "frequency": "少见",
+  "ambiguity": "不能从这句话推断材料仍可绕过活体检测，或确认平台已采用何种拦截措施。也需排除面部烧伤等字面叙述。"
  },
  {
   "id": "zhuceji",

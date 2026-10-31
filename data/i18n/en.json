@@ -1,0 +1,52 @@
+{
+  "status": "AI-assisted translation checked against the Chinese entry; human review pending",
+  "entries": {
+    "estorno": {
+      "gloss": "Refund or accounting reversal",
+      "definition": "A refund, transaction reversal or reversal of an accounting entry. Fraud advertisements may use this ordinary business term to promote refund services for a share of the proceeds; a refund is not itself evidence of fraud.",
+      "mechanism": "In refund-fraud contexts, it may refer to a refund stage or an intermediary service. Risk assessment needs independent context such as a fabricated refund claim, account impersonation or an improper revenue-sharing arrangement. Legitimate consumer complaints also use the term.",
+      "ambiguity": "Ordinary refunds, accounting corrections and victim complaints use estorno. Distinguish the victim’s account, the platform’s response and an offer of an illicit service; the word alone does not establish wrongdoing.",
+      "source_sha256": "31e13a89fb6d9650a5fa841b552850f450630170351c0900c0dd8d4f28b97eea"
+    },
+    "aprovador": {
+      "gloss": "Approver or approval intermediary",
+      "definition": "Literally an approver or reviewer. In account-onboarding advertisements, it may refer to someone claiming to facilitate approval. Internal platform access or bribery requires independent evidence.",
+      "mechanism": "A role associated with the approval stage of an onboarding service. An advertisement promising approval does not prove internal privileges or an actual successful approval.",
+      "ambiguity": "Ordinary approval roles also use this word. The label alone does not establish insider abuse, bribery or fraudulent onboarding.",
+      "source_sha256": "8db232e974372c931374f9cf079c22b97917f0146f70280da55b801d21df8a2f"
+    },
+    "facial": {
+      "gloss": "Face data or face verification",
+      "definition": "Face information or face verification. In courier registration or onboarding-service advertisements, it may refer to required face materials or a verification step.",
+      "mechanism": "Part of registration, onboarding or account verification. Assess ownership of the materials, the delegation arrangement and actual conduct before concluding impersonation or verification bypass.",
+      "ambiguity": "Facial is an ordinary word relating to the face and is used in legitimate verification. A request for someone’s own verification materials does not establish impersonation.",
+      "source_sha256": "d67600931123cec571af77fa2b916474f3eac0e2df450e217326de6b99255cae"
+    },
+    "goldcomsaldo": {
+      "gloss": "Gold-tier card with a balance",
+      "definition": "Literally a Gold-tier card with a balance. In card-data sales advertisements, it may describe the claimed card tier and balance.",
+      "ambiguity": "Card tier and balance are also ordinary financial descriptions. Neither proves stolen-card use or easier passage through payment controls; assess the source of the card and the transaction context.",
+      "source_sha256": "2c64a4441de2ffa9a7fcae3195f09e549b56d58cf178c1c76819a1a78db58bd3"
+    },
+    "loginnovo": {
+      "gloss": "New account or login",
+      "definition": "A new login or account. Advertisements use novo/antigo to distinguish new and old accounts; antigo means old.",
+      "ambiguity": "New and old accounts are ordinary business categories. Account age does not itself establish risk, reputation or weaker controls; examine its source and intended use.",
+      "source_sha256": "3e91a81a94df39bb13e08d4af4936a48650d2df1ea4dc64a5d9e76235501bb63"
+    },
+    "semrastro": {
+      "gloss": "Without a trace",
+      "definition": "Literally without a trace. In account-sales advertisements, it may claim that an account has no suspicious record or traceable history. This is a seller’s description, not a verified account status.",
+      "ambiguity": "The phrase also appears in ordinary descriptions and legitimate privacy contexts. In an advertisement, it still does not verify a clean record, a higher price or successful evasion of tracing.",
+      "source_sha256": "c91300563259d74d93f27004f438ce0dd68f0e53a3ac1239a37d217aa413cfcb"
+    },
+    "paofen": {
+      "pinyin": "pǎo fēn",
+      "source_sha256": "d99d3f5817b432d033cce792c9afff5acd467bbaa2a1b1cf6b526232cb9605c2"
+    },
+    "sihua": {
+      "pinyin": "sī huá",
+      "source_sha256": "657b89310988d016c7dc11df47f329639030b41aee3ae5be6a962b742333c017"
+    }
+  }
+}

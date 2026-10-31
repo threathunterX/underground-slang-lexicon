@@ -4,7 +4,7 @@
 用法：python3 tools/build_dict.py
 零第三方依赖。
 """
-import json, csv, os, re, sys
+import json, csv, hashlib, os, re, sys, unicodedata
 from collections import OrderedDict, Counter
 from markdown_anchors import heading_anchors
 
@@ -40,6 +40,19 @@ LEAK = [
     (r'(?<!\d)1[3-9]\d{9}(?!\d)', '疑似真实手机号'),
     (r'(?<!\d)\d{15,18}[\dXx]?(?!\d)', '疑似真实身份证号'),
     (r'(?<![\d-])\d{3}[-\s]\d{4}[-\s]\d{4}(?![\d-])', '疑似分段写法的电话号'),
+    # 显式国际区号，8–15 位数字；不把普通金额、版本或日期范围当成号码。
+    (r'(?<![\w+])\+[1-9](?:[ \t().-]*\d){7,14}(?!\w|[ \t().-]*\d)',
+     '疑似带国际区号的电话号', False),
+    (r'(?<!\d)\(\d{2,4}\)[ \t]*\d{3,5}[ -]\d{4}(?!\d)',
+     '疑似带地区号的电话号', False),
+    (r'(?i:\b(?:tel(?:ephone)?|phone|mobile|whatsapp|telefone|celular)\b)'
+     r'[ \t]*[:=][ \t]*\d(?:[ \t.-]*\d){6,14}(?!\w|[ \t.-]*\d)',
+     '联系方式字段后出现未脱敏号码', False),
+    # 这里只识别泄露形状，不验证证件是否有效；测试号码也应该使用占位符。
+    (r'(?<!\d)\d{3}\.\d{3}\.\d{3}-\d{2}(?!\d)|(?i:\bCPF\b)[ \t]*[:=]?[ \t]*\d{11}(?!\d)',
+     '疑似巴西 CPF 号码', False),
+    (r'(?i:\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b)',
+     '未脱敏的邮箱地址', False),
     (r'\bT[A-Za-z0-9]{25,}|0x[0-9a-fA-F]{20,}', '疑似加密货币钱包地址'),
     (r'\b[0-9a-f]{12,}\b', '疑似数据批次哈希/订单号'),
     (r'命中约?\s*[\d,]+\s*条|\d+\s*天[^，。]{0,10}命中', '夹带语料命中量——语料规模不对外'),
@@ -59,6 +72,12 @@ QUOTE = [
     # 具名平台与机构：留在 term/aka 可以，散文里要占位
     (r'京东|淘宝|天猫|拼多多|美团|饿了么|抖音|快手|小红书|支付宝|微信|闲鱼|得物|唯品会|携程|滴滴|'
      r'亚马逊|虾皮|沃尔玛|微博|推特|脸书|抖店|千牛', '散文里出现具名平台，应按类型占位'),
+    (r'(?i:\b(?:Taobao|Alipay|WeChat|Shopee|Walmart|Facebook|Instagram|TikTok|PayPal|WhatsApp)\b)',
+     '引文里出现外文平台名，应按类型占位', False),
+    # Amazon 也可指河流/地区；只检查带商业、账号或职员语境的用法。
+    (r'(?i:\b(?:na|no|da|do|pela|pelo|on|from|via|at|loja|contas?|pedidos?)'
+     r'[ \t]+Amazon\b|\bAmazon[ \t]+(?:manager|insider|accounts?|orders?|checkout|gift[ \t]*cards?|prime)\b)',
+     '引文里出现外文电商平台名，应占位为〔某平台〕', False),
     # 具名银行：用有界的名称列表，不用 [\u4e00-\u9fff]{2,6}银行 这种开放式写法。
     # 开放式会把「银行」前面任意几个字都当成行名——「支持银行」「渠道银行」「公安银行」
     # 「出售银行卡」全是假阳性，而且一旦用到脱敏流水线上会把正常句子改坏。
@@ -127,7 +146,7 @@ def _vocab_spans(text, lit, tpl):
     return spans
 
 
-def check_masking(entries):
+def check_masking(entries, vocabulary_entries=None):
     """返回 [(id, 字段, 规则说明, 命中片段)]
 
     豁免口径就是「词表留」：**词典里任何词条的 term / aka** 都是术语，不是泄露——
@@ -138,7 +157,7 @@ def check_masking(entries):
     删字符串会把判断所需的上下文一并删掉——「工商一码」里的「一码」是词头，
     删掉后只剩「工商」，就看不出这是行名了。
     """
-    lit, tpl = _vocab(entries)
+    lit, tpl = _vocab(entries if vocabulary_entries is None else vocabulary_entries)
     hits = []
     for e in entries:
         for f in PROSE_FIELDS:
@@ -221,7 +240,8 @@ def validate(entries, warns=None):
 
     # 以下三项是增量维护中容易累积的缺陷，纳入构建校验以防复发
     def _norm(x):
-        return re.sub(r'[（(].*?[)）]', '', x).strip()
+        # 统一兼容字符，但保留大小写和重音；检索折叠不能直接作为词义合并依据。
+        return re.sub(r'[（(].*?[)）]', '', unicodedata.normalize('NFKC', x)).strip()
 
     def _variants(e):
         out = []
@@ -235,19 +255,21 @@ def validate(entries, warns=None):
     term2id = {}
     for e in entries:
         t = _norm(e['term'])
-        if t in term2id:
-            errs.append(f"term 重复：{t}（{term2id[t]} 与 {e['id']}）")
-        term2id[t] = e['id']
+        key = (e.get('lang', 'zh'), t)
+        if key in term2id:
+            errs.append(f"term 重复：{t} [{key[0]}]（{term2id[key]} 与 {e['id']}）")
+        term2id[key] = e['id']
 
     # ① 别名唯一性 + ② 别名不得与另一词条的 term 同形
     aka_owner = {}
     for e in entries:
         for v in _variants(e):
-            if v in term2id and term2id[v] != e['id']:
-                errs.append(f"{e['id']}: 别名「{v}」与词条 {term2id[v]} 的 term 同形——应改为互相关联")
-            if v in aka_owner and aka_owner[v] != e['id']:
-                errs.append(f"别名「{v}」同时挂在 {aka_owner[v]} 与 {e['id']} 上——须指定唯一归属")
-            aka_owner[v] = e['id']
+            key = (e.get('lang', 'zh'), v)
+            if key in term2id and term2id[key] != e['id']:
+                errs.append(f"{e['id']}: 别名「{v}」与同语种词条 {term2id[key]} 的 term 同形——应改为互相关联")
+            if key in aka_owner and aka_owner[key] != e['id']:
+                errs.append(f"别名「{v}」[{key[0]}] 同时挂在 {aka_owner[key]} 与 {e['id']} 上——须指定唯一归属")
+            aka_owner[key] = e['id']
         if '=' in ''.join(e.get('aka') or []):
             errs.append(f"{e['id']}: 别名含“=”映射写法——别名只放可检索的变体形式，对照关系写进 mechanism")
 
@@ -286,6 +308,115 @@ def validate(entries, warns=None):
             warns.append(f"没有 example 也没写 example_note|{e['id']} {e.get('term')}")
     warns.extend(family_review_warnings(entries))
     return errs
+
+
+# Matches the optional translation fields consumed by the official site's builder.
+# Translation coverage is partial by design; a pronunciation is not a definition.
+I18N_ENTRY_FIELDS = {'pinyin', 'gloss', 'definition', 'mechanism', 'ambiguity',
+                     'example', 'example_note', 'region'}
+
+
+def entry_source_sha256(entry):
+    """Hash the complete source JSON object, excluding only load()'s file annotation."""
+    source = {key: value for key, value in entry.items() if key != '_file'}
+    canonical = json.dumps(source, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+    return hashlib.sha256(canonical.encode('utf-8')).hexdigest()
+
+
+def validate_i18n(entries, payload, warns=None):
+    """Validate one optional English translation document without changing entries."""
+    errors, prose = [], []
+    warns = warns if warns is not None else []
+    prefix = 'data/i18n/en.json'
+    by_id = {entry['id']: entry for entry in entries}
+    map_keys = {
+        'entries': set(by_id), 'categories': set(CATS), 'languages': set(LANGS),
+        'confidence': set(CONF_LABEL), 'frequency': {'常见', '较常见', '少见'},
+        'families': {stem for stem, _, _ in FAMILIES},
+        'regions': {entry['region'] for entry in entries if entry.get('region')},
+    }
+
+    def fail(path, reason):
+        errors.append(f'{prefix}: {path} {reason}')
+
+    def string(path, value, field='definition'):
+        if not isinstance(value, str) or not value.strip():
+            fail(path, '必须是非空字符串')
+            return
+        # Use the same public-prose gate, including stricter quote rules for examples.
+        prose.append({'id': path, field: value})
+
+    def fields(path, value, allowed):
+        if not isinstance(value, dict) or not value:
+            fail(path, '必须是非空对象')
+            return
+        for key, text in value.items():
+            if key not in allowed:
+                fail(f'{path}.{key}', '未知字段')
+                continue
+            string(f'{path}.{key}', text, key if key in PROSE_FIELDS else 'definition')
+
+    if not isinstance(payload, dict) or not payload:
+        return [f'{prefix}: 顶层必须是非空对象']
+    for key in payload:
+        if key not in set(map_keys) | {'status'}:
+            fail(key, '未知字段')
+    string('status', payload.get('status'))
+    if not any(key in payload for key in map_keys):
+        fail('译文', '必须至少包含一个翻译映射')
+    for name, known in map_keys.items():
+        if name not in payload:
+            continue
+        mapping = payload[name]
+        if not isinstance(mapping, dict) or not mapping:
+            fail(name, '必须是非空对象')
+            continue
+        for key, value in mapping.items():
+            path = f'{name}.{key}'
+            if key not in known:
+                fail(path, '未知词条或映射键')
+                continue
+            if name == 'entries':
+                if not isinstance(value, dict):
+                    fail(path, '必须是非空对象')
+                    continue
+                source_sha = value.get('source_sha256')
+                if not isinstance(source_sha, str) or not re.fullmatch(r'[0-9a-f]{64}', source_sha):
+                    fail(f'{path}.source_sha256', '必须是源词条规范 JSON 的 64 位小写十六进制 SHA256')
+                elif source_sha != entry_source_sha256(by_id[key]):
+                    warns.append(f'英文译文源版本已变化，网站将隐藏该词条译文|{key}')
+                fields(path, {k: v for k, v in value.items() if k != 'source_sha256'}, I18N_ENTRY_FIELDS)
+            elif name == 'confidence':
+                fields(path, value, {'name', 'desc'})
+            else:
+                string(path, value)
+    for path, _, reason, fragment in check_masking(prose, vocabulary_entries=entries):
+        fail(path, f'未脱敏（{reason}）——命中「{fragment}」')
+    return errors
+
+
+def validate_i18n_files(entries, root=None, warns=None):
+    """Absent i18n is allowed; malformed or unsupported files fail the public gate."""
+    directory = os.path.join(ROOT if root is None else root, 'data', 'i18n')
+    if not os.path.exists(directory):
+        return []
+    if not os.path.isdir(directory):
+        return ['data/i18n: 必须是目录']
+    errors = []
+    for filename in sorted(os.listdir(directory)):
+        if not filename.endswith('.json'):
+            continue
+        if filename != 'en.json':
+            errors.append(f'data/i18n/{filename}: 尚不支持此翻译文件')
+            continue
+        try:
+            with open(os.path.join(directory, filename), encoding='utf-8') as handle:
+                payload = json.load(handle)
+        except (OSError, ValueError) as exc:
+            errors.append(f'data/i18n/{filename}: 无法读取 JSON（{exc}）')
+            continue
+        errors.extend(validate_i18n(entries, payload, warns))
+    return errors
 
 # 构词法词族：词根 + 构词逻辑 + 已收词条 id。render 与 tools/build_viz.py 共用，
 # 因此放在模块层；修改词族时两边自动同步。
@@ -373,7 +504,7 @@ def family_review_warnings(entries):
     return warnings
 
 
-def render(entries):
+def _render(entries):
     by_id = {e['id']: e for e in entries}
     groups = OrderedDict((c, []) for c in CATS)
     for e in entries:
@@ -456,12 +587,14 @@ def render(entries):
         for stem, note, terms in rows:
             L.append(f"| **{stem}** | {note} | {'、'.join(terms)} |")
         L.append('')
+    ordered_entries = []
     for c in CATS:
         if not groups[c]:
             continue
         L.append(f'## {c}')
         L.append('')
         for e in groups[c]:
+            ordered_entries.append(e)
             L.append(f"### {e['term']}")
             L.append('')
             tags = []
@@ -504,11 +637,24 @@ def render(entries):
             L.append('<sub>' + ' ｜ '.join(meta) + '</sub>')
             L.append('')
     markdown = '\n'.join(L) + '\n'
-    # Use the final heading order, including duplicate case-folded titles.
-    anchors = {title: anchor for level, title, anchor in heading_anchors(markdown) if level == 3}
+    # Map by immutable id, not title: two languages may use the exact same title.
+    # Keep GitHub's existing heading-order suffixes, including DROP / drop.
+    headings = [(title, anchor) for level, title, anchor in heading_anchors(markdown) if level == 3]
+    if [title for title, _ in headings] != [entry['term'] for entry in ordered_entries]:
+        raise ValueError('词条标题与 Markdown 三级标题不一致，不能安全生成直达锚点')
+    anchors = {entry['id']: anchor for entry, (_, anchor) in zip(ordered_entries, headings)}
     for entry in nz:
-        markdown = markdown.replace('#__entry_' + entry['id'] + '__', '#' + anchors[entry['term']])
-    return markdown
+        markdown = markdown.replace('#__entry_' + entry['id'] + '__', '#' + anchors[entry['id']])
+    return markdown, anchors
+
+
+def render(entries):
+    return _render(entries)[0]
+
+
+def entry_anchors(entries):
+    """Return entry id → actual GitHub heading anchor, including repeated titles."""
+    return _render(entries)[1]
 
 # 两份 README：英文 README.md 是仓库首页，中文 README.zh-CN.md 与词典正文同语言，两份共用同一套同步键。
 # 数字一律用 <!--key-->数字<!--/key--> 标记回填；成段内容（按语种分布、枢纽词）用同名块标记整段重写。
@@ -607,6 +753,7 @@ def main():
     entries = load()
     warns = []
     errs = validate(entries, warns)
+    errs.extend(validate_i18n_files(entries, warns=warns))
     if errs:
         print('校验未通过：')
         for e in errs:

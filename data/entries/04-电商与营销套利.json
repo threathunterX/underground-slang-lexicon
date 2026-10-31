@@ -3363,7 +3363,7 @@
   "term": "Estorno",
   "aka": [],
   "category": "电商与营销套利",
-  "definition": "银行/平台层面的退款冲销操作，黑产设计分成模式引导退款欺诈。中文圈对应说法：冲销、退款撤销。",
+  "definition": "指交易退款、冲销或撤销记账。欺诈广告可能借这一正常业务术语推销退款分成服务，不能把退款本身视为欺诈。中文圈对应说法：退款、冲销。",
   "confidence": "to-verify",
   "first_seen": "v0.2",
   "lang": "pt",
@@ -3385,7 +3385,9 @@
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
-  "frequency": "少见"
+  "frequency": "少见",
+  "mechanism": "在退款欺诈语境中，可能指收款后的退款环节或相关代办服务；判断风险需要虚构退款理由、冒用账户或违规分成等独立上下文。正常消费者维权也会使用这个词。",
+  "ambiguity": "正常购物退款、账务纠错和受害者投诉都会出现 estorno。词形或退款请求本身不能证明说话者实施欺诈；需要区分受害者叙述、平台处理与违规服务招揽。"
  },
  {
   "id": "golpe",
@@ -3872,7 +3874,7 @@
   "category": "电商与营销套利",
   "definition": "自称能操作平台内部工单的内部人员，按单提供改品牌、撤违规、查内部备注等服务。",
   "mechanism": "把平台治理权限商品化：招募在职或离职员工按工单操作，卖家按结果付费；是「内鬼」在跨境卖家圈的英文对应说法，多数自称 insider 的服务真实性无法验证。",
-  "example": "looking for an Amazon Manager / Insider",
+  "example": "looking for an 〔某电商平台〕 Manager / Insider",
   "ambiguity": "商业语境「内部人士」的普通英文词；单独出现不构成信号。",
   "related": [
    "bianguo",
