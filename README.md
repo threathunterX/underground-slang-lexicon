@@ -24,7 +24,7 @@
 
 **👉 [Browse the lexicon](https://lexicon.threathunter.com/?lang=en#browse)** ｜ **[Relation graph](https://lexicon.threathunter.com/?lang=en#network)** ｜ [Markdown](dict/黑话词典.md) ｜ [CSV](dict/terms.csv) ｜ [Structured data](data/entries/) ｜ [Schema](data/schema.json)
 
-> **A note on language.** Headwords keep the language they are used in — mostly Chinese, plus Brazilian Portuguese, English, Indonesian, Tagalog and Vietnamese. Definitions, mechanisms and false-positive notes are written in Chinese, so the lexicon itself ([`dict/黑话词典.md`](dict/黑话词典.md)) reads in Chinese. Field names, values and the build tools are language-neutral.
+> **A note on language.** Headwords keep the language they are used in — mostly Chinese, plus Brazilian Portuguese, English, Indonesian, Tagalog and Vietnamese. The source definitions, mechanisms and false-positive notes are written in Chinese. A small, explicitly labelled subset of English translations is available on the [official site](https://lexicon.threathunter.com/?lang=en); missing translations retain the Chinese text. Translation coverage and review status are shown separately from entry confidence. The generated lexicon ([`dict/黑话词典.md`](dict/黑话词典.md)) remains in Chinese. Field names, values and the build tools are language-neutral.
 
 ---
 
@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->474<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->483<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->474<!--/n_amb--> of the <!--n_all-->779<!--/n_all--> entries carry one (<!--p_amb-->61<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->483<!--/n_amb--> of the <!--n_all-->779<!--/n_all--> entries carry one (<!--p_amb-->62<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**
@@ -88,9 +88,9 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 - Many people who mention 刷单 (order brushing) are **victims**, not perpetrators
 
 > **The v0.2 batch is still being filled in.** Of the <!--n_v2-->352<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->352<!--/n_tv_v2--> are still `confidence: to-verify`.
-> `mechanism` is filled in for <!--n_mech_v2-->142<!--/n_mech_v2--> of them (<!--p_mech_v2-->40<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->28<!--/p_amb_v2-->%,
+> `mechanism` is filled in for <!--n_mech_v2-->143<!--/n_mech_v2--> of them (<!--p_mech_v2-->41<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->30<!--/p_amb_v2-->%,
 > both below the <!--n_v1-->348<!--/n_v1--> v0.1 entries (`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%, false-positive notes <!--p_amb_v1-->86<!--/p_amb_v1-->%),
-> which is why coverage across the whole lexicon is diluted to <!--p_amb-->61<!--/p_amb-->% for now. Use the `first_seen` field to tell the batches apart:
+> which is why coverage across the whole lexicon is diluted to <!--p_amb-->62<!--/p_amb-->% for now. Use the `first_seen` field to tell the batches apart:
 > v0.1 has been reviewed, v0.2 is pending review. Help filling the gaps is welcome — see [Updates and contributing](#updates-and-contributing).
 
 Dropping these words straight into risk rules buys you a pile of false positives and wrongly flagged users. Explaining that part well is worth more than collecting a hundred more words.

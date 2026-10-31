@@ -55,7 +55,86 @@ class BuildTests(unittest.TestCase):
         self.assertIn('[B.O](#bo)', markdown)
         self.assertIn('[50% ON](#50-on)', markdown)
         actual = {title: anchor for level, title, anchor in heading_anchors(markdown) if level == 3}
-        self.assertEqual(build_viz.dict_anchors(self.entries), actual)
+        self.assertEqual(build_viz.dict_anchors(self.entries),
+                         {entry['id']: actual[entry['term']] for entry in self.entries})
+
+    @staticmethod
+    def entry(eid, term, lang='en', **fields):
+        return dict(id=eid, term=term, lang=lang, category=build_dict.CATS[0],
+                    definition='A context-dependent expression under review.',
+                    confidence='to-verify', **fields)
+
+    def test_duplicate_ownership_is_scoped_to_language(self):
+        a = self.entry('english', 'shared', aka=['shared alias'])
+        b = self.entry('portuguese', 'shared', 'pt', aka=['shared alias'])
+        self.assertEqual(build_dict.validate([a, b]), [])
+        b['lang'] = 'en'
+        errors = build_dict.validate([a, b])
+        self.assertTrue(any('term 重复' in error for error in errors))
+        self.assertTrue(any('须指定唯一归属' in error for error in errors))
+
+    def test_alias_term_collision_is_scoped_to_language(self):
+        a = self.entry('english', 'first', aka=['shared'])
+        b = self.entry('portuguese', 'shared', 'pt')
+        self.assertEqual(build_dict.validate([a, b]), [])
+        b['lang'] = 'en'
+        self.assertTrue(any('term 同形' in error for error in build_dict.validate([a, b])))
+
+    def test_duplicate_keys_normalize_unicode_and_default_to_chinese(self):
+        a = self.entry('first', 'Ｅｄｉｔáｖｅｉｓ', 'zh')
+        b = self.entry('second', 'Edita\u0301veis', 'zh')
+        del a['lang']
+        self.assertTrue(any('term 重复' in error for error in build_dict.validate([a, b])))
+        # Accent folding is a retrieval aid, not proof of equivalent meaning.
+        b['term'] = 'Editaveis'
+        self.assertEqual(build_dict.validate([a, b]), [])
+
+    def test_exact_cross_language_titles_have_distinct_id_anchors(self):
+        entries = [self.entry('en_shared', 'shared', frequency='常见'),
+                   self.entry('pt_shared', 'shared', 'pt', frequency='少见')]
+        anchors = {'en_shared': 'shared', 'pt_shared': 'shared-1'}
+        self.assertEqual(build_dict.entry_anchors(entries), anchors)
+        self.assertEqual(build_viz.dict_anchors(entries), anchors)
+        markdown = build_dict.render(entries)
+        self.assertIn('**英文**（1 条）：[shared](#shared)', markdown)
+        self.assertIn('**葡萄牙语**（1 条）：[shared](#shared-1)', markdown)
+        graph = build_viz.build_graph(entries)
+        self.assertEqual({node['id']: node['anchor'] for node in graph['nodes']}, anchors)
+
+    def test_international_identifiers_are_masked_in_all_prose(self):
+        samples = ['+1 (202) 555-0100', '+55 11 91234-5678', '+44 20 7946 0958',
+                   '(202) 555-0100', 'telefone: 21912345678',
+                   '000.000.000-00', 'CPF: 00000000000', 'person@example.test']
+        for text in samples:
+            for field in build_dict.PROSE_FIELDS:
+                with self.subTest(text=text, field=field):
+                    entry = self.entry('sample', 'unrelated')
+                    entry[field] = text
+                    hits = build_dict.check_masking([entry])
+                    self.assertTrue(any(hit[1] == field for hit in hits), hits)
+
+    def test_foreign_platform_names_are_checked_in_quotes_only(self):
+        for quote in ['Conta da Amazon', 'looking for an Amazon Manager / Insider',
+                      'pagamento pelo paypal', 'contato WhatsApp', 'conta SHOPEE']:
+            with self.subTest(quote=quote):
+                entry = self.entry('sample', 'unrelated', example=quote)
+                self.assertEqual(len(build_dict.check_masking([entry])), 1)
+                del entry['example']
+                entry['definition'] = quote
+                self.assertEqual(build_dict.check_masking([entry]), [])
+
+    def test_masking_preserves_vocab_and_non_identifying_numbers(self):
+        examples = ['preço 50-100, +20%, data 2026-10-31; HTTP 404; TLS 1.3',
+                    'the Amazon river; visa requirements; a telegram was sent',
+                    'CPF: 〔已脱敏〕; telefone: 〔已脱敏〕; conta 〔某平台〕',
+                    'Verified by Visa']
+        for quote in examples:
+            with self.subTest(quote=quote):
+                self.assertEqual(build_dict.check_masking([
+                    self.entry('sample', 'unrelated', example=quote)]), [])
+        # Existing policy: the recorded word form may be quoted verbatim.
+        entry = self.entry('sample', 'WhatsApp', example='contato WhatsApp')
+        self.assertEqual(build_dict.check_masking([entry]), [])
 
     def test_link_checker_rejects_wrong_punctuation_and_accepts_duplicate_suffix(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -112,6 +191,103 @@ class BuildTests(unittest.TestCase):
             script = html.split('<script>', 1)[1].split('</script>', 1)[0]
             result = subprocess.run([node, '--check'], input=script, text=True, capture_output=True)
             self.assertEqual(result.returncode, 0, result.stderr)
+
+
+class I18nTests(unittest.TestCase):
+    def setUp(self):
+        self.entries = [BuildTests.entry('sample', 'WhatsApp', 'en', region='Example ecosystem')]
+
+    def payload(self, translation=None):
+        return {'status': 'Human review pending',
+                'entries': {'sample': dict(
+                    translation or {'definition': 'A contextual expression.'},
+                    source_sha256=build_dict.entry_source_sha256(self.entries[0]))}}
+
+    def test_optional_file_and_current_translations_pass(self):
+        with tempfile.TemporaryDirectory() as folder:
+            self.assertEqual(build_dict.validate_i18n_files(self.entries, folder), [])
+        self.assertEqual(build_dict.validate_i18n_files(build_dict.load()), [])
+
+    def test_partial_and_pinyin_only_translations_are_valid(self):
+        self.assertEqual(build_dict.validate_i18n(self.entries, self.payload({'pinyin': 'pǎo fēn'})), [])
+        self.assertEqual(build_dict.validate_i18n(self.entries, {
+            'status': 'Human review pending',
+            'categories': {build_dict.CATS[0]: 'Category'},
+            'languages': {'en': 'English'}, 'frequency': {'少见': 'Rare'},
+            'families': {build_dict.FAMILIES[0][0]: 'Material'},
+            'confidence': {'to-verify': {'name': 'To verify', 'desc': 'Needs review.'}},
+            'regions': {'Example ecosystem': 'Example ecosystem'},
+        }), [])
+
+    def test_unknown_ids_fields_and_map_keys_are_rejected(self):
+        bad = [self.payload({'defintion': 'Typo'}),
+               {'status': 'Pending', 'entries': {'missing': {'definition': 'Text'}}},
+               {'status': 'Pending', 'category': {'wrong': 'Text'}},
+               {'status': 'Pending', 'languages': {'unknown': 'Text'}},
+               {'status': 'Pending', 'regions': {'unknown': 'Text'}},
+               {'status': 'Pending', 'confidence': {'high': {'label': 'Typo'}}}]
+        for payload in bad:
+            with self.subTest(payload=payload):
+                self.assertTrue(build_dict.validate_i18n(self.entries, payload))
+
+    def test_empty_or_wrong_types_fail_before_reaching_builder(self):
+        bad = [None, [], {}, self.payload({'definition': ['wrong']}),
+               self.payload({'definition': '   '}), self.payload({'gloss': 2}),
+               {'status': 'Pending', 'entries': []},
+               {'status': 'Pending', 'entries': {'sample': {}}},
+               {'status': 'Pending', 'categories': {build_dict.CATS[0]: {'en': 'nested'}}},
+               {'status': 'Pending', 'confidence': {'high': 'wrong'}},
+               {'status': '', 'entries': {'sample': {'pinyin': 'test'}}},
+               {'entries': {'sample': {'pinyin': 'test'}}},
+               {'status': 'Pending'}]
+        for payload in bad:
+            with self.subTest(payload=payload):
+                self.assertTrue(build_dict.validate_i18n(self.entries, payload))
+
+    def test_translated_prose_and_quotes_use_masking_with_vocab_exceptions(self):
+        for field in sorted(build_dict.I18N_ENTRY_FIELDS):
+            with self.subTest(field=field):
+                errors = build_dict.validate_i18n(self.entries,
+                                                  self.payload({field: '+1 (202) 555-0100'}))
+                self.assertTrue(any('未脱敏' in error for error in errors))
+        errors = build_dict.validate_i18n(self.entries, self.payload({'example': 'conta SHOPEE'}))
+        self.assertTrue(any('未脱敏' in error for error in errors))
+        self.assertEqual(build_dict.validate_i18n(
+            self.entries, self.payload({'example': 'contato WhatsApp', 'gloss': 'WhatsApp'})), [])
+
+    def test_malformed_and_unsupported_files_are_rejected(self):
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder) / 'data' / 'i18n'
+            directory.mkdir(parents=True)
+            path = directory / 'en.json'
+            path.write_text('{broken', encoding='utf-8')
+            self.assertTrue(build_dict.validate_i18n_files(self.entries, folder))
+            path.write_text(json.dumps(self.payload()), encoding='utf-8')
+            self.assertEqual(build_dict.validate_i18n_files(self.entries, folder), [])
+            (directory / 'fr.json').write_text('{}', encoding='utf-8')
+            self.assertTrue(build_dict.validate_i18n_files(self.entries, folder))
+
+    def test_translation_source_hash_required_and_stale_hash_warns(self):
+        payload = self.payload()
+        translated = payload['entries']['sample']
+        for value in [None, 123, 'a' * 63, 'invalid']:
+            translated['source_sha256'] = value
+            with self.subTest(value=value):
+                self.assertTrue(build_dict.validate_i18n(self.entries, payload))
+        translated['source_sha256'] = '0' * 64
+        warnings = []
+        self.assertEqual(build_dict.validate_i18n(self.entries, payload, warnings), [])
+        self.assertEqual(len(warnings), 1)
+        self.assertIn('网站将隐藏', warnings[0])
+        translated['source_sha256'] = build_dict.entry_source_sha256(self.entries[0])
+        warnings = []
+        self.assertEqual(build_dict.validate_i18n(self.entries, payload, warnings), [])
+        self.assertEqual(warnings, [])
+        # File annotations are not part of committed source JSON; real edits are.
+        annotated = dict(self.entries[0], _file='example.json')
+        self.assertEqual(build_dict.entry_source_sha256(annotated), translated['source_sha256'])
+        annotated['definition'] = 'A changed source definition.'
+        self.assertNotEqual(build_dict.entry_source_sha256(annotated), translated['source_sha256'])
 
 
 if __name__ == '__main__':

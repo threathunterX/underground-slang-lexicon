@@ -27,7 +27,7 @@ ENTRY_DIR = os.path.join(ROOT, 'data', 'entries')
 DOCS = os.path.join(ROOT, 'docs')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_dict  # noqa: E402  仅取模块层 FAMILIES / CATS
-from markdown_anchors import heading_anchors, slug as gh_slug
+from markdown_anchors import slug as gh_slug
 
 REPO_URL = 'https://github.com/threathunterX/underground-slang-lexicon'
 OFFICIAL_SITE = 'https://lexicon.threathunter.com/?lang=zh'
@@ -68,8 +68,7 @@ def dict_anchors(entries):
     不能直接拿词条名当锚点：GitHub 会转小写、去 emoji 与标点（「黑U」→ 黑u、「not VM made」→ not-vm-made），
     同形标题还会按出现顺序加 -1、-2，所以按词典的标题顺序逐个算。
     """
-    return {title: anchor for level, title, anchor in heading_anchors(build_dict.render(entries))
-            if level == 3}
+    return build_dict.entry_anchors(entries)
 
 
 def label_poly(lx, ly, w, rot_deg, h=30):
@@ -159,7 +158,7 @@ def build_graph(entries):
                 'freq': e.get('frequency', ''), 'first': e.get('first_seen', ''),
                 # 搜索与详情保留全部别名；只有悬停摘要缩短展示。
                 'deg': deg[e['id']], 'aka': e.get('aka') or [],
-                'anchor': anchors.get(e['term'], gh_slug(e['term'])),
+                'anchor': anchors.get(e['id'], gh_slug(e['term'])),
                 'def': e.get('definition') or '',
                 'mechanism': e.get('mechanism') or '',
                 'example': e.get('example') or '',
