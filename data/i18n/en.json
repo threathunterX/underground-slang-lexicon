@@ -5628,9 +5628,34 @@
       "example": "Support available for individual participants; generous “tea money” for intermediaries.",
       "ambiguity": "Ordinarily means tea, drinking water or refreshments. The monetary sense can also occur in lawful business; the term alone does not establish bribery, kickbacks or unlawful remuneration.",
       "source_sha256": "1a5770fe70fcad1aa7284618b472d96ce2b70ef9224d30625efaeffb3de5a3d3"
+    },
+    "kexue_shangwang": {
+      "gloss": "Euphemistic wording for VPN or proxy use",
+      "definition": "A euphemistic expression for using a VPN or proxy to get around network-access restrictions.",
+      "mechanism": "“Scientific” or “magical” modifies “going online” to refer to network access associated with VPN use and crossing access restrictions. The expression describes an activity, rather than the name of a provider, client application or account. It does not establish a specific protocol, availability or performance.",
+      "example": "#“Scientific internet access,” #“magical internet access.” Crossing network-access restrictions on phones and computers.",
+      "ambiguity": "“Scientific internet access” can also refer literally to sensible or effective internet use; “magic” commonly appears in games, literature and figurative language. Interpret this sense with VPN, proxy or access-restriction context. The wording alone does not establish unlawful or malicious activity.",
+      "source_sha256": "c5d7ab184b497651ed956269021ea8423be7a969cb8f04312c2830841f2f6d2b"
+    },
+    "lashou_traffic": {
+      "gloss": "Social-contact and group-recruitment worker",
+      "definition": "A worker recruited for social-channel traffic acquisition who adds contacts, brings people into groups or sends specified scripts as assigned.",
+      "mechanism": "A role name for outsourced work such as adding social contacts and bringing people into groups. Individual tasks may have submission, commission or settlement requirements. The title alone does not establish the tools used, the source of the accounts or the downstream purpose.",
+      "example": "Operators directly recruiting lashou workers for three-person groups on [a messaging platform].",
+      "ambiguity": "The Chinese word can also mean a handle or the act of holding hands. In other recruitment, marketing or mutual-assistance settings, someone called lashou may not perform these social-contact and group-recruitment tasks. Interpret it with the actual task and settlement terms; the title alone does not establish deception or illegality.",
+      "source_sha256": "2d1583c93396ff832e323ebc4b9c35f0dc0712a0193174cdb74afbaf0a4b8231"
+    },
+    "kaika_records": {
+      "gloss": "Bank account records lookup",
+      "definition": "In records-lookup advertisements, a name for a service that looks up records associated with personal or corporate bank accounts and delivers the results as a report.",
+      "mechanism": "The advertisement lists personal and corporate accounts as service categories and describes report delivery, charges when a report is produced, and record rechecks as service terms. “No omissions” is an advertising promise; it does not establish that all records can be returned or that any lookup succeeded. This entry records only the name of the lookup service.",
+      "example": "Advertised “counter-based, no omissions” account-records lookup for personal accounts.",
+      "ambiguity": "Opening a bank account, activating a bank card or opening a mobile-phone SIM service may also be called kaika. Those ordinary uses are outside this entry. Interpret this sense with records lookup, bank account records and report delivery context; the headword alone is insufficient.",
+      "source_sha256": "092324083a620837939085c7dfeb3acfe51c68d498ec761ce9712a987870390a"
     }
   },
   "families": {
-    "水": "The same character has several senses: an exploitable allowance as a noun, relaxed restrictions in 放水, a watermark in 去水印, and an intermediary thank-you payment in 茶水."
+    "水": "The same character has several senses: an exploitable allowance as a noun, relaxed restrictions in 放水, a watermark in 去水印, and an intermediary thank-you payment in 茶水.",
+    "卡": "Account and card resources differentiated by tier, location and risk-control status; in records-lookup advertisements, 开卡 also names a bank-account-records query service."
   }
 }

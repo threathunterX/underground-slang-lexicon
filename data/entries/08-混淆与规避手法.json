@@ -570,5 +570,21 @@
   "confidence": "medium",
   "frequency": "较常见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "kexue_shangwang",
+  "term": "科学上网",
+  "aka": [
+   "魔法上网"
+  ],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "对借助 VPN 或代理跨越网络访问限制的委婉称呼。",
+  "mechanism": "用“科学”或“魔法”修饰“上网”，代指与 VPN、翻墙相连的网络接入行为。该说法描述上网行为，不是某个服务商、客户端或账号的名称，也不说明具体协议、可用性或效果。",
+  "example": "#科学上网，#魔法上网。手机翻墙、电脑翻墙.",
+  "ambiguity": "“科学上网”也可按字面用于合理、有效使用互联网的讨论；“魔法”常见于游戏、文学与修辞。须结合 VPN、代理、翻墙等语境理解，不能单凭词形认定违法或恶意活动。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
