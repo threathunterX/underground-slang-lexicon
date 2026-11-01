@@ -4405,5 +4405,18 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "chufen_store",
+  "term": "出分",
+  "lang": "zh",
+  "category": "电商与营销套利",
+  "definition": "店铺服务广告中，对使新店形成平台评分的服务的称呼。",
+  "mechanism": "样本把“新店出分（包分）”与老店邀评、评价服务等列在同一店铺服务菜单中，可据此识别其评分服务对象。这里只解释服务称谓，不确认卖方能实现承诺。",
+  "example": "〔店铺服务广告〕新店出分（包分）",
+  "ambiguity": "不展开具体平台的评分指标、实施方式或效果，也不仅凭这个称谓认定刷评或其他违规行为。考试、比赛等普通语境中的“出分”不属于此义。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
