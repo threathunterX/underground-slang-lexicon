@@ -5793,6 +5793,22 @@
       "mechanism": "Organizes dispersed participants into dispatchable capacity: tasks are posted, accepted, performed, reported, checked and settled. Because a group is cheaper to replace than its working capacity, group switching and mutual promotion provide redundancy.",
       "example": "Task group: [link] | Task-distributing group owner [identifier]",
       "source_sha256": "eae1a0f7e2c33b6172427afb43ca0cac4a83dd7d846a0feed0bb1e918d900fd9"
+    },
+    "zhitongche_pay": {
+      "gloss": "Payment intake channel",
+      "definition": "A vehicle metaphor in payment advertisements and business directories for a channel accepting payments or deposits in a particular market or currency.",
+      "mechanism": "It appears alongside a country, currency, order-taking, payment collection or deposit conditions as a name for the channel’s business. “Direct” does not establish a direct bank connection, absence of intermediaries or the actual fund route; claims of speed and safety are also unverified.",
+      "example": "[Payment collection] Overseas direct channel | [A currency] direct channel, accepting orders",
+      "ambiguity": "The Chinese phrase also names ordinary transport services, e-commerce advertising products and generally expedited services. This entry covers only payment-collection contexts; the same wording or ordinary cross-border payment activity does not by itself establish wrongdoing.",
+      "source_sha256": "597ca7f5ea305ab74393b9a07fbee123dc5ab8c629cd5f11245df3fcdced2b0c"
+    },
+    "r_yuan": {
+      "gloss": "Yuan shorthand",
+      "definition": "A Latin-letter monetary unit used in place of yuan in Chinese task payments and product prices.",
+      "mechanism": "It follows a number to express pay or a price, including per-item and per-post rates. This explains the monetary notation rather than the nature of a transaction; the available context does not establish its etymology.",
+      "example": "[Task payment] 2r each | [Promotional posting] 4r per post",
+      "ambiguity": "Ordinary Chinese shopping and task quotations also use it; the letter alone is not a risk indicator. Exclude URLs, model names, R-type product labels, registered-trademark marks and letters inside English words. Prices written with r in other languages cannot automatically be read as Chinese yuan. This is a letter used as a monetary unit, not a visually similar substitute character for 元.",
+      "source_sha256": "2e2f1a72ab1df58b4345d7698e681dc799b59630895acba44313edde04b8f717"
     }
   }
 }
