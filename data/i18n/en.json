@@ -1700,9 +1700,9 @@
       "gloss": "Public trading group",
       "definition": "A publicly joinable trading group; “private group” means an invitation-only or paid core group.",
       "mechanism": "A tiered structure: public groups attract traffic and carry advertisements, while private groups conduct trades and sensitive exchanges. Public groups are more visible but offer less substantive information.",
-      "ambiguity": "Aliases include extremely common words such as channel, large group and private group, creating wide false-positive exposure. The specific term “公群” is more characteristic of this ecosystem; generic forms require escrow, deposits or directory context.",
+      "ambiguity": "Aliases include extremely common words such as channel, large group and private group, creating wide false-positive exposure. The specific term “公群” is more characteristic of this ecosystem; generic forms require escrow, deposits or directory context. Some escrow platforms also use gongqun for trading groups listed in their own directory and recognized by the platform. They state that coverage is limited to trades reported in advance within the group, rather than the group owner’s personal reputation or private-message trades. Such public groups can also host actual trades and should not all be treated as traffic-acquisition venues only. An ordinary public group does not automatically receive platform coverage, and a platform’s statement does not establish that it can honor the guarantee.",
       "example": "Exchange-service public groups / this group’s business.",
-      "source_sha256": "02033eb87be261796a58bc4e598f7ac34600220ccda5eeea13f71bf3aa21a2cd"
+      "source_sha256": "37e440ff447b4e55e92d02820e58ae6d57e167f23be8833a9a6a66a9273ae1f5"
     },
     "gongqunbaobei": {
       "gloss": "Public-group transaction registration",
@@ -5660,6 +5660,14 @@
       "example": "A goods-resale crew for phones delivered within hours or the next day.",
       "ambiguity": "Ordinary unloading, delivery and lawful resale of goods are not suspicious merely because this word is used. Other financial-channel advertisements also use xiehuo, but their objects and settlement arrangements may differ; do not apply this physical-goods resale sense to every occurrence.",
       "source_sha256": "f311c3a1544eecdb40cc5c8cd7dbc848822c3e29739bd2c7809fbbfd143ca4f9"
+    },
+    "jin_rare_form": {
+      "gloss": "Rare-character substitution for 金",
+      "definition": "In shopping-offer wording, the uncommon character 琻 substitutes for 金, as in 礼琻 for 礼金 and 琻币 for 金币.",
+      "mechanism": "An uncommon character containing the 金 component occupies the 金 position in the name of an offer benefit. This records only the written-form correspondence, rather than a new type of benefit. It does not establish that offers can be combined or that the writer intended to evade controls.",
+      "example": "“Gift subsidy” plus an additional “coins” discount, with 琻 substituted for 金 in both names.",
+      "ambiguity": "Interpret this use with gift-subsidy, reward-coin or offer-discount context. The character in a personal name, a discussion of character shapes or another context does not automatically have this use. No claim is made here about its etymology or status as a standardized variant character.",
+      "source_sha256": "1b2a5e54eb8af9df5c579878d927aa96f06a936bf153f44420f9adc0faa6b3fa"
     }
   },
   "families": {
