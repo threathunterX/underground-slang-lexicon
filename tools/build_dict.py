@@ -6,6 +6,7 @@
 """
 import json, csv, hashlib, os, re, sys, unicodedata
 from collections import OrderedDict, Counter
+from datetime import date
 from markdown_anchors import heading_anchors
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -209,8 +210,55 @@ def load():
 DEF_MIN = 15          # 释义字数下限
 
 
+def validate_retired(entries, payload):
+    """Reserve withdrawn ids without including them in dictionary contents."""
+    if (not isinstance(payload, dict) or set(payload) != {'schema_version', 'entries'}
+            or type(payload.get('schema_version')) is not int or payload['schema_version'] != 1
+            or not isinstance(payload.get('entries'), list)):
+        return ['retired.json: 必须为 schema_version=1 与 entries 数组的登记对象']
+    errors, seen = [], set()
+    active = {entry.get('id') for entry in entries if isinstance(entry.get('id'), str)}
+    fields = {'id', 'term', 'lang', 'reviewed_on', 'reason', 'reason_en'}
+    for index, row in enumerate(payload['entries']):
+        label = f'retired.json.entries[{index}]'
+        if not isinstance(row, dict) or set(row) != fields:
+            errors.append(f'{label}: 字段必须为 id/term/lang/reviewed_on/reason/reason_en')
+            continue
+        key = row['id']
+        if not isinstance(key, str) or not re.fullmatch(r'[a-z0-9]+(?:[-_][a-z0-9]+)*', key):
+            errors.append(f'{label}: id 格式非法')
+        else:
+            if key in seen:
+                errors.append(f'{label}: 撤回 id 重复 {key}')
+            seen.add(key)
+            if key in active:
+                errors.append(f'{label}: 已撤回 id 不得仍在核心词条中或被重新使用 {key}')
+        for field in ('term', 'reason', 'reason_en'):
+            if not isinstance(row[field], str) or not row[field].strip():
+                errors.append(f'{label}.{field}: 必须为非空字符串')
+        if not isinstance(row['lang'], str) or row['lang'] not in LANGS:
+            errors.append(f'{label}.lang: 未知语种')
+        try:
+            value = row['reviewed_on']
+            if not isinstance(value, str) or date.fromisoformat(value).isoformat() != value:
+                raise ValueError()
+        except ValueError:
+            errors.append(f'{label}.reviewed_on: 必须为真实日期 YYYY-MM-DD')
+    return errors
+
+
+def validate_retired_file(entries):
+    path = os.path.join(ROOT, 'data', 'retired.json')
+    try:
+        with open(path, encoding='utf-8') as handle:
+            payload = json.load(handle)
+    except (OSError, UnicodeError, json.JSONDecodeError):
+        return ['retired.json: 无法读取有效撤回登记，不得跳过保留 id 校验']
+    return validate_retired(entries, payload)
+
+
 def validate(entries, warns=None):
-    errs = []
+    errs = validate_retired_file(entries)
     warns = warns if warns is not None else []
     by_id_all = {e['id']: e for e in entries}
     ids = Counter(e.get('id') for e in entries)
@@ -468,7 +516,7 @@ FAMILIES = [
     ('车', '把机会、通道与合作关系都隐喻为"车"',
      ['haoche', 'shangche', 'chedui', 'laoche', 'zhaoche', 'fache', 'xiaoche', 'daiche',
       'mache', 'kache', 'makache', 'zhaomache', 'xianjinche', 'naxianche', 'daxiaoche',
-      'uche', 'yushouche', 'zhitongche_pay', 'duche_processing']),
+      'uche', 'yushouche']),
     ('粉', '流量线索的生产、分级与承接',
      ['gufen', 'fenzhi', 'dafen', 'jiefen', 'baofen', 'followers', 'shuijun',
       'shangfen', 'zhangfen', 'feijishangfen', 'qianfen', 'wanfen', 'daiqianfen']),

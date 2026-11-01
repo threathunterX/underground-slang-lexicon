@@ -210,7 +210,6 @@
    "baizishouu",
    "bocai",
    "buu",
-   "cashout",
    "chengdui",
    "chuu",
    "daifu",
@@ -703,7 +702,6 @@
   "example": "有各种商家码，有需要套现的吗",
   "ambiguity": "用户讨论信用卡取现、权益转让时也会用到该词。",
   "related": [
-   "cashout",
    "daifu",
    "daihuan",
    "dashuangwai",
@@ -784,7 +782,6 @@
   "related": [
    "50on",
    "banklogs",
-   "cashout",
    "chedui",
    "chothuebank",
    "comerdegraca",
@@ -802,7 +799,6 @@
    "mandacarrinhoedrop",
    "paofen",
    "pv",
-   "readymade",
    "shouka",
    "ssn",
    "trampar",
@@ -812,47 +808,6 @@
    "zhanghutaojian"
   ],
   "confidence": "high",
-  "frequency": "较常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "cashout",
-  "term": "cashout",
-  "aka": [
-   "cash out"
-  ],
-  "category": "资金通道与洗钱",
-  "lang": "en",
-  "definition": "把信用额度（包括先用后付额度）、盗刷额度、被盗账户余额或赃物变现为可支配资金的动作。",
-  "mechanism": "是英文圈黑产链条的终点环节，对应中文的\"套现\"与\"回U\"；报价常以可提现金额或分成比例表示，具体路径依标的而异（转账、礼品卡、加密货币、线下取现）。马来西亚等地还有自称 cashout 的先用后付套现服务：替用户把未用的先用后付额度刷成现金并抽成。",
-  "example": "70K CASHOUT",
-  "ambiguity": "cash out 在英文里是日常用词（兑现、套现、离场），金融与游戏语境中大量出现，绝大多数提及属正常用法，单独命中零判别力；须结合 logs、drop、transfer 等共现词判定，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "1x1",
-   "atmquxian",
-   "chk",
-   "consultaveis",
-   "drop",
-   "dumps",
-   "esquemadeaprovacao",
-   "estorno",
-   "gg",
-   "giftcard",
-   "goldcomsaldo",
-   "huilv",
-   "huiu",
-   "ibanacc",
-   "linkable",
-   "manchong",
-   "pvcs",
-   "refunding",
-   "taoxian",
-   "ushang",
-   "viradadesaldo",
-   "xianyonghoufu",
-   "zhuanka"
-  ],
-  "confidence": "to-verify",
   "frequency": "较常见",
   "first_seen": "v0.1"
  },
@@ -870,7 +825,6 @@
   "example": "Chime Linkables / CHIME TRANSFERS",
   "related": [
    "banklogs",
-   "cashout",
    "drop",
    "ibanacc",
    "zhuanka"
@@ -894,9 +848,7 @@
   "example": "DE IBAN / 〔某支付平台〕 iban",
   "ambiguity": "IBAN 是国际银行账号的标准格式，跨境汇款、收薪与开户等正常金融语境大量出现，verified bank、EU bank account 也都是字面说法，单独命中零判别力；需与按国别报价出售、escrow 担保、KYC 代认证等共现，属生态交易词而非语义偏移黑话。",
   "related": [
-   "cashout",
    "drop",
-   "escrow",
    "gangka",
    "gonghu",
    "huilv",
@@ -905,7 +857,6 @@
    "lajihu",
    "linkable",
    "plcgehu",
-   "readymade",
    "shoukuanqianyi",
    "ushang"
   ],
@@ -927,9 +878,7 @@
   "ambiguity": "礼品卡是正常零售商品，购物 App 的钱包与优惠栏目里就有 Gift Card 入口，正常提及占绝大多数；按「纯平台/商品名不立条」的口径只作语境共现信号，单独命中零判别力，需与 cashout、承兑、核销、折价回收报价等共现。另外，在菲律宾等地的网络买卖社群中，GC 通常是 group chat（群聊）的缩写，与礼品卡无关，见 GC 词条。",
   "related": [
    "abbrev_en",
-   "cashout",
    "chengdui",
-   "gc_tl",
    "hexiao",
    "huiu",
    "manchong"
@@ -1133,7 +1082,6 @@
    "laijiudinge",
    "laimalv",
    "manchong",
-   "method",
    "miaojiemiaoda",
    "miaosi",
    "pankou",
@@ -1240,7 +1188,6 @@
   "example": "关键词：先用后付套现",
   "ambiguity": "先用后付是主流电商与支付平台的正常功能，用户讨论与投诉占绝大多数。",
   "related": [
-   "cashout",
    "daihuan",
    "daikuanshuju",
    "fancuishou",
@@ -1848,7 +1795,6 @@
   "example": "慢充系统：〔价格〕／套 ｜ 投诉：说是快充结果是慢充",
   "ambiguity": "充电速度语境下的\"快充／慢充\"是完全不同的意思，属高频误报。",
   "related": [
-   "cashout",
    "chenglv",
    "giftcard",
    "hexiao",
@@ -1883,7 +1829,6 @@
    "baizi",
    "buu",
    "caishang",
-   "cashout",
    "chengdui",
    "didinaxian",
    "dingjihaoshang",
@@ -1969,7 +1914,6 @@
    "banu",
    "bufazhan",
    "buu",
-   "cashout",
    "chedui",
    "chengdui",
    "chenglv",
@@ -2113,7 +2057,6 @@
    "kouzi",
    "miaopi",
    "paodan",
-   "refunding",
    "shualiushui",
    "tangpingzai",
    "xianyonghoufu",
@@ -2462,7 +2405,6 @@
   "example": "〔某支付平台〕转卡 ｜ 安全发转卡、转宝",
   "related": [
    "bangka",
-   "cashout",
    "cunzhenka",
    "daifu",
    "ercika",
@@ -2635,7 +2577,6 @@
   "example": "我方供卡供料，车方负责取款，点位〔比例〕 ｜ 招取现全托，我们供卡供料，你只负责取款",
   "related": [
    "anto",
-   "cashout",
    "chedui",
    "cvv",
    "diubao",
@@ -4159,7 +4100,6 @@
    "daix",
    "daxiaoche",
    "fache",
-   "gc_tl",
    "haoche",
    "laoche",
    "makache",
@@ -5397,7 +5337,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "chk",
    "consultaveis",
    "cvv",
@@ -5407,8 +5346,7 @@
    "gg",
    "goldcomsaldo",
    "nonvbv",
-   "pvcs",
-   "refunding"
+   "pvcs"
   ],
   "region": "巴西支付与信用卡盗刷",
   "frequency": "少见"
@@ -5426,7 +5364,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "ccv_vi",
    "chk",
    "consultaveis",
@@ -5437,7 +5374,6 @@
    "goldcomsaldo",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西支付与出行生态",
@@ -5457,7 +5393,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "chk",
    "consultaveis",
    "cvv",
@@ -5467,7 +5402,6 @@
    "gg",
    "goldcomsaldo",
    "nonvbv",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西支付与信用卡盗刷",
@@ -5488,7 +5422,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "consultaveis",
    "cvv",
    "dumps",
@@ -5498,7 +5431,6 @@
    "goldcomsaldo",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
@@ -5529,7 +5461,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -5552,7 +5483,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "chk",
    "consultaveis",
    "cvv",
@@ -5562,7 +5492,6 @@
    "gg",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
@@ -5582,7 +5511,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "chk",
    "cvv",
    "dumps",
@@ -5592,7 +5520,6 @@
    "goldcomsaldo",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
@@ -5611,7 +5538,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "chk",
    "consultaveis",
    "cvv",
@@ -5621,7 +5547,6 @@
    "goldcomsaldo",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
@@ -5639,7 +5564,6 @@
   "example": "Alguem me salva um card... 1x1",
   "related": [
    "abbrev_en",
-   "cashout",
    "chk",
    "consultaveis",
    "cvv",
@@ -5650,7 +5574,6 @@
    "goldcomsaldo",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
@@ -5735,7 +5658,6 @@
   "example": "近三个月违约单强提 ｜ 资金强开，手续费 10%",
   "ambiguity": "「强提」在其他语境可指强制提醒、强力提升，需与资金、冻结、店铺、出款共现。",
   "related": [
-   "insider",
    "jiabai",
    "jiedong"
   ],
@@ -5760,19 +5682,6 @@
   ],
   "confidence": "to-verify",
   "frequency": "少见",
-  "first_seen": "v0.4"
- },
- {
-  "id": "zhitongche_pay",
-  "term": "直通车",
-  "lang": "zh",
-  "category": "资金通道与洗钱",
-  "definition": "支付广告与业务目录中，对承接特定国家或币种收款、入金业务通道的车喻称呼。",
-  "mechanism": "常与国家、币种、接单、代收或入金等条件并列，作为通道业务的称谓。“直”不证明直连银行、没有中间方或实际资金路径，广告中的速度与安全承诺也未经验证。",
-  "example": "〔代收类〕海外直通车 ｜ 〔某币种〕直通车，接单中",
-  "ambiguity": "普通交通服务、电商推广产品和一般“快速办理”表达也会使用直通车。本条只解释支付收款语境，不将同形词或正常跨境支付直接判为违规。",
-  "related": [],
-  "confidence": "to-verify",
   "first_seen": "v0.4"
  }
 ]

@@ -21,7 +21,10 @@ const ids = query => tools.searchNodes(graph.nodes, query).map(match => match.no
 assert.deepEqual(ids('DROP'), ['drop2', 'drop']);
 assert.deepEqual(ids('drop'), ['drop', 'drop2']);
 assert.deepEqual(ids('羊毛'), ['haoyangmao']);
-assert.deepEqual(ids('LF'), ['wts']);
+assert.deepEqual(ids('US logs'), ['banklogs']);
+for (const retired of JSON.parse(fs.readFileSync(require('node:path').join(__dirname, '../data/retired.json'), 'utf8')).entries) {
+  assert.ok(!graph.nodes.some(node => node.id === retired.id), retired.id);
+}
 assert.deepEqual(ids('肉'), ['rouemoji']);
 assert.deepEqual(ids('NO_SUCH_SYNTHETIC_TERM'), []);
 // An exact alias owner must always be offered, even when another headword has the same spelling.

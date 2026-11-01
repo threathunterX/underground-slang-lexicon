@@ -66,6 +66,54 @@ class BuildTests(unittest.TestCase):
                     definition='A context-dependent expression under review.',
                     confidence='to-verify', **fields)
 
+    @staticmethod
+    def retired(**fields):
+        row = dict(id='retired_sample', term='ordinary sample', lang='en', reviewed_on='2026-11-01',
+                   reason='普通用法，不单独作为黑话收录。',
+                   reason_en='An ordinary usage, withdrawn from the standalone slang lexicon.')
+        row.update(fields)
+        return dict(schema_version=1, entries=[row])
+
+    def test_retired_registry_reserves_ids_without_creating_active_entries(self):
+        payload = self.retired()
+        self.assertEqual(build_dict.validate_retired(self.entries, payload), [])
+        self.assertEqual(build_dict.validate_retired(self.entries, dict(schema_version=1, entries=[])), [])
+        reclaimed = self.entry('retired_sample', 'A different new meaning')
+        errors = build_dict.validate_retired(self.entries + [reclaimed], payload)
+        self.assertTrue(any('重新使用 retired_sample' in error for error in errors))
+        # Renaming the old headword cannot make the stable withdrawn id reusable.
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'data' / 'retired.json'
+            path.parent.mkdir(); path.write_text(json.dumps(payload, ensure_ascii=False))
+            with patch.object(build_dict, 'ROOT', folder):
+                self.assertTrue(any('已撤回 id' in error for error in build_dict.validate([reclaimed])))
+
+    def test_retired_registry_requires_unique_ids_valid_dates_and_bilingual_reasons(self):
+        payload = self.retired()
+        payload['entries'].append(copy.deepcopy(payload['entries'][0]))
+        self.assertTrue(any('id 重复' in error for error in build_dict.validate_retired([], payload)))
+        for value in ('2026-02-30', '20261101', '2026-11-01T00:00:00Z', '', None):
+            self.assertTrue(any('真实日期' in error for error in
+                                build_dict.validate_retired([], self.retired(reviewed_on=value))))
+        self.assertEqual(build_dict.validate_retired([], self.retired(reviewed_on='2024-02-29')), [])
+        for field in ('term', 'reason', 'reason_en'):
+            for value in (' ', None, []):
+                self.assertTrue(any('.'+field+':' in error for error in
+                                    build_dict.validate_retired([], self.retired(**{field: value}))))
+        self.assertTrue(any('未知语种' in error for error in
+                            build_dict.validate_retired([], self.retired(lang='unknown'))))
+
+    def test_retired_registry_fails_closed_when_missing_or_malformed(self):
+        for payload in ({}, [], dict(schema_version=True, entries=[]),
+                        dict(schema_version=1, entries={}),
+                        dict(schema_version=1, entries=[{}])):
+            self.assertTrue(build_dict.validate_retired([], payload))
+        with tempfile.TemporaryDirectory() as folder, patch.object(build_dict, 'ROOT', folder):
+            self.assertTrue(any('无法读取' in error for error in build_dict.validate_retired_file([])))
+            path = Path(folder) / 'data' / 'retired.json'
+            path.parent.mkdir(); path.write_text('{broken')
+            self.assertTrue(any('无法读取' in error for error in build_dict.validate_retired_file([])))
+
     def test_duplicate_ownership_is_scoped_to_language(self):
         a = self.entry('english', 'shared', aka=['shared alias'])
         b = self.entry('portuguese', 'shared', 'pt', aka=['shared alias'])

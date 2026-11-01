@@ -90,7 +90,6 @@
    "gonghu",
    "guokyc",
    "jixiaofen",
-   "readymade",
    "shoukuanqianyi",
    "wuqinquan",
    "zoudanbao"
@@ -320,7 +319,6 @@
    "daiyunying",
    "diaoyu",
    "ludhuo",
-   "method",
    "mianche",
    "shangan",
    "tie",
@@ -370,18 +368,5 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.3"
- },
- {
-  "id": "shifu_referrer",
-  "term": "师傅",
-  "lang": "zh",
-  "category": "招募与话术",
-  "definition": "任务推广语境中，对邀请自己注册的上级推广者的称呼。",
-  "mechanism": "同一推广活动要求查看“师傅页面”，并在邀请注册流程中称该角色为“我的邀请人”，支持推广上下级角色的对应。现有文本仅是一条活动转发链。",
-  "example": "〔任务推广，脱敏改写〕“师傅页面”／“我的邀请人”（同一邀请注册流程）",
-  "ambiguity": "不泛化为所有平台的正式角色名称，也不推定培训关系、分成制度、上下级权利或收益。司机、工匠及日常尊称“师傅”属于其他用法。",
-  "related": [],
-  "confidence": "to-verify",
-  "first_seen": "v0.4"
  }
 ]
