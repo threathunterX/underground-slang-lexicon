@@ -5812,6 +5812,110 @@
       "example": "[Task payment] 2r each | [Promotional posting] 4r per post",
       "ambiguity": "Ordinary Chinese shopping and task quotations also use it; the letter alone is not a risk indicator. Exclude URLs, model names, R-type product labels, registered-trademark marks and letters inside English words. Prices written with r in other languages cannot automatically be read as Chinese yuan. This is a letter used as a monetary unit, not a visually similar substitute character for 元.",
       "source_sha256": "2e2f1a72ab1df58b4345d7698e681dc799b59630895acba44313edde04b8f717"
+    },
+    "quanzi_data": {
+      "gloss": "Bundled personal data",
+      "definition": "A label in personal-data trading for a bundle containing fields such as a name, address, phone number, email address and Social Security number (SSN).",
+      "mechanism": "The seller explicitly lists identity and contact fields after “全资数据” to describe the bundle. This unverified sense is based on that list in one source; it does not establish that every record contains every field, or that the data is authentic, usable or obtained in any particular way.",
+      "example": "[Data listing] 全资数据 (name / address / phone / email / SSN, etc.)",
+      "ambiguity": "In company ownership, 全资 means wholly owned and has an ordinary meaning. This entry is restricted to personal-data listings; it does not equate the label with other bundles defined by a particular region or format.",
+      "source_sha256": "ad340db3c712c84f564997927b09a27c938919fba86a07633adc117bfc0881a3"
+    },
+    "mizheng_email": {
+      "gloss": "Email–password pairs",
+      "definition": "A label for paired email addresses and passwords in advertisements trading email credentials.",
+      "mechanism": "The source lists “邮箱密正” under “email password data (mail:pass)”, identifying the advertised item as an email–password combination. This single source does not establish that 正 means the passwords were tested, that logins work, or that the records were screened for validity.",
+      "example": "[Section] Email password data (mail:pass) | [Item] 邮箱密正",
+      "ambiguity": "A credential-data label does not prove authenticity, validity or acquisition through intrusion. Quality labels such as 全活 must not be treated as verified facts. Uses of 密正 in other settings require separate evidence.",
+      "source_sha256": "9a9a1a5e7fdf507e78b950d4710fbad6e0ac766e6810afceba9075cb8066b4b0"
+    },
+    "shangkeshijian_service": {
+      "gloss": "“Class hours” for service availability",
+      "definition": "A teaching metaphor used in a payment-service advertisement for customer-service availability or business hours.",
+      "mechanism": "The source puts “上课时间” (“class hours”) immediately before “24/7 human customer service online”, explicitly linking the phrase to service hours. This unverified sense is supported by one source and does not establish actual round-the-clock availability.",
+      "example": "[Payment-service ad] 上课时间 (“class hours”): human customer service online 24/7",
+      "ambiguity": "In schools, training and ordinary courses, the phrase has its literal meaning of class times. Apply this sense only when the text explicitly links it to service availability; the phrase alone is not a risk indicator.",
+      "source_sha256": "1a9d9956c4e38b32a11f5a44eea357e5b6e360a414332b8121ebb482832e457d"
+    },
+    "kangtou_bukangzha": {
+      "gloss": "Claims to tolerate complaints, excludes fraud",
+      "definition": "A payment-channel advertising phrase claiming tolerance of complaints while excluding fraud-related business and imposing consequences for it.",
+      "mechanism": "In the source’s channel rules, 投 refers to complaints, alongside 抗诉, while 炸 is used for fraud in 涉炸. Compensation, account closure and a notice are listed as consequences. These are the seller’s stated rules; neither complaint-handling capability nor enforcement is verified.",
+      "example": "[Channel rules] 抗投不抗炸: complaints tolerated, fraud excluded; fraud-related business will face compensation, account closure and a notice.",
+      "ambiguity": "Read 炸 here in the payment and fraud context, without extending it to every account ban, financial loss or technical attack. The phrase does not establish that a channel is compliant. This is a single-source usage and its advertising promises remain unverified.",
+      "source_sha256": "df8d8b9a71fd98d8b1f1e1ff625da37fedeb60f58a9f46eec6758cfac6deaf49"
+    },
+    "shuangxiang_restriction": {
+      "gloss": "Private-messaging restriction",
+      "definition": "A shorthand for an account’s restricted private-messaging state in Telegram-related communication.",
+      "mechanism": "The observed search-directory text reproduces a title glossing 双向 as “private-messaging restriction” and also mentions lifting the restriction. This is secondary textual evidence: only that directory transcription was checked, not the original video or post. It does not establish the trigger, platform rules, whether both parties are restricted, or any removal method.",
+      "example": "[Account state, paraphrased gloss] 双向 (private messaging restricted)",
+      "ambiguity": "Ordinary two-way communication, two-way SMS and 双向机器人 (message-relay bots) are different senses. A bot’s name alone does not prove an account is restricted. The restriction itself does not establish illegal activity. This entry primarily relies on an explicit gloss in one source.",
+      "source_sha256": "c1a3f55a4d9d08ba25c85bdbe7629d90a6a49f4c3a0b779ae79c7f37ab43c75d"
+    },
+    "sh_membership_tier": {
+      "gloss": "Shared-use membership tier",
+      "definition": "A marker for a shared-use tier, contrasted with a solo tier in membership-resale price lists.",
+      "mechanism": "The same seller’s price sheet uses solo/shared for some items and sl/sh for others; another listing contrasts sh with solo. The ordering and tier contrast support a contextual reading of sh as the shared-use tier. The source does not spell out what the letters stand for, and a more explicit gloss remains to be confirmed.",
+      "example": "[Membership listing, anonymized paraphrase] Shared-use tier: sh / solo-use tier: solo",
+      "ambiguity": "This does not establish the number of users or devices, the precise permissions, or authorization status, and does not guarantee that an entire account is shared. Uses of sh in other fields require separate evidence. The current sense rests on price-list context.",
+      "source_sha256": "a3bbf5fd33c34bb42b9205267221292a024944a19d838890df0a286711a58c9e"
+    },
+    "sl_solo_tier": {
+      "gloss": "Solo-use membership tier",
+      "definition": "A shorthand for a solo-use tier in membership-resale price lists.",
+      "mechanism": "The listings contrast solo with sh, use sl/sh for other items in the same seller’s price sheet, and apply sl to tiers such as a profile. This supports the solo-tier reading. The exclusive unit may be a usage tier or profile; it does not imply ownership of the whole account.",
+      "example": "[Membership listing, anonymized paraphrase] sl tier / sh tier; solo-use tier",
+      "ambiguity": "Do not infer ownership of the entire account, a single account user, device limits or authorization status. A solo profile differs from exclusive use of a whole account. Uses of sl for top-ups or other products require separate evidence.",
+      "source_sha256": "eb7e45b4c78141a2503cf4cbc079e4fca799f7688289b301d71250ba2a8650e7"
+    },
+    "sayd_username": {
+      "gloss": "Username “hunting”",
+      "definition": "A hunting metaphor for seeking or capturing target usernames in a tool advertisement; the sample explicitly refers to four-character usernames on a target platform.",
+      "mechanism": "The source pairs the stylized form صـ/ـيد with “usernames” and “four-character”, and later uses the related verb تصيد. This identifies a username-hunting metaphor without establishing the tool’s acquisition method or actual capabilities.",
+      "example": "[Tool ad, anonymized paraphrase] صـ/ـيد يوزرات [target platform] رباعي — hunting four-character usernames",
+      "ambiguity": "صيد also has the ordinary meaning of hunting. This sense is restricted to the username context in tool advertisements. Four-character does not mean four-digit. It does not establish registration sniping, phishing, credential stuffing, automation, successful acquisition or control of an account.",
+      "source_sha256": "125023dd38414e458168f10c8d599258e75294b4071ca282fe5aee6598768c9a"
+    },
+    "quanhuo_data": {
+      "gloss": "Seller’s “all usable” data label",
+      "definition": "A seller’s quality label claiming that a whole batch of email-address or email–password data is usable.",
+      "mechanism": "The same menu contrasts 毛/全活 in both email-sending data and email–password pair sections, marking the seller’s advertised quality tiers. This entry explains the batch-wide usability claim; the label is not a test result.",
+      "example": "[Email-data listing] 毛 / 全活 (“all usable” claim)",
+      "ambiguity": "The source gives no uniform criterion for “usable”. Do not add claims that passwords are correct, every login or sending operation works, an activity rate was measured, or testing is guaranteed. Repeated template posts from one seller remain one source group.",
+      "source_sha256": "babf70ec173b65d7ae5fd035cbad91ebad1010371b93111a9f588b8df789b7fd"
+    },
+    "chufen_store": {
+      "gloss": "New-store rating service",
+      "definition": "A store-service advertising label for a service intended to establish a platform rating for a new store.",
+      "mechanism": "The sample lists “new-store 出分 (rating guaranteed)” alongside review invitations for existing stores and other review services. This identifies the advertised rating-service object without verifying that the seller can deliver the promise.",
+      "example": "[Store-service ad] New-store 出分 (“rating guaranteed” claim)",
+      "ambiguity": "This does not identify a platform’s exact rating metric, implementation method or results, or establish fake reviews or another violation merely from the label. Ordinary uses for exam or competition scores are different senses.",
+      "source_sha256": "694541e4c33073f56f63f4744112181eb9590f6059426976574e6b264c7ac95f"
+    },
+    "duche_processing": {
+      "gloss": "Processing “traffic jam”",
+      "definition": "A traffic-jam metaphor for queues, backlogs or delays in redemption or subsequent business processing.",
+      "mechanism": "The redemption advertisement pairs “fast redemption, fast subsequent processing” with “smooth, no traffic jam”, borrowing road congestion to describe processing delays. This explains the metaphor without verifying the claimed speed or the existence of a backlog.",
+      "example": "[Redemption ad] Fast redemption and subsequent processing; smooth, with no “traffic jam”.",
+      "ambiguity": "Actual road congestion has its ordinary literal meaning. Delays in other businesses require their own context. The phrase does not establish fund flows, processing volume, payment capability or a violation.",
+      "source_sha256": "ad8cb7c86a221e9af84cc7ae526bf82a153e468975ff3a51f778674559c5a69d"
+    },
+    "shifu_referrer": {
+      "gloss": "Signup referrer",
+      "definition": "A term for the upstream promoter who invited a user to register in a task-promotion context.",
+      "mechanism": "The same promotion mentions a “师傅 page” and calls the role “My referrer” in its signup-referral flow, supporting the referral-role mapping. The available text comes from a single forwarded promotion chain.",
+      "example": "[Task promotion, anonymized paraphrase] “师傅 page” / “My referrer” within the same signup-referral flow",
+      "ambiguity": "This is not established as an official role name across platforms and does not imply training, commission rules, hierarchical rights or earnings. Its ordinary uses for a driver, craftsperson or respectful form of address are different senses.",
+      "source_sha256": "af640b049c9db8df8477ca434fdfc3cb64f2ad472ee2a955611409a491cc22cb"
+    },
+    "xianbang_phone": {
+      "gloss": "Currently linked phone number",
+      "definition": "A shorthand for the currently linked phone number in the cited phone-lookup advertisement.",
+      "mechanism": "The source puts “现绑 only” after a phone-lookup listing, limiting the advertised result to the phone number in the current linkage. This identifies the shorthand and its object without verifying the lookup capability or result.",
+      "example": "[Phone-lookup ad, anonymized paraphrase] “现绑 only, where a searchable result exists.”",
+      "ambiguity": "Do not infer a specific product or platform from adjacent labels, or assume the lookup works, the result is accurate, or the linkage is current. Ordinary descriptions of linking something now, and other types of account linkage, require separate context.",
+      "source_sha256": "e787db38775b14e1199187f9fab838ff03640092d05420b1bf38cc8c29c301eb"
     }
   }
 }

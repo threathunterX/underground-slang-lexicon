@@ -1640,5 +1640,57 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "sh_membership_tier",
+  "term": "sh",
+  "lang": "en",
+  "category": "交易与担保行话",
+  "definition": "会员转售报价中，与solo独享档相对的共享使用档标记。",
+  "mechanism": "同一卖家的价目表在部分项目中列solo／shared，在另一些项目中改用sl／sh；其他报价又把sh与solo并列。按这些排列与档位对举，可窄释为共享使用档。原文没有直接展开sh字母来源，仍待更明确的释义佐证。",
+  "example": "〔会员报价，脱敏改写〕共享档sh／独享档solo",
+  "ambiguity": "不据此推定共享人数、设备数、具体使用权限或授权状态，也不保证整账号由多人共用。其他领域中的sh不适用本义；当前释义来自报价上下文对应。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "sl_solo_tier",
+  "term": "sl",
+  "lang": "en",
+  "category": "交易与担保行话",
+  "definition": "会员转售报价中，表示solo独享使用档的简称。",
+  "mechanism": "报价中出现solo与sh对举，同一卖家的其他项目又使用sl／sh排列，并把sl用于profile等使用档位。可据此对应solo独享档，但独享对象可能只是一个使用档或用户配置，不等于取得整个账号的归属。",
+  "example": "〔会员报价，脱敏改写〕sl档／sh档；solo使用档",
+  "ambiguity": "不推定整个账号归买家所有、账号仅有一人使用、设备数量或授权状态；solo profile与整账号独享须区分。其他充值或商品语境中的sl不能自动归入本义。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "kangtou_bukangzha",
+  "term": "抗投不抗炸",
+  "lang": "zh",
+  "category": "交易与担保行话",
+  "definition": "支付通道广告中，卖方声称可应对投诉，但将涉诈业务排除并要求追责的业务边界说法。",
+  "mechanism": "“投”在该原文的“抗诉”及通道规则语境中对应投诉；“炸”以同文“涉炸”表达涉诈。卖方紧接着列出赔偿、清户和通告等后果，属于其自述规则，不能由此确认实际抗投诉能力或追责执行情况。",
+  "example": "〔通道规则〕抗投不抗炸，涉炸将赔偿、清户并通告",
+  "ambiguity": "“炸”在这里结合支付与涉诈规则理解，不泛指所有封号、资金损失或技术攻击；也不能仅凭这一自述判断通道合规。当前为单源用法，未验证广告承诺。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "duche_processing",
+  "term": "堵车",
+  "lang": "zh",
+  "category": "交易与担保行话",
+  "definition": "核销、下发等业务处理出现排队、积压或延误的比喻。",
+  "mechanism": "核销广告把“核销快、下发快”与“丝滑不堵车”并列，把交通拥堵借来描述业务处理不顺畅。本条解释这个比喻，不验证广告所称的速度或是否实际存在积压。",
+  "example": "〔核销广告〕核销快、下发快，丝滑不堵车",
+  "ambiguity": "真实道路拥堵属于普通字面义。其他业务中的延误须结合上下文，不据此推定资金流向、处理量、支付能力或违规性质。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

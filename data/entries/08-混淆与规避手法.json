@@ -592,5 +592,18 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "shangkeshijian_service",
+  "term": "上课时间",
+  "lang": "zh",
+  "category": "混淆与规避手法",
+  "definition": "支付服务广告中，借教学时间比喻客服在线或营业时段的说法。",
+  "mechanism": "原文用“上课时间”直接引出“7*24小时人工客服在线”，对应的是服务时段而非授课安排。本条为单源明确对应的待核用法，不证明客服实际全天在线。",
+  "example": "〔支付服务广告〕上课时间：7×24小时人工客服在线",
+  "ambiguity": "学校、培训和日常课程中的“上课时间”是普通字面义。只有正文明确对应服务时段时才适用本义；出现这个短语本身不构成风险判断。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

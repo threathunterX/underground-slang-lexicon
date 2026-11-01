@@ -468,7 +468,7 @@ FAMILIES = [
     ('车', '把机会、通道与合作关系都隐喻为"车"',
      ['haoche', 'shangche', 'chedui', 'laoche', 'zhaoche', 'fache', 'xiaoche', 'daiche',
       'mache', 'kache', 'makache', 'zhaomache', 'xianjinche', 'naxianche', 'daxiaoche',
-      'uche', 'yushouche', 'zhitongche_pay']),
+      'uche', 'yushouche', 'zhitongche_pay', 'duche_processing']),
     ('粉', '流量线索的生产、分级与承接',
      ['gufen', 'fenzhi', 'dafen', 'jiefen', 'baofen', 'followers', 'shuijun',
       'shangfen', 'zhangfen', 'feijishangfen', 'qianfen', 'wanfen', 'daiqianfen']),
