@@ -18,7 +18,7 @@
 
 [![Entries](https://img.shields.io/badge/entries-781-blue)](https://lexicon.threathunter.com/?lang=en#browse)
 [![Categories](https://img.shields.io/badge/categories-9-green)](https://lexicon.threathunter.com/?lang=en#panorama)
-[![Languages](https://img.shields.io/badge/languages-6-yellow)](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi)
+[![Languages](https://img.shields.io/badge/languages-6-yellow)](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ar)
 [![Relations](https://img.shields.io/badge/relations-5469-orange)](https://lexicon.threathunter.com/?lang=en#network)
 [![License](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
@@ -144,7 +144,7 @@ graph LR
 
 There is also a **[morphological family index](https://lexicon.threathunter.com/?lang=en#families)** organized by word root (18 roots: `料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`). Categories show where a word sits in the supply chain; roots show how the language generates words. The roots are more useful over time: new words tend to follow the same patterns, so knowing which root a word belongs to tells you roughly where it sits in the chain.
 
-**By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi)): <!--langs-->Chinese 678 · English 38 · Brazilian Portuguese 36 · Indonesian 10 · Vietnamese 7 · Tagalog 12<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
+**By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ar)): <!--langs-->Chinese 678 · English 38 · Brazilian Portuguese 36 · Indonesian 10 · Vietnamese 7 · Tagalog 12<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
 
 Of the <!--n_edge-->5469<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1840<!--/n_cross--> cross categories, and no entry is isolated. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **公群**, **协议号**, **人头**<!--/hubs-->.
 

@@ -19,7 +19,7 @@
 
 [![词条数](https://img.shields.io/badge/词条-781-blue)](https://lexicon.threathunter.com/?lang=zh#browse)
 [![分类](https://img.shields.io/badge/分类-9-green)](https://lexicon.threathunter.com/?lang=zh#panorama)
-[![语种](https://img.shields.io/badge/语种-6-yellow)](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi)
+[![语种](https://img.shields.io/badge/语种-6-yellow)](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ar)
 [![关联边](https://img.shields.io/badge/关联边-5469-orange)](https://lexicon.threathunter.com/?lang=zh#network)
 [![许可](https://img.shields.io/badge/数据-CC%20BY%204.0-lightgrey)](LICENSE)
 
@@ -149,7 +149,7 @@ graph LR
 
 另有按语素组织的 **[构词法词族索引](https://lexicon.threathunter.com/?lang=zh#families)**（18 个词根：`料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`）——按分类看的是产业链位置，按词根看的是语言的生成规则。后者对持续使用更有用：新词往往沿着同样的构词法出现，看它属于哪个词根，就能大致判断它在链条上的位置。
 
-**按语种**（[非中文词条索引](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi)）：<!--langs-->中文 678 ｜ 英文 38 ｜ 葡萄牙语 36 ｜ 印尼语 10 ｜ 越南语 7 ｜ 他加禄语 12<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
+**按语种**（[非中文词条索引](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ar)）：<!--langs-->中文 678 ｜ 英文 38 ｜ 葡萄牙语 36 ｜ 印尼语 10 ｜ 越南语 7 ｜ 他加禄语 12<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
 
 <!--n_edge-->5469<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1840<!--/n_cross--> 条跨越分类，没有孤立词条。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**公群**、**协议号**、**人头**<!--/hubs-->。
 
