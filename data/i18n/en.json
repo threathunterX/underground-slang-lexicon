@@ -5652,6 +5652,14 @@
       "example": "Advertised “counter-based, no omissions” account-records lookup for personal accounts.",
       "ambiguity": "Opening a bank account, activating a bank card or opening a mobile-phone SIM service may also be called kaika. Those ordinary uses are outside this entry. Interpret this sense with records lookup, bank account records and report delivery context; the headword alone is insufficient.",
       "source_sha256": "092324083a620837939085c7dfeb3acfe51c68d498ec761ce9712a987870390a"
+    },
+    "xiehuo_goods": {
+      "gloss": "Goods resale for cash conversion",
+      "definition": "In advertisements for converting physical goods into money, the stage of reselling received phones or other goods to obtain sale proceeds or a margin.",
+      "mechanism": "The term summarizes resale of physical goods for money, rather than merely unloading goods from a vehicle. Advertised repayment, profit and safety claims have not been verified; the wording does not establish the source of the goods or the payment.",
+      "example": "A goods-resale crew for phones delivered within hours or the next day.",
+      "ambiguity": "Ordinary unloading, delivery and lawful resale of goods are not suspicious merely because this word is used. Other financial-channel advertisements also use xiehuo, but their objects and settlement arrangements may differ; do not apply this physical-goods resale sense to every occurrence.",
+      "source_sha256": "f311c3a1544eecdb40cc5c8cd7dbc848822c3e29739bd2c7809fbbfd143ca4f9"
     }
   },
   "families": {
