@@ -3228,9 +3228,9 @@
       "gloss": "Person lookup from partial identifiers",
       "definition": "A service that reverse-searches a person's complete identity and contact details from partial clues such as region, name or registered home location.",
       "mechanism": "It meets demand to find someone from limited clues and is a key capability for doxxing and targeted harassment. Pricing depends on clue completeness and returned fields; data often comes from improperly aggregated identity and communications information.",
-      "ambiguity": "Fuzzy query is a standard database/search concept, including LIKE queries, and common in technical documentation. Require person-finding, number-owner or household-registration context.",
+      "ambiguity": "Fuzzy query is a standard database/search concept, including LIKE queries, and common in technical documentation. Require person-finding, number-owner or household-registration context. Visible result text from an aggregated “fuzzy subscriber lookup” can consist only of masked name or identity-document fragments together with busy or failed-source statuses. Its name does not guarantee complete identity information in that response. Such content may be a limited or intermediate result and does not establish that every lookup lacks complete data; service names and claims are not verified query capabilities.",
       "example": "Partial-clue lookup: provide region, name, registered location / Integrated partial owner lookup.",
-      "source_sha256": "8bc28563c00841bb43a040b8d80cd4af501fb25de42565cf05fe1b23e19473a0"
+      "source_sha256": "f8182328a4591f6f38dca197e50d6816b64841753879075409531c2478caed34"
     },
     "naiyonghao": {
       "gloss": "Long-lasting account",
@@ -3911,9 +3911,11 @@
     },
     "shailao": {
       "gloss": "Screening for previously registered numbers",
-      "definition": "Selecting numbers already registered on a target platform from a batch, for targeted takeover or resale at a different price.",
-      "example_note": "Available examples are long solicitation advertisements; extracted fragments do not form self-contained sentences, so no example is included.",
-      "source_sha256": "bf3d6f8471268538658afa944d00a09aff1405e82e96480ed9d85b8bfc5668b7"
+      "definition": "Identifying accounts or phone numbers already registered on a target platform from a batch of numbers. Some advertisements also call this registration-status screening 筛活.",
+      "example_note": "Platform names are omitted from the example. Accuracy is an unverified advertising claim.",
+      "source_sha256": "e378b993d3930c4df56c5801144660215b7fc603735ced796101c10887d5fcbd",
+      "ambiguity": "This entry follows the platform-registration status explicitly mentioned in the advertisement. “Live” does not establish a recent login, a reachable phone, a real identity or assured usability. Different services may screen different properties; neither the term nor advertised accuracy establishes actual results, authorization or downstream use.",
+      "example": "“Global phone-number registration screening” across [multiple platforms], targeting registered numbers."
     },
     "shaitu": {
       "gloss": "Posting proof for extra cashback",
@@ -5662,12 +5664,45 @@
       "source_sha256": "f311c3a1544eecdb40cc5c8cd7dbc848822c3e29739bd2c7809fbbfd143ca4f9"
     },
     "jin_rare_form": {
-      "gloss": "Rare-character substitution for 金",
-      "definition": "In shopping-offer wording, the uncommon character 琻 substitutes for 金, as in 礼琻 for 礼金 and 琻币 for 金币.",
+      "gloss": "Rare-character spelling of 金 (gold or money)",
+      "definition": "In shopping-offer wording, the uncommon character 琻 substitutes for 金 (jin, gold or money), as in 礼琻 for 礼金 (a gift subsidy) and 琻币 for 金币 (reward coins).",
       "mechanism": "An uncommon character containing the 金 component occupies the 金 position in the name of an offer benefit. This records only the written-form correspondence, rather than a new type of benefit. It does not establish that offers can be combined or that the writer intended to evade controls.",
       "example": "“Gift subsidy” plus an additional “coins” discount, with 琻 substituted for 金 in both names.",
       "ambiguity": "Interpret this use with gift-subsidy, reward-coin or offer-discount context. The character in a personal name, a discussion of character shapes or another context does not automatically have this use. No claim is made here about its etymology or status as a standardized variant character.",
       "source_sha256": "1b2a5e54eb8af9df5c579878d927aa96f06a936bf153f44420f9adc0faa6b3fa"
+    },
+    "butie_coupon_variant": {
+      "gloss": "Altered spelling of 补贴券 (subsidy voucher)",
+      "definition": "An altered spelling of 补贴券, meaning a subsidy voucher: 萜 replaces 贴 and 卷 replaces 券 in offer wording.",
+      "mechanism": "Claiming a voucher, amounts and discount context help identify the referent. The entry records the character substitutions rather than a new subsidy mechanism. It does not establish that a voucher can be claimed or combined with other offers, or that the writer intended to evade controls.",
+      "example": "First claim the subsidy voucher advertised as 29 minus 10 yuan, written 补萜卷.",
+      "ambiguity": "Interpret with voucher-claiming and discount-amount context. 萜 also has an ordinary meaning in chemistry, and typing errors can produce similar forms. These characters alone do not establish misconduct.",
+      "source_sha256": "2aabe61b7ae15694fa91c6d35898294c1287f86dd8c894a32203f442f0794dd7"
+    },
+    "daifu_rare_form": {
+      "gloss": "Altered spelling of 代付 (payment on another’s behalf)",
+      "definition": "An altered spelling of 代付, meaning payment made on another person’s behalf.",
+      "mechanism": "A parenthetical explanation directly pairs the substituted characters with 代付. The form alone does not distinguish ordinary delegated payment, a service offer or other uses of funds, and establishes neither the payment source, any guarantee nor the legality of a transaction.",
+      "example": "“玳伐” (payment on another’s behalf).",
+      "ambiguity": "This entry records only the written-form correspondence in an explicit explanation. The form does not establish that a payment, cash conversion or unlawful transaction actually occurred.",
+      "example_note": "The example is an explanatory pairing quoted in a retelling; the original profile and the actual business were not verified.",
+      "source_sha256": "c56dd8bd7a44bc6a44e731c5c65c16fdbd02a8d3d7fc1d70c76d57591fc1e7b4"
+    },
+    "qiangshou_guide": {
+      "gloss": "Delegated in-group guidance worker",
+      "definition": "In payment-channel advertisements, a term for workers who undertake in-group guidance and related delegated tasks.",
+      "mechanism": "The observed usage links qiangshou with guidance inside a group alongside advertisements for download-related and card-linking payment services. It does not explain scripts, staffing relationships or execution methods; promises of successful card linking do not establish actual capability.",
+      "example": "Professional qiangshou workers providing in-group guidance.",
+      "ambiguity": "The word can also mean a person using a gun, a ghostwriter, a proxy exam-taker or other delegated worker, and has ordinary gaming uses. Interpret this sense with in-group guidance and payment-channel context. The title alone establishes neither deception nor illegality, and the entry does not claim the word was newly coined.",
+      "source_sha256": "8019fa7d6eb398acae9ee587cd8b3a4652aceccbf99fccaaec5a11d7679b06ca"
+    },
+    "xudai_variant": {
+      "gloss": "Altered spelling of 续贷 (loan renewal)",
+      "definition": "In loan-service wording, a near-sound spelling of 续贷 (loan renewal), with 袋 substituted for 贷.",
+      "mechanism": "Mortgage, business-loan and overdue-payment context identifies the referent; the same text also uses 袋 for a loan. This records the written-form correspondence, rather than a loan type, application method or assurance of successful renewal.",
+      "example": "Loan renewal offered nationwide, written 全国续袋.",
+      "ambiguity": "袋 ordinarily means a bag, and typing errors can produce the same form. Interpret it with loan-renewal context. Lawful loan services can also use the spelling; it does not establish illegality or evasion.",
+      "source_sha256": "d3c6aff77ec2b29ffd7875ba610f9da0e478ae955b1a5acb957a7d41f1abb975"
     }
   },
   "families": {
