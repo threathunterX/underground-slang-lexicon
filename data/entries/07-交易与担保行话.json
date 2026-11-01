@@ -1136,5 +1136,33 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "jichang_proxy",
+  "term": "机场",
+  "aka": [],
+  "category": "交易与担保行话",
+  "lang": "zh",
+  "definition": "网络代理社群对 VPN 或代理接入服务的俗称。",
+  "mechanism": "借用航空设施的名称指称代理接入服务；这一称呼不说明具体协议、功能、可用性或服务效果。",
+  "example": "群主自用机场（vpn）推荐",
+  "ambiguity": "通常指供航空器起降的机场。网络代理服务义也可用于合法场景，不能单凭这一词形判断风险或违法性。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "chashui_fee",
+  "term": "茶水",
+  "aka": [],
+  "category": "交易与担保行话",
+  "lang": "zh",
+  "definition": "招募、撮合语境中对承诺给中介的金钱酬谢的委婉称呼。",
+  "mechanism": "以招待饮品借称中介报酬，用来表示对招募、撮合者的激励。该说法不说明金额、比例或支付条件，也不证明酬谢已经支付。",
+  "example": "散户可扶持、中介茶水丰厚",
+  "ambiguity": "普通含义是茶、饮水或招待饮品。金钱酬谢义也可用于合法业务，不能单凭该词认定为贿赂、回扣或违法报酬。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

@@ -5612,6 +5612,25 @@
       "example": "[Account state, paraphrased gloss] 双向 (private messaging restricted)",
       "ambiguity": "Ordinary two-way communication, two-way SMS and 双向机器人 (message-relay bots) are different senses. A bot’s name alone does not prove an account is restricted. The restriction itself does not establish illegal activity. This entry primarily relies on an explicit gloss in one source.",
       "source_sha256": "c1a3f55a4d9d08ba25c85bdbe7629d90a6a49f4c3a0b779ae79c7f37ab43c75d"
+    },
+    "jichang_proxy": {
+      "gloss": "VPN or proxy access service",
+      "definition": "A colloquial name for a VPN or proxy access service in Chinese proxy-service discussions.",
+      "mechanism": "An aviation-facility name is borrowed to refer to a proxy access service. The term does not establish the service's specific protocol, functions, availability or performance.",
+      "example": "Recommended “airport” (VPN), used by the group owner.",
+      "ambiguity": "The ordinary Chinese meaning is an airport for aircraft. The proxy-service sense can also occur in lawful contexts; the word alone does not establish risk or illicit activity.",
+      "source_sha256": "800bc19d12f8bfc1e8993e91716772a27b57d66390196b01286a091ddf1c3158"
+    },
+    "chashui_fee": {
+      "gloss": "Intermediary thank-you payment",
+      "definition": "In recruitment and brokerage language, a euphemistic term for a monetary reward offered to an intermediary.",
+      "mechanism": "Tea or refreshments figuratively stand for an intermediary payment, marking an incentive for recruitment or bringing parties together. The wording does not specify the amount, rate or payment conditions, or establish that any payment was made.",
+      "example": "Support available for individual participants; generous “tea money” for intermediaries.",
+      "ambiguity": "Ordinarily means tea, drinking water or refreshments. The monetary sense can also occur in lawful business; the term alone does not establish bribery, kickbacks or unlawful remuneration.",
+      "source_sha256": "1a5770fe70fcad1aa7284618b472d96ce2b70ef9224d30625efaeffb3de5a3d3"
     }
+  },
+  "families": {
+    "水": "The same character has several senses: an exploitable allowance as a noun, relaxed restrictions in 放水, a watermark in 去水印, and an intermediary thank-you payment in 茶水."
   }
 }
