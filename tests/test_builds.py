@@ -5,6 +5,7 @@ import io
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -101,6 +102,33 @@ class BuildTests(unittest.TestCase):
         self.assertIn('**葡萄牙语**（1 条）：[shared](#shared-1)', markdown)
         graph = build_viz.build_graph(entries)
         self.assertEqual({node['id']: node['anchor'] for node in graph['nodes']}, anchors)
+
+    def test_arabic_registration_reaches_validation_dictionary_index_and_graph(self):
+        entry = self.entry('arabic_synthetic', 'نص تجريبي', 'ar')
+        self.assertEqual(build_dict.validate([entry]), [])
+        markdown = build_dict.render([entry])
+        self.assertIn('按语种：阿拉伯语 1。', markdown)
+        self.assertIn('**阿拉伯语**（1 条）：[نص تجريبي](#نص-تجريبي)', markdown)
+        node = build_viz.build_graph([entry])['nodes'][0]
+        self.assertEqual((node['term'], node['lang'], node['anchor']), ('نص تجريبي', 'ar', 'نص-تجريبي'))
+        # Registering a real language does not relax the unknown-language gate.
+        entry['lang'] = 'unregistered'
+        self.assertTrue(any('未知语种' in error for error in build_dict.validate([entry])))
+
+    def test_schema_languages_have_complete_labels_and_arabic_readme_statistics(self):
+        for values in (build_dict.LANG_ORDER, build_dict.LANG_SHORT, build_dict.LANG_EN):
+            self.assertEqual(set(values), set(build_dict.LANGS))
+        for filename, _ in build_dict.READMES:
+            language_links = re.findall(r'#lang=([^\s)]+)', (ROOT / filename).read_text())
+            self.assertTrue(language_links)
+            self.assertTrue(all('ar' in value.split(',') for value in language_links))
+        with tempfile.TemporaryDirectory() as folder:
+            for filename, _ in build_dict.READMES:
+                (Path(folder) / filename).write_text('<!--langs-->placeholder<!--/langs-->')
+            with patch.object(build_dict, 'ROOT', folder), contextlib.redirect_stdout(io.StringIO()):
+                build_dict.sync_readme([self.entry('arabic_synthetic', 'نص تجريبي', 'ar')])
+            self.assertIn('<!--langs-->Arabic 1<!--/langs-->', (Path(folder) / 'README.md').read_text())
+            self.assertIn('<!--langs-->阿拉伯语 1<!--/langs-->', (Path(folder) / 'README.zh-CN.md').read_text())
 
     def test_international_identifiers_are_masked_in_all_prose(self):
         samples = ['+1 (202) 555-0100', '+55 11 91234-5678', '+44 20 7946 0958',
@@ -219,6 +247,12 @@ class I18nTests(unittest.TestCase):
             'confidence': {'to-verify': {'name': 'To verify', 'desc': 'Needs review.'}},
             'regions': {'Example ecosystem': 'Example ecosystem'},
         }), [])
+
+    def test_arabic_language_translation_label_is_registered(self):
+        payload = json.loads((ROOT / 'data/i18n/en.json').read_text())
+        self.assertEqual(payload['languages']['ar'], 'Arabic')
+        self.assertEqual(build_dict.validate_i18n(self.entries, {
+            'status': 'Synthetic translation fixture', 'languages': {'ar': 'Arabic'}}), [])
 
     def test_full_coverage_rejects_missing_fields_new_entries_and_stale_sources(self):
         source = self.entries[0]

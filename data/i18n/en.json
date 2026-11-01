@@ -1,6 +1,9 @@
 {
   "coverage": "full",
   "status": "AI-assisted translation; human review pending",
+  "languages": {
+    "ar": "Arabic"
+  },
   "entries": {
     "0weigui": {
       "source_sha256": "74994565fab04fd2ece1edf3ade8c035c4aa0f74fa246ce24ba16f598288b5bf",

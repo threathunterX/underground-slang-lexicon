@@ -59,4 +59,8 @@ assert.ok(!partial.includes('data-id="related-42"'));
 const full = tools.detailHtml(node, neighbors, byId, 'https://example.invalid/dict', true);
 assert.ok(full.includes('data-id="related-42"'));
 assert.ok(full.includes('已显示 43 / 43 条'));
+// A synthetic Arabic entry keeps its script and displays a language name.
+const arabic = tools.detailHtml({...node, term:'نص تجريبي', lang:'ar'}, [], {}, 'https://example.invalid/dict');
+assert.ok(arabic.includes('نص تجريبي'));
+assert.ok(arabic.includes('<span class="tag">阿拉伯语</span>'));
 console.log('Graph core regressions passed.');
