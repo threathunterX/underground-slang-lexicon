@@ -359,8 +359,11 @@ def validate_i18n(entries, payload, warns=None):
     if not isinstance(payload, dict) or not payload:
         return [f'{prefix}: 顶层必须是非空对象']
     for key in payload:
-        if key not in set(map_keys) | {'status'}:
+        if key not in set(map_keys) | {'status', 'coverage'}:
             fail(key, '未知字段')
+    coverage = payload.get('coverage', 'partial')
+    if coverage not in ('partial', 'full'):
+        fail('coverage', '必须是 partial 或 full')
     string('status', payload.get('status'))
     if not any(key in payload for key in map_keys):
         fail('译文', '必须至少包含一个翻译映射')
@@ -384,25 +387,41 @@ def validate_i18n(entries, payload, warns=None):
                 if not isinstance(source_sha, str) or not re.fullmatch(r'[0-9a-f]{64}', source_sha):
                     fail(f'{path}.source_sha256', '必须是源词条规范 JSON 的 64 位小写十六进制 SHA256')
                 elif source_sha != entry_source_sha256(by_id[key]):
-                    warns.append(f'英文译文源版本已变化，网站将隐藏该词条译文|{key}')
+                    if coverage == 'full':
+                        fail(path, '源词条已变化，须复核并更新英文译文')
+                    else:
+                        warns.append(f'英文译文源版本已变化，网站将隐藏该词条译文|{key}')
                 fields(path, {k: v for k, v in value.items() if k != 'source_sha256'}, I18N_ENTRY_FIELDS)
             elif name == 'confidence':
                 fields(path, value, {'name', 'desc'})
             else:
                 string(path, value)
+    if coverage == 'full':
+        translations = payload.get('entries')
+        translations = translations if isinstance(translations, dict) else {}
+        for entry in entries:
+            translated = translations.get(entry['id'])
+            translated = translated if isinstance(translated, dict) else {}
+            required = {'gloss', 'definition'} | {
+                key for key in I18N_ENTRY_FIELDS - {'pinyin', 'gloss'} if entry.get(key)}
+            for key in sorted(required):
+                if not isinstance(translated.get(key), str) or not translated[key].strip():
+                    fail(f"entries.{entry['id']}.{key}", '完整英文模式下必须补齐')
     for path, _, reason, fragment in check_masking(prose, vocabulary_entries=entries):
         fail(path, f'未脱敏（{reason}）——命中「{fragment}」')
     return errors
 
 
-def validate_i18n_files(entries, root=None, warns=None):
+def validate_i18n_files(entries, root=None, warns=None, require_full=False):
     """Absent i18n is allowed; malformed or unsupported files fail the public gate."""
     directory = os.path.join(ROOT if root is None else root, 'data', 'i18n')
     if not os.path.exists(directory):
-        return []
+        return ['data/i18n/en.json: 发布必须包含完整英文内容'] if require_full else []
     if not os.path.isdir(directory):
         return ['data/i18n: 必须是目录']
     errors = []
+    if require_full and not os.path.isfile(os.path.join(directory, 'en.json')):
+        errors.append('data/i18n/en.json: 发布必须包含完整英文内容')
     for filename in sorted(os.listdir(directory)):
         if not filename.endswith('.json'):
             continue
@@ -415,6 +434,8 @@ def validate_i18n_files(entries, root=None, warns=None):
         except (OSError, ValueError) as exc:
             errors.append(f'data/i18n/{filename}: 无法读取 JSON（{exc}）')
             continue
+        if require_full and (not isinstance(payload, dict) or payload.get('coverage') != 'full'):
+            errors.append('data/i18n/en.json: 发布必须保持 coverage="full"')
         errors.extend(validate_i18n(entries, payload, warns))
     return errors
 
@@ -753,7 +774,7 @@ def main():
     entries = load()
     warns = []
     errs = validate(entries, warns)
-    errs.extend(validate_i18n_files(entries, warns=warns))
+    errs.extend(validate_i18n_files(entries, warns=warns, require_full=True))
     if errs:
         print('校验未通过：')
         for e in errs:

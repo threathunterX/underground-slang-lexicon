@@ -1,4 +1,5 @@
 import contextlib
+import copy
 from collections import Counter
 import io
 import json
@@ -218,6 +219,47 @@ class I18nTests(unittest.TestCase):
             'confidence': {'to-verify': {'name': 'To verify', 'desc': 'Needs review.'}},
             'regions': {'Example ecosystem': 'Example ecosystem'},
         }), [])
+
+    def test_full_coverage_rejects_missing_fields_new_entries_and_stale_sources(self):
+        source = self.entries[0]
+        source.update(mechanism='Source mechanism', ambiguity='Source caveat',
+                      example='Source excerpt', example_note='Source note')
+        translated = {key: 'English rendering' for key in
+                      ('gloss', 'definition', 'mechanism', 'ambiguity', 'example', 'example_note', 'region')}
+        payload = self.payload(translated)
+        payload['coverage'] = 'full'
+        self.assertEqual(build_dict.validate_i18n(self.entries, payload), [])
+        for key in translated:
+            broken = copy.deepcopy(payload)
+            del broken['entries']['sample'][key]
+            self.assertTrue(build_dict.validate_i18n(self.entries, broken), key)
+        source['definition'] += ' changed'
+        self.assertTrue(any('源词条已变化' in error for error in build_dict.validate_i18n(self.entries, payload)))
+        fresh = self.payload(translated)
+        fresh['coverage'] = 'full'
+        extra = BuildTests.entry('new', 'New expression', 'en')
+        self.assertTrue(build_dict.validate_i18n(self.entries + [extra], fresh))
+
+    def test_coverage_policy_is_strict(self):
+        payload = self.payload()
+        for value in ('complete-ish', None, {}, True):
+            payload['coverage'] = value
+            self.assertTrue(build_dict.validate_i18n(self.entries, payload))
+
+    def test_publication_cannot_remove_or_downgrade_the_english_document(self):
+        with tempfile.TemporaryDirectory() as folder:
+            self.assertTrue(build_dict.validate_i18n_files(self.entries, folder, require_full=True))
+            directory = Path(folder) / 'data/i18n'
+            directory.mkdir(parents=True)
+            path = directory / 'en.json'
+            path.write_text(json.dumps(self.payload()), encoding='utf-8')
+            self.assertTrue(any('coverage' in error for error in
+                build_dict.validate_i18n_files(self.entries, folder, require_full=True)))
+            payload = self.payload({'gloss':'Contextual expression', 'definition':'English explanation',
+                                    'region':'Example ecosystem'})
+            payload['coverage'] = 'full'
+            path.write_text(json.dumps(payload), encoding='utf-8')
+            self.assertEqual(build_dict.validate_i18n_files(self.entries, folder, require_full=True), [])
 
     def test_unknown_ids_fields_and_map_keys_are_rejected(self):
         bad = [self.payload({'defintion': 'Typo'}),

@@ -24,7 +24,7 @@
 
 **👉 [Browse the lexicon](https://lexicon.threathunter.com/?lang=en#browse)** ｜ **[Relation graph](https://lexicon.threathunter.com/?lang=en#network)** ｜ [Markdown](dict/黑话词典.md) ｜ [CSV](dict/terms.csv) ｜ [Structured data](data/entries/) ｜ [Schema](data/schema.json)
 
-> **A note on language.** Headwords keep the language they are used in — mostly Chinese, plus Brazilian Portuguese, English, Indonesian, Tagalog and Vietnamese. The source definitions, mechanisms and false-positive notes are written in Chinese. A small, explicitly labelled subset of English translations is available on the [official site](https://lexicon.threathunter.com/?lang=en); missing translations retain the Chinese text. Translation coverage and review status are shown separately from entry confidence. The generated lexicon ([`dict/黑话词典.md`](dict/黑话词典.md)) remains in Chinese. Field names, values and the build tools are language-neutral.
+> **A note on language.** Headwords keep the language they are used in — mostly Chinese, plus Brazilian Portuguese, English, Indonesian, Tagalog and Vietnamese. The source definitions, mechanisms and false-positive notes are written in Chinese. English glosses, definitions and all existing explanatory fields are available for every entry on the [official site](https://lexicon.threathunter.com/?lang=en). Original headwords and examples are retained alongside their English explanations. Translation coverage and review status are shown separately from entry confidence. The generated lexicon ([`dict/黑话词典.md`](dict/黑话词典.md)) remains in Chinese. Field names, values and the build tools are language-neutral.
 
 ---
 
