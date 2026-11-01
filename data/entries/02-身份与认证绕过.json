@@ -206,7 +206,6 @@
    "kashang",
    "kyc",
    "qiangla",
-   "readymade",
    "rentou",
    "selfieverif",
    "shiminka",
@@ -254,7 +253,6 @@
    "loginnovo",
    "mesclo",
    "puxada",
-   "readymade",
    "selfieverif",
    "semrastro",
    "shouchi",
@@ -430,7 +428,6 @@
    "0weigui",
    "baihao",
    "beianhao",
-   "capped_tl",
    "chengpinhao",
    "chenmohao",
    "dailshiming",
@@ -452,7 +449,6 @@
    "otp",
    "qihao",
    "qishou",
-   "readymade",
    "sanrenhao",
    "shoucihao",
    "shoucuo",
@@ -519,7 +515,6 @@
    "qishou",
    "qunkong",
    "qushuiyin",
-   "readymade",
    "ruwang",
    "sanrenhao",
    "shebeizhiwen",
@@ -593,46 +588,11 @@
    "guorenlian",
    "ibanacc",
    "kyc",
-   "readymade",
    "selfieverif",
    "shouchi",
    "shualian",
    "vcam",
    "xuni"
-  ],
-  "confidence": "to-verify",
-  "frequency": "较常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "readymade",
-  "term": "readymade",
-  "aka": [
-   "ready made account",
-   "accs",
-   "verified acc"
-  ],
-  "category": "身份与认证绕过",
-  "lang": "en",
-  "definition": "已完成核验、买家拿到即可使用的现成账号。",
-  "mechanism": "对应中文的\"成品号\"：由注册、实名、过核验等环节加工完成，按平台与核验等级定价；与 KYC 服务商名称、escrow 担保一同出现在同一条广告中。",
-  "example": "KYC OR READYMADE / ACCOUNT READYMADE",
-  "ambiguity": "ready-made 是英文日常词（现成的），accs、verified acc 也是字面缩写与说法，单独命中零判别力；需与 KYC、escrow、按平台与核验等级的报价共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "chengpinhao",
-   "dailshiming",
-   "drop",
-   "escrow",
-   "fragment",
-   "garansi",
-   "heihu",
-   "ibanacc",
-   "jixiao",
-   "kyc",
-   "kycvendor",
-   "shiminka",
-   "wts",
-   "yanzhenghao"
   ],
   "confidence": "to-verify",
   "frequency": "较常见",
@@ -695,9 +655,7 @@
   "related": [
    "chengpinhao",
    "chenmohao",
-   "escrow",
-   "jiema",
-   "readymade"
+   "jiema"
   ],
   "confidence": "medium",
   "frequency": "常见",
@@ -1372,7 +1330,6 @@
    "lajihu",
    "miaopi",
    "plcgehu",
-   "readymade",
    "rentou",
    "shiminka",
    "shuangbai",
@@ -1546,7 +1503,6 @@
    "maochi",
    "naiyonghao",
    "qishou",
-   "readymade",
    "ruwang",
    "shibu",
    "shishijiesuan",
@@ -4592,7 +4548,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -4625,7 +4580,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "tropa"
@@ -4657,7 +4611,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "trampar",
    "trampo",
    "tropa"
@@ -4831,7 +4784,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampo",
    "tropa"
@@ -5211,7 +5163,6 @@
   "related": [
    "mishudizhi",
    "quantiziliao",
-   "utr",
    "xianhao"
   ],
   "confidence": "to-verify",
@@ -5231,28 +5182,9 @@
    "guok",
    "lianzuo",
    "mishudizhi",
-   "utr",
    "xianhao"
   ],
   "confidence": "medium",
-  "frequency": "少见",
-  "first_seen": "v0.3"
- },
- {
-  "id": "utr",
-  "term": "UTR",
-  "lang": "en",
-  "region": "英国站点",
-  "category": "身份与认证绕过",
-  "definition": "英国税务申报参考号，英国本土卖家账号「全套资料」的组成项。",
-  "mechanism": "本土账号成色的证明材料：与公司注册文件一并交割，用于通过平台税务审核。",
-  "example": "带UTR加代码，全套资料",
-  "ambiguity": "银行与物流语境的 UTR（唯一交易参考号）为正常业务缩写。",
-  "related": [
-   "batiefr",
-   "quantiziliao"
-  ],
-  "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.3"
  },
@@ -5285,7 +5217,6 @@
   "ambiguity": "泛用口语（设备坏了、服务宕机均可用），需与账号、店铺语境共现。",
   "related": [
    "diaohao",
-   "frozen",
    "lianzuo",
    "xianhao"
   ],

@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "booker",
+      "term": "booker",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "原文LF: Booker是代结账角色；当前条目自身已承认只是预订/下单人的字面延伸。",
+      "reason_en": "The current sense is a person placing orders for someone else. This ordinary role extension is useful context but does not justify a separate slang entry."
+    },
+    {
+      "id": "bulk_tl",
+      "term": "bulk",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "批量与零售直接对举，定义就是批量供货；商品改为账号不会产生词义偏移。",
+      "reason_en": "Bulk retains its ordinary quantity or wholesale meaning in the reviewed listings; changing the traded item to accounts does not create a slang sense."
+    },
+    {
+      "id": "capped_tl",
+      "term": "capped",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "capped本身仍是设上限。原文60% - 205c等支持的是数字+c这一规格编码，二者应分开。",
+      "reason_en": "Capped retains its ordinary upper-limit meaning. The full number-plus-c quotation format can be researched separately instead of admitting the generic adjective."
+    },
+    {
+      "id": "cashout",
+      "term": "cashout",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "兑现/变现与普通金融动词同义，风险在被变现标的或路径中。",
+      "reason_en": "The current sense retains the ordinary action of converting value into spendable funds. The asset and transaction path provide the risk context."
+    },
+    {
+      "id": "chufen_store",
+      "term": "出分",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "店铺服务菜单只限定评分对象，未证明它暗指刷评、伪造交易或不同于字面的操作。",
+      "reason_en": "The reviewed usage describes a store-rating service. Changing the business object does not establish a new coded meaning of the general score-related expression."
+    },
+    {
+      "id": "co_tl",
+      "term": "CO",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "checkout直接缩写，当前定义未表现新的约定语义。",
+      "reason_en": "The current sense abbreviates ordinary checkout. Trading context alone does not turn that action into a separate slang meaning."
+    },
+    {
+      "id": "cod",
+      "term": "COD",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "标准货到付款缩写，账号交易场景没有改变其支付方式含义。",
+      "reason_en": "Cash on delivery is a standard payment-method abbreviation. Its use in account trading does not establish a different meaning."
+    },
+    {
+      "id": "cof_tl",
+      "term": "COF",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "当前义是checkout fee的直接缩写，未发现区别于普通代结账费用的新隐义。",
+      "reason_en": "The current expansion is checkout fee, a transparent service-charge label. No additional coded or specialist sense is established."
+    },
+    {
+      "id": "duche_processing",
+      "term": "堵车",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "虽然非道路字面义，仍是通用业务比喻；核销广告没有新增圈内专门指称。加入车词族也不会补足资格。",
+      "reason_en": "Traffic jam is a general metaphor for processing delays. The reviewed use does not establish a separate conventional underground term."
+    },
+    {
+      "id": "escrow",
+      "term": "escrow",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "第三方托管/担保是原有金融安排，黑市交易并未改变其含义。",
+      "reason_en": "The documented sense retains the ordinary arrangement of third-party custody or guarantee. It is background trading terminology."
+    },
+    {
+      "id": "forrent",
+      "term": "for rent",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "原文明确出租冻结账号作查价，for rent仍是出租；模式值得分析但不等于词汇产生新含义。",
+      "reason_en": "For rent retains its ordinary rental meaning. Account-rental practices can be studied without treating the general phrase as a separate slang entry."
+    },
+    {
+      "id": "fresh",
+      "term": "fresh",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "首次流出/新账号仍是fresh的通常新鲜/新生成义。",
+      "reason_en": "The documented sense uses the ordinary adjective for new or unused material. A listing does not establish a distinct standalone slang meaning."
+    },
+    {
+      "id": "frozen",
+      "term": "frozen",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "原文Refund if frozen/verified只是在说冻结状态，仍是常规账号业务词。",
+      "reason_en": "The current sense is the ordinary frozen or restricted state of an account, rather than a distinct slang meaning."
+    },
+    {
+      "id": "gc_tl",
+      "term": "GC",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "group chat/群聊普通缩写；需要处理gift card歧义，但消歧价值不使其成为新黑话。",
+      "reason_en": "The current sense abbreviates ordinary group chat. Other meanings of GC require their own context and do not establish this sense as slang."
+    },
+    {
+      "id": "insider",
+      "term": "insider",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "内部人士仍指内部人员；其服务是否合法或真实不改变单词本义，且内鬼条目已覆盖角色概念。",
+      "reason_en": "The current sense is an internal person offering services. The available admission basis does not establish a separate meaning beyond the ordinary role."
+    },
+    {
+      "id": "method",
+      "term": "method",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "手法/方法被售卖仍是method的字面义；平台漏洞情报价值来自具体方法内容。",
+      "reason_en": "The current sense is a method or technique offered for sale. Its specific contents may matter, but the generic noun does not establish a slang sense."
+    },
+    {
+      "id": "pts_tl",
+      "term": "pts",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "points/积分直接缩写，没有地下语义偏移。",
+      "reason_en": "Points is a standard product or account attribute, and pts is its common abbreviation. The documented sense does not qualify as standalone slang."
+    },
+    {
+      "id": "quanhuo_data",
+      "term": "全活",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "毛/全活的对比没有提供新的独立业务指称、统一判定规则或额外约定义；翻译质量档不等于识别新黑话。",
+      "reason_en": "The current entry describes a seller claiming that an entire batch is usable. This ordinary quality attribute does not establish a distinct standalone slang sense."
+    },
+    {
+      "id": "r_yuan",
+      "term": "r",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "金额对应有阅读价值，但没有地下业务专门指称，现有原文也未显示规避意图。仅凭任务报价出现，不足以分类为混淆与规避。",
+      "reason_en": "A general online notation for yuan in prices and rewards. The reviewed use does not establish a distinct underground meaning or an evasion convention."
+    },
+    {
+      "id": "ra_tl",
+      "term": "RA",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "real account/真实主号是通用网络交易身份说明；信用模式有信息价值但不能代替词义偏移。",
+      "reason_en": "The current expansion is real account, a general social-account identity label rather than an independent underground meaning."
+    },
+    {
+      "id": "readymade",
+      "term": "readymade",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "现成账号仍是ready-made的字面现成义。",
+      "reason_en": "The current sense is an already prepared account. Ready-made retains its ordinary product-description meaning."
+    },
+    {
+      "id": "refunding",
+      "term": "refunding",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "当前词头是泛退款动词，保留商品并代退款的特殊行为来自完整服务条件，不能只靠泛动词标签。",
+      "reason_en": "The generic headword means refunding. Specific refund-abuse services require their own contextual evidence; the ordinary verb is insufficient as a standalone slang entry."
+    },
+    {
+      "id": "remap",
+      "term": "Remap",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "现读原文仅ASIN Remapping (restart)服务菜单，支持专门商品映射/重启项目；不支持直接等同旧链接伪装新品上架的全部机制。",
+      "reason_en": "The generic headword is broader than the observed ASIN Remapping service phrase. The available evidence does not justify the full published mechanism or a standalone slang entry."
+    },
+    {
+      "id": "rffrozen_tl",
+      "term": "RF if frozen",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "若冻结则退款是可直接组合的售后条款，无额外暗语。",
+      "reason_en": "Refund if frozen is a compositional after-sales promise. The documented abbreviation does not establish a separate slang meaning."
+    },
+    {
+      "id": "sayd_username",
+      "term": "صيد",
+      "lang": "ar",
+      "reviewed_on": "2026-11-01",
+      "reason": "翻译后没有额外的圈内专门操作义；样本没确立其为盗号、抢注、钓鱼等操作的约定称谓。换成用户名宾语不自动产生新黑话义。",
+      "reason_en": "The observed username-hunting expression is a general metaphor. The material does not establish a distinct standalone slang sense of the ordinary Arabic word."
+    },
+    {
+      "id": "sh_membership_tier",
+      "term": "sh",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "同菜单及其他报价可支持sh档位解释，但没有超出商品规格的特殊义；地下卖家使用不等于形成黑话。",
+      "reason_en": "The current sense is a shared-use product tier expressed as ordinary shorthand. A resale advertisement does not establish a separate slang meaning."
+    },
+    {
+      "id": "shangkeshijian_service",
+      "term": "上课时间",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "同句能说明这个比喻，却未显示它是具体的圈内约定业务对象；并非每个非字面营销说法都应成为独立黑话。",
+      "reason_en": "The reviewed ad uses class hours as a one-off metaphor for customer-service hours; an independent conventional slang sense is not established."
+    },
+    {
+      "id": "shifu_referrer",
+      "term": "师傅",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "截图与邀请码对应可解释角色，但没有显示地下群体另行编码的组织分工，或不同于普通师徒推广的特殊义。",
+      "reason_en": "The role label in one signup promotion is ordinary mentor or referrer terminology, without sufficient evidence of an independent specialist slang sense."
+    },
+    {
+      "id": "sl_solo_tier",
+      "term": "sl",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "没有把sl重新编码为圈内专门业务对象，仅缩短了原有商品属性。",
+      "reason_en": "The current sense is ordinary shorthand for a solo-use product tier. It does not establish a distinct coded or conventional specialist meaning."
+    },
+    {
+      "id": "sureprocessing_tl",
+      "term": "sure processing",
+      "lang": "tl",
+      "reviewed_on": "2026-11-01",
+      "reason": "正常订单处理中状态的保证话术，无新隐义。",
+      "reason_en": "The phrase is an ordinary seller assurance about order processing, with no distinct coded sense established."
+    },
+    {
+      "id": "sureshot",
+      "term": "sureshot refund",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "必成退款只是保证成功的广告修饰语，暂无固定隐义或独立交易约定的证据。",
+      "reason_en": "The current phrase is an advertisement promising a successful refund. Such a guarantee does not establish an independent slang sense."
+    },
+    {
+      "id": "trustee",
+      "term": "trustee",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "受托人/担保人是原有角色义，换成账号交易对象仍不产生暗语。",
+      "reason_en": "The documented sense retains an ordinary entrusted intermediary role. Its use in a trading group does not establish a separate slang meaning."
+    },
+    {
+      "id": "utr",
+      "term": "UTR",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "当前定义仅是正规税务标识及其作为卖家资料组成项，没有新的约定含义。",
+      "reason_en": "The published sense is a standard administrative identifier included in seller-account documentation, with no distinct coded meaning established."
+    },
+    {
+      "id": "wts",
+      "term": "WTS",
+      "lang": "en",
+      "reviewed_on": "2026-11-01",
+      "reason": "出售/求购意向的通用社群缩写，交易标的风险不转移为缩写特殊义。",
+      "reason_en": "WTS and related buy-or-sell abbreviations are common trading intentions. The traded object supplies the risk context, not an independent coded sense."
+    },
+    {
+      "id": "xianbang_phone",
+      "term": "现绑",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "这是查询结果的关系/时态字段，不是新的反查对象或机制。能解释字段不应直接增加独立黑话头。",
+      "reason_en": "The current sense transparently shortens currently linked phone number. It is a lookup attribute rather than an independent slang headword."
+    },
+    {
+      "id": "zhitongche_pay",
+      "term": "直通车",
+      "lang": "zh",
+      "reviewed_on": "2026-11-01",
+      "reason": "当前释义仅剩支付通道加车喻包装，未显示新的约定专门义或结算机制。两来源证明用过这个词，不自动证明独立黑话资格。",
+      "reason_en": "The reviewed payment-channel use is a general express-lane marketing metaphor. Its business function belongs in channel context, rather than a separate slang headword."
+    }
+  ]
+}

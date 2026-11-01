@@ -15,7 +15,6 @@
   "related": [
    "chushou",
    "d",
-   "escrow",
    "fache",
    "fakawang",
    "gongqun",
@@ -26,9 +25,6 @@
    "mianche",
    "renrouchaxun",
    "shangche",
-   "sureshot",
-   "trustee",
-   "wts",
    "yishou",
    "zhaoche",
    "zhipan",
@@ -55,7 +51,6 @@
    "d",
    "gongxu",
    "huishou",
-   "wts",
    "yishou",
    "zoudanbao"
   ],
@@ -81,7 +76,6 @@
    "baohiem",
    "baox",
    "chushou",
-   "escrow",
    "fakawang",
    "farenbulianxi",
    "gongqun",
@@ -99,7 +93,6 @@
    "shuangxiang",
    "shuangya",
    "trunggian",
-   "trustee",
    "wuyakece",
    "yipeishi",
    "zhuanzhangmoniqi",
@@ -167,8 +160,6 @@
    "chushou",
    "daxiaoche",
    "erma",
-   "fresh",
-   "frozen",
    "gongxu",
    "lengmen",
    "liao",
@@ -210,10 +201,7 @@
    "mianfeimailei",
    "mianping",
    "miaosi",
-   "rffrozen_tl",
    "shangya",
-   "sureprocessing_tl",
-   "trustee",
    "wuyakece",
    "yipeishi",
    "yishou",
@@ -246,7 +234,6 @@
    "didi",
    "didinaxian",
    "fangxinling",
-   "gc_tl",
    "gongqunbaobei",
    "gongxu",
    "guzhuan",
@@ -306,7 +293,6 @@
    "chushou",
    "cijian",
    "fangxinling",
-   "gc_tl",
    "gongxu",
    "japri",
    "jianjie",
@@ -316,173 +302,6 @@
    "zerowidth"
   ],
   "confidence": "high",
-  "frequency": "常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "escrow",
-  "term": "escrow",
-  "aka": [
-   "escrow+",
-   "middleman"
-  ],
-  "category": "交易与担保行话",
-  "lang": "en",
-  "definition": "第三方担保交易，英文圈等同于中文的\"走担保\"。",
-  "mechanism": "是英文与俄语圈账号交易市场的默认成交方式，几乎每条挂单都会标注是否接受 escrow；担保费通常由买方承担，\"escrow+\" 表示卖方同意走担保。",
-  "example": "Escrow+ / Escrow deal",
-  "ambiguity": "escrow 是房地产与跨境贸易的正规金融安排，本身中性；账号交易里的用法就是字面的第三方担保，单独命中零判别力，需与账号挂单、escrow+、担保人代号或担保费等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "anto",
-   "baohiem",
-   "fragment",
-   "gongxu",
-   "ibanacc",
-   "readymade",
-   "sanhei",
-   "shangya",
-   "sureshot",
-   "trunggian",
-   "trustee",
-   "wts",
-   "zoudanbao",
-   "zouyu"
-  ],
-  "confidence": "to-verify",
-  "frequency": "常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "trustee",
-  "term": "trustee",
-  "aka": [
-   "guarantor",
-   "banker"
-  ],
-  "category": "交易与担保行话",
-  "lang": "en",
-  "definition": "担保人角色，由在社群中有信誉的特定账号承担资金暂存与仲裁。",
-  "mechanism": "担保服务已人格化、品牌化：广告以担保人代号加报价的形式标注（如 \"Trustee+: 110\"），不同担保人对应不同费率与额度上限。这使担保人本身成为生态里的关键节点，也是情报侧绘制团伙结构的切入点。",
-  "example": "Trustee+ (110) / Escrow+ or banker",
-  "ambiguity": "trustee 在法律与金融语境指受托人，是正规术语，guarantor 同样是字面说法；交易群里指替双方暂存资金、居间仲裁的担保人，仍是字面义的延伸，单独命中零判别力，需与账号挂单、Trustee+ 标注、担保费率等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "anto",
-   "baohiem",
-   "baox",
-   "escrow",
-   "gongxu",
-   "heipingtai",
-   "jiagongqun",
-   "mailei",
-   "mianche",
-   "paolu",
-   "penipuan",
-   "shangya",
-   "trunggian",
-   "zoudanbao"
-  ],
-  "confidence": "to-verify",
-  "frequency": "常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "wts",
-  "term": "WTS",
-  "aka": [
-   "WTB",
-   "FS",
-   "LF",
-   "for sale",
-   "looking for"
-  ],
-  "category": "交易与担保行话",
-  "lang": "en",
-  "definition": "交易意向缩写：WTS / FS 为出售，WTB / LF 为求购。",
-  "mechanism": "对应中文的\"出\"\"收\"，是跨语种通用的挂单前缀，便于在高频刷屏的频道里快速分辨方向；在菲律宾等地的买卖社群中 FS / LF 使用频率高于 WTS / WTB。",
-  "example": "WTS KYC / ACCS / FS 60% capped",
-  "ambiguity": "WTS／WTB／FS／LF 在游戏交易、收藏品与二手社群中是通用缩写，正常使用占绝大多数；须结合标的物判定，缩写本身没有判别力，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "abbrev_en",
-   "bulk_tl",
-   "capped_tl",
-   "chushou",
-   "escrow",
-   "gongxu",
-   "liaoshang",
-   "readymade",
-   "zongdai"
-  ],
-  "confidence": "to-verify",
-  "frequency": "常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "fresh",
-  "term": "fresh",
-  "aka": [
-   "new",
-   "first hand",
-   "fresh claimed"
-  ],
-  "category": "交易与担保行话",
-  "lang": "en",
-  "definition": "指数据或账号首次流出、未被他人使用过。",
-  "mechanism": "对应中文的\"一手\"：新鲜度直接决定成功率与价格，因为被多次转手的卡料与凭证大概率已失效或已被风控标记。",
-  "example": "Fresh & New SSN / FRESH SELLER",
-  "ambiguity": "英文日常词，食品、内容等语境大量使用；作「首次流出、未被使用」讲也是字面义（fresh account 即新号），别名 new、first hand 同理，单独命中零判别力，需与 SSN、卡料、账号出售等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "cvv",
-   "liao",
-   "ssn",
-   "uncheck_vi",
-   "yishou"
-  ],
-  "confidence": "to-verify",
-  "frequency": "常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "method",
-  "term": "method",
-  "aka": [
-   "working method",
-   "100% working"
-  ],
-  "category": "交易与担保行话",
-  "lang": "en",
-  "definition": "指一套当前仍然有效的具体手法，作为商品或教程出售。",
-  "mechanism": "\"method\" 的价值完全取决于时效：平台一旦修补即失效，因此广告以 \"working\"\"tested\" 强调当前可用，并按平台分类命名。社群对 method 的讨论热度可作为对应平台风控缺口的预警信号。",
-  "example": "UNBAN METHOD / Tested 100 percent working",
-  "ambiguity": "英文通用词，技术文档中指方法、函数；作「出售的手法或教程」讲也是字面义，单独命中零判别力，需与 working、tested、unban、refund 等限定词或报价共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "50on",
-   "chenglv",
-   "comerdegraca",
-   "cupim",
-   "drop2",
-   "esquema",
-   "esquemalindo",
-   "fangfeng",
-   "fangfengkong",
-   "golpe",
-   "loot",
-   "loudong",
-   "mandacarrinhoedrop",
-   "mianfa",
-   "plug",
-   "podun",
-   "pv",
-   "refunding",
-   "smmpanel",
-   "tongsha",
-   "trampar",
-   "trampo",
-   "tropa",
-   "unban",
-   "waigua",
-   "zhaoxuetu"
-  ],
-  "confidence": "to-verify",
   "frequency": "常见",
   "first_seen": "v0.1"
  },
@@ -502,7 +321,6 @@
   "related": [
    "d",
    "garansi",
-   "gc_tl",
    "gongqun",
    "gongxu",
    "penipuan",
@@ -531,9 +349,7 @@
    "jixiao",
    "mailei",
    "mianche",
-   "penipuan",
-   "readymade",
-   "rffrozen_tl"
+   "penipuan"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
@@ -560,7 +376,6 @@
    "jiagongqun",
    "paolu",
    "shuangxiang",
-   "trustee",
    "zoudanbao"
   ],
   "confidence": "to-verify",
@@ -583,9 +398,7 @@
    "baohiem",
    "ccv_vi",
    "checkout_vi",
-   "escrow",
    "shangya",
-   "trustee",
    "zoudanbao"
   ],
   "confidence": "to-verify",
@@ -605,11 +418,9 @@
   "example": "trong nhóm người có đóng bảo hiểm cho Admin tự tin giao dịch",
   "ambiguity": "越南语日常词，正常保险业务讨论中极常见。",
   "related": [
-   "escrow",
    "penipuan",
    "shangya",
    "trunggian",
-   "trustee",
    "zoudanbao"
   ],
   "confidence": "medium",
@@ -617,164 +428,18 @@
   "first_seen": "v0.1"
  },
  {
-  "id": "rffrozen_tl",
-  "term": "RF if frozen",
-  "aka": [
-   "RF",
-   "refund if frozen"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "卖家承诺：若所售账号在使用中被平台冻结或要求二次核验，则退款。",
-  "mechanism": "折扣账号交易的风险分担条款，与\"保修\"同类；条款里列出的触发条件（frozen / verified / confirming）正好反映了平台风控的三个拦截动作。",
-  "example": "RF IF FROZEN/CONFIRMING/VERIFIED",
-  "ambiguity": "RF 作为缩写歧义很大（射频等），单独命中零判别力；「RF if frozen / verified / confirming」整句是字面的退款条款，需与折扣规格共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "abbrev_en",
-   "capped_tl",
-   "frozen",
-   "garansi",
-   "mianche",
-   "noaccess_tl",
-   "noelsa",
-   "pts_tl",
-   "sureprocessing_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "sureprocessing_tl",
-  "term": "sure processing",
-  "aka": [
-   "sure process"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "卖家承诺用该账号下的订单能正常进入「处理中」（processing）状态，不会被平台拦下。",
-  "mechanism": "折扣账号交易最大的不确定性是订单在风控环节被拦下（如卡在 confirming），整号出售（accs are tested / sure processing）与代结账（open for CO）都拿它作卖点；有的卖家只接代结账（for co only），理由就是确保订单进入 processing、不卡在 confirming。常与 no elsa（不会被冻结）、RF if frozen 等条款并列。",
-  "example": "100% sure processing, no elsa",
-  "ambiguity": "「sure processing」是字面说法（订单一定能进入处理中），processing 本身是订单状态的通用词，单独命中零判别力；需与折扣规格（428c、205c）、open for CO、FS 等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "capped_tl",
-   "mianche",
-   "noaccess_tl",
-   "noelsa",
-   "notvm",
-   "rffrozen_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.1"
- },
- {
   "id": "noaccess_tl",
   "term": "no access",
-  "aka": [
-   "with access"
-  ],
   "category": "交易与担保行话",
   "lang": "tl",
   "region": "菲律宾转卖圈",
-  "definition": "整号出售的交割规格：买方拿到能直接在 App 或浏览器登录的账号，但拿不到注册邮箱；不少卖家允许买家绑定自己的 WhatsApp 号码，有时另收费。「with access」则连注册邮箱一并交付，售价更高。",
-  "mechanism": "access 主要指账号的注册邮箱：no access 档的邮箱仍在卖方手里，买方只能在已登录的 App 或浏览器里使用，所以同档价格低一截；不少卖家允许买家另绑自己的 WhatsApp 号码，有的绑号要加价（如同帖 no access 卖 75、可绑号卖 85）；with access 档连邮箱一起交付，买方才拿到账号的完整控制权。此前版本释作「卖方保留账号、代为下单，买方不获登录权」，与语境不符：标 no access 的账号同样写明可在 App 或浏览器直接登录，代人结账另有 open for CO 的说法。",
-  "example": "60% (428C) — no access — can't bind email ｜ NO ACCESS CAN BIND WA",
-  "ambiguity": "「no access」在技术与权限语境里大量出现，单独命中零判别力；需与折扣规格（428c、205c）、pts、FS 等共现，属生态交易词而非语义偏移黑话。",
+  "definition": "账号交割广告中，卖方在声称账号可于浏览器或App使用的同时，对交付资料或绑定权限受限档位使用的标签。",
+  "mechanism": "已读原文分别把“no access”与“browser log in”并列，以及与“can't bind email”“app open”并列。因此不能直接解成账号完全无法使用；被省略的权限对象须结合每帖说明。现有文字不能统一证明注册邮箱归属、完整凭证是否交付、能否重新登录或实际可用性。“with access”是对照档位，不作为同义别名。",
+  "example": "〔两条广告〕no access — browser log in ｜ no access — can't bind email — app open",
+  "ambiguity": "普通网页、文件或系统的“no access”通常表示没有访问权限。本条仅解释特定账号交割中的对象省略，须同时核对账号可用状态和具体交付限制；不能把该短语单独当作风险信号，也不根据广告确认账号来源。仍保留待核，不推定统一行业规则。",
   "related": [
-   "bulk_tl",
-   "capped_tl",
    "huangniu",
-   "notvm",
-   "pts_tl",
-   "rffrozen_tl",
-   "sureprocessing_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "gc_tl",
-  "term": "GC",
-  "aka": [
-   "group chat"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "在菲律宾网络买卖社群中是 group chat（群聊）的缩写，指承接交易的私密群。",
-  "mechanism": "公开帖只发规格与报价，「have gc」本身被当作可信度背书（群里有成交反馈与凭证），放出结账名额、接单沟通也在 GC 内完成，与中文语境的\"公群/私群\"分层一致。",
-  "example": "WITH GC ｜ DM sa magpapa add sa gc",
-  "ambiguity": "**同一缩写在英文黑卡圈指 gift card（礼品卡）**，语义完全不同。判定必须结合语种与上下文，这是跨语种检索最典型的陷阱之一。作群聊讲时也是菲律宾网络日常的通用缩写，没有语义偏移，单独命中零判别力；折扣账号报价里数字直接带 gc 的写法（如「120gc」）是价格标注，不作群聊解。",
-  "related": [
-   "abbrev_en",
-   "co_tl",
-   "d",
-   "giftcard",
-   "gongqun",
-   "japri",
-   "mache",
-   "ra_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "co_tl",
-  "term": "CO",
-  "aka": [
-   "c.o",
-   "open for co",
-   "mag CO"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "checkout 的缩写，即结账下单；「open for CO」指 booker 开放代人结账。",
-  "mechanism": "折扣账号代下的核心动作：买家备好购物车（ready cart / cart link）交给 booker，由其用带折扣券的账号结账并收取 COF；「CO first」指先结账、买家后付款，是卖方展示可信度的条款，「solo / bundle」区分单件与组合结账的价位。结账后卖家可以把账号整个交给买家（surrender acc after CO），这同样被当作防骗条款：「checkout first and surrender acc bago pay」即先结账、交出账号，买家再付款；注明账号不交（not surrenderable）的，就只代结账。此前版本释作 collective order（拼单），与语境不符。",
-  "example": "OPEN FOR CO · 60% 428c · CO first",
-  "ambiguity": "CO 是菲律宾网购圈对 checkout 的通用简写，普通买家也这么写，单独出现零判别力；英文里还可指 cash out（提现）或公司。只有「open for CO」与折扣规格（428c、205c）、COF 等组合出现才构成信号。",
-  "related": [
-   "booker",
-   "bulk_tl",
-   "capped_tl",
-   "checkout_vi",
-   "cod",
-   "cof_tl",
-   "gc_tl",
-   "ra_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "较常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "bulk_tl",
-  "term": "bulk",
-  "aka": [
-   "can do bulk",
-   "min accs"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "批量供货能力，常标注最小起订数量。",
-  "mechanism": "\"can do bulk everyday\" 说明供给是持续、规模化的，而非偶发转卖；最小起订量（如 min 10 accs）与单价折扣一起构成批发报价体系。",
-  "example": "110 BULK MIN 10 ACCS",
-  "ambiguity": "「bulk」是英文常用词（批量、散装），单独出现零判别力；需与账号规格、最小起订量和报价共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "booker",
-   "capped_tl",
-   "co_tl",
-   "cod",
-   "forrent",
-   "huangniu",
-   "noaccess_tl",
-   "wts"
+   "notvm"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
@@ -805,7 +470,6 @@
    "baox",
    "buu",
    "didinaxian",
-   "escrow",
    "gongqun",
    "gongqunbaobei",
    "guzhuan",
@@ -833,7 +497,6 @@
    "shouxin",
    "shuangya",
    "trunggian",
-   "trustee",
    "ushangnaxian",
    "wuyakece",
    "xiake",
@@ -871,7 +534,6 @@
    "paolu",
    "shangya",
    "shuangya",
-   "trustee",
    "wuyakece",
    "yipeishi",
    "zhuanzhangmoniqi",
@@ -921,7 +583,6 @@
    "sanhei",
    "shangya",
    "shouliang",
-   "trustee",
    "wenchu",
    "xiaohua",
    "xingkouying",
@@ -951,7 +612,6 @@
    "baox",
    "chedui",
    "chenglv",
-   "escrow",
    "gongqun",
    "heizi",
    "huilv",
@@ -989,7 +649,6 @@
    "chedui",
    "diubao",
    "dongka",
-   "escrow",
    "huilv",
    "mailei",
    "neiceng",
@@ -998,7 +657,6 @@
    "sanhei",
    "shangya",
    "shazhupan",
-   "trustee",
    "zoudanbao"
   ],
   "confidence": "to-verify",
@@ -1032,7 +690,6 @@
    "luodifei",
    "pankou",
    "shouliang",
-   "wts",
    "yishou",
    "zhaoche",
    "zhipan"
@@ -1070,7 +727,6 @@
    "maoliao",
    "mashang",
    "shegongku",
-   "wts",
    "yishou",
    "yuliao"
   ],
@@ -1178,7 +834,6 @@
    "penipuan",
    "shangya",
    "shuangya",
-   "trustee",
    "wuyakece",
    "zhuanzhangmoniqi",
    "zoudanbao"
@@ -1241,7 +896,6 @@
    "paolu",
    "penipuan",
    "shangya",
-   "trustee",
    "wuyakece",
    "xianbaobei",
    "zoudanbao"
@@ -1392,101 +1046,6 @@
   "frequency": "少见"
  },
  {
-  "id": "booker",
-  "term": "booker",
-  "lang": "en",
-  "region": "菲律宾转卖圈",
-  "aka": [
-   "BOOKER"
-  ],
-  "category": "交易与担保行话",
-  "definition": "手握新人折扣券账号、替买家结账下单并按单收取 COF 的人。",
-  "mechanism": "折扣账号代下的执行角色：账号按折扣档、减免封顶额与积分分级（如 60% 428c with pts），买家备好购物车交给 booker 结账（open for CO），另付 COF；同一圈子里账号也整号出售（FS）或按次出租（for rent）。此前版本称其也指可结账的折扣账号本身，未见这种用法。",
-  "example": "LF: Booker · 428c or 205c with pts · can co today and CO first",
-  "ambiguity": "英文常用词（预订者、演出经纪），「代人下单的人」是其字面延伸，没有语义偏移，单独出现不构成信号；需与折扣规格（428c、205c）、open for CO、COF 共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "bulk_tl",
-   "capped_tl",
-   "co_tl",
-   "cod",
-   "cof_tl",
-   "forrent",
-   "frozen",
-   "ra_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "较常见",
-  "first_seen": "v0.3"
- },
- {
-  "id": "cod",
-  "term": "COD",
-  "lang": "en",
-  "region": "东南亚电商",
-  "aka": [
-   "cod"
-  ],
-  "category": "交易与担保行话",
-  "definition": "cash on delivery，货到付款；折扣账号交易里指订单可以货到付款：代结账时 booker 下单选货到付款、买家收货再付货款，整号出售时指该账号能用货到付款结账。",
-  "mechanism": "降低买家先付款被骗风险的卖点：代结账帖里常与「CO first」（先结账后付款）、包邮（free sf）并列，整号出售帖里与 pts、RF if frozen 等规格一起列出。",
-  "example": "cod & free sf",
-  "ambiguity": "零售与物流行业的标准术语，正常语境占绝大多数，单独命中零判别力；需与折扣规格（428c、205c）、open for CO、COF 等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "booker",
-   "bulk_tl",
-   "co_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.3"
- },
- {
-  "id": "frozen",
-  "term": "frozen",
-  "lang": "en",
-  "region": "菲律宾转卖圈",
-  "aka": [
-   "replace if frozen"
-  ],
-  "category": "交易与担保行话",
-  "definition": "账号被平台冻结的状态；「replace if frozen」即冻结包换的售后承诺。",
-  "mechanism": "账号交易的质保条款核心：refund / replace if frozen 把冻结风险转给卖家，常与 verified、confirming 并列（见 RF if frozen）。冻结的折扣账号本身也有去处：按次出租给人查价（rent frozen account，圈内也写作 rent elsa），也有作为批量订单赠品的。",
-  "example": "replace if frozen",
-  "ambiguity": "英文常用词（冰冻、冷冻食品、资金冻结），单独命中零判别力；需与账号交易语境（refund / replace if frozen、折扣规格）共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "booker",
-   "forrent",
-   "guale",
-   "noelsa",
-   "rffrozen_tl",
-   "yishou"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.3"
- },
- {
-  "id": "sureshot",
-  "term": "sureshot refund",
-  "lang": "en",
-  "region": "印度退款生态",
-  "aka": [
-   "Sureshot Refunds"
-  ],
-  "category": "交易与担保行话",
-  "definition": "自称必成的外卖与电商平台代退款服务，按平台列名招揽。",
-  "mechanism": "退款欺诈的服务化：以「保证成功」为卖点到平台发起虚假退款，与接单担保生态共用一套交易话术。",
-  "example": "sureshot refund：外卖、电商多平台代退，保证成功",
-  "ambiguity": "「sureshot」字面为稳赢，体育与博彩语境也用。",
-  "related": [
-   "escrow",
-   "gongxu"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.3"
- },
- {
   "id": "sijia",
   "term": "私家",
   "aka": [
@@ -1519,7 +1078,6 @@
   "example": "回收群收货，支持走y",
   "ambiguity": "字面无义，需与回收、交易语境共现，判别力较高。",
   "related": [
-   "escrow",
    "huishou",
    "huishouqun",
    "xianyuxihuo"
@@ -1527,54 +1085,6 @@
   "confidence": "medium",
   "frequency": "较常见",
   "first_seen": "v0.3"
- },
- {
-  "id": "forrent",
-  "term": "for rent",
-  "aka": [
-   "open for rent",
-   "renters"
-  ],
-  "lang": "en",
-  "region": "菲律宾转卖圈",
-  "category": "交易与担保行话",
-  "definition": "折扣账号的按次出租模式：把已认领的折扣或冻结账号租给多人用于比价、代下，限租人数与租金明码标价。",
-  "mechanism": "账号资产从买断转向租赁的分层供给：出租方按次收费并限制租客数量（如仅限五人），以「刚认领」强调账号新鲜度；租客用其查专属价或结账，与代下、折扣上限、冻结包换条款构成同一生态——租赁让账号风控风险由多方分摊。",
-  "example": "open for rent · frozen account · 5 renters only · fresh claimed",
-  "ambiguity": "英文日常租赁用语（房屋、车辆）极为常见，单词本身零判别力——黑产属性在宾语（折扣/冻结账号）不在词；仅「for rent + 账号 + 限租人数」组合模式构成信号，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "booker",
-   "bulk_tl",
-   "capped_tl",
-   "frozen",
-   "noelsa"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.4"
- },
- {
-  "id": "cof_tl",
-  "term": "COF",
-  "aka": [
-   "checkout fee",
-   "check out fee"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "checkout fee 的缩写，指 booker 代人用折扣账号结账时按单收取的服务费。",
-  "mechanism": "折扣账号代下的计价方式：买家按折后价付货款，另付 COF 给代结账的人；COF 随折扣档（如 60% 428c、205c）、是否叠加积分、单件或组合（solo / bundle）浮动，常与「OPEN FOR CO」和折扣规格一起报出。按单收费意味着同一账号可以被反复用来代人结账。",
-  "example": "OPEN FOR CO · 60% 428c · ₱150 COF",
-  "ambiguity": "COF 在金融语境常指资金成本（cost of funds），也是普通缩写；只在折扣账号代下语境成立，需与 open for CO、428c / 205c 等规格共现。",
-  "related": [
-   "booker",
-   "capped_tl",
-   "co_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "较常见",
-  "first_seen": "v0.4"
  },
  {
   "id": "plug",
@@ -1589,10 +1099,7 @@
   "mechanism": "沿用英语俚语里「门路、货源」的说法，并用插头表情 🔌 代字；退款服务帖常写「i'm your plug」「refund 🔌」，配合当天批准、先付后退等承诺。",
   "example": "refund plug 🔌 same day approval",
   "ambiguity": "plug 是英语常用词（插头、推广），俚语里也泛指货源，需与 refund、method、codes 等共现。",
-  "related": [
-   "method",
-   "refunding"
-  ],
+  "related": [],
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
@@ -1611,60 +1118,10 @@
   "example": "FS 60% 205C NOT VM MADE ｜ direct log in non vm",
   "ambiguity": "VM 在技术语境泛指虚拟机，单独命中零判别力；需与折扣规格（428c、205c）、FS、direct log in 共现，属生态交易词。",
   "related": [
-   "capped_tl",
-   "noaccess_tl",
-   "sureprocessing_tl"
+   "noaccess_tl"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
-  "first_seen": "v0.4"
- },
- {
-  "id": "ra_tl",
-  "term": "RA",
-  "aka": [
-   "real account"
-  ],
-  "category": "交易与担保行话",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "折扣账号交易里对交易者真实社交主号的简称（real account），区别于发帖用、随时可弃的小号，被当作可信度背书。",
-  "mechanism": "卖家发帖的账号未必是主号，常另留「pm my RA」把买家引到主号上谈；对买家也设同样的门槛：「account first sa naka RA」指用真实主号来谈的买家可以先拿账号后付款，「RA to RA」指双方都用主号交易。与「have gc」（有成交群）、「CO first」（先结账后付款）一样，是这个没有担保方的圈子里互相证明「不会跑」的手段。",
-  "example": "can do RA to RA ｜ account first sa naka RA",
-  "ambiguity": "RA 在菲律宾语境里最常见的是 Republic Act（共和国法案，法律编号的标准写法），英文里还可指研究助理、住宿助理等；作 real account 讲也是菲律宾网络买卖的通用说法，没有语义偏移，单独命中零判别力。需与折扣规格（428c、205c）、open for CO、COF 等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "booker",
-   "co_tl",
-   "gc_tl"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.4"
- },
- {
-  "id": "sh_membership_tier",
-  "term": "sh",
-  "lang": "en",
-  "category": "交易与担保行话",
-  "definition": "会员转售报价中，与solo独享档相对的共享使用档标记。",
-  "mechanism": "同一卖家的价目表在部分项目中列solo／shared，在另一些项目中改用sl／sh；其他报价又把sh与solo并列。按这些排列与档位对举，可窄释为共享使用档。原文没有直接展开sh字母来源，仍待更明确的释义佐证。",
-  "example": "〔会员报价，脱敏改写〕共享档sh／独享档solo",
-  "ambiguity": "不据此推定共享人数、设备数、具体使用权限或授权状态，也不保证整账号由多人共用。其他领域中的sh不适用本义；当前释义来自报价上下文对应。",
-  "related": [],
-  "confidence": "to-verify",
-  "first_seen": "v0.4"
- },
- {
-  "id": "sl_solo_tier",
-  "term": "sl",
-  "lang": "en",
-  "category": "交易与担保行话",
-  "definition": "会员转售报价中，表示solo独享使用档的简称。",
-  "mechanism": "报价中出现solo与sh对举，同一卖家的其他项目又使用sl／sh排列，并把sl用于profile等使用档位。可据此对应solo独享档，但独享对象可能只是一个使用档或用户配置，不等于取得整个账号的归属。",
-  "example": "〔会员报价，脱敏改写〕sl档／sh档；solo使用档",
-  "ambiguity": "不推定整个账号归买家所有、账号仅有一人使用、设备数量或授权状态；solo profile与整账号独享须区分。其他充值或商品语境中的sl不能自动归入本义。",
-  "related": [],
-  "confidence": "to-verify",
   "first_seen": "v0.4"
  },
  {
@@ -1676,19 +1133,6 @@
   "mechanism": "“投”在该原文的“抗诉”及通道规则语境中对应投诉；“炸”以同文“涉炸”表达涉诈。卖方紧接着列出赔偿、清户和通告等后果，属于其自述规则，不能由此确认实际抗投诉能力或追责执行情况。",
   "example": "〔通道规则〕抗投不抗炸，涉炸将赔偿、清户并通告",
   "ambiguity": "“炸”在这里结合支付与涉诈规则理解，不泛指所有封号、资金损失或技术攻击；也不能仅凭这一自述判断通道合规。当前为单源用法，未验证广告承诺。",
-  "related": [],
-  "confidence": "to-verify",
-  "first_seen": "v0.4"
- },
- {
-  "id": "duche_processing",
-  "term": "堵车",
-  "lang": "zh",
-  "category": "交易与担保行话",
-  "definition": "核销、下发等业务处理出现排队、积压或延误的比喻。",
-  "mechanism": "核销广告把“核销快、下发快”与“丝滑不堵车”并列，把交通拥堵借来描述业务处理不顺畅。本条解释这个比喻，不验证广告所称的速度或是否实际存在积压。",
-  "example": "〔核销广告〕核销快、下发快，丝滑不堵车",
-  "ambiguity": "真实道路拥堵属于普通字面义。其他业务中的延误须结合上下文，不据此推定资金流向、处理量、支付能力或违规性质。",
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"

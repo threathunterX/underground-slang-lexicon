@@ -324,7 +324,6 @@
    "hongzhaji",
    "jiema",
    "liuping",
-   "method",
    "otp",
    "unban",
    "xiazaifu",
@@ -903,7 +902,6 @@
    "huoma",
    "jieliu",
    "luodiye",
-   "method",
    "miaosi",
    "pingtaidaicheng",
    "podun",
@@ -1047,7 +1045,6 @@
    "shangya",
    "shika",
    "shouchong",
-   "trustee",
    "zoudanbao"
   ],
   "confidence": "high",
@@ -1332,19 +1329,6 @@
   ],
   "frequency": "少见",
   "mechanism": "组织团队代发评论，按条或按天结算并要求押金。押金制度的存在说明这类作业的主要风险是参与者跑单，而非平台识别。"
- },
- {
-  "id": "sayd_username",
-  "term": "صيد",
-  "lang": "ar",
-  "category": "流量与引流",
-  "definition": "工具广告中对寻找或捕捉目标用户名的“狩猎”式说法；样本明确用于目标平台的四字符用户名。",
-  "mechanism": "原文把装饰写法صـ/ـيد与“用户名”和“四字符”并列，末段另有同词根动词تصيد。这里可认定为围绕目标用户名的狩猎比喻，不由此确认工具的获取机制或实际功能。",
-  "example": "〔工具广告，脱敏改写〕صـ/ـيد يوزرات [目标平台] رباعي",
-  "ambiguity": "صيد也有日常狩猎义，此条仅限工具广告中的用户名语境。四字符不等于四个数字；不推定抢注、钓鱼、撞库、自动化程度、成功获取或账号控制。",
-  "related": [],
-  "confidence": "to-verify",
-  "first_seen": "v0.4"
  },
  {
   "id": "shuangxiang_restriction",

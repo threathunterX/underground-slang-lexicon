@@ -128,7 +128,6 @@
    "laohuohao",
    "loudong",
    "luoxia",
-   "method",
    "miaobo",
    "puhaokexia",
    "rukouzhiyin",
@@ -364,7 +363,6 @@
    "lijianjin",
    "ludhuo",
    "miaomai",
-   "pts_tl",
    "puwu",
    "shouliang",
    "tiaojihuo",
@@ -679,8 +677,6 @@
   "related": [
    "baodan",
    "bianma",
-   "bulk_tl",
-   "capped_tl",
    "chaobu",
    "daequan",
    "daifu",
@@ -719,7 +715,6 @@
   "ambiguity": "绝大多数提及属普通消费者的省钱分享，不宜一律判为黑灰产。",
   "related": [
    "50on",
-   "capped_tl",
    "chaobu",
    "comerdegraca",
    "cupim",
@@ -818,7 +813,6 @@
    "golpe",
    "mandacarrinhoedrop",
    "pv",
-   "refunding",
    "trampar",
    "trampo",
    "tropa",
@@ -848,7 +842,6 @@
    "liao",
    "mailei",
    "mianche",
-   "refunding",
    "zoudanbao"
   ],
   "confidence": "high",
@@ -872,7 +865,6 @@
    "fancuishou",
    "jintuikuan",
    "liuping",
-   "refunding",
    "yipeishi"
   ],
   "confidence": "high",
@@ -931,42 +923,6 @@
   "first_seen": "v0.1"
  },
  {
-  "id": "refunding",
-  "term": "refunding",
-  "aka": [
-   "refund service",
-   "FTID",
-   "refund without return"
-  ],
-  "category": "电商与营销套利",
-  "lang": "en",
-  "definition": "以服务形式代客户向电商平台申请退款，同时保留商品。",
-  "mechanism": "对应中文的\"仅退款\"滥用与\"恶意索赔\"，但在英文圈已高度服务化：按订单金额抽成，按平台分类提供不同\"method\"，并以\"全额退\"作为卖点。平台侧表现为售后成本与退款欺诈率上升。",
-  "example": "Refund al 100% / method wa refund",
-  "ambiguity": "退款是正常的消费者权利，refunding、refund service 都是字面说法，单独命中零判别力；判定须看是否以服务形式批量代办并抽成，需与按订单金额抽成、按平台分类的 method 报价等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "1x1",
-   "cashout",
-   "chk",
-   "consultaveis",
-   "esquemadeaprovacao",
-   "estorno",
-   "esuopei",
-   "fancuishou",
-   "gg",
-   "goldcomsaldo",
-   "jintuikuan",
-   "method",
-   "plug",
-   "pvcs",
-   "viradadesaldo",
-   "yipeishi"
-  ],
-  "confidence": "to-verify",
-  "frequency": "常见",
-  "first_seen": "v0.1"
- },
- {
   "id": "unban",
   "term": "unban",
   "aka": [
@@ -982,8 +938,6 @@
    "chengpinhao",
    "dailshiming",
    "jiefeng",
-   "method",
-   "remap",
    "smmpanel"
   ],
   "confidence": "to-verify",
@@ -1009,7 +963,6 @@
    "daequan",
    "gaibang",
    "haoyangmao",
-   "method",
    "shangche",
    "xiaofeiquan"
   ],
@@ -1032,7 +985,6 @@
   "ambiguity": "checkout 是电商结算的标准词，正常购物与开发讨论中极常见，作「代人下单」讲也是字面延伸，单独命中零判别力；需与 CCV、AMZ/WM、không ngâm đơn（不压单）、按商品价比例收费等共现，属生态交易词而非语义偏移黑话。菲律宾折扣账号圈的 checkout / CO 指用新人折扣账号代人结账（见 CO 词条），与这里的盗刷代下单是两回事，不要混读。",
   "related": [
    "ccv_vi",
-   "co_tl",
    "daidiao",
    "ludhuo",
    "miaobo",
@@ -1068,31 +1020,6 @@
    "setbid",
    "shuadan",
    "zuodan"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "pts_tl",
-  "term": "pts",
-  "aka": [
-   "points",
-   "with pts",
-   "no pts"
-  ],
-  "category": "电商与营销套利",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "账号内附带的平台积分，作为折扣账号的附加规格影响定价。",
-  "mechanism": "积分可直接抵扣消费，因此\"with pts\"的账号溢价、\"no pts\"折价；与折扣档及封顶额（如 60% 428c）、是否交付绑定邮箱或手机号（with / no access）一起构成该市场的标准报价三要素，整号出售和代结账的报价都按这套规格写。",
-  "example": "FOR SALE ACCOUNT 428cap with pts / 120 no pts",
-  "ambiguity": "pts / points 是积分的通用缩写，会员、游戏、评分语境都大量出现，单独命中零判别力；需与折扣规格（428c、205c）、access 等共现，属生态交易词而非语义偏移黑话。",
-  "related": [
-   "capped_tl",
-   "huishou",
-   "noaccess_tl",
-   "rffrozen_tl"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
@@ -1615,7 +1542,6 @@
    "haoyangmao",
    "jianlou",
    "lamang",
-   "method",
    "podun",
    "rukouzhiyin",
    "shunshoumai",
@@ -2226,12 +2152,10 @@
    "gangenmai",
    "genmai",
    "hejia",
-   "insider",
    "jiangshi",
    "kongbao",
    "lianzuo",
    "liuping",
-   "remap",
    "shaitu",
    "shuadan",
    "suocang",
@@ -3192,7 +3116,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -3224,7 +3147,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo"
@@ -3254,7 +3176,6 @@
    "haoyangmao",
    "huashu",
    "jintuikuan",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -3285,7 +3206,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -3316,7 +3236,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -3347,7 +3266,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -3369,7 +3287,6 @@
   "related": [
    "1x1",
    "abbrev_en",
-   "cashout",
    "chk",
    "consultaveis",
    "cvv",
@@ -3379,7 +3296,6 @@
    "goldcomsaldo",
    "nonvbv",
    "pvcs",
-   "refunding",
    "viradadesaldo"
   ],
   "region": "巴西外卖与网约车生态",
@@ -3409,7 +3325,6 @@
    "huashu",
    "jintuikuan",
    "mandacarrinhoedrop",
-   "method",
    "pv",
    "trampar",
    "trampo",
@@ -3778,7 +3693,6 @@
    "bgbiao",
    "fanxin",
    "genmai",
-   "insider",
    "jiangshi"
   ],
   "confidence": "medium",
@@ -3857,31 +3771,7 @@
   "ambiguity": "「体检」本义为医疗检查，正常语境占绝对多数。",
   "related": [
    "fanxin",
-   "insider",
    "jiangshi"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.3"
- },
- {
-  "id": "insider",
-  "term": "insider",
-  "lang": "en",
-  "region": "跨境电商卖家圈",
-  "category": "电商与营销套利",
-  "definition": "自称能操作平台内部工单的内部人员，按单提供改品牌、撤违规、查内部备注等服务。",
-  "mechanism": "把平台治理权限商品化：招募在职或离职员工按工单操作，卖家按结果付费；是「内鬼」在跨境卖家圈的英文对应说法，多数自称 insider 的服务真实性无法验证。",
-  "example": "looking for an 〔某电商平台〕 Manager / Insider",
-  "ambiguity": "商业语境「内部人士」的普通英文词；单独出现不构成信号。",
-  "related": [
-   "bianguo",
-   "fanxin",
-   "gaipinpai",
-   "neigui",
-   "qiangti",
-   "remap",
-   "tijian"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
@@ -4140,64 +4030,6 @@
   "first_seen": "v0.4"
  },
  {
-  "id": "capped_tl",
-  "term": "capped",
-  "aka": [
-   "cap",
-   "428c",
-   "205 capped"
-  ],
-  "category": "电商与营销套利",
-  "lang": "tl",
-  "region": "菲律宾转卖圈",
-  "definition": "新人折扣券账号的规格写法：百分比是券的减免比例，数字加 c（capped）是单笔最高减免额，如「60% 428c」即减六成、最多减 428 比索。",
-  "mechanism": "菲律宾折扣账号转卖圈的标准报价单位：同一平台的新人券按减免比例与封顶额分成多档（如 60% 428c、60% 205c、50% 295c，另有最便宜的 12% 档），再叠加是否带积分（pts）、是否交付绑定邮箱或手机号（no access / with access）定价；账号或整号出售、或按次出租、或由 booker 代人结账并收取 COF。此前版本把它释作信用或先买后付额度的套现，与语境不符：同一封顶额对应多个折扣档、成交价远低于封顶额，且常与 voucher、VC 等词同现。",
-  "example": "60% OFF • 428c ｜ FS 60% 205 capped, no access",
-  "ambiguity": "「capped」在英文中泛指设上限，资费、利率与技术讨论都常见；「428c」「205c」这类数字加 c 的写法才是该圈子特有的规格标记，需与折扣比例、pts、access 等规格词共现。",
-  "related": [
-   "booker",
-   "bulk_tl",
-   "co_tl",
-   "cof_tl",
-   "forrent",
-   "haoyangmao",
-   "huangniu",
-   "noaccess_tl",
-   "noelsa",
-   "notvm",
-   "pts_tl",
-   "rffrozen_tl",
-   "sureprocessing_tl",
-   "wts",
-   "yanzhenghao"
-  ],
-  "confidence": "to-verify",
-  "frequency": "较常见",
-  "first_seen": "v0.1"
- },
- {
-  "id": "remap",
-  "term": "Remap",
-  "aka": [
-   "ASIN Remapping",
-   "Ремап"
-  ],
-  "category": "电商与营销套利",
-  "lang": "en",
-  "definition": "跨境电商卖家灰色服务里对商品 ASIN 的重新映射或重启，把旧链接作为新链接重新上架，对应中文的「翻新」。",
-  "mechanism": "与账号解封、内部截图、品牌开通等项目同列出售，有的报价把它列在内部渠道服务之下；目的与翻新一致，让旧链接以新品身份重新上架。",
-  "example": "ASIN Remapping (restart)",
-  "ambiguity": "remap 在技术语境指重新映射（键位、内存、数据字段），属常见用法；需与 ASIN、卖家服务报价共现。",
-  "related": [
-   "fanxin",
-   "insider",
-   "unban"
-  ],
-  "confidence": "to-verify",
-  "frequency": "少见",
-  "first_seen": "v0.4"
- },
- {
   "id": "fanlu",
   "term": "反撸",
   "aka": [],
@@ -4228,7 +4060,6 @@
   "ambiguity": "「变狗」在日常口语可指人累得像狗或网络梗，需与链接、ASIN、店铺、申诉共现。",
   "related": [
    "fanxin",
-   "insider",
    "suocang"
   ],
   "confidence": "to-verify",
@@ -4404,19 +4235,6 @@
   ],
   "confidence": "to-verify",
   "frequency": "少见",
-  "first_seen": "v0.4"
- },
- {
-  "id": "chufen_store",
-  "term": "出分",
-  "lang": "zh",
-  "category": "电商与营销套利",
-  "definition": "店铺服务广告中，对使新店形成平台评分的服务的称呼。",
-  "mechanism": "样本把“新店出分（包分）”与老店邀评、评价服务等列在同一店铺服务菜单中，可据此识别其评分服务对象。这里只解释服务称谓，不确认卖方能实现承诺。",
-  "example": "〔店铺服务广告〕新店出分（包分）",
-  "ambiguity": "不展开具体平台的评分指标、实施方式或效果，也不仅凭这个称谓认定刷评或其他违规行为。考试、比赛等普通语境中的“出分”不属于此义。",
-  "related": [],
-  "confidence": "to-verify",
   "first_seen": "v0.4"
  }
 ]

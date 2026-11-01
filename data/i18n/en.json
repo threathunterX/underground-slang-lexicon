@@ -24,10 +24,10 @@
       "definition": "Private one-to-one trading in credit cards, accounts or similar items, avoiding scrutiny and tracing in public groups; common in Brazil. Comparable Chinese usage: private one-to-one transactions.",
       "example": "Can someone help me with a card... 1x1",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "e96f20dd9345b58991e7118cdd709158c14773dfa9160170696c4659a633c80d"
+      "source_sha256": "2577b2c777cac2524392fd3efaaef929bd18a55c0daf76a5262c50c3333dc064"
     },
     "50on": {
-      "source_sha256": "495e026fad950f0313e2128029bddb0a83636145190a6dd349ec85de570a7368",
+      "source_sha256": "23ca7659ee13427e8bfccf88bbff7a2b1c3ea41e2641504bff4f1eb64ba3386c",
       "gloss": "Half-price ordering available",
       "definition": "A core advertising phrase for discounted proxy ordering, indicating that orders at 50% off are currently available, typically using stolen payment cards or platform vulnerabilities. The Chinese counterpart is “half-price service online”.",
       "example": "[Food delivery platform]: 50% ON",
@@ -39,7 +39,7 @@
       "mechanism": "Typical evasive abbreviations use the initials of a sensitive Chinese term’s pinyin, such as BC for gambling, to avoid detection of the original keyword. By contrast, CC (payment card), GC (group chat in Philippine circles, gift card in card-fraud circles), RF (refund) and WTS (want to sell) are ordinary community abbreviations in English and Philippine trading groups, not coined for evasion; each has its own entry. Both kinds create the same problem: two- or three-letter strings are highly ambiguous, so keyword matching alone produces misses and false positives. Interpret them with co-occurring terms and language. Common Chinese pinyin initials also include xyk (credit card), vx (WeChat), zfb (Alipay) and gb (national subsidy).",
       "ambiguity": "Two- or three-letter abbreviations occur frequently in ordinary text in every language. A standalone match has almost no discriminatory value.",
       "example_note": "Short abbreviations are ubiquitous in ordinary text, so no single example adequately represents the technique. The mechanism section lists the corresponding terms.",
-      "source_sha256": "e0dbf7b1f8bb4b29ccf3c255a66cb0dd5b6123a39f4f65c8309fe44724a834a0"
+      "source_sha256": "ef1a42cfb9ffcc766632831476f8548a0ac6ae78b18c65877c319889958bc653"
     },
     "abdan": {
       "gloss": "Two-stage sham orders",
@@ -105,7 +105,7 @@
       "mechanism": "The referent remains uncertain; this lexicon records two observable uses.\n\nFirst, as a risk assurance or pricing item: “stable business with no anto” is a recruitment claim, while an “anto fee” appears alongside a no-show compensation fee in in-person and channel services. This usage concerns the chance of being pursued afterward.\n\nSecond, literal coercion: “we certainly will not anto you; you can listen in on classes whenever you like” occurs in training recruitment and means no forcing or hard selling.\n\nThe same written form serves both uses. Do not transfer one meaning into the other context.",
       "ambiguity": "The definition is uncertain. Evidence for both uses is limited, and the second is close to ordinary Chinese. The term has low discriminatory value and should not be used alone.",
       "example": "Stable business with no later repercussions; beginners welcome | Compensation for no-shows and later repercussions | We will not pressure you; listen in on classes whenever you like",
-      "source_sha256": "6aa2f01ff2a0feaee50924de4dd76cd8df6c369c297bf994fc4cf6174c4d971e"
+      "source_sha256": "0f09779ae46f36fa48980fef8c988d1fe37e6046486ccf0a80cd141320475c9b"
     },
     "anyu": {
       "gloss": "Address attribution code",
@@ -129,7 +129,7 @@
       "definition": "A designated person uses a card to withdraw cash at an ATM, the final step in taking illicit funds out of the banking system.",
       "mechanism": "Recruitment advertisements explicitly divide the work: one party supplies cards and credentials, while the other withdraws cash for a percentage. The supplier provides accounts and passwords; the withdrawing party takes the personal exposure of appearing in person. Full outsourcing means handing over the entire operation.\n\nThis is the most exposed and readily apprehended part of the chain, so compensation percentages are stated directly.",
       "example": "We supply the cards and credentials; the withdrawal team handles cash collection for [percentage]. | Seeking fully outsourced withdrawals: we provide cards and credentials; you only withdraw.",
-      "source_sha256": "8f62a9918e5ad1688970ebff797dda7abb2dc33060136495841e1e0ea9b30109"
+      "source_sha256": "c1cd9c8412a03ab5480b84a65bc499efbfd704e9a3ba7792115b53cfbab538ee"
     },
     "baihao": {
       "gloss": "Clean or high-trust account",
@@ -240,7 +240,7 @@
       "example_note": "Available examples are all lengthy solicitation advertisements; extracted passages would not stand alone as meaningful sentences, so no example is included."
     },
     "baohiem": {
-      "source_sha256": "531e9515b6fd67be35039ebf2905bd0e59ce5b4002468d16207688f55f66e3a4",
+      "source_sha256": "438d524018ecb3af9bf31448842c9847692cb661411c8c8e3ee24bc6aeba01e2",
       "gloss": "Trading security deposit",
       "definition": "Vietnamese for “insurance”; in trading groups, a deposit paid to an administrator in exchange for trading eligibility and compensation in case of default.",
       "mechanism": "An alternative guarantee arrangement: instead of charging a commission for each deal, a deposit is paid in advance as a credential of trust. The depositor is treated as a trusted trader, with compensation drawn from the deposit if they default.",
@@ -289,7 +289,7 @@
       "definition": "A family of promises formed by guarantee plus a risk item, listing outcomes the seller agrees to bear.",
       "mechanism": "Taken together, these promises form a risk inventory from the attacker's perspective. Volume guarantees cover supply; judicial guarantees cover buyers' losses from judicial freezes; risk-control guarantees promise that channels will not be blocked; card-loss guarantees compensate for frozen cards; authenticity guarantees cover genuine data; and login guarantees cover account access. Breaches have explicit penalties, such as compensation starting at 8,888 U for risk-control problems.\n\nMore detailed guarantees indicate more recurrent risks: the existence of card-loss guarantees itself shows that participants' cards are frequently frozen.",
       "example": "Both parties post deposits; volume and judicial-freeze guarantees. Risk-control problems incur direct fines and compensation. / Authenticity guaranteed, but absence of prior leakage is not.",
-      "source_sha256": "722cfb5865426144630d096ab67c0663783cca482e7e426808cc4fe046a5e12f"
+      "source_sha256": "a5e2249afd852b08d04f63ef369de4c87ab63885f5733287435c7c3903705c74"
     },
     "baozhaohui": {
       "source_sha256": "acb0f5644e7aac9a267a2e9a28b75c575eab9086a880b746da296695763229a8",
@@ -313,7 +313,7 @@
       "source_sha256": "81d568d5366b4ff4f819c64ca01aeca29c7da2dc150fc809b9c768234c675a81"
     },
     "batiefr": {
-      "source_sha256": "40fe9281b823a9885428b8091ea088a4f260a50f47bdbebdd0c1c48bd8053d11",
+      "source_sha256": "b7b1d5d2b75d8890539fa9ccaf773da8c8826ef8046ba2dd2a384d4620fedc13",
       "gloss": "Pakistani nominee legal representative",
       "definition": "A shell entity whose nominal legal representative is a Pakistani national; the Chinese nickname here refers to nationality.",
       "mechanism": "An evasion arrangement in cross-border storefront registration: a foreign individual’s identity is used to register a local company, circumventing local identity and account-linkage checks. It is sold together with a full document set and mail receipt at a real address.",
@@ -353,7 +353,7 @@
       "mechanism": "A common seller-community expression. A listing turning into a dog means lost sales and is used to market appeals and internal restoration services. Attack-service advertisements also promise to make a competitor's listing turn into a dog, meaning get it taken down.",
       "ambiguity": "The literal Chinese phrase can be a joke about exhaustion or an internet meme. Require listing, ASIN, shop or appeal context.",
       "example": "Listing replaced by a dog error page and many shipments detained. | Retaliate for negative reviews: make the listing turn into a dog.",
-      "source_sha256": "d322366812def5c1b282fe09aea9e9cbf7237f016c0093a895f24a48452bd04b"
+      "source_sha256": "82b891e4c1a0047e0c6c14d61dbf6674d6861754d628e0d0257468c4f498b882"
     },
     "bianma": {
       "source_sha256": "baf6b4d42c7c691b836978c4b7c99aa9894ccdeab5929158cabd7ecd09092a17",
@@ -392,15 +392,6 @@
       "mechanism": "Two uses are harassment or pressure, such as debt collection and retaliation, and flooding a victim’s inbox during account takeover to conceal genuine verification messages. Such tools are often sold under the label “prank”.",
       "ambiguity": "In clothing contexts, bomber refers to a bomber jacket; such false positives occur in the material.",
       "example": "BOMBER AVAILABLE"
-    },
-    "booker": {
-      "source_sha256": "00557569efde089f41474a53a48e29de1864cb9b038a7ff68976c06dfaad3002",
-      "gloss": "Discount-account proxy orderer",
-      "definition": "Someone who holds an account with newcomer discount vouchers, checks out orders for buyers and charges a per-order COF.",
-      "mechanism": "The execution role in discounted-account proxy ordering. Accounts are graded by discount rate, cap and points, for example “60% 428c with pts”. Buyers prepare a cart and give it to the booker for checkout (“open for CO”), paying a separate COF. The same community also sells whole accounts (“FS”) or rents them per use (“for rent”). An earlier version said the term could mean the discount account itself, but no such usage has been observed.",
-      "ambiguity": "An ordinary English word for someone who books, including an entertainment agent. Placing an order for another person is a literal extension, not a semantic shift. The word alone is not a signal; look for discount specifications such as 428c or 205c, open for CO and COF. This is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "LF: Booker · 428c or 205c with pts · can co today and CO first",
-      "region": "Philippine resale communities"
     },
     "buchai": {
       "gloss": "No unboxing on subsidized delivery",
@@ -455,15 +446,6 @@
       "definition": "A promise not to deduct commission or available amounts because of problems at the risk-control stage, signaling full settlement under the channel’s stated terms.",
       "example": "Settled accounts with N; low debt, few credit inquiries, presentable appearance; 30–60 per week; no risk-control deductions."
     },
-    "bulk_tl": {
-      "gloss": "Bulk supply capacity",
-      "definition": "Capacity to supply goods or accounts in bulk, often with a stated minimum order quantity.",
-      "mechanism": "Can do bulk everyday describes sustained, scalable supply rather than occasional resale. Minimum order quantities, such as ten accounts, combine with unit-price discounts to form wholesale quotations.",
-      "ambiguity": "Bulk is an ordinary English word and has no distinguishing value alone. Interpret it with account specifications, minimum quantities and quotations. It is ecosystem trading vocabulary rather than a shifted-meaning code word.",
-      "example": "110 BULK MINIMUM 10 ACCOUNTS",
-      "region": "Philippines: resale communities",
-      "source_sha256": "ab3ac7c0cfd035ecc088a370c1361bc136e1eeb91223b26619b7bfbda60f6276"
-    },
     "burla": {
       "gloss": "Bypassing rules or verification",
       "definition": "A common bypass-related root in Brazilian gray-market contexts, referring to evading platform rules, verification or risk-control procedures. Comparable Chinese usage: bypass or minor bypass.",
@@ -503,23 +485,6 @@
       "definition": "The seller supplying data. Vegetables is a metaphor for data, similar to material.",
       "mechanism": "The seller's end of a data transaction. Vegetables and material are parallel metaphors that replace sensitive words with everyday objects, both avoiding detection and marking insider familiarity.",
       "source_sha256": "3445ca524f4087e8f640ff676fba78ff39b0fb9453c2625a38f63a11ab964fc3"
-    },
-    "capped_tl": {
-      "gloss": "Coupon maximum-discount specification",
-      "definition": "A specification for accounts with new-user discount coupons: the percentage is the discount rate, while a number followed by c (capped) is the maximum saving per order. For example, “60% 428c” means 60% off, up to 428 pesos.",
-      "mechanism": "A standard pricing unit in Philippine discount-account resale. New-user coupons on the same platform have tiers such as 60% 428c, 60% 205c and 50% 295c, plus a cheapest 12% tier. Prices also reflect points (pts) and whether access to the linked email or phone is supplied (no access / with access). Accounts may be sold outright, rented per use or used by a booker to check out for customers and charge COF. An earlier interpretation as cashing out credit or buy-now-pay-later limits was inconsistent with the context: the same cap occurs with different discount rates, sale prices are far below the cap, and voucher or VC commonly co-occurs.",
-      "ambiguity": "Capped ordinarily means subject to a limit in English, including tariffs, interest rates and technical discussion. Number-plus-c forms such as 428c or 205c are the more distinctive community specifications; require discount percentages, pts or access terms.",
-      "example": "60% OFF • 428c | For sale: 60% 205 capped, no access",
-      "region": "Philippine resale circles",
-      "source_sha256": "dd20a6d7007230a7942e11bf61f45e2fe6638e79b4165eddf76ad7ba7add41aa"
-    },
-    "cashout": {
-      "source_sha256": "3ea46e005017b971d28626a85bbc13d219dd60ff5e406da2e2d1490ba17f946e",
-      "gloss": "Converting assets into cash",
-      "definition": "Turning credit limits, including buy-now-pay-later limits, fraudulent payment capacity, stolen account balances or stolen goods into spendable funds.",
-      "mechanism": "The final stage of English-speaking illicit-market chains, corresponding to Chinese terms for cashing out and recovering USDT. Prices are often expressed as the withdrawable amount or a revenue share; routes vary by asset, including transfers, gift cards, cryptocurrency or cash withdrawal. In places such as Malaysia, services calling themselves cashout also convert unused buy-now-pay-later credit into cash for a fee.",
-      "ambiguity": "Cash out is an everyday English expression for redeeming value, taking cash or exiting a position, and is common in finance and gaming. Most mentions are legitimate, so the phrase alone has no discriminatory value. Interpret it with terms such as logs, drop and transfer. It is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "70K CASHOUT"
     },
     "cc": {
       "gloss": "Credit card data",
@@ -580,7 +545,7 @@
       "mechanism": "Comparable to Chinese “撸货” and English carding: the provider places cross-border e-commerce orders using card data, while the customer supplies a delivery address and pays a proportion of the item price. “không ngâm đơn” promises not to hold up orders or shipment and is a principal selling point.",
       "ambiguity": "Checkout is standard e-commerce vocabulary and common in ordinary shopping and development discussions. Even ordering for someone else is a literal extension, so the word alone has no discriminatory value. Relevant context includes CCV, AMZ/WM, “không ngâm đơn” and percentage-based fees. This is ecosystem trading vocabulary rather than semantic-shift slang. Philippine discount-account checkout/CO means paying with new-user discount accounts (see CO), a different practice.",
       "example": "Looking for a reliable [cross-border marketplace] checkout provider who does not hold up orders.",
-      "source_sha256": "bb4845c16b3e1687b2b4292e390c4a0901d6de63a30ac3814c123ffbfa10a33e"
+      "source_sha256": "445640479125e1f14331d2dcba5c41c2495508799c6b7a8037d379c2b3a2a6f9"
     },
     "chedui": {
       "gloss": "Payment collection team",
@@ -610,7 +575,7 @@
       "mechanism": "Alongside the fee rate, it provides a second pricing dimension: cost versus effectiveness. A quoted “60+” success rate implies roughly four in ten transactions fail, yet is still regarded as usable, reflecting channel instability. A falling rate often corresponds to a recent platform risk-control update.",
       "ambiguity": "The expression also means yield or success rate in manufacturing, medicine and advertising, and most mentions are neutral. Risk-relevant context includes “channel,” “fee rate” and “no daily cutoff.”",
       "example": "[Channel success rate]: 60+ / maximum success rate",
-      "source_sha256": "a0fdbf4c256f3b426eb3c9a1c798df7a752823f408f5ce70d0c0f9cc31839b90"
+      "source_sha256": "e52122e2774065ca84cfe315574feb26940b542e3de044a4baecc7f678340851"
     },
     "chengpinhao": {
       "gloss": "Ready-to-use account",
@@ -618,7 +583,7 @@
       "mechanism": "The end product of account-related illicit supply chains, assembled through SMS registration, proxy identity verification, face checks and account cultivation, then priced by permissions and follower count.",
       "ambiguity": "Legitimate account-transfer and managed-operation discussions also use words such as “finished” and “showcase.”",
       "example": "Native shop / livestream showcase account / accounts with thousands or tens of thousands of followers",
-      "source_sha256": "7dab5270bd6132cb0822ff7f704c0c97148e2e7515cfe3d10dfb8987d7a9663e"
+      "source_sha256": "def6bfd19aad63add09c09ab1597ec6acfd614e9b6100d8f13fec66a08437f5a"
     },
     "chenmohao": {
       "gloss": "Dormant phone number",
@@ -649,7 +614,7 @@
       "definition": "Checking a credit card’s validity and confirming it can be charged. Comparable Chinese usage: card checking or successful debit.",
       "example": "ALL GG CARDS OBTAINED THROUGH SUCCESSFUL DEBIT CHECKS",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "d42918425e9cfd0f6880f683b9c66aa4ceb13b640893051737ca72bad316e708"
+      "source_sha256": "e1b9398efe1ac883dfcfac4e75f88ade5fcccda79947e5cb09e8bd3804e838f3"
     },
     "chothuebank": {
       "gloss": "Bank-account rental",
@@ -717,7 +682,7 @@
       "mechanism": "Single characters help avoid keyword searches and suit high-frequency channel posting. The item and price usually follow, as in “sell X accounts” or “buy X in bulk.”",
       "ambiguity": "The individual Chinese characters for out/sell and receive/buy are too common for effective standalone retrieval. Use a pattern combining the marker with the item.",
       "example": "Buying Class I bank cards in bulk / Selling ready-made accounts",
-      "source_sha256": "e01b76cb3ec732b76b6145ea22b47cdb66e053ecab2b177530adef50de285c95"
+      "source_sha256": "b418fb216de38fdc8d3b713da860a9ce78711e67d803d5809d410ec47132d99a"
     },
     "chuu": {
       "gloss": "Sell USDT",
@@ -749,46 +714,19 @@
       "example": "[E-commerce platform] CK and [food-delivery platform] CK available | CK extraction and import",
       "source_sha256": "06fff22c6395c7d237727143ae0b70cc7688678b8248ab21b8c7f955da5b4516"
     },
-    "co_tl": {
-      "gloss": "Checkout on another’s behalf",
-      "definition": "Short for checkout, meaning completing an order. “Open for CO” means a booker is accepting checkout jobs.",
-      "mechanism": "The central action in discount-account ordering: a customer supplies a ready cart/cart link and a booker checks out with a coupon-bearing account for a COF fee. “CO first” means checkout precedes customer payment; solo/bundle distinguishes single-item and combined pricing. Sellers may surrender the entire account after checkout as an anti-scam assurance: “checkout first and surrender acc bago pay” means checkout and account transfer before payment. “Not surrenderable” offers checkout alone. The former expansion “collective order” was inconsistent with the context.",
-      "ambiguity": "CO is ordinary Philippine online-shopping shorthand, with no discriminatory value alone; in English it can also mean cash out or company. “Open for CO” combined with discount specifications such as 428c/205c and COF is more informative.",
-      "example": "OPEN FOR CO · 60% 428c · CO first",
-      "region": "Philippine resale communities",
-      "source_sha256": "06481315b99eabd7f536c966958a669832422109233f8d42f37ec676472da013"
-    },
-    "cod": {
-      "gloss": "Cash on delivery",
-      "definition": "Cash on delivery. In discount-account trading, it means the order can be paid for upon receipt: a booker selects COD when placing an order for someone, who pays on delivery. In outright account sales, it means the account supports COD checkout.",
-      "mechanism": "A selling point that reduces the buyer’s exposure to advance-payment fraud. Checkout-service posts list it alongside CO first (checkout before payment) and free sf (free shipping); outright account sales list it with pts and RF if frozen.",
-      "ambiguity": "A standard retail and logistics term, overwhelmingly used legitimately and not discriminative alone. Require discount specifications such as 428c/205c, open for CO or COF. It is an ecosystem trading term rather than shifted-meaning slang.",
-      "example": "Cash on delivery and free shipping",
-      "region": "Southeast Asian e-commerce",
-      "source_sha256": "0a9bf675b7e62c56bf30d456e4734e4c84541e27899e34a055a9cbf0a2fa558a"
-    },
-    "cof_tl": {
-      "gloss": "Checkout service fee",
-      "definition": "Abbreviation of checkout fee: the per-order fee charged by a booker who checks out using a discount account for another person.",
-      "mechanism": "A pricing model for discount-account ordering services. The buyer pays the discounted item price and a separate COF to the checkout provider. The fee varies with the discount tier, such as 60% 428c or 205c, points stacking and solo/bundle orders, and is quoted alongside OPEN FOR CO and coupon specifications. Charging per order allows the same account to be used repeatedly for customer checkouts.",
-      "ambiguity": "COF also commonly means cost of funds in finance. This sense requires discount-account checkout context, such as open for CO and 428c/205c specifications.",
-      "example": "OPEN FOR CHECKOUT • 60% 428c • ₱150 CHECKOUT FEE",
-      "region": "Philippine resale circles",
-      "source_sha256": "45e762912135fd7afc326e9cfb76b970326ce51f51f410902b6a1ea81e533898"
-    },
     "comerdegraca": {
       "gloss": "Eating for free",
       "definition": "The fraudulent objective of obtaining food-delivery meals at no cost through refund fraud, promotional loopholes or proxy ordering. The corresponding Chinese expression means eating for free.",
       "example_note": "No publishable usage example containing this term has yet been obtained.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "be420c87f419142a0e077664d6900b4bddf8bc746f75afb10604baf851e8a5fa"
+      "source_sha256": "3966430fd4eedab6a97b704430cebb9c454626fb38cb573f31ec1026d2c06701"
     },
     "consultaveis": {
       "gloss": "Cards with checkable balances",
       "definition": "Credit-card information whose balance or validity can be checked in advance, used as a preliminary filter to improve the success rate of unauthorized charges. Comparable Chinese usage: cards with queryable balances.",
       "example": "I have checkable cards.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "a3c52ccc75c2607440aa3c0b212ab21a2b26c3717e276654d7091c60d1947a02"
+      "source_sha256": "ef5713e6eeaf234c98ad29ea85725be61f3e5548f48c0e2e7f3d5ab0df7dc381"
     },
     "coudantui": {
       "gloss": "Threshold filler then return",
@@ -817,7 +755,7 @@
       "definition": "Groups specializing in extracting platform marketing subsidies, such as dedicated coupon-arbitrage groups. Chinese equivalents include “termites” and professional promotion exploiters.",
       "example": "Any [food-delivery platform] cupim group?",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "08dc3df69e0544f0b06ada7e14d8563106895f701b34b6cdd40fc3330e4e68a5"
+      "source_sha256": "f40c1d147714f75d066c1f6b7516c60cb6cba6063d8faa43851a47ba2dc5691b"
     },
     "cvv": {
       "gloss": "Payment card verification data",
@@ -825,7 +763,7 @@
       "mechanism": "CVV refers to card details and verification information; BIN identifies issuer and card-number ranges; fullz includes the cardholder's identity details. Downstream uses include card-not-present fraud and acquiring goods through unauthorized payments.",
       "ambiguity": "CK in ordinary text can also abbreviate a brand or Cookie; assess it in payment context.",
       "example": "CVV goods-acquisition lessons; phishing lessons.",
-      "source_sha256": "b38d6051471a00250953a0e29cbd30b84190dc551ddd4110226ed133f484de00"
+      "source_sha256": "bbe9de338055df60d0735db9ed6ea645ffec5632513c10dda731cd7693573d7f"
     },
     "d": {
       "gloss": "Message me privately",
@@ -833,7 +771,7 @@
       "mechanism": "The offer is posted publicly but the transaction moves into private chat. “Message if needed” is a common closing phrase. Together with references to a profile or pinned post, it forms a concealed contact path.",
       "ambiguity": "A single letter occurs extremely frequently. It is only discriminative in fixed constructions equivalent to “need it, message me” or “have it, message me.”",
       "example": "Supply: [item]; message me if needed",
-      "source_sha256": "bac4003ff5789833a7a7e868ac0c7b8e3833e6e1cbc48b3b88ddcfb7566e6827"
+      "source_sha256": "7f487b115b3da4239966f78718c2cf4a270acaad174cf1a03630638dfa2e42bc"
     },
     "daequan": {
       "gloss": "High-value discount coupon",
@@ -921,7 +859,7 @@
       "mechanism": "It supplies the identity-verification requirement for bulk accounts, usually using purchased or rented genuine documents. Quotes are per platform or verification, often with separate tiers for first-time verification, completed accounts and unbanning.",
       "ambiguity": "Similar wording occurs in legitimate agency services, such as company-registration assistance.",
       "example": "Proxy real-name verification for various accounts / Project: various first-time verifications, completed accounts and proxy real-name verification.",
-      "source_sha256": "fcf4648b5d5e36ba957e6e4d4ec592b6925e2b9be859290754fb6e34b5e0b4da"
+      "source_sha256": "f4d621141e20294c00ebf17a62164c2ed500a2b11575dcb7d9715de91c00cbe8"
     },
     "daiqianfen": {
       "gloss": "Account with a thousand followers",
@@ -1203,7 +1141,7 @@
       "mechanism": "Comparable to the roles described by the Chinese terms fleet and corporate account. A financial drop is a bank or e-wallet account that can receive transfers; a logistics drop is a parcel-receiving address. Offers are categorized by country and institution and often bundled with proxy KYC verification.",
       "ambiguity": "Drop is extremely common in English, including drop price and drop link; assess qualifiers such as account and service.",
       "example": "KYC / drop service.",
-      "source_sha256": "fc03f8834e0400afa7d76b34997a9cba9444bd7c24908429bb71dbd410d1ba99"
+      "source_sha256": "1a45dd2b79753e56f221c8b3ee7dd13bd33131f7d07240cbd277c61cf8abe293"
     },
     "drop2": {
       "gloss": "Order placement or completion",
@@ -1211,7 +1149,7 @@
       "ambiguity": "English drop can mean a decline, a release or leaving information; other-language communities also use DROP. Price drops, requests to leave offers and dropshipping are not automatically this sense. Brazilian card-data or proxy-ordering context is needed.",
       "example": "Drop on [food-delivery platform], family.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "f5c7fefbdfab313a5fb96469dea16b0c62ffc1cdd0de1803a8b35ad4a686e3e1"
+      "source_sha256": "e6ac925d6e0a2baed5df214908f726c55b5a4b5bf2a7d02d276d832d314dc9dc"
     },
     "duanhui": {
       "gloss": "Name-phone-SMS data bundle",
@@ -1252,7 +1190,7 @@
       "definition": "Bank-card magnetic-stripe track data, often sold with the cash-withdrawal PIN as dumps + PIN.",
       "mechanism": "Unlike CVV data used for online payments, magnetic-stripe data can be written to blank cards for in-person payments or ATM withdrawals. Bundles including a PIN command substantially higher prices; downstream uses are in-person card fraud and cash extraction.",
       "example": "Dumps + PIN, Track 1&2.",
-      "source_sha256": "a269aa1c238772cf5bfa9163d720582a440d3d590271e3d61b2b219fb3053094"
+      "source_sha256": "0898b6284c94952a23055aa8b2ee91a2b7a684e17b706417093d1995aebbbe89"
     },
     "duxiangfujie": {
       "gloss": "Exclusive reusable verification number",
@@ -1298,35 +1236,27 @@
       "example_note": "No publishable example containing this term has yet been obtained.",
       "source_sha256": "408880f982e14adcceb309b9a8d23f405619406572c567e6739009fafd67fb49"
     },
-    "escrow": {
-      "gloss": "Third-party transaction escrow",
-      "definition": "Third-party transaction escrow, equivalent to the Chinese expression zou danbao.",
-      "mechanism": "A default transaction method in English- and Russian-language account markets. Nearly every listing states whether escrow is accepted; the buyer usually pays the fee. Escrow+ indicates that the seller agrees to escrow.",
-      "ambiguity": "Escrow is a legitimate financial arrangement in real estate and international trade. Its use in account trading retains the literal third-party guarantee meaning and has no discriminatory value alone. Combine it with account listings, escrow+, guarantor identifiers or escrow fees. It is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "Escrow+ / Escrow deal",
-      "source_sha256": "af1957fa461a919d60c9334fc30b7dd2d960e9cd17ee5b64544d8d15a9d52cf8"
-    },
     "esquema": {
       "gloss": "Scheme or workaround",
       "definition": "A frequent term in Brazilian illicit or gray-market contexts for a saleable, repeatable cheating scheme, arbitrage method or bypass process. Chinese equivalents include a scheme or method.",
       "ambiguity": "Also means a diagram, outline or plan. “New scheme” or “private message” alone does not establish fraud; identify the object, conduct and rule violation.",
       "example": "I have a new scheme for [platform]; message me privately.",
       "region": "Brazilian payments and ride-hailing ecosystem",
-      "source_sha256": "a4121acd1566f4c8e4bf0fd9ad0503edbe7ef17ae5d79dbbd1fcf4589b109be7"
+      "source_sha256": "fac75c1a774fc3debeb27ca3ddd7d5f4fdc5ef3e7b57147b90649d8e4bc58638"
     },
     "esquemadeaprovacao": {
       "gloss": "Payment-approval bypass package",
       "definition": "A fraud package aimed at platform payment review, combining a credit card and a claimed review bypass. Chinese equivalent: payment-bypass scheme.",
       "example": "CC + approval scheme — [food-delivery platform], R$35.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "ef42152ee5bb4a6e0f74a2bac6f6e56ed0738d0324b97fe30dc89e9574993e17"
+      "source_sha256": "7c70c61731b4766af616c33f294fd17230c96bcfa1a336266cb1554793caa519"
     },
     "esquemalindo": {
       "gloss": "Advertised easy-profit scheme",
       "definition": "A sales phrase in illicit tutorials for promotional arbitrage or discounted proxy ordering, emphasizing easy profits without spending one's own money. Chinese equivalents mean perfect scheme or fraud method.",
       "example": "BEAUTIFUL SCHEME! NO MONEY NEEDED.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "883057a8609fda06a1a6d7c8bb3ed09d8a0b4057e0bc24c8b58c7afaa6affc3a"
+      "source_sha256": "e141487fa7bc74fe99441d9353839df887ad396806412c038d08253dd9681ea0"
     },
     "estorno": {
       "gloss": "Refund or accounting reversal",
@@ -1335,7 +1265,7 @@
       "ambiguity": "Ordinary refunds, accounting corrections and victim complaints use estorno. The word or a refund request alone does not establish wrongdoing; distinguish victim accounts, platform handling and illicit-service offers.",
       "example": "[Food-delivery platform] account with an order paid by instant transfer; contact me for a refund, split 50/50.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "31e13a89fb6d9650a5fa841b552850f450630170351c0900c0dd8d4f28b97eea"
+      "source_sha256": "813f9e435de6af086bbb834210cb44329ae90dd01782f94800492b10fcedbc11"
     },
     "esuopei": {
       "gloss": "Abusive compensation claims",
@@ -1343,7 +1273,7 @@
       "mechanism": "Uses defined target selection, such as ingredient lists, standards and brand authorization, plus complaint channels and scripts. Simultaneous pressure on regulators and platforms is intended to raise payout rates.",
       "ambiguity": "Legitimate consumer rights claims and regulatory complaints are excluded. Assess whether conduct is systematic and compensation is its sole purpose.",
       "example": "[Complaint issue] abusive compensation claim | feels like professional compensation hunting.",
-      "source_sha256": "36b1f34ce8aeca2f30657aabeef02fff626ac76d43dd17bb66c69917c0895941"
+      "source_sha256": "5be6fe4e594d463266977e8405af541e93e9ab12ec1e822c0352ce684c7c5d4c"
     },
     "fache": {
       "gloss": "Starting a batch of work",
@@ -1399,7 +1329,7 @@
       "mechanism": "Pitches emphasize interest suspension and customized installments, demand upfront fees and often provide complaint templates or encourage disappearance. Financially stressed borrowers face further loss. Most observed mentions are anti-fraud education or consumer complaints exposing the services, rather than advertisements.",
       "ambiguity": "Licensed debt negotiation, legal aid and reporting on abuses use the same terms; they are not standalone risk signals.",
       "example": "Under the banner of debt negotiation and resisting collection | claims to handle arrears but requires advance payment.",
-      "source_sha256": "924918897838ece20b0c944cc7c1129dbd4183cfe6472cb8b4f5764f95b64930"
+      "source_sha256": "0f4fb31c3a06609237dfb17ed5ba88ce1fdbac1ec12e9bce4610ef5b7969d671"
     },
     "fangfeng": {
       "gloss": "Ban and warning avoidance",
@@ -1407,7 +1337,7 @@
       "mechanism": "Flagged landing pages and promotional links lose distribution reach, creating demand for “anti-warning” and “undying link” services. Domain rotation, intermediate redirects and benign-page disguises prolong availability. Dedicated landing pages and exclusive short links meet the same demand.",
       "ambiguity": "Legitimate hardening against mistaken bans is also described this way.",
       "example": "Independent ban-resistant persistent links | exclusive official short links, [channel] volume and referral growth | ban-resistant sales-call SIMs.",
-      "source_sha256": "3cfb2c3b909726193953ffde2bb3692ad32859183a9faeeaa3d7269deb03a9b2"
+      "source_sha256": "4df9d827759d7acbed5b16c10d7d7dbe3b6a691639ac44394806635569e5d7e6"
     },
     "fangfengkong": {
       "gloss": "Risk-control evasion pacing",
@@ -1415,7 +1345,7 @@
       "mechanism": "Behavioral evasion complements text obfuscation: instructions prescribe minimum intervals, gradual action and warnings that a step may otherwise appear abnormal. They indicate that frequency and sequence thresholds have been mapped into operating procedures. For defenders, these guides can reveal that existing thresholds have been reverse-engineered.",
       "ambiguity": "“Gradually” and “take it slowly” are ordinary expressions widely used in parenting, exercise and industry commentary, with no discriminatory value alone.",
       "example": "Leave an interval to avoid risk controls / proceed gradually and slowly, otherwise an abnormal status will appear.",
-      "source_sha256": "49c4cebc0b0aabbb53336ff3da4e477c4fdd682b0bf6341da36f96634247773c"
+      "source_sha256": "ed5a870f1bb242c55aa126c1f4991c1dee30a71b9379ae5d0725ea393e4f98ea"
     },
     "fangguanlian": {
       "gloss": "Isolated browser-fingerprint environment",
@@ -1485,7 +1415,7 @@
       "mechanism": "“Internal refurbishment” is offered alongside shop checks, recovery and appeals, with promised turnaround times and claimed internal platform access. English-language communities use Remap for the corresponding service.",
       "ambiguity": "Ordinarily means refurbished goods or devices, common in consumer complaints. This sense concerns relisting old links and needs listing, ASIN or publication context.",
       "example": "Direct internal listing refurbishment; feedback within 24 hours.",
-      "source_sha256": "7b9cbdf100542f6011c5efe36c75e1e699670d75cf7dc1f827f1a55258bebfa6"
+      "source_sha256": "7c58ab4b5b63f9497b54e37eb63d4c2c770ffd263e58d954c378e251bc1d337e"
     },
     "farenbulianxi": {
       "gloss": "Original representative will not intervene",
@@ -1561,39 +1491,13 @@
       "example": "FOLLOWERS [short-video platform] / [social platform] FOLLOWERS, LIKE, COMMENT.",
       "source_sha256": "52ba18581b2b192c864559079b705d04dcf21116ed3d96210b4752c4a9cfd0f9"
     },
-    "forrent": {
-      "gloss": "Discount-account rental",
-      "definition": "Per-use rental of claimed-discount or frozen accounts to multiple users for price comparisons or ordering, with explicit renter limits and fees.",
-      "mechanism": "Account supply shifts from outright sale to rental: providers charge per use, cap renters (for example at five) and advertise “fresh claimed” accounts. Renters check personalized prices or check out. Ordering, discount caps and frozen-account replacement terms share this ecosystem, spreading account-control risk across parties.",
-      "ambiguity": "Ordinary English for housing or vehicle rentals. The relevant distinction lies in the object, such as discount/frozen accounts. Only combinations of rental, account and renter limits are informative; it is ecosystem vocabulary, not a semantic shift.",
-      "example": "Open for rent · frozen account · 5 renters only · fresh claimed.",
-      "region": "Philippine resale communities",
-      "source_sha256": "f2fc5dc18f518542b6669767efbb63c90e975fd15dac593e55bd8e06150abeba"
-    },
     "fragment": {
       "gloss": "Anonymous virtual number",
       "definition": "An anonymous virtual number purchased through a blockchain platform, enabling messaging-account registration without a SIM card or conventional mobile number.",
       "mechanism": "Avoids the link between real-name phone registration and an account: cryptocurrency-purchased numbers unassociated with a natural person are described as preventing tracing through the number. This is an alternative to SMS-reception services and is advertised in account and escrow trading by price tier.",
       "ambiguity": "Fragment is an ordinary English word common in technical and literary contexts, often unrelated to anonymous numbers. Price and account-trading context are needed.",
       "example": "FRAGMENT $10.",
-      "source_sha256": "cba98130f20f366c4cd70567b8bec6f380771466e3c8145dd1fafb57f2df8e74"
-    },
-    "fresh": {
-      "gloss": "Previously unused data or accounts",
-      "definition": "Data or accounts released for the first time and not previously used by others.",
-      "mechanism": "Corresponds to Chinese first-hand stock. Freshness directly affects success rates and prices, since repeatedly resold card data and credentials are likely invalid or flagged by controls.",
-      "ambiguity": "An everyday English word common in food and content contexts. First release or unused is also literal usage, as in fresh account; the aliases new and first hand are similar. The word alone has no discriminatory value. Combine it with SSNs, card data or account sales; this is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "Fresh & New SSN / FRESH SELLER",
-      "source_sha256": "a4bfc63b85463a62c4163f9a6e76cce418ee0898ce8f2bf5ea73e36223432f87"
-    },
-    "frozen": {
-      "gloss": "Frozen account status",
-      "definition": "An account frozen by the platform; replace if frozen is an after-sales replacement promise.",
-      "mechanism": "A core warranty term in account trading: refund or replacement if frozen transfers freeze risk to the seller, often listed with verified and confirming. Frozen discount accounts may also be rented per use for price checks, called rent frozen account or rent elsa, or supplied as bulk-order gifts.",
-      "ambiguity": "An ordinary English word for freezing, frozen food or frozen funds, with no discriminatory value alone. Require account-trading context such as refund/replace if frozen or discount specifications. It is market vocabulary rather than a shifted slang meaning.",
-      "example": "Replace if frozen.",
-      "region": "Philippine resale communities",
-      "source_sha256": "25b6c7f79fe5303035a65807fe7abe1a5fb102a2859e5e9987deccab675ac111"
+      "source_sha256": "8ba938dad65409ee99cc10ef6cf806cfd8e0f21ae72e7b9632cc5cf778c869df"
     },
     "frp": {
       "gloss": "Factory Reset Protection bypass",
@@ -1632,7 +1536,7 @@
       "mechanism": "A service in illicit cross-border store operations, used to seize listing control or evade brand-association review, often bundled with listing renewal and internal-channel services.",
       "ambiguity": "Ordinary brand upgrades and rebranding use similar language; require listing or registration context.",
       "example": "Internal brand change; feedback the same day.",
-      "source_sha256": "33ceb663323a23bd71f326e405da144855ac9682ccb956e3a99434106a679a35"
+      "source_sha256": "ad845f23b1e9d6cb563a360500d2effeb2105b7aa4d86c553c46f88b88ef4fc6"
     },
     "gaizhangshebao": {
       "gloss": "Stamped social-insurance record",
@@ -1701,16 +1605,7 @@
       "mechanism": "Accounts may be recovered or banned by platforms. One-month or login warranties reduce buyer concerns. Warranty length affects pricing and reflects the seller's expectations of account survival.",
       "ambiguity": "Garansi is an everyday Indonesian word for product warranties, common in retail and e-commerce, with no discriminatory value alone. Combine it with account or tool sales, garansi login, or warranty-based pricing. It is ecosystem trading vocabulary rather than semantically shifted slang.",
       "example": "Our account has a one-month warranty",
-      "source_sha256": "28104f8da79783f990e0b343ad2317ac4ea5a00da0430019a6f28b33b9f56aaf"
-    },
-    "gc_tl": {
-      "gloss": "Private transaction group chat",
-      "definition": "In Philippine online trading communities, GC abbreviates group chat and refers to a private group used to conduct transactions.",
-      "mechanism": "Public posts show specifications and prices. Having a GC is presented as evidence of credibility because groups contain deal feedback and receipts. Checkout slots and order communication are also handled there, paralleling public/private group layers in Chinese communities.",
-      "ambiguity": "The same abbreviation means gift card in English-language card-fraud circles, a completely different sense. Determine language and context. Group chat is also an ordinary Philippine internet abbreviation with no shifted meaning or risk value alone. A number directly followed by gc in discount-account quotes, such as 120gc, is a price label, not group chat.",
-      "example": "WITH GC | DM if you want to be added to the group chat.",
-      "region": "Philippine resale communities",
-      "source_sha256": "24c63834ffb175756231dbcb55cbb614500df0bde922147bdfb8ba34b3ba4df4"
+      "source_sha256": "153ae03256e19d5662f3ccbae3cd8cec905522906c19673f5e8173f1b411f1c5"
     },
     "genmai": {
       "gloss": "Selling on another seller's listing",
@@ -1747,7 +1642,7 @@
       "ambiguity": "GG also occurs in gaming, ordinary abbreviations and longer strings. Require Brazilian card-trading context. The form alone proves neither validity, a high limit nor an unauthorized payment.",
       "example": "I only work with GG, high limit.",
       "region": "Brazilian payments and ride-hailing ecosystem",
-      "source_sha256": "e6cba69b2f11c8e7bfe8806639976b343a6a99a31bec74dac74c38104fb54bec"
+      "source_sha256": "38744703dd383c74c0a702758e955803e1cefc5bedd34ae73977573294304830"
     },
     "giftcard": {
       "gloss": "Gift card cash-out vehicle",
@@ -1755,7 +1650,7 @@
       "mechanism": "Unauthorized card purchasing power is converted to gift cards, then resold at a discount or redeemed with merchants, breaking the visible link to the original transaction. Corresponds to gift-card exchange and redemption terminology in Chinese.",
       "ambiguity": "A legitimate retail product, overwhelmingly mentioned normally in shopping-app wallets and promotions. As a product name it is only a contextual signal; require cashout, exchange, redemption or discounted-buyback quotations. GC in Philippine online-trading communities usually means group chat, not gift card (see GC).",
       "example": "[Exchange category]: gift cards.",
-      "source_sha256": "3b869f70ad926495cfcca5bcdf1c120a0b432077062a4c63f578a09d1fc00133"
+      "source_sha256": "35e5c566ef88ee48353649833e134d48837ae18c04bd8f01aaa8be0e38563e47"
     },
     "goldcomsaldo": {
       "gloss": "Gold-tier card with a balance",
@@ -1763,14 +1658,14 @@
       "ambiguity": "Tier and balance are ordinary financial descriptions. Neither establishes stolen-card use or easier passage through payment controls; assess the card's source and transaction context.",
       "example": "Gold card with a balance works on [platform].",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "2c64a4441de2ffa9a7fcae3195f09e549b56d58cf178c1c76819a1a78db58bd3"
+      "source_sha256": "b518a4d34717b6c6436d74c1f4fc21a97582c27bc7ef379dc32cec1d0474c13e"
     },
     "golpe": {
       "gloss": "Fraud or scam",
       "definition": "A broad term for fraud methods in illicit communities, common in malicious-refund discussions and tutorial sharing, and also used to expose scammers within those groups. Chinese equivalents mean fraud or scam.",
       "example": "[Food platform] #scam #refund.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "e930f1cfcb33b7b88a58389af880246c9d3067e8375320d6c53160ec37893ba9"
+      "source_sha256": "16eb7a158f60e035a7d1c2ef53f2dac5640fea9ee47c346491bb625e5cd4a966"
     },
     "gongan": {
       "gloss": "Law-enforcement system information lookup",
@@ -1807,7 +1702,7 @@
       "mechanism": "A tiered structure: public groups attract traffic and carry advertisements, while private groups conduct trades and sensitive exchanges. Public groups are more visible but offer less substantive information.",
       "ambiguity": "Aliases include extremely common words such as channel, large group and private group, creating wide false-positive exposure. The specific term “公群” is more characteristic of this ecosystem; generic forms require escrow, deposits or directory context.",
       "example": "Exchange-service public groups / this group’s business.",
-      "source_sha256": "41c2a30a6c962a3a2e3030068e6af56ed227a4c1e81f4997c2bf0751473eba7b"
+      "source_sha256": "02033eb87be261796a58bc4e598f7ac34600220ccda5eeea13f71bf3aa21a2cd"
     },
     "gongqunbaobei": {
       "gloss": "Public-group transaction registration",
@@ -1836,7 +1731,7 @@
       "mechanism": "Groups and channels organize listings by supply and demand to match needs and stock quickly. Escrow providers and advertising placements often operate alongside them, forming a market-like trading venue.",
       "ambiguity": "Supply and demand is ordinary economic and commercial language. Assess co-occurrence with escrow, channels, resources and similar terms.",
       "example": "Offering: [chain brand] stored-value-card redemption; contact privately / Advertising slots for all digital-resource supply and demand",
-      "source_sha256": "fd970ae2c3e76ffca63ef6d8c3e5cffaa341168b66b402749144e43034254bb2"
+      "source_sha256": "21e655d1dd3e6a4403becb013c4722cf896557f1e2eeb1e343fdfa0c7fe3ff4b"
     },
     "gongya": {
       "gloss": "Posted group escrow collateral",
@@ -1878,7 +1773,7 @@
       "mechanism": "A risk-status term for account assets. It leads to services for inaccessible dashboards or brand-registration cancellation and can trigger warranty terms.",
       "ambiguity": "General colloquial wording also describes broken devices or service outages; require account or shop context.",
       "example": "Shop suspended and dashboard inaccessible; brand registration can be canceled.",
-      "source_sha256": "871c38c030808d4aead3f5cd62ecf33eb282a98cc8a85f54b47b7f456f81a18c"
+      "source_sha256": "eb02f17cb8a4aad60b1ae329d84d32700a064fbaca1cbebd9772604d984e08c1"
     },
     "guangdian": {
       "gloss": "Fourth-carrier SIM resources",
@@ -2037,7 +1932,7 @@
       "mechanism": "A continuum runs from individual savings to bulk arbitrage. The same tip can be used by ordinary consumers or executed systematically by organized groups. Assess volume, account networks and resale monetization.",
       "ambiguity": "Most mentions are ordinary consumers sharing ways to save and should not all be classified as illicit or gray-market activity.",
       "example": "Discount tips and bargain harvesting / bargain-hunting squad.",
-      "source_sha256": "82bbd62040d7ff89c08bc3397b37fcaef17d4b67b2be96bffbf59297e2e19feb"
+      "source_sha256": "dfb0aa0716016bebbac8fb0d85f0fe208cd8af974e2d30955053e2a6fd0b6cef"
     },
     "heidan": {
       "gloss": "Withholding an earned commission",
@@ -2059,7 +1954,7 @@
       "mechanism": "In illicit lending, accepting adverse-credit applicants attracts high-risk customers. Recruitment claims accepting adverse credit, records and tattoos signal no entry threshold, often in jobs seeking to avoid traceability and related to nominee demand. A clean person can be more valuable because there are no inquiry records.",
       "ambiguity": "In household-registration contexts, it means someone without registered residency and is common in social news.",
       "example": "Adverse credit ignored, simple review | Recruitment: adverse credit and criminal records accepted.",
-      "source_sha256": "a8643ed8b01698dbbc9068f4ca21e22179aadc7fd0a3c08b4dd88bf5fab9922a"
+      "source_sha256": "68f90d16c1c31512f094c47ea08d96360325b8115c763d7ce9fce4bdcdb8ca8b"
     },
     "heipingtai": {
       "gloss": "Platform withholding users' funds",
@@ -2067,7 +1962,7 @@
       "mechanism": "Exposure channels serve victims seeking help and warnings, while operators use them to select counterparties. Their existence reflects frequent breaches within the ecosystem and a need for a dedicated reputation mechanism.",
       "ambiguity": "Victim complaints and media reports mention the term frequently; the speaker is often the harmed party rather than the perpetrator.",
       "example": "Rogue-platform exposure | Platform exposure | [Region] casino.",
-      "source_sha256": "d8d389e73232ab825485610ab085f576f88115b8e9eb9b8c273d0e35243306ac"
+      "source_sha256": "3bf85c565c1e3d78b71ac0d47d61cb95109af10cac9def9b9391ece7845abd9c"
     },
     "heiu": {
       "gloss": "Illicit-source stablecoins",
@@ -2142,7 +2037,7 @@
       "mechanism": "Low-price proxy ordering accepts consumer orders and fulfills them with arbitrage-acquired coupons, spending allowances or employee benefits. For the platform, subsidies reach people outside the intended target group.",
       "ambiguity": "The Chinese word can praise a hardworking person or criticize platforms selling access indirectly. This sense is a commission-taking intermediary using channel-price differences; assess proxy buying, markups or eligibility.",
       "example": "No need to pay high prices or wait for scalpers.",
-      "source_sha256": "ef6e6f6d623f303f60d871aa9a965b7d43fc00d1b6f6fb38e37fd7efe1470c98"
+      "source_sha256": "fbeb4a7aa3eb9bc477a4e4a28cb109fb2489ac5df64fc31fe14ec8f143e9b995"
     },
     "huanzhuti": {
       "gloss": "Changing the registered business entity",
@@ -2198,7 +2093,7 @@
       "mechanism": "Unlike a fee rate, this expresses the amount returned per unit of funds, with higher numbers favoring the sender. Advertisements pin rate ranges and state eligible categories, such as excluding the highest-risk business. Rates vary by business type and risk level.",
       "ambiguity": "Exchange rate is a standard term in foreign exchange and international trade and extremely common in financial discussion.",
       "example": "Pinned exchange rate [range] | Rate [value], excluding the three illicit categories",
-      "source_sha256": "0e4382d4a1dc35788e3328decc10eabc24d46bf8eb251f07bc52c7be29f8ae93"
+      "source_sha256": "1529b38a6528dfabc7ea3a450cb35dcbef5514a8f6dbb9436916e3d02a95b878"
     },
     "huilvcha": {
       "gloss": "Exchange-rate spread",
@@ -2227,7 +2122,7 @@
       "mechanism": "The cash-out endpoint converts promotional value into cash. Buyers then sell or redeem the goods through ordinary channels, completing the described laundering of funds.",
       "ambiguity": "The word is widely used in legitimate secondhand buyback and environmental recycling.",
       "example": "Buying back credit limits from major platforms",
-      "source_sha256": "f0bcab4e20b848b92e92984e3ce2d3088e3c08ae21779c3817dfff18beaa2223"
+      "source_sha256": "1c8bb01c7c6845b4d116ec67ee5422afe7b62dcb19a54c25c2ae544b73143231"
     },
     "huishouqun": {
       "gloss": "Buyback price-quotation group",
@@ -2243,7 +2138,7 @@
       "mechanism": "At the end of a cash-out chain, goods, gift cards or phone credit obtained through stolen-card use or low-price acquisition are converted into stablecoins and transferred out, severing links to the original transaction.",
       "ambiguity": "Distinguish this from ordinary digital-asset exchange by checking for physical goods, cards or payment codes as cash-out assets.",
       "example": "Search terms: physical goods to USDT / [Collection services]: payment-code receipts to USDT",
-      "source_sha256": "131fcc885964cdf97d7a09072625dfb2806f3674d9e4122b1be3557278b83011"
+      "source_sha256": "9e5fcebc75d65e143d22ca9c498821f4a3f6ccf29db6fccd2b1d4100a421c03c"
     },
     "huixiang": {
       "gloss": "Home-return-permit verified account",
@@ -2310,16 +2205,7 @@
       "mechanism": "Cross-border illicit funds require accounts that can receive euro wire transfers, creating a market for verified neobank accounts. Advertisements label country codes and IBAN specifications and use escrow intermediaries. The traded assets are personal accounts opened through identity misuse or transferred to others; this does not implicate the financial institutions themselves.",
       "ambiguity": "IBAN is a standard international account-number format widely used in legitimate transfers, salary receipt and account opening. Verified bank and EU bank account are literal phrases with no discriminatory value alone. Combine them with country-based sale quotes, escrow or delegated KYC. This is ecosystem trading vocabulary rather than semantically shifted slang.",
       "example": "DE IBAN / [Payment platform] IBAN",
-      "source_sha256": "c54d9a94143b4d87d3e0ead4f2506bc11796a5203a677ec90d8c909c67468472"
-    },
-    "insider": {
-      "gloss": "Claimed platform insider service",
-      "definition": "Someone claiming access to internal platform tickets, offering per-task services such as brand changes, violation removal and internal-note lookups.",
-      "mechanism": "It commercializes platform governance privileges by recruiting current or former employees for ticket operations, with sellers paying for results. It corresponds to the Chinese term for a corrupt insider in cross-border seller circles; most self-described insider services cannot be verified.",
-      "ambiguity": "An ordinary English word for an inside source in business; its appearance alone is not a risk signal.",
-      "example": "Looking for a [commerce platform] manager / insider.",
-      "region": "Cross-border e-commerce seller communities",
-      "source_sha256": "8fea2835a22210b92150849674eeda481388e2de0f296727b0972260bc206c3f"
+      "source_sha256": "17ec0a8f9f92f315829c176a2ad559fe2fa102d7bf4c4e567a95f1e58a59dc23"
     },
     "japri": {
       "gloss": "Private message or contact",
@@ -2327,7 +2213,7 @@
       "mechanism": "Offers are posted publicly and deals move to private chat. This produces a standard anti-fraud warning that administrators never message first, countering administrator-impersonation scams.",
       "ambiguity": "An everyday Indonesian internet abbreviation equivalent to PM/DM, used in shopping, communities and customer service, with no discriminatory value alone. Require trading announcements, administrator warnings, or account/tool sales. It is market vocabulary rather than shifted slang.",
       "example": "INTERESTED? MESSAGE THE ADMIN / Admins will NOT message first.",
-      "source_sha256": "8d4cc115daeb9499aeabdae0b96d91b5824cc897b5646b978775c66678e8fb3f"
+      "source_sha256": "7bcb613b86e80015f8923f2709d17e83291e44a5df476e637af8fec4fdccace4"
     },
     "jasarekening": {
       "gloss": "Bank-account opening service",
@@ -2358,7 +2244,7 @@
       "mechanism": "Trading groups become brands that can be impersonated. Third parties maintain navigation lists, warning that groups outside the list are fake and updating it in real time. Non-escrow groups are listed separately, while groups call themselves official. This is a third layer of trust infrastructure: deposits support performance, escrow supports delivery, and directories support identity. These mechanisms arise within the ecosystem rather than from platforms or law.",
       "ambiguity": "Official group and navigation are common in legitimate communities and products; require context such as fake groups or escrow.",
       "example": "Warning: all groups outside this directory are fake public groups; list updated in real time | This is the [project] official group.",
-      "source_sha256": "d28158604a4235d4b30b02475c1943c272a3c8896b97cba3643ac7733a4aa9c7"
+      "source_sha256": "b9f46985c6f52fcbffed0b146b819abe9647e0fb7f1c43b009d4942ac3f2c135"
     },
     "jiaka": {
       "gloss": "Adding card or SIM supply",
@@ -2573,7 +2459,7 @@
       "mechanism": "Abuse includes invented quality complaints, bulk claims and organized instruction in complaint scripts. It can combine with tenfold-compensation demands and complaint remedies into an abusive-claims chain.",
       "ambiguity": "The term appears extensively in platform rules and legitimate consumer complaints.",
       "example": "Full order refund without return / [Requested remedy] Refund only.",
-      "source_sha256": "0250e09b1d1e3cdf011a887874175eebee6173710949b5d8b2e70739673ae9b2"
+      "source_sha256": "fa0093f64e3aa5b802ff7f86760737a00402abfc4b1351899c43fb54aa7bf6b2"
     },
     "jinxian": {
       "gloss": "Intercepted interested-customer leads",
@@ -2595,7 +2481,7 @@
       "mechanism": "Appears in sales descriptions of companies, corporate accounts and stores. Clean or entirely clean status is a pricing factor; promises of a normal company or no contact from its legal representative reduce buyers' concerns about later risk.",
       "ambiguity": "Performance is ordinary human-resources language; assess combinations with clean, entirely clean or entity.",
       "example": "Clean performance record / Company normal / Legal representative will not contact you.",
-      "source_sha256": "b695cff1a2c6ddcf172052f93a8d7163c037e74b288629d9effc02154d43daa2"
+      "source_sha256": "697d5967893aa8ce1b8e5b0104c0c6b07ff59cd935360d2ce4689b7aba5b5579"
     },
     "jixiaofen": {
       "gloss": "Seller-account health score",
@@ -2822,7 +2708,7 @@
       "mechanism": "Exchanges, cloud services and cross-border payment providers widely require KYC, making verified accounts a commodity. KYC services and proxy verification are priced by platform and country.",
       "ambiguity": "Compliance practitioners and product documentation use this neutral professional term extensively.",
       "example": "KYC service / Global verification; domestic and overseas proxy real-name verification.",
-      "source_sha256": "513e3dd61d4a6a7d38005c2ca73b5950cdccbceed0b83dccb4fe100f74593009"
+      "source_sha256": "9ff60294e926ba9d11433d968143800ee97ee5ac48f39d19366630e64855b5c7"
     },
     "kycvendor": {
       "gloss": "Identity-verification provider specification",
@@ -2830,7 +2716,7 @@
       "mechanism": "Exchanges, gambling and payment platforms outsource verification, so the provider passed becomes an account-pricing parameter. Sellers list multiple names to describe compatibility. For defenders, their appearance in sales advertisements signals targeted interest in the verification process.",
       "ambiguity": "Sumsub, Onfido, Persona and Blockpass are legitimate provider names, not slang. They appear in compliance, product and recruitment contexts. Treat them only as contextual co-occurrence signals alongside account sales, proxy KYC or exchange/gambling-account quotes. A black-market mention does not establish any product defect or constitute an assessment of the provider.",
       "example": "Casino KYC Sumsub + / SUMSUB/ONFIDO/PERSONA.",
-      "source_sha256": "0af405b532d8a0e2607526f0b70dd880c273be68e2e2869adeabc38841f74389"
+      "source_sha256": "ff3ef7049cf48bd9fa51ab03651df4fdf3d76fd57c42208b165f98549d015fcb"
     },
     "laijiudinge": {
       "gloss": "Fixed credit limit on arrival",
@@ -2971,7 +2857,7 @@
       "mechanism": "First-hand material is newly leaked and unused, commanding the highest price; conventional material has been resold repeatedly. Downstream uses include unauthorized charges, scam targeting and bulk login. Sources include database leaks, individual victims, e-commerce customers and hijacked traffic. Origin determines fields, uses and the defensive intervention point, often offering more actionable information than freshness.",
       "ambiguity": "料 is extremely common for materials or ingredients in manufacturing, food and construction. Single-character matching is nearly unusable; require compounds such as first-hand, conventional or database material.",
       "example": "Search “latest data pays a high unit price” | online-loan collection data, directly supplied by the operation.",
-      "source_sha256": "6be4af6bb2a6e610078f07c6f27f5f51c6dd747292b5a7b370deabbd8e3f37db"
+      "source_sha256": "a6203a320446c68d8492084bf349f9dcd02510075a19c10bbbf0be2669f3fdc1"
     },
     "liaoshang": {
       "gloss": "Personal-data supplier",
@@ -2979,7 +2865,7 @@
       "mechanism": "One supply-side role alongside card, account and code sellers, each handling a resource type. Firsthand supplier claims ownership rather than resale and is an important pricing assurance; buyers prioritize such suppliers.",
       "ambiguity": "Ordinary terms for raw-material or fabric suppliers can contain the same characters.",
       "example": "Firsthand data suppliers preferred | Firsthand data supplier for all industries.",
-      "source_sha256": "754cd39c51e8aa5f3fc1701fd2712cf5966ef34e23a574c74c3927b1fe81bec0"
+      "source_sha256": "5d3900f725c372553762261a1ffda714e7b191a2e8502d4a0b134e09d2e330a3"
     },
     "liaoziduiwei": {
       "gloss": "Data matching buyer requirements",
@@ -3038,7 +2924,7 @@
       "definition": "An account that can be linked to a third-party payment app and then used to transfer funds out.",
       "mechanism": "Some digital-bank accounts can connect to peer-to-peer payment apps, creating an outgoing transfer route. Linkability becomes a key account-product specification, offered alongside transfer services.",
       "example": "[Digital bank] Linkables / [digital bank] TRANSFERS.",
-      "source_sha256": "a403cc2aa53eee7ac43057734e13555cb19e0017bff627f3b257796c45803ec5"
+      "source_sha256": "041dd62a5c64850f5802a187a918552e73991bc50fd45809a4ef0f6e7dad3165"
     },
     "liuka": {
       "gloss": "Retained SIM for repeat codes",
@@ -3086,7 +2972,7 @@
       "ambiguity": "Almost no risky examples occur in the observed material; most are ordinary consumer deal sharing. Loot also means rewards in games. It should not be used alone as a risk signal.",
       "example": "LOOT 382/- | 90% OFF",
       "region": "India: e-commerce deal communities",
-      "source_sha256": "2f6ad55c36262948de04e1a6eadd0d43d12e77238dcd342ba8af9faf97860f08"
+      "source_sha256": "f00558d520961a5d7618c0ee2e66d6bf9c902d1537f503bacd8110148865f043"
     },
     "loudong": {
       "gloss": "Pricing or promotion loophole",
@@ -3094,7 +2980,7 @@
       "mechanism": "Unlike software-security vulnerabilities, this includes mispricing, uncapped promotion stacking and failed rule exclusions. Communities order rapidly and in volume before platforms correct prices or cancel orders. Outbreaks often coincide with campaign-configuration changes. 漏价 abbreviates 漏洞价 and also appears as “lou价,” often with gift resale quotes to express net cost after gifts.",
       "ambiguity": "漏洞 is standard security/software vocabulary. “BUG price” can also be ordinary appliance group-buy marketing rather than a real flaw.",
       "example": "Loophole, order directly / hurry! Loophole price! Buy now!",
-      "source_sha256": "33faabf12f67c5c682140d9306ff23b8cc03afb462718d4ffad946feb652bf5d"
+      "source_sha256": "78cea3c85be59c677dbc3200d0029ccd0786bb47ed7cdbeff52d38c4652a7af6"
     },
     "ludhuo": {
       "gloss": "Bulk acquisition for resale",
@@ -3139,7 +3025,7 @@
       "gloss": "Code-operation crew",
       "definition": "A crew operating card resources in bulk, named by business type, such as redemption-code, ticketing-code or navigation-platform code crews.",
       "example": "Mobile code crew; passphrase; ATM withdrawal.",
-      "source_sha256": "2f6d6b3788627c31c9b5d85342e01271b9a6f1f28aa1a4ede3224f47473cfd7d"
+      "source_sha256": "0ae94823e8ccbdc6d6d66766af04ac4df18b4c3157e826b5bd8eae614fa0c687"
     },
     "magisk": {
       "gloss": "Android rooting and module framework",
@@ -3155,7 +3041,7 @@
       "mechanism": "Paired with the deposit system: inviting test orders or authenticity challenges presents verifiability as evidence of trust. Buyers use small tests to build confidence for larger deals. It is a self-developed trust check in a market without legal remedies.",
       "ambiguity": "The literal phrase laying mines is common in military, gaming and figurative contexts. Most mentions are ordinary; require testing, authenticity or transaction-verification context.",
       "example": "Deposits posted across the network; test orders welcome, authenticity guaranteed | Authenticity challenge tests supported.",
-      "source_sha256": "c37142d1f28c68dae411320c9b34cbe27e78f80ec47baa54f3fc7389d2efaa15"
+      "source_sha256": "a69535a705e348c9b40cd408480dc75ad63cf5b19f94fcc2c201f575be9e7110"
     },
     "maizi": {
       "gloss": "In-group contact and reconnaissance jargon",
@@ -3181,14 +3067,14 @@
       "mechanism": "The spread reflects funding sources: slow top-ups rely on discounted channels and bulk aggregation, often including funds of unknown origin; fast top-ups use regular channels. A common complaint is being promised fast credit but receiving slow credit. For laundering, top-ups convert money into virtual benefits.",
       "ambiguity": "Fast/slow battery charging is an entirely different, frequent false-positive sense.",
       "example": "Slow-top-up system: [price] per set | complaint: promised fast top-up, received slow top-up.",
-      "source_sha256": "8124918ed413de9c8c5db987540a37759a78e773f5d0a0c723fa7296cab53407"
+      "source_sha256": "d7131cbe781f42b02695568537d9421e59db91759b84ed4a024f381678513b07"
     },
     "mandacarrinhoedrop": {
       "gloss": "Send the cart for order placement",
       "definition": "A standard discounted-ordering workflow: the customer selects goods and sends the cart to an intermediary, who completes payment through fraud. Comparable to send the cart and complete the order.",
       "example": "[Food platform] 50% online; send the cart and place the order",
       "region": "Brazil: food delivery and ride-hailing ecosystem",
-      "source_sha256": "89214d0ec3d9fc295921d6cd405826e378e87afe43c0409022e6c4ca3ff61ff1"
+      "source_sha256": "5e162f1e1d72aaa6c3f35a5148858dbed28a3f9f539cad7b42282efc7577a9d6"
     },
     "mannian": {
       "gloss": "Account aged at least one year",
@@ -3235,14 +3121,6 @@
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
       "source_sha256": "4f20382eaa824e096009f055deede69ff3952b116a29a8a00822cd426f4d7f4c"
     },
-    "method": {
-      "gloss": "Currently working technique for sale",
-      "definition": "A specific currently effective technique sold as a product or tutorial.",
-      "mechanism": "Value depends entirely on freshness: a platform patch makes it ineffective. Advertisements emphasize working/tested status and name methods by platform. Community discussion can warn of a control gap on the relevant platform.",
-      "ambiguity": "An ordinary English word, including functions or methods in technical documentation. Selling a technique is still literal usage, with no discriminatory value alone. Require working/tested, unban/refund or pricing context; this is ecosystem vocabulary rather than a semantic shift.",
-      "example": "UNBAN METHOD / Tested, 100 percent working.",
-      "source_sha256": "077739ca797ed831f2d5892dc19cc1067be30961ce7252e6c3ef98ed50fc53a4"
-    },
     "mianbaka": {
       "gloss": "Access without removing the SIM",
       "definition": "Accessing geographically restricted overseas apps without changing the SIM card.",
@@ -3256,7 +3134,7 @@
       "mechanism": "Complements escrow by reducing transaction friction. Teaching-until-proficient promises often accompany tools and tutorials and imply practical guidance.",
       "ambiguity": "No-testing and after-sales promises are common in legitimate secondhand and e-commerce trades. The relevant signal is a bundle with escrow, posted deposits and authenticity guarantees.",
       "example": "No-test escrow / reliable protection and after-sales support.",
-      "source_sha256": "6041b837f229fc12f2cc8f15d473141d91ab1573013c8d4d036ce200b179c0a4"
+      "source_sha256": "95159c3205484daddf5345f3274de30fe797c8ac9a89164fa531635a0e61800a"
     },
     "mianfa": {
       "gloss": "Malware detection evasion",
@@ -3264,7 +3142,7 @@
       "mechanism": "Sold separately because it determines whether trojans and counterfeit apps can be installed. Bundled with remote control and landing-page customization into a malware creation, evasion, distribution and installation supply chain.",
       "ambiguity": "App hardening is also a legitimate mobile-security service commonly discussed by developers.",
       "example": "Direct Android app detection handling, hardening and evasion | remote detection evasion, server and landing-page customization.",
-      "source_sha256": "0ca236450906f0cab53d0ab399a9ca6279849d723bfff9651ae18e4c5b56d420"
+      "source_sha256": "2177a969a26e5e20834d9e322087d819c5cd535c4eb0a04ec9e3b66742c5f01c"
     },
     "mianfeimailei": {
       "gloss": "Free preliminary validation test",
@@ -3395,7 +3273,7 @@
       "mechanism": "The real source behind claims of government channels or internal data, and the prerequisite for whitelisting and forced activation. Institution labels, such as bank insider, present internal relationships as credibility.\n\nThese terms signal potential abuse of internal privileges beyond external attacks.",
       "ambiguity": "Internal channel is often exaggerated in ordinary marketing and brokerage, while anti-fraud content warns that such claims may be empty.",
       "example": "Bank insider | Data source: internal data source",
-      "source_sha256": "bc66edd6c0d0f284d87b222e2d3021cc49eb93e1a4a91a15c97e102d41deec89"
+      "source_sha256": "755e35b5fba2934df707d8d9114ee2341cf29e774cdd7bbb29825453cdb0258c"
     },
     "neimuliao": {
       "gloss": "Fabricated gambling or market tips",
@@ -3427,13 +3305,13 @@
       "source_sha256": "ebf750dc3d477a9f23ab008dbcc4e7fcbb9be63abe10479377b1a91d5e54a9eb"
     },
     "noaccess_tl": {
-      "gloss": "Account without its registration email",
-      "definition": "An account-sale delivery specification: the buyer can log in through the app or browser but does not receive the registration email. Many sellers allow binding the buyer's own messaging number, sometimes for an extra fee. With access includes the registration email and costs more.",
-      "mechanism": "Access mainly means access to the registration email. In the no-access tier it stays with the seller, leaving the buyer using an already logged-in app or browser; this tier is cheaper. Binding a buyer's messaging number may cost extra. With access transfers the email and full account control. An earlier interpretation that the seller keeps the account and orders on the buyer's behalf conflicts with examples explicitly permitting direct login; delegated checkout has separate open-for-CO wording.",
-      "ambiguity": "No access is common technical and permission language with no discriminatory value alone. Require discount specifications such as 428c or 205c, points or sale labels. It is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "60% (428C) — no access — cannot bind email | NO ACCESS, CAN BIND [MESSAGING NUMBER]",
+      "gloss": "Restricted account handover",
+      "definition": "A label in account-handover advertisements for a tier with restricted materials or linking permissions, even while the seller claims the account can be used in a browser or app.",
+      "mechanism": "The reviewed listings pair no access with browser log in, and with cannot bind email plus app open. It therefore cannot simply mean that the account is entirely unusable; the omitted permission object must be read from each listing. The text does not uniformly establish who controls the registration email, whether complete credentials are delivered, whether a new login works, or actual usability. With access is a contrasting tier, not a synonym.",
+      "ambiguity": "In ordinary website, file or system use, no access means a lack of access permission. This entry concerns an omitted permission object in particular account-handover listings. Check both the claimed account-use state and the specific delivery restrictions. The phrase alone is not a risk signal, and the ad does not establish the account source. The sense remains unverified; no uniform industry rule is assumed.",
+      "example": "[Two listings] no access — browser log in | no access — cannot bind email — app open",
       "region": "Philippines: resale circles",
-      "source_sha256": "fd2294cb47319469fd6300c5e7e8f27fa3f8b06e1f6b88c568264f7929794fb7"
+      "source_sha256": "23391f89da875eb1cdd7f294ef928ea4e8bb472fac380c4ccd55893640ab6d4c"
     },
     "noelsa": {
       "gloss": "No account freeze promised",
@@ -3442,7 +3320,7 @@
       "ambiguity": "Elsa is an ordinary personal and animated-character name, with no risk implication outside this community context.",
       "example": "100% sure processing, no elsa | frozen account open for rent (price checking only).",
       "region": "Philippine resale communities",
-      "source_sha256": "e062c68444524731d434b686f9386bdaeafcd41019af561998a41098736918b4"
+      "source_sha256": "1680a8d3b0d56816441d6b64478dd3b3e390166892bfd03ffc4dede0c5d991f8"
     },
     "nonvbv": {
       "gloss": "Card without 3DS verification",
@@ -3459,7 +3337,7 @@
       "ambiguity": "VM is generic technical vocabulary with no discriminatory value alone. Require discount specifications (428c/205c), FS or direct-login context; this is ecosystem trading vocabulary.",
       "example": "FS 60% 205C NOT VM MADE | direct login, non-VM.",
       "region": "Philippine resale communities",
-      "source_sha256": "267d5efd29520506a75693f6e52e532c476b10ac6ede2d45bec52e7bf855259d"
+      "source_sha256": "efa173cce636dc94e8c2f82743cfb9ed908d862f46f0efc11a11f7fe2110952d"
     },
     "nvpin": {
       "gloss": "Female-oriented fiction",
@@ -3526,7 +3404,7 @@
       "mechanism": "Escrow, deposits, test orders and warranty promises all seek to mitigate this risk. Derogatory labels target absconders, while exposure channels publish their identifiers as informal blacklists.",
       "ambiguity": "Extremely common in business-collapse reporting, debt news and everyday speech.",
       "example": "Lost contact and absconded | Exposure: absconders and channels",
-      "source_sha256": "c94ed90f5c8f54be57e470765cdcba0bbbe765e3b24a8a85e49e3c31d0e6cebc"
+      "source_sha256": "6df442fc8998624164408dcb1f836be1383931c6c8b02a619855699fdc9060f7"
     },
     "pengyipeng": {
       "gloss": "Tap-to-pay promotional offer farming",
@@ -3541,7 +3419,7 @@
       "mechanism": "Group notices list the only trusted administrator accounts and declare all others fraudulent, paralleling Chinese warnings against transactions without escrow. Their prevalence reflects frequent secondary scams within the ecosystem.",
       "ambiguity": "An everyday Indonesian word used widely in news and complaints, with no discriminatory value alone. Relevant group notices list trusted administrators and label outsiders fraudulent, alongside account or tool trading. This is ordinary literal vocabulary rather than semantically shifted slang.",
       "example": "Anyone other than the names above = FRAUD",
-      "source_sha256": "ed1769b97a66edf3af96e382921fe987590630e1565db5ce1bdda19337210081"
+      "source_sha256": "5c0b4e3a5dc7a0284615be9955df15adfe801868a4ae64999261e2ec872d2568"
     },
     "pingguoimzhuanyongliao": {
       "gloss": "iMessage-targeted user data",
@@ -3592,7 +3470,7 @@
       "ambiguity": "Plug commonly means an electrical connector or promotion, and slang also broadly means a supplier. Require refund, method, codes or related context.",
       "example": "refund plug 🔌 same day approval",
       "region": "South Africa and Kenya: e-commerce refund communities",
-      "source_sha256": "63829e276345ac1a777af76f1a4f6fcf3e93beefed861284b413e7b6acb02947"
+      "source_sha256": "55c6df354d80aab4795c7cbed4f5368af085072cda6cf33e686cbbd99ea21fcd"
     },
     "podun": {
       "gloss": "Risk-control block bypassed",
@@ -3600,7 +3478,7 @@
       "mechanism": "“Shield” means blocking and “cut” means cancellation. Early testers broadcast successful bypasses so others follow, forming real-time probing of control strength. No-cut/no-shield labels say links will pass, and “no shield” can follow account or stock types. “Gift-order bypass” means using gift ordering, often paired with changing delivery regions.",
       "ambiguity": "In games, breaking a shield is an ordinary meaning.",
       "example": "Shield is broken, try quickly / try breaking the block at midnight.",
-      "source_sha256": "e935438e629b983adf8950f391f5c86aa7128e99c1b3197dd7375c10928efa54"
+      "source_sha256": "cfc1d76a5b7882bd1cdc1f6fe45c8976821dfa5021481361345ccc367faea967"
     },
     "poe": {
       "gloss": "Payment-limit bypass resource",
@@ -3614,15 +3492,6 @@
       "definition": "A claim of a 100% success rate for uncovering identity information behind [payment-platform] accounts.",
       "example": "Claimed top-tier guaranteed account-identity lookup, including common names others cannot obtain; subscriber details and fresh or previously used data accepted, online all day, instant results.",
       "source_sha256": "7047849949b3d27458882d7042916d3cdd15e35c85702c9d0111b151ee20e0b8"
-    },
-    "pts_tl": {
-      "gloss": "Points included with an account",
-      "definition": "Platform points included in an account, an additional specification affecting discount-account prices.",
-      "mechanism": "Points offset spending, so accounts with points command a premium. Discount percentage and cap, point balance, and delivery of the bound email or phone number form the market's three standard quotation dimensions, for both account sales and delegated checkout.",
-      "ambiguity": "Pts and points are ordinary loyalty, gaming and scoring terms with no discriminatory value alone. Require discount specifications such as 428c or 205c and access terms. This is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "FOR SALE: ACCOUNT, 428 CAP, WITH POINTS / 120, NO POINTS",
-      "region": "Philippines: resale circles",
-      "source_sha256": "64fe73779d4a6ecb1cdc72a0edc562936a9db1555fc89818a9a4099cb846d06e"
     },
     "puhaokexia": {
       "gloss": "Ordinary accounts eligible to order",
@@ -3652,14 +3521,14 @@
       "ambiguity": "PV also means private messaging in ordinary Portuguese and appears in other abbreviations or longer strings. Moving to private chat is not itself risky; require separate context indicating illicit trade or service solicitation.",
       "example": "Message privately for more details.",
       "region": "Brazilian underground communities",
-      "source_sha256": "bb938cb2774eafe263fabf695f61d5ee23cc39d33bb62374e6f41aa0cb1e6b8f"
+      "source_sha256": "0f79e1569746c97b63fcfe76c717fd36555a234c57ad8709faabdf673ccd93a6"
     },
     "pvcs": {
       "gloss": "Virtual-card resource abbreviation",
       "definition": "An abbreviation used in underground advertisements for virtual cards or card-data resources, comparable to virtual credit cards or virtual-card data.",
       "example": "I have PVCs for online payments.",
       "region": "Brazil: payments and stolen-card ecosystem",
-      "source_sha256": "2876d9c2bfd4c98af7d7c309160e938665339681a2f6d6ed62d5544cbda5e256"
+      "source_sha256": "ca08b83fc8dae1c7a922eadab6d6886251c92b41708b770094eef0ae76b87bbf"
     },
     "qianfen": {
       "gloss": "Thousand-follower account tier",
@@ -3681,7 +3550,7 @@
       "mechanism": "Offers an outlet after marketplace funds are frozen, claiming appeals, litigation or internal channels. Breach-order, TRO and forced-release services quote percentage fees payable after success.",
       "ambiguity": "The wording can also mean forced reminders or strong improvement elsewhere. Require funds, freezing, shops or payouts.",
       "example": "Forced release of breach-order funds from the last three months | fund release, 10% service fee.",
-      "source_sha256": "26732c8460fdc8264cbc956ff35379cbeb3a0ce935f30a8736c637ca899e4ce0"
+      "source_sha256": "b404c20f87f99bd104e58f967a0af03c9a45b57a3280cc7e66e52aae7da9fa6d"
     },
     "qifei": {
       "gloss": "Sharp rise in a favorable metric",
@@ -3799,7 +3668,7 @@
       "mechanism": "One deliverable in account trading. Completeness affects approval and resale price, and is bundled with services such as legal-representative cooperation and receiving letters.",
       "ambiguity": "Bring all required documents is ordinary administrative language; require account-trading context.",
       "example": "Full document set; real address for receiving letters.",
-      "source_sha256": "a499e06af2b764310d4092c5b282e712edc9c2306b95df7c6eea3b5a09350f88"
+      "source_sha256": "5797535787067e7a280189a3bf73da05f3b1561ceab46b83bd24bd8e34efd4fa"
     },
     "quantuoguan": {
       "gloss": "Fully managed cross-border selling",
@@ -3837,39 +3706,6 @@
       "example": "Save videos or image sets without watermarks; remove marks from comment images | Image/video watermark-removal tool",
       "source_sha256": "8af67bdb1460bb3f612b147f1bb776eaf4057b3a1808decc72bf9bc569430408"
     },
-    "ra_tl": {
-      "gloss": "Real primary social account",
-      "definition": "In discount-account trading, real account means the trader’s genuine primary social profile, contrasted with disposable posting accounts and used as a credibility assurance.",
-      "mechanism": "Sellers redirect buyers from posting accounts to “my RA.” Buyers using their own RA may receive accounts before paying; RA-to-RA means both use primary profiles. Like transaction groups and checkout-first terms, this provides assurances against disappearing in a community without escrow.",
-      "ambiguity": "In Philippine usage, RA commonly means Republic Act; English also uses it for research or resident assistants. Real account is ordinary online-trading language without semantic shift. Require discount specifications, open-for-CO or COF context.",
-      "example": "Can do primary-account to primary-account | account first for customers using their real account.",
-      "region": "Philippine resale communities",
-      "source_sha256": "e1aac1dabfe94638f689fa413979c9db77498f201122286728ac3f16d12005e7"
-    },
-    "readymade": {
-      "gloss": "Ready-to-use verified account",
-      "definition": "An account already verified and usable immediately upon delivery.",
-      "mechanism": "Equivalent to a finished account, processed through registration, identity checks and verification. Priced by platform and verification level, often advertised with KYC providers and escrow.",
-      "ambiguity": "Ready-made is ordinary English; accs and verified acc are literal abbreviations with no discriminatory value alone. Require KYC, escrow or platform- and verification-tier quotations. This is ecosystem trading vocabulary rather than semantically shifted slang.",
-      "example": "KYC OR READYMADE / ACCOUNT READYMADE",
-      "source_sha256": "f9b90d7b1784cde31993da729976b3ef60c5ff6700ed3c9c5a8718d27a213d93"
-    },
-    "refunding": {
-      "gloss": "Refund service while retaining goods",
-      "definition": "A service applying to e-commerce platforms for a customer’s refund while the customer keeps the goods.",
-      "mechanism": "Comparable to abuse of refund-without-return and malicious compensation claims, but highly service-based in English communities: percentage fees, platform-specific methods and full-refund promises. Platforms see higher after-sales costs and refund fraud.",
-      "ambiguity": "Refunds are a normal consumer right; refunding/refund service are literal terms with no discriminatory value alone. Assess bulk proxy services, percentage-of-order fees and platform-specific method quotations. This is ecosystem vocabulary rather than semantic-shift slang.",
-      "example": "100% refund / refund method.",
-      "source_sha256": "6af68e59ec75cc93cb369d501227c1eeea45d0af95bb17090ef496f9eb698ffc"
-    },
-    "remap": {
-      "gloss": "Re-listing an old product identifier",
-      "definition": "Gray-market cross-border seller services that remap or restart a product ASIN so an old listing can be offered as new, comparable to refurbishment.",
-      "mechanism": "Sold alongside unbanning, internal screenshots and brand-enablement services, sometimes under internal-channel offerings. The aim is to return an old listing as a new product.",
-      "ambiguity": "Remap normally means remapping keys, memory or data fields in technical contexts. Require ASIN and seller-service quotations.",
-      "example": "ASIN Remapping (restart)",
-      "source_sha256": "39fac645d38f7880cacf43ad94747e7b32ab030b912de719ce66cee0a394dafc"
-    },
     "renrouchaxun": {
       "gloss": "Personal-information reverse lookup service",
       "definition": "A service finding a mobile number from a username or full personal details from a number.",
@@ -3891,15 +3727,6 @@
       "definition": "A record-lookup efficiency claim: buyers submit the requested information and receive results quickly. The person may also mean an insider.",
       "example": "Nationwide medical-insurance and social-security contributions, employer and payment records available; good panel, instant service all day, year-round; instant when online; 150r record-lookup support",
       "source_sha256": "e97061c71f47e603f6ccc791d74f90536bce42e5f90a5431ce5307ac737feb0d"
-    },
-    "rffrozen_tl": {
-      "gloss": "Refund if account freezes",
-      "definition": "A seller promises a refund if a sold account is frozen or requires secondary verification during use.",
-      "mechanism": "A risk-sharing warranty in discount-account trades. Frozen, verified and confirming conditions reflect three platform-control interventions.",
-      "ambiguity": "RF has many meanings, such as radio frequency, and none alone is discriminating. The full phrase is a literal refund term; require discount specifications. This is ecosystem trading vocabulary.",
-      "example": "REFUND IF FROZEN / CONFIRMING / VERIFIED.",
-      "region": "Philippine resale communities",
-      "source_sha256": "4de4f3c5d5ed1a8910d0bf332543e5b606b269635b6ae632346471f96cab1ceb"
     },
     "rijie": {
       "gloss": "No daily settlement cut-off",
@@ -3983,7 +3810,7 @@
       "mechanism": "Appears in intake rules and quotations with its own exchange-rate tier: “rate [value], excluding sanhei” or claims about lower sanhei rates. Some channels explicitly accept it. Listed alongside romance-investment scams, investment schemes and telecom fraud as prohibited categories, it reflects internal risk tiers based on case scale and investigative pressure.",
       "ambiguity": "The exact scope may differ across groups. This lexicon records only its observed role as an excluded highest-risk category and does not define precisely what it includes.",
       "example": "No sanhei, romance-investment scams or investment schemes | rate [value], excluding sanhei | channel rules: no sanhei or scam-derived material.",
-      "source_sha256": "696a367471e4d08b821ef6e40b40d09c020d3aedbba57190e6bf51490f9ef07b"
+      "source_sha256": "beb4bcf916396f0f386b9f2f2283a1d073e6a2c15b4768fd49908d85f5bd859b"
     },
     "sanrenhao": {
       "gloss": "Multiply verified account",
@@ -4167,7 +3994,7 @@
       "mechanism": "A third guarantee structure alongside per-transaction escrow and intermediary fees. Operators hold a deposit pool to compensate buyers after seller default and publicize cumulative compensation. Rules restricting sales advertisements to depositors make reputation a quantified entry requirement, quoted with monthly fees. Public registers use group number, deposited amount and operator, plus status. Deposit being returned is a warning: compensation backing is being withdrawn. Refund rules may waive extra monthly fees within a stated period. Such registers provide an observable record of the ecosystem's size and group turnover.",
       "ambiguity": "Deposits are ordinary in rentals and commercial services. Relevant signals are the public-group/deposited/amount format and rules barring sales by non-depositors.",
       "example": "Deposit from 10000U, monthly fee 300U | Public group [number], deposited 5000u, [operator] | Public group [number], [DEPOSIT RETURNING], deposited 5000u | Only depositors may post sales advertisements.",
-      "source_sha256": "ec2ca3c537908478764cb434b1c9748ab203bcd5b37b02f7e03979b43bec0ffd"
+      "source_sha256": "49e79631602b949f61bc36073b7b504fcc19e488b0da5ebd0e21a2ff40d04117"
     },
     "shanhou": {
       "gloss": "Post-transfer trace cleanup and settlement",
@@ -4265,7 +4092,7 @@
       "mechanism": "Identity verification is required for registrations and services, turning verified SIMs into commodities. Telemarketing cards target outbound calling and tolerate higher call frequency. Sold alongside accounts and identity-verified accounts as basic identity resources.",
       "ambiguity": "Legitimate carrier identity registration and business telemarketing-card purchases use the same terms.",
       "example": "Verified accounts, verified SIMs, [region] SIMs, telemarketing SIMs | Account vendor, verified accounts, verified SIMs",
-      "source_sha256": "576bbbbf2dce328dea665b23b9d88fc160a38962b1e494df4ece7a0773d4cb47"
+      "source_sha256": "689cf26f8f961910470f64bcdf01af10104f8676971d24ec99e1c9aaaf90dde6"
     },
     "shishijiesuan": {
       "gloss": "Immediate commission settlement",
@@ -4558,7 +4385,7 @@
       "mechanism": "It productizes illicit or gray-market services: buyers choose quantities, order and receive delivery automatically without seller communication. Panels may combine followers, engagement, SMS flooding and verification services, indicating shared underlying account and channel resources.",
       "ambiguity": "Panel is an ordinary English word, while SMM panel is a literal social-media-marketing term. Neither has discriminatory value alone. Require SMM, SMS or OTP qualifiers and volume pricing; it is ecosystem vocabulary rather than shifted slang.",
       "example": "SMM panel / OTP PANEL.",
-      "source_sha256": "6678b0e0c09cfa4aac24df2a9422b15ec5c7fdf7390ddb15683de725395c17a9"
+      "source_sha256": "8ff159331170fd7daa0f72d43ac8bb44f198a609fd0ee28213a8ca5cc30e700d"
     },
     "socks5": {
       "gloss": "Residential or mobile proxy service",
@@ -4589,7 +4416,7 @@
       "mechanism": "Comparable to Chinese four-factor identity data: inputs for account opening, loans, platform registration and verification. “Fresh” claims newly leaked, unused data. EIN and LLC information support corporate account opening.",
       "ambiguity": "SSN, DOB, DL, EIN and Tax ID are standard identity/tax abbreviations common in government, HR and financial forms. As traded data-category names they are not inherently slang and need fresh-data claims, pricing or identity bundles. Short forms such as EIN/DL may also match broken words across lines; inspect context.",
       "example": "Fresh and new SSN / driver’s license with SSN available.",
-      "source_sha256": "fea2a2a7866056774d726771d1748a2b730ee0f14ce093cf7843144720384518"
+      "source_sha256": "55f22481f9670dde350b0b2a3266e04b4f301cd6b0a79f149a5fcf5c06542b55"
     },
     "subindoconta": {
       "gloss": "Building an operational account",
@@ -4613,24 +4440,6 @@
       "example": "Keep ordering single units without thinking; prioritize going all in",
       "source_sha256": "c09fc32c759c1fb242b1acf3c196af71cf0d16abeda4b44c59c52036861ad2ed"
     },
-    "sureprocessing_tl": {
-      "gloss": "Order processing guaranteed",
-      "definition": "A seller promises orders placed with an account will enter processing normally instead of being blocked.",
-      "mechanism": "Discount-account trading faces order-control uncertainty, such as getting stuck at confirming. Whole-account sales and checkout services both use processing guarantees; some sellers offer checkout only to ensure this result. Often paired with no-freeze and refund-if-frozen terms.",
-      "ambiguity": "A literal promise, while processing is generic order-status vocabulary with no discriminatory value alone. Require discount specifications, open-for-CO or FS. This is ecosystem vocabulary rather than semantic-shift slang.",
-      "example": "100% sure processing, no account freeze.",
-      "region": "Philippine resale communities",
-      "source_sha256": "39a4c12cab3755413d038f99771aa01924d49e5a75f8a67108192affd9e7705a"
-    },
-    "sureshot": {
-      "gloss": "Claimed guaranteed refund service",
-      "definition": "A proxy refund service for food-delivery and e-commerce platforms, advertising guaranteed success and listing supported platforms.",
-      "mechanism": "Service-based refund fraud, pitching guaranteed success for false refund requests and using the same trading language as job/escrow ecosystems.",
-      "ambiguity": "Sureshot literally implies a sure win and is also used in sport and gambling.",
-      "example": "Guaranteed refunds across multiple food-delivery and e-commerce platforms.",
-      "region": "Indian refund-service ecosystem",
-      "source_sha256": "d1c9e95ccc40be938b95831193c771893fa09e9915a8333f513df08ed34fd3aa"
-    },
     "tangpingzai": {
       "gloss": "Debtor refusing further repayment",
       "definition": "A debtor who gives up repayment and accepts collection attempts. Used derogatorily in trade communities for uncooperative clients.",
@@ -4652,7 +4461,7 @@
       "mechanism": "A common method fabricates purchases against a credit limit, with a cooperating party returning cash after a deduction. The platform bears bad-debt and fraud exposure.",
       "ambiguity": "Users also employ the term when discussing ordinary credit-card cash withdrawals or benefit transfers.",
       "example": "Various merchant payment codes available; anyone need cash-out?",
-      "source_sha256": "812f352d6c5f5ed329c28a3f780f5d503c1e2f33ba1510c5e3d2612b7edbd5a2"
+      "source_sha256": "89a4167a98ef1c57e09617f391ec8bddfc5b4df9dfb634fb749e71488aac7df2"
     },
     "tiaojihuo": {
       "gloss": "Unintended device activation",
@@ -4684,7 +4493,7 @@
       "mechanism": "An entry service in illicit shop operations, using a report to sell later refurbishment, cleanup or brand-change work.",
       "ambiguity": "The word ordinarily means a medical checkup, which accounts for most normal uses.",
       "example": "Comprehensive shop health check; feedback within 24 hours.",
-      "source_sha256": "f0b38672220469286838918238eaa8c128d3e99cb0b6dc532e2a9640cb473aa7"
+      "source_sha256": "3f306e1be969e7fa95dc1ecb2c54f06ffcec8f8b196dff5d484e98f625c35441"
     },
     "tingjiliushui": {
       "gloss": "Police-insider bank transaction records",
@@ -4710,7 +4519,7 @@
       "mechanism": "An exaggerated coverage claim often names one exception, such as government domains, for credibility. Appears in delivery, cracking and channel advertisements and indicates the seller’s claimed reach.",
       "ambiguity": "Also ordinary gaming/competitive language for defeating everyone.",
       "example": "Targeted domestic/overseas site penetration; works on everything except government sites.",
-      "source_sha256": "069238095c096192fc1b304144434dc569d7f33af5a9d8ac343e5470e4a6bbf7"
+      "source_sha256": "4ac17a1a8ac9d059895e5937465c62c56f9020b8d5ec3079cba85a1e85238a15"
     },
     "tongtaicaozuo": {
       "gloss": "Application completed together onsite",
@@ -4731,21 +4540,21 @@
       "definition": "A colloquial verb related to trampo, meaning starting a project, running a process, acting for someone or performing gray-market tasks. Chinese equivalents include working, starting work or operating.",
       "example": "You can work with a new account.",
       "region": "Brazilian general illicit-market communities",
-      "source_sha256": "2636d215da284ee35706999aff4965ea86361df1804d9ba118af693e599717b9"
+      "source_sha256": "cececc0033291fb1e0e524220de1099f4252a6477f8fe1f388775a4e8abb8e41"
     },
     "trampo": {
       "gloss": "Paid job or scheme",
       "definition": "A colloquial term for a money-making job, cheating project or task, originally work. Underground use can mean a fraudulent workflow or delegated ordering service, including discounted orders, promotion abuse or refund arbitrage.",
       "example": "This job is on today.",
       "region": "Brazil: food delivery and ride-hailing ecosystem",
-      "source_sha256": "f0efef75c135cb469b031c7a3077f74c448a1e613877e75dc2327b73f70b29c3"
+      "source_sha256": "ca3090669863d1f83c2278b615394b046aa8955bcf49bf891089315696bcd7f6"
     },
     "tropa": {
       "gloss": "Crew or group members",
       "definition": "Originally troops; in illicit contexts, members working together on fraudulent activity, often in proxy-ordering recruitment advertisements. Chinese equivalents mean crew or team members.",
       "example": "CREW MEMBERS DOING WORK WITH US, 50%.",
       "region": "Brazilian food-delivery and ride-hailing ecosystem",
-      "source_sha256": "c0332f02ea26de0e6791782ff293443193019ee9d3c0e66babcfe7c8d4923d9c"
+      "source_sha256": "8bb1d80227cbe7dceb822be56f5b89c16c8b772a706dc5ba3a9df8a3e949b439"
     },
     "trunggian": {
       "gloss": "Third-party escrow intermediary",
@@ -4753,15 +4562,7 @@
       "mechanism": "The same role as escrow. In the Vietnamese-language setting, intermediary fees can become a group-entry requirement: only members who paid may trade.",
       "ambiguity": "An everyday Vietnamese word for intermediate or intermediary, common in property and business brokerage, with no discriminatory value alone. Require CC, account-trading groups or payment of intermediary fees. This is ecosystem trading vocabulary rather than semantically shifted slang.",
       "example": "The group does not allow CC sales except by those who have paid the intermediary fee",
-      "source_sha256": "e483f2057c9311b5eb23f0f0474178f0a79d613e45a3893569b1b016d1e85e4c"
-    },
-    "trustee": {
-      "gloss": "Community escrow custodian",
-      "definition": "A guarantor role in which a trusted community account temporarily holds funds and arbitrates disputes.",
-      "mechanism": "Escrow becomes personalized and branded: advertisements quote a guarantor’s label with fees, such as “Trustee+: 110.” Different guarantors have different rates and limits, making them key ecosystem nodes and useful starting points for mapping group structures.",
-      "ambiguity": "Trustee and guarantor are legitimate legal/financial words. Temporarily holding trading parties’ funds and mediating remains a literal extension, with no discriminatory value alone. Require account listings, Trustee+ notation or escrow-fee context.",
-      "example": "Trustee+ (110) / Escrow+ or banker.",
-      "source_sha256": "ede3f221d3db5357dca979b2e7efecef077fab61f962e1543260e9f4ba63550c"
+      "source_sha256": "4c1a124adf38f20d30765bfc213b6ad38e96da06fbf10b89acb0ac48b852f03d"
     },
     "tuobang": {
       "gloss": "Unlinking an account's phone number",
@@ -4782,7 +4583,7 @@
       "mechanism": "Sold as a time-sensitive method and directly opposed to ban controls. After each strategy update, communities retest and mark which unbanning methods still work.",
       "ambiguity": "An ordinary English word common in game/community discussions, including a game being unbanned in a country. Selling account restoration is also literal usage. Require method, price or account-trading context; this is ecosystem vocabulary, not a semantic shift.",
       "example": "UNBAN METHOD.",
-      "source_sha256": "836953fe5a8ac8b241a9090805c99caf3a212ffb984da0268e0c1d7e28d93c74"
+      "source_sha256": "d3aab9d9cbddc12c66ca99dc9f63bead59dbab21bd454eccd8db8c9135e74a6e"
     },
     "uncheck_vi": {
       "gloss": "Unvalidated card data",
@@ -4790,7 +4591,7 @@
       "mechanism": "Validated live data costs more and has higher success rates; unchecked data is cheaper but needs screening, supporting card-checking tools and services.",
       "ambiguity": "Uncheck means clearing a checkbox in interfaces/development, while unchecked and Vietnamese chưa check literally mean not yet checked. Neither is discriminating alone; require CCV, CCN, live or card-checker context. This is ecosystem trading vocabulary.",
       "example": "CCV NON UNCHECK.",
-      "source_sha256": "1e06dab4bcd6699913f067aa7d7f56953adfb46648ba450866e7762044d150c2"
+      "source_sha256": "79f26579829847d9a7163f8d81348e31e5fd62840591d14a722851e36fd2b7c6"
     },
     "ushang": {
       "gloss": "Stablecoin-to-fiat exchange dealer",
@@ -4798,7 +4599,7 @@
       "mechanism": "Offers advertise cash pickup in a U-dealer model, promise no frozen cards or judicial intervention, and offer deposit-free on-site work or face-to-face payment. Dealers connect gambling and laundering operations upstream with cardholders and cash downstream at the illicit-crypto/clean-fiat conversion point.",
       "ambiguity": "Legitimate digital-asset professionals also call themselves coin dealers. Assess promises to evade judicial measures and freezes.",
       "example": "U-dealer cash pickup / No card freezes or judicial action / Face-to-face payment.",
-      "source_sha256": "013c5ba2c229a48eedc8f7dc8f4d810087923fb026ff53ca900547b147ed40e3"
+      "source_sha256": "092739e8acc3730a26fc889dde09d9d647a20f1f37665d237cbfdfd81691031e"
     },
     "ushangnaxian": {
       "gloss": "Cash pickup followed by USDT delivery",
@@ -4806,15 +4607,6 @@
       "mechanism": "Moves the cash-conversion step offline, avoiding bank-side transfer records.",
       "example": "Gambling operators seeking [local-services platform] cash crews and USDT-dealer cash-pickup crews",
       "source_sha256": "67be815baf4654dba29737ad9ad7ef390897d7ee45a68704c56a9a5a827bf928"
-    },
-    "utr": {
-      "gloss": "UK tax reference in account packages",
-      "definition": "A UK tax-filing reference number included in full-documentation packages for local UK seller accounts.",
-      "mechanism": "A credential of local-account completeness, delivered with company-registration documents to pass platform tax review.",
-      "ambiguity": "UTR also abbreviates unique transaction reference in ordinary banking and logistics.",
-      "example": "Includes UTR plus code; full documents",
-      "region": "UK marketplace",
-      "source_sha256": "360f1e7c57842d8d3e2d03677bcf5132fd5a63c852e92f3acf28494aaf92fa1d"
     },
     "vcam": {
       "gloss": "Virtual camera for verification",
@@ -4829,7 +4621,7 @@
       "definition": "A cash-out method converting credit-card limits, irregular payment capability or account balances into transferable funds. Chinese equivalents mean balance turnover or balance flipping.",
       "example": "I do balance conversion through a wallet.",
       "region": "Brazilian payments and credit-card fraud ecosystem",
-      "source_sha256": "115cb66f04b333e19fef003534024249ccc4eb659d3cb5dd956c952914f1ce86"
+      "source_sha256": "c713a30c916c62c4916fec62fc365b4b23eb33f4c15a5156a3fbb078e2b52dcf"
     },
     "waigua": {
       "gloss": "Third-party cheating or automation add-on",
@@ -4837,7 +4629,7 @@
       "mechanism": "Technology is a more oblique recent label. In delivery and transport, add-ons automatically capture desirable orders; on content platforms they perform bulk actions. Unlike modified clients, they normally run alongside the original app rather than replacing its installation package.",
       "ambiguity": "Gaming-cheat discussion and office plugins account for most related text, creating frequent false positives.",
       "example": "Order-grabbing technology add-on | Kernel-assistance add-on cracking software.",
-      "source_sha256": "22ddf184adcdb0b09eca8d997e4bd3ececd152c5cdcdabd69d09eca2e7ac8245"
+      "source_sha256": "a0d2830782aa55ff962ec3325c4838bdf148e6e6f98080fe6046ec7d481bcc97"
     },
     "wanfen": {
       "gloss": "Ten-thousand-follower account tier",
@@ -4888,14 +4680,6 @@
       "definition": "Illicit lookup of health-insurance account transactions and medical visits, delivered as a spreadsheet or document.",
       "example": "Immediate results on read; detailed document/spreadsheet health-insurance output; claimed better than social-insurance lookup; failed lookups elsewhere welcome; bulk terms negotiable; second image stamped social-insurance record.",
       "source_sha256": "2a646757780cfca618968fb405e213d42fdb69759964efac09906d19a53946ef"
-    },
-    "wts": {
-      "gloss": "Trading-intent abbreviations",
-      "definition": "WTS/FS indicate an offer to sell; WTB/LF indicate a request to buy.",
-      "mechanism": "Equivalent to Chinese selling/buying prefixes across languages, distinguishing trade direction in fast-moving channels. FS/LF are more common than WTS/WTB in trading communities such as those in the Philippines.",
-      "ambiguity": "Common abbreviations in games, collectibles and secondhand communities, overwhelmingly used legitimately. Assess the traded item; the abbreviations alone have no discriminatory value. They are ecosystem vocabulary rather than semantic-shift slang.",
-      "example": "WTS KYC / ACCS / FS 60% capped.",
-      "source_sha256": "a32376c8854b0edf7148d001907f92f82a96c7846307577b02f2e4271541fbcc"
     },
     "wufukuanzhengce": {
       "gloss": "No payment-policy enforcement history",
@@ -5030,7 +4814,7 @@
       "mechanism": "Low entry requirements and no conventional credit approval make these limits common cash-out targets. A sham transaction uses the allowance and a cooperating party returns cash after a deduction, leaving default risk with the user when the bill falls due.",
       "ambiguity": "A normal feature of mainstream commerce and payment platforms; most discussion and complaints are ordinary consumer content.",
       "example": "Keyword: cashing out buy-now-pay-later credit.",
-      "source_sha256": "a8fba4045f89df6b332ef4d2d331a1047d28adc4deb32293cddb06657bb47534"
+      "source_sha256": "49f64d6e8e1aed50190e4766d15475636f0fd9c3c722187899bd1ec380ea3b1f"
     },
     "xianyudailiao": {
       "gloss": "Paid customer chat delegation",
@@ -5225,7 +5009,7 @@
       "mechanism": "Priced by age, verification level and past behavior. Old and original-profile labels emphasize long registration and a strong control score, making accounts harder to detect than newly registered ones.",
       "ambiguity": "Normal blue-V or real-name verification descriptions can match the same keywords.",
       "example": "Completed account / Last year's old stock / Device freshly cable-flashed clean, level-47 account.",
-      "source_sha256": "d877a1954cfb727cdbfce095e8068452e623f4b5bb53fc063062466ca0346187"
+      "source_sha256": "bd9aa0ffe30d79d4e9e5b3fce4dc25cdc9591463d5c4fc462ad18ebc1f3b9e9c"
     },
     "yaosanren": {
       "gloss": "Invite-count reward exploitation",
@@ -5328,7 +5112,7 @@
       "mechanism": "Claimants combine it with false-advertising or food-safety complaints for bulk compensation demands. Data and account sellers use it to reassure buyers. These are substantially different meanings.",
       "ambiguity": "Ordinary merchant quality promises, regulatory education and consumer complaints also use the phrase. Determine whether it supports coordinated claims or guarantees data quality.",
       "example": "[Complaint demand] Tenfold compensation for counterfeit goods / Data authenticity guaranteed; tenfold compensation if false",
-      "source_sha256": "ff6e390726d2da4d9df9c35abb643f0f6c78653a322d23091f6b131604adab35"
+      "source_sha256": "f018af3292c6aaf7860e680e57f42c4a7abb404b0bc9ad72ba89a58dfb89bdea"
     },
     "yishen": {
       "gloss": "First-round platform review",
@@ -5344,7 +5128,7 @@
       "mechanism": "A supply-chain tier marker: proximity to the source is associated with higher margins and fresher data. Firsthand data, operations and source crews derive from it; intermediaries also misuse the label.",
       "ambiguity": "Firsthand supply is widespread in legitimate wholesale and trade, producing many false positives.",
       "example": "Firsthand supply / Original firsthand source.",
-      "source_sha256": "371ee0b44cc06032fe4d29bd9cd1da2ffa6aec4719036933ac9ef140a611a93d"
+      "source_sha256": "451315760fd153d9f00e71b2124b7722339db64545148bffac35f806fb869eb6"
     },
     "yitiaolong": {
       "gloss": "End-to-end proxy service",
@@ -5536,7 +5320,7 @@
       "mechanism": "A second way to monetize a method besides using it directly. Offers stress in-person teaching, same-day readiness and recouping fees in one job, akin to guaranteed instruction. This spreads methods beyond one group's operating capacity; disrupting one group does not eliminate the method.",
       "ambiguity": "Legitimate vocational training and apprenticeship recruitment use the same wording.",
       "example": "Credit-limit technology apprentices wanted; complete in-person course; same-day start, one job recovers tuition | Full channel-building technology.",
-      "source_sha256": "2af35e3c66a1db34ec5fd2ca750d73a68bd07ec8341f63927a1674074606b96a"
+      "source_sha256": "e1272640e7452b2c73304cbf24f360ecd2bf9a7bef6c6a48f6d101a2296d486c"
     },
     "zhengxin": {
       "gloss": "Personal credit report for sale",
@@ -5634,7 +5418,7 @@
       "definition": "Transferring a platform-account balance to a bank card or another payment account, the exit step of a cash-out.",
       "mechanism": "Withdrawal limits and controls create demand for proxy transfers. Opposite to third-party payment: one spends money outward, the other withdraws it, together moving funds both ways across platform boundaries.",
       "example": "[Payment platform] balance-to-card transfer | safe card/account transfers.",
-      "source_sha256": "b19b93b8b54765be03e7f6fb42b4fd64f3f3a25960eea4708cbef9da0a24e080"
+      "source_sha256": "40c36878bf3647fd100cc729822964f33d93472ea6bdfb422eb3a8f3d9bf12b4"
     },
     "zhuanzhangmoniqi": {
       "gloss": "Fabricated payment-receipt generator",
@@ -5750,7 +5534,7 @@
       "mechanism": "Gambling and Ponzi operations commonly recruit through agent hierarchies. The top agent controls commission rates and settlement; upstream and downstream describe participants' positions. Layers distance organizers from frontline operators and require investigators to trace upward step by step.",
       "ambiguity": "General agent is a standard legitimate distribution role, common in dealership and brand contexts.",
       "example": "Intermediaries wanted, rebates negotiable | [Brand] general agent.",
-      "source_sha256": "1778b49296c0163d1dd7f8de119cac886a6a668514f4819f6ef5d55ee700ec20"
+      "source_sha256": "d581615d5f37dda18b1ee62d13a60530ec18f1c0d9bd98cd0fe23ee85e7fef2b"
     },
     "zoudanbao": {
       "gloss": "Using third-party transaction escrow",
@@ -5758,7 +5542,7 @@
       "mechanism": "Where legal remedies are unavailable, escrow intermediaries supply trust infrastructure and charge a percentage. Warnings that refusal of escrow signals a scam also reveal widespread secondary fraud within the ecosystem.",
       "ambiguity": "Legitimate third-party escrow, including e-commerce custody, uses the same expression.",
       "example": "Anyone refusing escrow for any reason is a scammer / Disputes from transactions without escrow will not be handled",
-      "source_sha256": "06328708d4b67e5679e75240a5345257c9eaee9974c86f0902c889138d2b0a6e"
+      "source_sha256": "a27d14d4f8cf00a6c829141b4ed9f0379fbd6a4cb5cda1d80df1a854c5e6d6ca"
     },
     "zouliang": {
       "gloss": "Volume-based discounted transactions",
@@ -5774,7 +5558,7 @@
       "mechanism": "An escrow option in buying channels: supporting y means buyers can use a resale platform's protected transaction and delivery process, reducing advance-payment risk.",
       "ambiguity": "The literal string has no ordinary meaning. With buying or trading context it has relatively high discriminatory value.",
       "example": "Buying group receives goods; resale-platform transactions supported.",
-      "source_sha256": "dae12b47432926417453ff39df4eb50b928b6d8c4a5140edab2bb536c7f4c8c3"
+      "source_sha256": "9c19c9695b1c5c6eb0596184e0162a88a13c044d3c0a5b134a366b180fc396c2"
     },
     "zulinji": {
       "gloss": "Device from a rental platform",
@@ -5797,22 +5581,6 @@
       "example": "Task group: [link] | Task-distributing group owner [identifier]",
       "source_sha256": "eae1a0f7e2c33b6172427afb43ca0cac4a83dd7d846a0feed0bb1e918d900fd9"
     },
-    "zhitongche_pay": {
-      "gloss": "Payment intake channel",
-      "definition": "A vehicle metaphor in payment advertisements and business directories for a channel accepting payments or deposits in a particular market or currency.",
-      "mechanism": "It appears alongside a country, currency, order-taking, payment collection or deposit conditions as a name for the channel’s business. “Direct” does not establish a direct bank connection, absence of intermediaries or the actual fund route; claims of speed and safety are also unverified.",
-      "example": "[Payment collection] Overseas direct channel | [A currency] direct channel, accepting orders",
-      "ambiguity": "The Chinese phrase also names ordinary transport services, e-commerce advertising products and generally expedited services. This entry covers only payment-collection contexts; the same wording or ordinary cross-border payment activity does not by itself establish wrongdoing.",
-      "source_sha256": "597ca7f5ea305ab74393b9a07fbee123dc5ab8c629cd5f11245df3fcdced2b0c"
-    },
-    "r_yuan": {
-      "gloss": "Yuan shorthand",
-      "definition": "A Latin-letter monetary unit used in place of yuan in Chinese task payments and product prices.",
-      "mechanism": "It follows a number to express pay or a price, including per-item and per-post rates. This explains the monetary notation rather than the nature of a transaction; the available context does not establish its etymology.",
-      "example": "[Task payment] 2r each | [Promotional posting] 4r per post",
-      "ambiguity": "Ordinary Chinese shopping and task quotations also use it; the letter alone is not a risk indicator. Exclude URLs, model names, R-type product labels, registered-trademark marks and letters inside English words. Prices written with r in other languages cannot automatically be read as Chinese yuan. This is a letter used as a monetary unit, not a visually similar substitute character for 元.",
-      "source_sha256": "2e2f1a72ab1df58b4345d7698e681dc799b59630895acba44313edde04b8f717"
-    },
     "quanzi_data": {
       "gloss": "Bundled personal data",
       "definition": "A label in personal-data trading for a bundle containing fields such as a name, address, phone number, email address and Social Security number (SSN).",
@@ -5829,14 +5597,6 @@
       "ambiguity": "A credential-data label does not prove authenticity, validity or acquisition through intrusion. Quality labels such as 全活 must not be treated as verified facts. Uses of 密正 in other settings require separate evidence.",
       "source_sha256": "9a9a1a5e7fdf507e78b950d4710fbad6e0ac766e6810afceba9075cb8066b4b0"
     },
-    "shangkeshijian_service": {
-      "gloss": "“Class hours” for service availability",
-      "definition": "A teaching metaphor used in a payment-service advertisement for customer-service availability or business hours.",
-      "mechanism": "The source puts “上课时间” (“class hours”) immediately before “24/7 human customer service online”, explicitly linking the phrase to service hours. This unverified sense is supported by one source and does not establish actual round-the-clock availability.",
-      "example": "[Payment-service ad] 上课时间 (“class hours”): human customer service online 24/7",
-      "ambiguity": "In schools, training and ordinary courses, the phrase has its literal meaning of class times. Apply this sense only when the text explicitly links it to service availability; the phrase alone is not a risk indicator.",
-      "source_sha256": "1a9d9956c4e38b32a11f5a44eea357e5b6e360a414332b8121ebb482832e457d"
-    },
     "kangtou_bukangzha": {
       "gloss": "Claims to tolerate complaints, excludes fraud",
       "definition": "A payment-channel advertising phrase claiming tolerance of complaints while excluding fraud-related business and imposing consequences for it.",
@@ -5852,70 +5612,6 @@
       "example": "[Account state, paraphrased gloss] 双向 (private messaging restricted)",
       "ambiguity": "Ordinary two-way communication, two-way SMS and 双向机器人 (message-relay bots) are different senses. A bot’s name alone does not prove an account is restricted. The restriction itself does not establish illegal activity. This entry primarily relies on an explicit gloss in one source.",
       "source_sha256": "c1a3f55a4d9d08ba25c85bdbe7629d90a6a49f4c3a0b779ae79c7f37ab43c75d"
-    },
-    "sh_membership_tier": {
-      "gloss": "Shared-use membership tier",
-      "definition": "A marker for a shared-use tier, contrasted with a solo tier in membership-resale price lists.",
-      "mechanism": "The same seller’s price sheet uses solo/shared for some items and sl/sh for others; another listing contrasts sh with solo. The ordering and tier contrast support a contextual reading of sh as the shared-use tier. The source does not spell out what the letters stand for, and a more explicit gloss remains to be confirmed.",
-      "example": "[Membership listing, anonymized paraphrase] Shared-use tier: sh / solo-use tier: solo",
-      "ambiguity": "This does not establish the number of users or devices, the precise permissions, or authorization status, and does not guarantee that an entire account is shared. Uses of sh in other fields require separate evidence. The current sense rests on price-list context.",
-      "source_sha256": "a3bbf5fd33c34bb42b9205267221292a024944a19d838890df0a286711a58c9e"
-    },
-    "sl_solo_tier": {
-      "gloss": "Solo-use membership tier",
-      "definition": "A shorthand for a solo-use tier in membership-resale price lists.",
-      "mechanism": "The listings contrast solo with sh, use sl/sh for other items in the same seller’s price sheet, and apply sl to tiers such as a profile. This supports the solo-tier reading. The exclusive unit may be a usage tier or profile; it does not imply ownership of the whole account.",
-      "example": "[Membership listing, anonymized paraphrase] sl tier / sh tier; solo-use tier",
-      "ambiguity": "Do not infer ownership of the entire account, a single account user, device limits or authorization status. A solo profile differs from exclusive use of a whole account. Uses of sl for top-ups or other products require separate evidence.",
-      "source_sha256": "eb7e45b4c78141a2503cf4cbc079e4fca799f7688289b301d71250ba2a8650e7"
-    },
-    "sayd_username": {
-      "gloss": "Username “hunting”",
-      "definition": "A hunting metaphor for seeking or capturing target usernames in a tool advertisement; the sample explicitly refers to four-character usernames on a target platform.",
-      "mechanism": "The source pairs the stylized form صـ/ـيد with “usernames” and “four-character”, and later uses the related verb تصيد. This identifies a username-hunting metaphor without establishing the tool’s acquisition method or actual capabilities.",
-      "example": "[Tool ad, anonymized paraphrase] صـ/ـيد يوزرات [target platform] رباعي — hunting four-character usernames",
-      "ambiguity": "صيد also has the ordinary meaning of hunting. This sense is restricted to the username context in tool advertisements. Four-character does not mean four-digit. It does not establish registration sniping, phishing, credential stuffing, automation, successful acquisition or control of an account.",
-      "source_sha256": "125023dd38414e458168f10c8d599258e75294b4071ca282fe5aee6598768c9a"
-    },
-    "quanhuo_data": {
-      "gloss": "Seller’s “all usable” data label",
-      "definition": "A seller’s quality label claiming that a whole batch of email-address or email–password data is usable.",
-      "mechanism": "The same menu contrasts 毛/全活 in both email-sending data and email–password pair sections, marking the seller’s advertised quality tiers. This entry explains the batch-wide usability claim; the label is not a test result.",
-      "example": "[Email-data listing] 毛 / 全活 (“all usable” claim)",
-      "ambiguity": "The source gives no uniform criterion for “usable”. Do not add claims that passwords are correct, every login or sending operation works, an activity rate was measured, or testing is guaranteed. Repeated template posts from one seller remain one source group.",
-      "source_sha256": "babf70ec173b65d7ae5fd035cbad91ebad1010371b93111a9f588b8df789b7fd"
-    },
-    "chufen_store": {
-      "gloss": "New-store rating service",
-      "definition": "A store-service advertising label for a service intended to establish a platform rating for a new store.",
-      "mechanism": "The sample lists “new-store 出分 (rating guaranteed)” alongside review invitations for existing stores and other review services. This identifies the advertised rating-service object without verifying that the seller can deliver the promise.",
-      "example": "[Store-service ad] New-store 出分 (“rating guaranteed” claim)",
-      "ambiguity": "This does not identify a platform’s exact rating metric, implementation method or results, or establish fake reviews or another violation merely from the label. Ordinary uses for exam or competition scores are different senses.",
-      "source_sha256": "694541e4c33073f56f63f4744112181eb9590f6059426976574e6b264c7ac95f"
-    },
-    "duche_processing": {
-      "gloss": "Processing “traffic jam”",
-      "definition": "A traffic-jam metaphor for queues, backlogs or delays in redemption or subsequent business processing.",
-      "mechanism": "The redemption advertisement pairs “fast redemption, fast subsequent processing” with “smooth, no traffic jam”, borrowing road congestion to describe processing delays. This explains the metaphor without verifying the claimed speed or the existence of a backlog.",
-      "example": "[Redemption ad] Fast redemption and subsequent processing; smooth, with no “traffic jam”.",
-      "ambiguity": "Actual road congestion has its ordinary literal meaning. Delays in other businesses require their own context. The phrase does not establish fund flows, processing volume, payment capability or a violation.",
-      "source_sha256": "ad8cb7c86a221e9af84cc7ae526bf82a153e468975ff3a51f778674559c5a69d"
-    },
-    "shifu_referrer": {
-      "gloss": "Signup referrer",
-      "definition": "A term for the upstream promoter who invited a user to register in a task-promotion context.",
-      "mechanism": "The same promotion mentions a “师傅 page” and calls the role “My referrer” in its signup-referral flow, supporting the referral-role mapping. The available text comes from a single forwarded promotion chain.",
-      "example": "[Task promotion, anonymized paraphrase] “师傅 page” / “My referrer” within the same signup-referral flow",
-      "ambiguity": "This is not established as an official role name across platforms and does not imply training, commission rules, hierarchical rights or earnings. Its ordinary uses for a driver, craftsperson or respectful form of address are different senses.",
-      "source_sha256": "af640b049c9db8df8477ca434fdfc3cb64f2ad472ee2a955611409a491cc22cb"
-    },
-    "xianbang_phone": {
-      "gloss": "Currently linked phone number",
-      "definition": "A shorthand for the currently linked phone number in the cited phone-lookup advertisement.",
-      "mechanism": "The source puts “现绑 only” after a phone-lookup listing, limiting the advertised result to the phone number in the current linkage. This identifies the shorthand and its object without verifying the lookup capability or result.",
-      "example": "[Phone-lookup ad, anonymized paraphrase] “现绑 only, where a searchable result exists.”",
-      "ambiguity": "Do not infer a specific product or platform from adjacent labels, or assume the lookup works, the result is accurate, or the linkage is current. Ordinary descriptions of linking something now, and other types of account linkage, require separate context.",
-      "source_sha256": "e787db38775b14e1199187f9fab838ff03640092d05420b1bf38cc8c29c301eb"
     }
   }
 }
