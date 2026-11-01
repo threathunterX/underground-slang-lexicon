@@ -368,5 +368,19 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.3"
+ },
+ {
+  "id": "qiangshou_guide",
+  "term": "枪手",
+  "aka": [],
+  "category": "招募与话术",
+  "lang": "zh",
+  "definition": "付款通道广告中，对承接群内引导等代办工作的人员的称呼。",
+  "mechanism": "所见用法把枪手与群内引导相连，并与下载付、绑卡付等业务广告并列。未展开具体话术、人员关系或执行方式；“绑卡必过”等成功承诺不代表真实能力。",
+  "example": "专业枪手群引导",
+  "ambiguity": "也可指用枪者、代笔或替考等其他代劳人员，游戏中也有普通用法。须结合群内引导和付款通道语境解读，不能由称谓认定欺骗或违法；这不是新造词的判断。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

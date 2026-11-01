@@ -600,5 +600,48 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "daifu_rare_form",
+  "term": "玳伐",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "“代付”的变形写法，指由他人代为付款。",
+  "mechanism": "括注将这组不同汉字与“代付”直接对应。词形本身不区分正常代付、服务报价或其他资金用途，也不说明付款来源、担保或交易是否合法。",
+  "example": "'玳伐'（代付）",
+  "ambiguity": "只据释义对照记录这一替写形式；不能由词形推断实际发生了代付、套现或其他违法交易。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "example_note": "例句为转述中的释义对照，未核验被转述的原始资料或实际业务。"
+ },
+ {
+  "id": "xudai_variant",
+  "term": "续袋",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "贷款服务文案中“续贷”的近音替写，以“袋”代“贷”。",
+  "mechanism": "抵押、经营、逾期等贷款语境帮助确定袋所指；同文还把贷款写作“袋”。这只说明词形对应，不说明贷款类型、办理方式或续贷能否成功。",
+  "example": "全国续袋",
+  "ambiguity": "袋在日常是袋子，普通输入错误也可能形成相同字形。须结合贷款延续等上下文理解；正规贷款服务也可能使用这一写法，不能据此认定违法或规避行为。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "butie_coupon_variant",
+  "term": "补萜卷",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "“补贴券”的混字写法，用“萜”代“贴”、“卷”代“券”，指优惠文案中的补贴券。",
+  "mechanism": "领取、金额与抵扣等优惠语境帮助确定所指；本词记录的是替字对应，不表示新的补贴机制，也不证明券能领取、叠加或发布者有规避目的。",
+  "example": "先领29-10元补萜卷",
+  "ambiguity": "须结合领券、优惠金额等语境理解。“萜”在化学中另有正常含义，普通错别字也可能产生相近写法；不能仅凭这几个字判断违规。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
