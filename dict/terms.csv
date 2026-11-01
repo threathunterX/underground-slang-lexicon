@@ -695,6 +695,7 @@ zhuceji,注册机,注 册 机,zh,,终端与设备破解,为破解软件生成序
 anto,按头,不按头|按头费,zh,,交易与担保行话,"在资金与通道语境中指事后被追查、报案或反咬；在培训与招募语境中则是""强迫、硬推""的字面义。两种用法并存。",**本词条的释义不确定。**两种用法的证据量都不大，且第二种接近汉语字面义。作为检索特征判别力低，不建议单独使用。,atmquxian|baox|chedui|diubao|dongka|huilv|mailei|neiceng|paofen|rentou|sanhei|shangya|shazhupan|zoudanbao,to-verify,较常见
 baohiem,bảo hiểm,đóng bảo hiểm,vi,,交易与担保行话,"越南语""保险""，在交易群中指向管理员缴纳的保证金，用于换取交易资格与违约赔付。",越南语日常词，正常保险业务讨论中极常见。,penipuan|shangya|trunggian|zoudanbao,medium,少见
 baox,保X承诺,保量|保司法|保风控|保卡损|保真|保登录,zh,,交易与担保行话,"以""保+风险项""构成的一组承诺，逐项列出卖方愿意承担的后果。",,anto|baopi|baozhenbubaolou|bukane|bukoufengkong|chedui|chenglv|chiduda|chirou|dongka|garansi|heipingtai|jiedong|laijiudinge|laoche|mailei|mianche|miaosi|paolu|qudaowen|sanhei|shangya|shouliang|wenchu|xiaohua|xingkouying|zhuanzhangmoniqi|zoudanbao,high,较常见
+chashui_fee,茶水,,zh,,交易与担保行话,招募、撮合语境中对承诺给中介的金钱酬谢的委婉称呼。,普通含义是茶、饮水或招待饮品。金钱酬谢义也可用于合法业务，不能单凭该词认定为贿赂、回扣或违法报酬。,,to-verify,
 chirou,吃肉,稳稳吃肉,zh,,交易与担保行话,拿到利润；在通道语境中指吃下业务量。,"餐饮与日常口语中""吃肉""是字面义；股市语境也用于形容获利。",ankou|baochirou|baox|buhuabing|chenglv|heidan|kouzi|laoche|luodifei|rouemoji|shouliang|sihua|yongbu,high,较常见
 chushou,出,收|大量收,zh,,交易与担保行话,极简的交易意向标记：“出”为出售，“收”为收购；英文圈对应 WTS / WTB。,单字“出”“收”在中文中无法有效检索，须作为“出+标的”的模式使用。,d|gongxu|huishou|yishou|zoudanbao,high,常见
 d,d,滴|私|pm,zh,,交易与担保行话,“私聊我”的极简写法，用单个字母规避联系方式类关键词检测。,单字母在文本中出现极频繁，仅在“需要d”“有d”等固定句式中才具判别力。,chushou|cijian|fangxinling|gongxu|japri|jianjie|pingtaidaicheng|pv|shuangxiang|zerowidth,high,常见
@@ -705,6 +706,7 @@ gongxu,供需,供|需|供需频道,zh,,交易与担保行话,黑灰产资源交�
 japri,japri,jalur pribadi|inbox,id,,交易与担保行话,"印尼语""走私人渠道""的缩写，即私聊联系，等同于中文的""d""。",japri（jalur pribadi）是印尼网络日常缩写，等同 PM / DM，网购、社群与客服都这样用，单独命中零判别力；需与交易群公告、管理员防骗提示、账号或工具出售共现，属生态交易词而非语义偏移黑话。,d|garansi|gongqun|gongxu|penipuan|shuangxiang,to-verify,少见
 jiagongqun,假公群,官方群|导航|不担保群,zh,,交易与担保行话,"冒用知名交易群名义建立的仿冒群，用于骗取买方货款；与之对抗的是实时维护的""导航""名录。","""官方群""""导航""在正常社群与产品中极常用，必须结合""假公群""""担保""等共现词判定。",gongqun|hutui|jiaya|jingyanghao|mailei|paolu|penipuan|shangya|wuyakece|xianbaobei|zoudanbao,high,较常见
 jiaya,假押,,zh,,交易与担保行话,以假押金、假担保名义实施的骗局,,jiagongqun|mailei|mianche|paolu|shangya|wuyakece|zoudanbao,to-verify,少见
+jichang_proxy,机场,,zh,,交易与担保行话,网络代理社群对 VPN 或代理接入服务的俗称。,通常指供航空器起降的机场。网络代理服务义也可用于合法场景，不能单凭这一词形判断风险或违法性。,,to-verify,
 kangtou_bukangzha,抗投不抗炸,,zh,,交易与担保行话,支付通道广告中，卖方声称可应对投诉，但将涉诈业务排除并要求追责的业务边界说法。,“炸”在这里结合支付与涉诈规则理解，不泛指所有封号、资金损失或技术攻击；也不能仅凭这一自述判断通道合规。当前为单源用法，未验证广告承诺。,,to-verify,
 liaoshang,料商,一手料商|料源|出料,zh,,交易与担保行话,专门经营个人信息与账号数据的供货方。,"""原料商""""面料商""等正常商贸称谓会命中相同字面。",baozhenbubaolou|caiji|caishang|ccv_vi|dingjihaoshang|fakawang|fenzhi|gongxu|gufen|kashang|liao|maoliao|mashang|shegongku|yishou|yuliao,high,少见
 mailei,埋雷,埋雷测试|埋雷打假,zh,,交易与担保行话,买方故意下一笔测试单或提出索赔，以验证卖方是否真能履约、担保是否真会赔付。,"""埋雷""在军事、游戏与比喻用法（埋下隐患）中常见；绝大多数提及属正常用法。须结合""测试""""打假""""保真""等交易验证语境判定。",anto|baox|garansi|heipingtai|jiagongqun|jiaya|majiaodan|mianche|paolu|shangya|shuangya|wuyakece|yipeishi|zhuanzhangmoniqi|zoudanbao,high,少见
