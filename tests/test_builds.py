@@ -178,6 +178,16 @@ class BuildTests(unittest.TestCase):
             self.assertIn('<!--langs-->Arabic 1<!--/langs-->', (Path(folder) / 'README.md').read_text())
             self.assertIn('<!--langs-->阿拉伯语 1<!--/langs-->', (Path(folder) / 'README.zh-CN.md').read_text())
 
+    def test_italian_registration_reaches_validation_index_and_graph(self):
+        entry = self.entry('italian_synthetic', 'esempio sintetico', 'it')
+        self.assertEqual(build_dict.validate([entry]), [])
+        markdown = build_dict.render([entry])
+        self.assertIn('按语种：意大利语 1。', markdown)
+        self.assertIn('**意大利语**（1 条）：[esempio sintetico](#esempio-sintetico)', markdown)
+        node = build_viz.build_graph([entry])['nodes'][0]
+        self.assertEqual((node['term'], node['lang']), ('esempio sintetico', 'it'))
+        self.assertEqual(build_dict.LANG_EN['it'], 'Italian')
+
     def test_international_identifiers_are_masked_in_all_prose(self):
         samples = ['+1 (202) 555-0100', '+55 11 91234-5678', '+44 20 7946 0958',
                    '(202) 555-0100', 'telefone: 21912345678',
