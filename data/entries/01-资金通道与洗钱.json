@@ -5773,5 +5773,35 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "chunvka_bank",
+  "term": "处女卡",
+  "aka": [],
+  "category": "资金通道与洗钱",
+  "lang": "zh",
+  "definition": "卡与资金交易语境中，指以新开或尚未用于相关业务为卖点的银行卡类别。",
+  "mechanism": "借用“未经历”的比喻描述银行卡的使用履历。所见招卡文案把干净卡与处女卡相连，但未说明是全新开户、无交易记录，还是未参与某类业务；不能据此保证账户不存在风险。",
+  "example": "要干净卡，最好处女卡。",
+  "ambiguity": "也可能用于礼品卡、通信卡或其他卡类商品，具体“未使用”的范围应另行确认。银行卡新开或未做某类交易，不等于没有司法、身份或资金风险。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "frequency": "少见"
+ },
+ {
+  "id": "carding_activity",
+  "term": "carding",
+  "aka": [],
+  "category": "资金通道与洗钱",
+  "lang": "en",
+  "definition": "支付卡欺诈语境中，指使用被盗或非法获取的支付卡资料实施欺诈的活动。",
+  "mechanism": "这是对活动的称呼，与卡安全码、卡资料包或登录凭证等数据对象有别。所见黑客服务广告把carding列为服务类别；没有展示实际交易或实施结果，不能据此认定某项服务成功。",
+  "example": "Carding and selling carded tools.",
+  "ambiguity": "英文普通语境中carding也可指纺织梳理或查验身份证件。需结合支付卡资料与欺诈活动等上下文；不把所有带card的技术、商品或交易称为carding。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "frequency": "少见"
  }
 ]

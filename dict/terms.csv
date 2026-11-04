@@ -16,6 +16,7 @@ buhuabing,不画饼,,zh,,资金通道与洗钱,强调佣金实打实结算、不
 bukane,不砍额,,zh,,资金通道与洗钱,按申请人报的额度原样审批，不做削减。渠道以此作为口径宽松的卖点。,,abdenge|baopi|baox|bukoufengkong|chenglv|chiduda|kouzi|laijiudinge|miaopi|poe|qudaowen|shujuchue|tie|wenchu|xiaohua|xingkouying,to-verify,少见
 bukoufengkong,不扣风控,,zh,,资金通道与洗钱,不因风控环节的问题扣减佣金或额度。渠道以此表明结算口径不打折。,,baopi|baox|bukane|chenglv|chiduda|kouzi|laijiudinge|miaopi|poe|qudaowen|wenchu|xiaohua|xingkouying,to-verify,少见
 buu,补u,,zh,,资金通道与洗钱,在做单或循环单过程中追加 USDT 头寸以继续接单或垫资。,,abwushi|chengdui|daifu|didinaxian|dongka|gongqun|gongqunbaobei|guzhuan|huilv|huilvcha|huiu|jingwaikakou|kache|kahuiu|kakou|kesu|kuaidihuangjin|paofen|shangya|ushang|ushangnaxian|zhaomache,to-verify,少见
+carding_activity,carding,,en,,资金通道与洗钱,支付卡欺诈语境中，指使用被盗或非法获取的支付卡资料实施欺诈的活动。,英文普通语境中carding也可指纺织梳理或查验身份证件。需结合支付卡资料与欺诈活动等上下文；不把所有带card的技术、商品或交易称为carding。,,to-verify,少见
 chedui,车队,收款单,zh,,资金通道与洗钱,有组织提供收款账户与收款码的团伙，按“队”接单承接资金。,“车队”在出行、拼单与优惠社群中也是常用词（见“上车”），须看是否与收款、费率同现。,anto|atmquxian|baox|bufazhan|chothuebank|daiche|daxiaoche|diubao|drop|fache|feilv|huilv|jiesuanka|juhema|kouling|laoche|mashang|miaojiemiaoda|nanpin|neiceng|paofen|rentou|sanhei|shangche|shenghuojiaofei|shouliang|shuifang|wangbai|xianjinche|xiaoche|zhaoche|zhipan|zongdai,medium,常见
 chengdui,承兑,承兑类|白资承兑,zh,,资金通道与洗钱,在黑灰产语境中指为赃款提供兑换与结算服务，把一种形态的资金换成另一种形态。,“承兑”本是票据业务的正规术语（银行承兑汇票），单独出现不构成风险信号。,abwushi|baizi|baizishouu|bocai|buu|daishou|didinaxian|giftcard|gongqunbaobei|guzhuan|heiu|heizi|hexiao|huilv|huilvcha|huiu|jingwaikakou|kache|kahuiu|kakou|kesu|kuaidihuangjin|mashang|pankou|paofen|shuifang|songxian|ushang|ushangnaxian|zhaomache,high,常见
 chenglv,成率,通道成率|成功率|高成率|过率,zh,,资金通道与洗钱,通道的交易成功比例，是通道类业务最核心的报价指标。,"""成率""在制造、医疗与投放行业指成品率、成功率，是中性指标词；绝大多数提及属正常用法。风险信号在于它与""通道""""费率""""不日切""同现。",baopi|baox|bukane|bukoufengkong|chiduda|chirou|chujin|fangfengkong|feigui|feilv|gue|huikuan|huilv|huimalv|jiabai|jialiang|jinjian|juhema|laijiudinge|laimalv|manchong|miaojiemiaoda|miaosi|pankou|paofen|paoliang|qifei|qudaowen|rijie|sanhei|shouliang|sifang|sihua|tongsha|wenchu|wushi|xiaohua|xingkouying,high,较常见
@@ -23,6 +24,7 @@ chiduda,尺度大,,zh,,资金通道与洗钱,指机构或渠道的审批口径�
 chk,CHK,CHK Debitando,pt,巴西外卖与网约车生态,资金通道与洗钱,对信用卡有效性进行验证并确认可扣款的操作。中文圈对应说法：验卡、扣款成功。,,1x1|abbrev_en|consultaveis|cvv|dumps|esquemadeaprovacao|estorno|gg|goldcomsaldo|nonvbv|pvcs|viradadesaldo,to-verify,少见
 chothuebank,cho thuê bank,thuê bank|bank US,vi,,资金通道与洗钱,"越南语""出租银行账户""，按月或按笔把本人账户出租给他人收款。",字面说法：cho thuê 是越南语日常的「出租」（如 cho thuê nhà 房屋出租），bank 即银行账户，黑产属性在出租的对象与用途上，不在词本身；cho thuê、bank 单独命中零判别力，需与按月或按笔的租金、bank US 这类国别规格、收款过账用途共现，属生态交易词而非语义偏移黑话。,chedui|dongka|drop|gonghu|paofen|shouka|yileika|zhanghutaojian,to-verify,少见
 chujin,出金,入金|出款,zh,,资金通道与洗钱,"赌博与虚假投资平台语境下的提现；""入金""指充值。","证券与期货行业的""出入金""是标准术语。",baojiang|baowang|bocai|chenglv|chuu|fanshui|heipingtai|kouling|pankou|shangfen|shanhou|shazhupan|shouchong|sihua,high,常见
+chunvka_bank,处女卡,,zh,,资金通道与洗钱,卡与资金交易语境中，指以新开或尚未用于相关业务为卖点的银行卡类别。,也可能用于礼品卡、通信卡或其他卡类商品，具体“未使用”的范围应另行确认。银行卡新开或未做某类交易，不等于没有司法、身份或资金风险。,,to-verify,少见
 chuu,出U,,zh,,资金通道与洗钱,卖出/放出 USDT，换取法币或线下现金,「出U」在正常的加密货币兑换讨论里也出现。本义指卖出USDT换取法币或现金，需与「承兑」「汇率」「代付」等共现。,chujin|chuxingjilu|daifu|daishou|daix|huiu|jiema|shouu,to-verify,较常见
 consultaveis,Consultaveis,,pt,巴西外卖与网约车生态,资金通道与洗钱,可事先查询余额/有效性的信用卡信息，是提升盗刷成功率的前置筛选手段。中文圈对应说法：可查余额的卡。,,1x1|abbrev_en|chk|cvv|dumps|esquemadeaprovacao|estorno|gg|goldcomsaldo|nonvbv|pvcs|viradadesaldo,to-verify,少见
 cunzhenka,村镇卡,,zh,,资金通道与洗钱,村镇银行发行的银行卡资源。,,bangka|dongka|ercika|fangka|gangka|guitaika|jiaka|jiesuanka|liuka|mianbaka|shangka|shika|shikaxuka|shouka|xiaka|xuka|yaliaoka|yileika|yunzhuanka|yuyinka|zhuanka,to-verify,少见
@@ -506,6 +508,7 @@ cupim,Cupim,,pt,巴西外卖与网约车生态,电商与营销套利,专指专�
 daequan,大额券,神券|店铺大额券|内部优惠券,zh,,电商与营销套利,面额显著高于常规的优惠券，是套利利润的主要来源。,商家正常的大额满减促销同样使用该词。,chaobu|coudantui|dafu|dangkou|dashuangwai|dashuju|daxiaoche|dianpuruhui|fangshui|gouwujin|guobu|haoche|haoyangmao|huangniu|juanyu|lamang|lijianjin|lijin|lingkuan|lingwumenkan|loot|loudong|maoliao|miaomai|rukouzhiyin|songdingjin|weikuanbanjia|xiaofeiquan|xingqing,high,常见
 dafu,大佛,,zh,,电商与营销套利,黑产维权/退款后续业务中的高级操作者,,daequan|dashuangwai|dashuju|datouzhao|daxiaoche,to-verify,少见
 daiweiquan,代理维权,代理投诉|费用减免|监管投诉施压,zh,,电商与营销套利,以服务形式代人向企业与监管部门投诉，目标是获得费用减免或赔付。,**这是最需要谨慎对待的一类。**语料中绝大多数相关文本是消费者的真实投诉——办理时未告知违约金、改套餐困难、自动续费扣款等，诉求正当。这些法定要件措辞本身绝不能作为风险信号使用；只有在出现按件收费、批量代办、话术模板售卖等特征时，才构成代理维权产业。,daibaobei|daifapinglun|daishou|daix|esuopei|fancuishou|hongzhaji|jintuikuan|liuping|yipeishi,medium,较常见
+dajin_virtual_rewards,打金,,zh,,电商与营销套利,虚拟奖励或任务平台语境中，指反复完成活动以获取金币等奖励，并以此谋取收益。,游戏中也常用打金指获取虚拟货币，实物金属加工亦可出现同形字。具体任务、奖励和规则随平台而异，不能把所有打金等同作弊或保证盈利。,,to-verify,少见
 dangkou,档口,回收档口,zh,,电商与营销套利,线下批发摊位或回收店面，是套利所得商品变现的实体节点。,"""档口""是批发市场与餐饮业的通用词，正常商业讨论极多。",daequan|gouwujin|haoyangmao|huangniu|huishou|miaomai|xiaoche|xingqing,high,少见
 dangmian,当面,,zh,,电商与营销套利,当面交易（一手交钱一手交货，规避线上风控）,「当面」在快递与客服纠纷里极常见（当面验收、当面签收），是普通副词。指向本义时与「交易」「现金」「打卡」共现，强调的是规避线上留痕。,aisi|haoche|hongdian|huishou|miaomai|xiankuanhuishou|xingqing|zulinji,to-verify,常见
 danhao,单号,购买单号,zh,,电商与营销套利,快递运单号，可脱离真实货物单独买卖。,快递查询、售后退换的正常日常用语，误报率极高。,kongbao|kuaihuangniu|xunicang|yijiwangdian|yushangwang,medium,少见
@@ -584,6 +587,7 @@ pinshouqi,拼手气,,zh,,电商与营销套利,"〔某电商平台〕/〔某电�
 podun,破盾,破控|不砍不盾|不盾车|无盾,zh,,电商与营销套利,指平台的风控拦截被绕开或暂时失效，此时可以下单成功。,游戏语境中“破盾”指击破护盾，属常见正常用法。,amannotif|baihao|fangfeng|fangfengkong|fangshui|haoche|lamang|laohuohao|loudong|luoxia|miaobo|puhaokexia|rukouzhiyin|suoha|waigua|zhixia,high,较常见
 puhaokexia,普号可下,普号|部分号弹,zh,,电商与营销套利,说明该任务对账号质量没有要求，普通账号即可下单成功。,,baihao|chaobu|heihao|huangniu|laohuohao|podun|yihaoliangdan,high,少见
 puwu,普五,八代,zh,,电商与营销套利,五粮液普通装（第八代）的简称，黄牛行情报价的基础标的之一。,部分语境也用「普五」指茅台普通五星装（对飞天而言），需以共现品牌、价位与「八代」等标识判断所指；字面「普通＋五」正常语境无此搭配。,huishou|xingqing|yuanxiang,medium,较常见
+qiangqian_logistics,强签,,zh,,电商与营销套利,物流服务广告中，指把包裹的物流记录做成签收状态的服务称呼。,法律和合同语境的强签指强迫签署文件，与物流状态不同。正常包裹签收也不能仅凭“签”字判定造假；须核对是否实际投递、由谁签收及记录来源。,,to-verify,少见
 qifei,起飞,销量起飞|成率起飞|🛫,zh,,电商与营销套利,形容某个指标急速上升到极有利的状态。,航空、游戏与日常口语中极常见，单独出现无判别力。,chenglv|chouma|haoche|lamang|shouliang|sihua|suoha,medium,较常见
 qiyehao,企业号,,zh,,电商与营销套利,企业采购账号，享企业价、开票与部分商品优先购权益，被批量用于套利。,企业微信、官方账号等正常语境的常用简称，误报率高。,guobu|xianhao|xueshenghao,medium,较常见
 quanmianzhi,全面值,面值折,zh,,电商与营销套利,充值类权益的报价口径：按面值打折结算（如「986折」即面值的 98.6%）。,「面值」为礼品卡与充值行业正常用语；「全面值」连写属行话压缩，需与充值报价语境共现。,gouwujin|xingqing,to-verify,少见
@@ -661,7 +665,9 @@ gufen,股粉,粉料|交友粉|兼职粉,zh,,流量与引流,按兴趣与身份�
 heipingtai,黑平台,不给出款|提不了现|平台曝光,zh,,流量与引流,吞没用户资金、拒绝提现的赌博或投资平台；也指专门曝光此类平台的渠道。,受害者投诉与媒体报道会大量提及该词，发布者多为受损方而非加害方。,baojiang|baox|bocai|chujin|huozhong|mailei|pankou|paolu|shangya|shika|shouchong|zoudanbao,high,较常见
 hongzhaji,轰炸机,呼死你|短信轰炸|电话轰炸,zh,,流量与引流,"对指定号码高频发送短信或呼叫的骚扰工具，中文圈常与""呼死你""连用。","""轰炸机""是军事与服饰（轰炸机夹克）的常用词；绝大多数提及属正常用法。须以""短信轰炸""""呼死你""等组合判定。",bomber|caifengji|daiweiquan|daix|dakou|dituilanjie|gongzuoji|jianguanji|jiechi|kuozhanma|lanjie|maochi|otp|paoa|pingtaifenqiji|sanwang|shoujikou|smmpanel|yinhangji|zulinji,high,少见
 huashu,话术,剧本|人设|节奏,zh,,流量与引流,预先编写的对话脚本与身份设定，用于标准化诈骗与引流的沟通过程。,"销售培训与客服行业正常使用""话术""""人设""，是高频误报词。",50on|comerdegraca|cupim|dafen|datuixi|drop2|esquema|esquemalindo|fangliang|golpe|gongjianzhuanshu|goutui|gufen|jianpanxiufushi|jiucai|liuping|maizi|mandacarrinhoedrop|pv|ruqunyanzheng|setui|shangan|shazhupan|shuijun|toug|trampar|trampo|tropa|wuxuyanjing|yewuyuan|yinliu|yuanqu|zhenrenjingliao,high,常见
+huqu_weibo,互取,,zh,,流量与引流,微博等社交平台的用户交流中，对双方互相取消关注的简称。,普通社交关系整理也会使用，不自动表示刷量或恶意活动。讨论中的关注天数和操作人数是用户经验，不能当作平台保证或统一安全门槛。,huyi_weibo|shanghao_account|shuang_unfollow,to-verify,少见
 hutui,互推,互推交流|互推机器人|换群,zh,,流量与引流,多个群组或频道之间互相推荐以交换成员，常由机器人自动完成。,「互推」是频道与公众号之间正常的互相推荐，内容运营讨论里常见。本义指以交换成员为目的、常由机器人自动完成的互推，需结合拉人语境判定。,baofen|fangxinling|gongqun|gongxu|jiagongqun|jianjie|jingyanghao|nanpin|ruqunyanzheng|wangbai|yinliu|zhangfen|zuodanqun,high,较常见
+huyi_weibo,互移,,zh,,流量与引流,微博等社交平台的用户交流中，对双方互相移除对方粉丝关系的简称。,正常账号管理也使用此说法，不自动表示刷粉、批量自动化或规避规则。移除粉丝与取消自己的关注方向不同；原帖声称不伤号不证明操作没有平台风险。,huqu_weibo|shanghao_account|shuang_unfollow,to-verify,少见
 jiefen,接粉,接粉号|承接,zh,,流量与引流,"用专门的账号承接从各渠道导入的目标用户，是""打粉""的下游环节。",,baofen|chengpinhao|dafen|daiqianfen|feijishangfen|fenzhi|jieliu|qianfen|qunkong|qunzukelong|shangfen|shangma|wanfen|xieyihao|yinliu|zhangfen|zhenrenjingliao,high,少见
 jieliu,截流,自动化截流|抢客|获客,zh,,流量与引流,在用户正要进入某平台或商家时，用技术手段把其流量拦截到自己这里。,「截流」在正常的营销讨论里也用于描述流量竞争。本义特指在用户即将进入某平台时用技术手段拦截，需与「引流」「软件」「软件」等工具化表述共现。,dafen|fangfeng|fenzhi|jiefen|kuozhanma|luodiye|sanwang|shangma|shentou|yinliu|zhuaqu|zire,high,较常见
 lashou_traffic,拉手,,zh,,流量与引流,社交引流招募中，按任务代为添加联系人、拉人入群或发送指定话术的执行人员。,也可指门窗等物件上的把手或牵手动作；其他招募、营销或互助语境中的拉手不一定承担这里的社交加人拉群任务。应结合具体任务和结算语境解读，不能据称谓认定欺骗或违法。,,to-verify,
@@ -672,8 +678,10 @@ qiangla,强拉,,zh,,流量与引流,强制把目标拉进群（为后续诈骗�
 qushuiyin,去水印,无水|去水|无水印,zh,,流量与引流,去除视频与图片上的平台水印，使内容可被重新发布为自有作品。,去水印是普通用户的常见需求，正规工具与教程大量存在，本身不构成风险信号。,chengpinhao|followers|modapk|wurenzhibo|xiaochengxushui|xiazaifu|zire,high,少见
 ruqunyanzheng,入群验证,秒内点击|点击完成验证,zh,,流量与引流,"要求新成员在限定秒数内点击指定表情以""完成验证""的入群流程。",,fangxinling|gongqun|huashu|hutui|shangan|xiazaifu|yinliu,medium,少见
 setui,色情引流,擦边|软色情,zh,,流量与引流,以色情或准色情内容吸引用户，再导向付费服务、赌博平台或诈骗剧本的引流方式。,“擦边”在体育与日常语境中指接近边界，属正常用法。,baojiang|bocai|goutui|huashu|jianjie|luodiye|nanpin|tiaopinglun|wangbai|yinliu|zerowidth|zhenrenjingliao,high,常见
+shanghao_account,伤号,,zh,,流量与引流,社交账号运营中，对某些操作可能使账号权重或使用状态受到不利影响的俗称。,身体受伤、编号损坏等字面用法不同。正常用户也会讨论账号状态；被这样描述的操作未必实际造成限制，天数和人数建议不能视为平台统一阈值。,huqu_weibo|huyi_weibo|shuang_unfollow|wuhen_unblock,to-verify,少见
 shazhupan,杀猪盘,杀猪|养猪|网恋投资,zh,,流量与引流,以恋爱或熟人关系为幌子长期经营信任，再诱导受害人投入资金的诈骗模式。,"""养猪""""杀猪""在农业与美食语境中是字面义，语料中此类用法占多数。",anto|chujin|datuixi|fenzhi|gongjianzhuanshu|gufen|huashu|jialiang|jianpanxiufushi|jiucai|maizi|neiceng|neimuliao|paoliang|sanhei|shuifang|tongdao|toug|zhenrenjingliao|zijinpan,high,较常见
 shouchong,首充,首存|打码量|流水要求,zh,,流量与引流,"首次充值优惠，用于把试探性访客转化为实际投注者；提现前须完成约定的""打码量""。","""首充""是游戏与电商公开的首次充值优惠，正常玩家与运营讨论极多；绝大多数提及属正常用法。风险信号在于与""打码量""""流水要求""""下分""同现。",baojiang|baowang|bocai|chujin|fanshui|heipingtai|pankou|xiazaifu,high,常见
+shuang_unfollow,双,,zh,,流量与引流,微博粉丝关系管理语境中，指取消对某用户的关注，并移除该用户作为自己的粉丝。,日常成双、双份等数量用法与此不同，必须结合粉丝或取关语境。普通整理关系也可使用；不保证无通知、无记录或不会影响账号状态。,huqu_weibo|huyi_weibo|shanghao_account|wuhen_unblock,to-verify,少见
 shuangxiang,双向机器人,客服机器人|中转机器人,zh,,流量与引流,在买卖双方之间转发消息的机器人，使双方无需暴露各自账号即可沟通。,「双向机器人」是即时通讯平台上常见的中介型机器人形态，也有正当用途。本义指用它隔开买卖双方账号，需结合交易撮合语境判定。,d|fangxinling|gongqun|japri|penipuan|pingtaidaicheng|shuangbai|shuangtai|zhenrenjingliao|zoudanbao,high,较常见
 shuangxiang_restriction,双向,,zh,,流量与引流,Telegram账号交流语境中，对私聊受限状态的一种简称。,普通的双向沟通、双向短信及“双向机器人”不是本条的状态义；机器人可以用于转发消息，其名称不能单独证明账号受限。受限状态本身也不证明账号参与违法活动。当前主要依据单源明示释义。,,to-verify,
 shuijun,水军,假粉|假聊|水军假聊|真人假聊,zh,,流量与引流,受雇按指令发布评论、互动或对话以制造舆论与信任的人员及其服务。,"""水军""在舆论与媒体讨论中被广泛用于指称现象本身，大量提及属正常评论；""假粉不要来找我""这类表述反而出自拒绝水军的一方。",baofen|bocai|dafen|followers|gufen|huashu|liuping|qianfen|qunzukelong|shangfen|shebeizhiwen|tiaopinglun|wanfen|xiazaifu|zhenrenjingliao|zire,high,少见
@@ -682,6 +690,7 @@ sifen_inactive,死粉,,zh,,流量与引流,粉丝或群成员交易中，对不�
 smmpanel,panel,SMM panel|SMS panel|OTP panel,en,,流量与引流,自助下单面板，按条按量出售社交互动数据、短信下发或验证码相关服务。,"""panel"" 是英文通用词（控制面板、壁板），SMM panel 也是社媒营销行业的字面叫法，单独命中零判别力；需结合 SMM、SMS、OTP 等限定词与按量报价判定，属生态交易词而非语义偏移黑话。",bomber|followers|hongzhaji|jiema|liuping|otp|unban|xiazaifu|yinliu,to-verify,常见
 tiaopinglun,条评论,按条计价评论|评论单,zh,,流量与引流,按条计价出售的评论发布服务，常标注单价与平台。,「条评论」在正常的电商运营讨论里极常见（「一个有2万条评论的链接」）。本义是按条计价出售的评论发布服务，必须与单价、平台名共现才成立。,bocai|budan|chadan|followers|liuping|setui|shuijun|yinliu|zire,high,较常见
 toug,投顾,荐股|股票大区,zh,,流量与引流,本指投资顾问；在黑灰产语境中指以荐股为名的诱导与诈骗环节。,持牌投顾与财经内容属正常业务，是高误报词。,fencheng|fenzhi|gufen|huashu|jiucai|neimuliao|pankou|sanwang|shazhupan|yinliu|zhenrenjingliao|zhuaqu|zijinpan,medium,常见
+wuhen_unblock,无痕,,zh,,流量与引流,微博用户交流中，对先拉黑某用户、再解除屏蔽这一组操作的称呼。,隐私浏览、清洁无痕、无痕执照等是不同含义。该称呼不保证匿名、删除日志或免受风控，也不能由词语推定有规避平台规则的目的。,shanghao_account|shuang_unfollow,to-verify,少见
 wurenzhibo,无人直播,无人值守直播|挂机直播,zh,,流量与引流,无真人出镜、用循环素材或自动化程序维持的直播间。,,chengpinhao|daiyunying|followers|qushuiyin|wuxuyanjing|yinliu,high,较常见
 xiazaifu,下载付,注册付|CPA结算,zh,,流量与引流,按完成下载或注册的人数结算推广费用的计价方式。,CPA 是数字广告的标准结算模型，正规投放广泛使用。,daix|fenfa|followers|qunkong|qushuiyin|ruqunyanzheng|shangma|shouchong|shuijun|smmpanel|xiaka|xiake|xialaanzhuang|xieyihao|yinliu|zire,high,较常见
 yinliu,引流,站外引流|导流|拉人,zh,,流量与引流,把一个平台的用户引导到私域或第三方平台继续承接。,"""引流""在正规数字营销中是标准术语，也用于医学（引流管）与水利；绝大多数属正常营销讨论。它是本词典误报面最大的词之一，必须靠下游承接对象判定。",baofen|baojiang|bocai|chengpinhao|dafen|daix|fangfeng|fenfa|fenzhi|followers|gongqun|goutui|gufen|huashu|huoma|hutui|huzhu|jianjie|jiefen|jieliu|lengmenhao|liuping|luodiye|pankou|pingtaidaicheng|ruqunyanzheng|setui|shangma|shentou|smmpanel|tiaopinglun|toug|wurenzhibo|xiazaifu|zhangfen|zhenrenjingliao|zhuaqu,high,常见
@@ -843,6 +852,7 @@ abbrev_en,首字母缩写规避,xyk|vx|zfb,en,,混淆与规避手法,把敏感�
 butie_coupon_variant,补萜卷,,zh,,混淆与规避手法,“补贴券”的混字写法，用“萜”代“贴”、“卷”代“券”，指优惠文案中的补贴券。,须结合领券、优惠金额等语境理解。“萜”在化学中另有正常含义，普通错别字也可能产生相近写法；不能仅凭这几个字判断违规。,,to-verify,
 cijian,拆字与插符,字中插符|分词书写|超.市,zh,,混淆与规避手法,在词语中间插入空格、标点或换行，把一个词拆成多段书写。,排版换行、复制错误会产生同样效果，需看是否系统性出现在敏感词内部。,cunnei|d|emoji|fangfengkong|gongjijin|huatizimu|laimalv2|niunai|rukouzhiyin|sm|xiepin|yitizi|zerowidth|zhuceji,high,较常见
 daifu_rare_form,玳伐,,zh,,混淆与规避手法,“代付”的变形写法，指由他人代为付款。,只据释义对照记录这一替写形式；不能由词形推断实际发生了代付、套现或其他违法交易。,,to-verify,
+damai_seller_form,大麦,,zh,,混淆与规避手法,电商交流中对“大卖”或大卖家的同音替字称呼，也可用作对卖家的泛称。,大麦通常指谷物，也可能是同名品牌。须结合卖家、店铺、试单等电商语境；不能仅凭这个词关联票务或判断商家规模。,,to-verify,少见
 diaohao,掉号,,zh,,混淆与规避手法,账号在使用中掉出登录状态。与顶号不同，掉号多因平台风控或设备异常触发，广告以「不封号不掉号」作为稳定性承诺。,,guale|shaihao,to-verify,少见
 dingdan,订丹,丹,zh,,混淆与规避手法,“订单”的谐音写法，“丹”替代“单”。,“丹”作为人名、药名、地名极常见，须以“订丹”整词检索。,juanyu|qiyuan|shifu|xiepin,high,较常见
 emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。,cijian|cunnei|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,high,
