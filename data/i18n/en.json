@@ -2856,9 +2856,9 @@
       "gloss": "Leaked data or credentials",
       "definition": "A collective term for leaked personal information or account credentials, graded by freshness, completeness and origin.",
       "mechanism": "First-hand material is newly leaked and unused, commanding the highest price; conventional material has been resold repeatedly. Downstream uses include unauthorized charges, scam targeting and bulk login. Sources include database leaks, individual victims, e-commerce customers and hijacked traffic. Origin determines fields, uses and the defensive intervention point, often offering more actionable information than freshness.",
-      "ambiguity": "料 is extremely common for materials or ingredients in manufacturing, food and construction. Single-character matching is nearly unusable; require compounds such as first-hand, conventional or database material.",
+      "ambiguity": "料 is extremely common for materials or ingredients in manufacturing, food and construction. Single-character matching is nearly unusable; require compounds such as first-hand, conventional or database material. In payment-channel rules, 混料 can also mean mixing in transaction volume from business categories outside the agreed scope, rather than mixed personal records. Read the business restrictions and surrounding context; 料 or 混料 alone does not establish personal-data trading.",
       "example": "Search “latest data pays a high unit price” | online-loan collection data, directly supplied by the operation.",
-      "source_sha256": "a6203a320446c68d8492084bf349f9dcd02510075a19c10bbbf0be2669f3fdc1"
+      "source_sha256": "34d1d8ac399d7a47882fc627fe55bd6175e0fcea7836c892b609fb98725e2726"
     },
     "liaoshang": {
       "gloss": "Personal-data supplier",
@@ -5665,12 +5665,12 @@
       "source_sha256": "f311c3a1544eecdb40cc5c8cd7dbc848822c3e29739bd2c7809fbbfd143ca4f9"
     },
     "jin_rare_form": {
-      "gloss": "Rare-character spelling of 金 (gold or money)",
-      "definition": "In shopping-offer wording, the uncommon character 琻 substitutes for 金 (jin, gold or money), as in 礼琻 for 礼金 (a gift subsidy) and 琻币 for 金币 (reward coins).",
-      "mechanism": "An uncommon character containing the 金 component occupies the 金 position in the name of an offer benefit. This records only the written-form correspondence, rather than a new type of benefit. It does not establish that offers can be combined or that the writer intended to evade controls.",
+      "gloss": "Rare or nonstandard substitutions for 金 in shopping wording",
+      "definition": "In shopping-offer wording, uncommon or nonstandard characters such as 琻, 唫 and 凎 substitute for 金, as in 礼琻, 礼唫 and 桃凎芘.",
+      "mechanism": "These characters occupy the 金 position in names for gift subsidies or reward coins. 礼唫 maps to 礼金, while the complete string 桃凎芘 maps to 淘金币. This records a contextual written-form correspondence; it neither equates a whole phrase with 金 nor verifies offer stacking, usability or evasion intent.",
       "example": "“Gift subsidy” plus an additional “coins” discount, with 琻 substituted for 金 in both names.",
-      "ambiguity": "Interpret this use with gift-subsidy, reward-coin or offer-discount context. The character in a personal name, a discussion of character shapes or another context does not automatically have this use. No claim is made here about its etymology or status as a standardized variant character.",
-      "source_sha256": "1b2a5e54eb8af9df5c579878d927aa96f06a936bf153f44420f9adc0faa6b3fa"
+      "ambiguity": "Require gift-subsidy, reward-coin or shopping-discount context. The characters in names, etymology, character discussions or unrelated positions do not automatically have this use. No standardized pronunciation or etymological relationship is asserted.",
+      "source_sha256": "e1175d89c9894b013d048dcb3dc598bbcbac2c3f66e1d9ed5378b040315705a0"
     },
     "butie_coupon_variant": {
       "gloss": "Altered spelling of 补贴券 (subsidy voucher)",
@@ -5704,6 +5704,126 @@
       "example": "Loan renewal offered nationwide, written 全国续袋.",
       "ambiguity": "袋 ordinarily means a bag, and typing errors can produce the same form. Interpret it with loan-renewal context. Lawful loan services can also use the spelling; it does not establish illegality or evasion.",
       "source_sha256": "d3c6aff77ec2b29ffd7875ba610f9da0e478ae955b1a5acb957a7d41f1abb975"
+    },
+    "muji_host": {
+      "gloss": "Virtualization host (server-community slang)",
+      "definition": "In server and VPS communities, a colloquial term for a host machine that runs virtual machines.",
+      "mechanism": "The hen-and-chick relationship is used as a metaphor for a host and its virtual instances. The observed rental listing places 母鸡 alongside physical servers and VPS resources; the listing does not establish architecture, configuration, control rights or actual delivery.",
+      "example": "Server rental: physical machines, VPS instances and 母鸡 host machines.",
+      "ambiguity": "The ordinary meaning is a female chicken. This industry sense can occur in legitimate hosting and deployment. It is distinct from 肉鸡, a compromised machine, and does not establish malicious use.",
+      "source_sha256": "9fb591f909bae56ecc3770e054ab237b953b0ccb426588fcb05ebc5c6dbbd247"
+    },
+    "c_quan_cvv": {
+      "gloss": "C-circle (CVV-related community self-description)",
+      "definition": "In the observed recruitment text for CVV-related goods acquisition, phishing and similar courses, a self-description for the associated technical-business community.",
+      "mechanism": "The text introduces C圈 and then lists CVV, phishing and payment-channel courses, which restrict the intended domain. It does not expand the letter C or verify advertised skills or income.",
+      "example": "“Technical skills are the primary productive force in the C-circle.”",
+      "ambiguity": "C can refer to programming, grades or unrelated communities. This entry is limited to self-descriptions accompanied by explicit CVV-related context; it makes no claim about every C-circle or its members.",
+      "source_sha256": "517b4c7167e3ae15cebb67aca873177f8e04442be4cf7a81de2294fc01feb2df"
+    },
+    "chefei_scheme_fee": {
+      "gloss": "Scheme participation fee (vehicle metaphor)",
+      "definition": "In recruitment wording for a shopping-and-resale scheme, a metaphorical term for the fee or cost of joining its “vehicle” or scheme.",
+      "mechanism": "上车 means joining a scheme, and 车费 correspondingly names the participation cost. The observed advertisement promises returns as a multiple of this fee without specifying its components, recipient or refund terms; the return is not verified.",
+      "example": "Join the scheme, with advertised returns expressed as a multiple of the participation fee [paraphrase].",
+      "ambiguity": "It ordinarily means a transport fare and can also describe participation fees in lawful activities. Use this sense only with the shopping-and-resale scheme context; the term establishes neither fraud nor delivery of promised returns.",
+      "source_sha256": "380682a5825d503c096ec98a6a2d95d9bd5e984c59b2573610fd625f4d4321ca"
+    },
+    "dianhao_account": {
+      "gloss": "Account-ban service label",
+      "definition": "In account-targeting service advertisements, a label for a service claiming to have a specified platform account banned.",
+      "mechanism": "The observed advertisement says an account identifier is sufficient and places 点号 alongside 封号 (account banning). This explains the advertised label without inferring reporting abuse, an attack, insider access or actual success.",
+      "example": "Platform account-banning services, called 封号 or 点号 [sanitized paraphrase].",
+      "ambiguity": "In ordinary contexts, 点号 can involve selecting a number, numbering or punctuation. Require explicit account-ban service context. A generic account-risk-control article pasted nearby does not support this specialized sense.",
+      "source_sha256": "1c1bb0e81f948084608f517c8bfb8b4d3d5c348557add5f5b06928c018b73606"
+    },
+    "shiwuche": {
+      "gloss": "Physical-goods receiving and settlement team",
+      "definition": "In physical-goods monetization recruitment, a term for people or teams handling receipt, inspection and payment settlement for phones or other tangible goods.",
+      "mechanism": "The observed recruitment links 实物车 with digital products and describes providing a receiving address, inspecting delivered goods, paying back and subsequent resale. 车 denotes a receiving role or team, rather than a vehicle. Advertised profit, safety and fulfillment are not verified.",
+      "example": "Recruiting teams for phones and other physical goods, with payment after receipt and inspection [excerpt].",
+      "ambiguity": "Ordinary logistics, goods sales and lawful resale do not acquire this meaning merely through the words “goods” or “vehicle.” Timing and exchange-rate terms for adjacent cash or crypto-trader services must not be applied to this role; the term does not establish the source of goods or funds.",
+      "source_sha256": "9cc63ec1ebe1bf62f9be6e62e37a5dae96c6afafd4480ab9924fe2f5a03ac44e"
+    },
+    "xiaofeiquan_hidden_form": {
+      "gloss": "Obfuscated spelling of 消费券 (shopping voucher)",
+      "definition": "In shopping-offer wording, altered spellings of shopping voucher (消费券): 哨/曊/巻 replace 消/费/券, while 肖菲券 substitutes 肖菲 for 消费.",
+      "mechanism": "Texts for the same product, price and order-combination wording alternate between 哨曊巻 and 消费券, providing a direct written-form comparison. Reposts and matched templates are conservatively treated as one source group. The spelling does not identify a new promotion mechanism or verify voucher usability. Another offer uses 肖菲券 in voucher-claiming and amount context, supporting 肖菲 as a spelling of 消费. This is another written form of the same voucher name.",
+      "example": "哨曊巻万能凑單 — “shopping-voucher order combination” in altered characters [excerpt].",
+      "ambiguity": "This records a correspondence in the specific shopping context. It does not classify the characters as standardized variants or establish evasion intent, a genuine transaction or misconduct.",
+      "source_sha256": "ffdbe3f417e66fec874bef56fc993f92c20f30ae22ced64f46d0a41be3997737"
+    },
+    "taojinbi_hidden_form": {
+      "gloss": "Altered spelling of 淘金币 (shopping reward coins)",
+      "definition": "In shopping-offer wording, an altered spelling of 淘金币, a shopping reward-coin name, with 桃, 凎 and 芘 replacing 淘, 金 and 币.",
+      "mechanism": "The text directs readers to the 桃凎芘 page after collecting a gift subsidy. That shopping-benefit context supports the written-form mapping to 淘金币; it does not establish discount rates, stacking rules or actual validity.",
+      "example": "Collect the gift subsidy, then add goods through the 桃凎芘 page.",
+      "ambiguity": "The individual characters in plant names, chemistry or character discussions do not automatically have this use. The full string is not synonymous with the single character 金. This entry describes the altered spelling, rather than treating a brand or ordinary promotion itself as new slang.",
+      "source_sha256": "cccdb5c846d07554cb2e4f2c0f919f59f87da7f78b828158e1ef025abfca42ca"
+    },
+    "loan_714": {
+      "gloss": "Numeric label for gaopao loan products",
+      "definition": "A numeric label used in lending advertisements for gaopao IOU products, a category associated with short-term, high-interest lending.",
+      "mechanism": "The observed menu explicitly pairs 高炮借条 with 简称714, identifying the numeric label. The entry does not treat a separately advertised disbursement window as a repayment term, or establish a particular rate, fee structure or actual lending.",
+      "example": "Gaopao IOUs, abbreviated as 714 (handled offline).",
+      "ambiguity": "714 may also be a date, identifier, model number or ordinary number. Interpret it with lending terms such as IOUs or gaopao. The digits alone do not identify a particular loan or establish uniform terms or fees.",
+      "source_sha256": "ddc0c12968a9f10a1bcdc4d26990fa7a13d9040d3d672fda0a8dc2a3cac4d47e"
+    },
+    "daigan_game": {
+      "gloss": "Game grinding on another player's behalf",
+      "definition": "In game-service contexts, doing time-consuming or repetitive play on another player's behalf.",
+      "mechanism": "Gan uses the gaming slang for sustained effort or repetitive play rather than the literal liver. Daigan denotes doing that work for someone else. The observed promotional review lists it alongside boosting, account management and item trading, without establishing delivery methods or making it synonymous with every competitive rank-boosting service.",
+      "example": "Services include boosting, grinding on another player's behalf, account management and item trading.",
+      "ambiguity": "The word does not refer to the literal organ. It can occur in ordinary game-service transactions and does not by itself establish cheating, automation or illegality. The promotional review's ratings, safety claims and service performance are not verified here.",
+      "source_sha256": "8333ba7539fc72218e7baba7e1b01ae33f340cfba730bfb7e7ebc959bb3d6932"
+    },
+    "scamma_fr": {
+      "gloss": "Phishing-page package in French-language tool sales",
+      "definition": "In French-language cybercrime-tool sales, a term for an imitation website page or phishing-page package.",
+      "mechanism": "The observed advertisement offers scamma as a web tool sold on its own or with hosting. The supplied original excerpts include an imitation video-subscription page and payment or verification fields. The entry identifies the offered item without adding backend functions, delivery techniques or successful data collection.",
+      "example": "The scamma are available with or without hosting.",
+      "ambiguity": "Interpret with page-package sales, hosting and impersonation-page context. Ordinary uses of the English word scam as a fraud warning do not necessarily denote a tool. The entry uses the returned text and original excerpts; preview images were not viewed, and no attack or transaction outcome is verified.",
+      "source_sha256": "62e0f12b2c095d66e60566cc10d8a67ee625193999009b145bc14f47e946c1fe"
+    },
+    "toudu_bao": {
+      "gloss": "Unconventional system-version upgrade package",
+      "definition": "Firmware-community slang for an installation package used to enter another system version through an unconventional update route.",
+      "mechanism": "The observed help post calls flashing the package and moving from the previous system version into a target version toudu, and contrasts this with returning to the official system. The term uses a border-crossing metaphor without specifying package modifications or a particular upgrade or bypass method.",
+      "example": "I flashed a toudu package and moved into version 17.",
+      "ambiguity": "Here bao means a system installation package, rather than human smuggling or luggage. The post is a user's account; the name alone does not establish official authorization, maliciousness, installation success or identical uses for all packages with that name.",
+      "source_sha256": "1d620bec87841a73156ffc4268146277d2c6f03ec6bb2ff70b5d77079576bc08"
+    },
+    "shuixia_marketing": {
+      "gloss": "Off-reporting-channel creator promotion",
+      "definition": "In creator or everyday-user marketing, a colloquial term for promotional collaborations or content placements arranged outside a platform reporting channel.",
+      "mechanism": "The observed resource advertisement places reported and shuixia collaborations side by side to distinguish their channels. It uses an underwater metaphor without specifying payment, commercial-disclosure requirements or platform permission, or verifying the advertised content output.",
+      "example": "Everyday-user content at scale: KOC/UGC collaborations, reported or shuixia.",
+      "ambiguity": "The ordinary meaning is underwater, including in photography, diving and engineering. Require creator-marketing and platform-reporting context; the word alone establishes neither misconduct nor malicious activity.",
+      "source_sha256": "78cec71611c2f1cf7be47ef341980677d5da833f5cc450497ac68a0b29bb3bc7"
+    },
+    "bianzhuan_device": {
+      "gloss": "Device bricking",
+      "definition": "A colloquial description of an electronic device becoming unusable because of software failure, an operation or a lock, likening it to a brick.",
+      "mechanism": "The brick metaphor describes loss of the device's normal electronic functions. The observed complaint describes feared lock-related bricking, rather than verified remote-locking capability or an actual failure of the specified device.",
+      "example": "A risk of the device being locked and bricked.",
+      "ambiguity": "It need not mean hardware damage, permanent failure or total inability to boot. The term also occurs in ordinary repair, firmware and consumer-help discussions. It alone establishes neither malicious operation, device compromise nor actual damage.",
+      "source_sha256": "284501b1cbece9b46e88eb8b4972421f8f659ed8e5008f308a19f6857f924404"
+    },
+    "jia_rare_form": {
+      "gloss": "Rare-character substitution for 价 (price)",
+      "definition": "In offer wording, an uncommon-character spelling that substitutes 忦 for 价, as in BUG忦 and 忦格 for BUG价 and 价格.",
+      "mechanism": "An uncommon, visually similar character occupies the price-word position. Observed versions of the same product template alternate between 忦格 and 价格, allowing a direct comparison; another promotion uses BUG忦. The correspondence does not establish a genuine pricing error, offer validity or an intent to evade controls.",
+      "example": "BUG price, written 𝑩𝒖𝒈忦 with 忦 replacing 价.",
+      "ambiguity": "Require price, amount or discount context. The character in names, character discussions or unrelated positions does not automatically have this use. No standardized pronunciation, etymology or variant-character relationship is asserted.",
+      "source_sha256": "0d7854594dd2291b22a8ae29a2a74a9ca8059133eb2a4c7f01e5c7bf1f18d03a"
+    },
+    "xiaoliang_sales_variant": {
+      "gloss": "Homophonic spelling of 销量 (sales volume)",
+      "definition": "In e-commerce metrics-service wording, a homophonic spelling of 销量 (sales volume), with 肖 and 亮 replacing 销 and 量.",
+      "mechanism": "The observed text places 肖亮 after an offer of several thousand units and alongside initial reviews, store ratings and follower services, supporting the sales-volume reading. The entry records the written form without verifying real sales, delivery methods or promised results.",
+      "example": "Several thousand units of 肖亮 (sales volume) offered free.",
+      "ambiguity": "肖亮 can also be a person's name. Require store, sales-count or metrics-service context; the spelling alone does not establish fake transactions, fabricated reviews or misconduct.",
+      "source_sha256": "02179b6dc44eff2cb62384ddc8d532b5f968b11994348886ff4e940589c23229"
     }
   },
   "families": {
