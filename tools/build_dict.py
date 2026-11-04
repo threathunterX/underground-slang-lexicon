@@ -21,9 +21,9 @@ CONF_DESC = {'high': '词义有真实用例佐证，并经人工复核确认',
              'to-verify': '证据不足或尚未逐条复核'}
 REL_SHOW = 14     # 关联超过这个数只列前若干个
 LANGS = SCHEMA.get('languages', {})
-LANG_ORDER = ['zh', 'en', 'pt', 'id', 'vi', 'tl', 'ru', 'th', 'hi', 'ar', 'fr']
+LANG_ORDER = ['zh', 'en', 'pt', 'id', 'vi', 'tl', 'ru', 'th', 'hi', 'ar', 'fr', 'it']
 LANG_SHORT = {'zh': '中文', 'en': '英文', 'pt': '葡萄牙语', 'id': '印尼语', 'vi': '越南语',
-              'tl': '他加禄语', 'ru': '俄语', 'th': '泰语', 'hi': '印地语', 'ar': '阿拉伯语', 'fr': '法语'}
+              'tl': '他加禄语', 'ru': '俄语', 'th': '泰语', 'hi': '印地语', 'ar': '阿拉伯语', 'fr': '法语', 'it': '意大利语'}
 
 
 # ============================ 脱敏门禁 ============================
@@ -733,7 +733,7 @@ READMES = (('README.md', 'en'), ('README.zh-CN.md', 'zh'))
 BADGE_LABELS = {'en': ('entries', 'categories', 'languages', 'relations'),
                 'zh': ('词条', '分类', '语种', '关联边')}
 LANG_EN = {'zh': 'Chinese', 'en': 'English', 'pt': 'Brazilian Portuguese', 'id': 'Indonesian',
-           'vi': 'Vietnamese', 'tl': 'Tagalog', 'ru': 'Russian', 'th': 'Thai', 'hi': 'Hindi', 'ar': 'Arabic', 'fr': 'French'}
+           'vi': 'Vietnamese', 'tl': 'Tagalog', 'ru': 'Russian', 'th': 'Thai', 'hi': 'Hindi', 'ar': 'Arabic', 'fr': 'French', 'it': 'Italian'}
 HUBS = 6          # README 列出的枢纽词个数
 
 

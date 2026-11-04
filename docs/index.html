@@ -98,7 +98,7 @@ const GraphTools = (() => {
   const esc = value => String(value).replace(/[&<>"']/g, char =>
     ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
   const languages = {zh:'中文', en:'英文', pt:'葡萄牙语', id:'印尼语', vi:'越南语',
-    tl:'他加禄语', ru:'俄语', th:'泰语', hi:'印地语', ar:'阿拉伯语'};
+    tl:'他加禄语', ru:'俄语', th:'泰语', hi:'印地语', ar:'阿拉伯语', fr:'法语', it:'意大利语'};
 
   function searchNodes(nodes, query) {
     const raw = query.trim(), folded = raw.toLowerCase();

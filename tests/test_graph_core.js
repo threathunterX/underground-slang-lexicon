@@ -66,4 +66,6 @@ assert.ok(full.includes('已显示 43 / 43 条'));
 const arabic = tools.detailHtml({...node, term:'نص تجريبي', lang:'ar'}, [], {}, 'https://example.invalid/dict');
 assert.ok(arabic.includes('نص تجريبي'));
 assert.ok(arabic.includes('<span class="tag">阿拉伯语</span>'));
+const italian = tools.detailHtml({...node, term:'esempio sintetico', lang:'it'}, [], {}, 'https://example.invalid/dict');
+assert.ok(italian.includes('<span class="tag">意大利语</span>'));
 console.log('Graph core regressions passed.');
