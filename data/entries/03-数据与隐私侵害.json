@@ -305,14 +305,13 @@
   "id": "cvv",
   "term": "CVV",
   "aka": [
-   "fullz",
-   "carding"
+   "fullz"
   ],
   "category": "数据与隐私侵害",
-  "definition": "银行卡验证码，在黑产中代指可用于盗刷的完整支付卡数据。",
-  "mechanism": "“CVV”指卡面与验证信息，“BIN”用于筛选发卡行与卡段，“fullz”指含持卡人身份的完整资料；下游用于无卡支付盗刷与“撸货”。",
-  "example": "CVV 撸货教学；钓鱼教学",
-  "ambiguity": "“CK”在正常文本中也可能是品牌缩写或 Cookie 的简写，须结合支付语境判定。",
+  "definition": "通常指支付卡验证值或安全码；在所见卡料交易广告中，也被借用为一类支付卡资料商品的标签。",
+  "mechanism": "原文以“Selling Ccs / Cvv”命名出售对象，并将 carding 与网购、在线支付、预订并列为用途；另一卖卡清单使用“CVV FULLS”等商品表述。这里应区分验证码、被出售的卡资料，以及使用卡资料的欺诈活动。词形或卖方声称不能证明资料字段齐全、余额可用、附有账户访问权限或已发生盗刷。",
+  "example": "Selling Ccs / Cvv ... Online payment,Carding,Booking",
+  "ambiguity": "CVV在正规支付、安全与反诈讨论中也很常见，出现该词不等于卡料交易。日常网购所称卡安全码通常是卡面三位或四位验证码，不能与短信验证码、PIN或CK/cookie混同。carding指支付卡资料滥用等欺诈活动，不是验证码或卡料这一数据对象。历史别名fullz（也见fulls）在部分卖卡语境可与CVV资料包重叠，但不能据此把所有身份资料包或正规的卡安全码等同。判断交易义需结合出售、报价、卡资料及用途等原文语境，不从译文补出未列明字段。",
   "related": [
    "1x1",
    "abbrev_en",
@@ -348,7 +347,7 @@
    "zhaoxuetu",
    "zhuangku"
   ],
-  "confidence": "high",
+  "confidence": "to-verify",
   "frequency": "常见",
   "first_seen": "v0.1"
  },
