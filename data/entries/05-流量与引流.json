@@ -1399,5 +1399,101 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "huyi_weibo",
+  "term": "互移",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "微博等社交平台的用户交流中，对双方互相移除对方粉丝关系的简称。",
+  "mechanism": "“移”省略“移除粉丝”。它描述双方分别使用移除粉丝功能的关系管理动作，与双方互相取消关注的“互取”应分开理解。",
+  "example": "互移：双方互相移除粉丝。",
+  "ambiguity": "正常账号管理也使用此说法，不自动表示刷粉、批量自动化或规避规则。移除粉丝与取消自己的关注方向不同；原帖声称不伤号不证明操作没有平台风险。",
+  "related": [
+   "huqu_weibo",
+   "shanghao_account",
+   "shuang_unfollow"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "huqu_weibo",
+  "term": "互取",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "微博等社交平台的用户交流中，对双方互相取消关注的简称。",
+  "mechanism": "“取”在这里省略“取关”。双方各自取消对对方的关注，与只讨论一方操作、互相关注或互相移除粉丝不同。",
+  "example": "互取：双方互相取关。",
+  "ambiguity": "普通社交关系整理也会使用，不自动表示刷量或恶意活动。讨论中的关注天数和操作人数是用户经验，不能当作平台保证或统一安全门槛。",
+  "related": [
+   "huyi_weibo",
+   "shanghao_account",
+   "shuang_unfollow"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "shuang_unfollow",
+  "term": "双",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "微博粉丝关系管理语境中，指取消对某用户的关注，并移除该用户作为自己的粉丝。",
+  "mechanism": "“双”把两个方向的关系处理合称为一个动作标签：自己不再关注对方，同时让对方不再作为自己的粉丝。词语本身不要求同时由两个人操作。",
+  "example": "双：取关并移除粉丝。",
+  "ambiguity": "日常成双、双份等数量用法与此不同，必须结合粉丝或取关语境。普通整理关系也可使用；不保证无通知、无记录或不会影响账号状态。",
+  "related": [
+   "huqu_weibo",
+   "huyi_weibo",
+   "shanghao_account",
+   "wuhen_unblock"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "wuhen_unblock",
+  "term": "无痕",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "微博用户交流中，对先拉黑某用户、再解除屏蔽这一组操作的称呼。",
+  "mechanism": "用户交流把先屏蔽后解除的动作组合叫作“无痕”，是用户交流中的操作标签；名称没有说明平台保留哪些记录，也不证明目标用户完全无感知。",
+  "example": "无痕：先拉黑，再解除屏蔽。",
+  "ambiguity": "隐私浏览、清洁无痕、无痕执照等是不同含义。该称呼不保证匿名、删除日志或免受风控，也不能由词语推定有规避平台规则的目的。",
+  "related": [
+   "shanghao_account",
+   "shuang_unfollow"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "shanghao_account",
+  "term": "伤号",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "社交账号运营中，对某些操作可能使账号权重或使用状态受到不利影响的俗称。",
+  "mechanism": "“伤”把账号比作会受损的对象。它用来讨论关注、取关或移除粉丝等操作带来的潜在权重变化或风控影响，属于经验性概括，未给出可验证的固定规则。",
+  "example": "大量移除粉丝会不会伤号？",
+  "ambiguity": "身体受伤、编号损坏等字面用法不同。正常用户也会讨论账号状态；被这样描述的操作未必实际造成限制，天数和人数建议不能视为平台统一阈值。",
+  "related": [
+   "huqu_weibo",
+   "huyi_weibo",
+   "shuang_unfollow",
+   "wuhen_unblock"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]

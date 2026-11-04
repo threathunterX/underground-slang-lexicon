@@ -749,5 +749,20 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "damai_seller_form",
+  "term": "大麦",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "电商交流中对“大卖”或大卖家的同音替字称呼，也可用作对卖家的泛称。",
+  "mechanism": "“麦”与“卖”同音，所见测评服务广告以“各位大麦”称呼前来咨询试单的卖家。称呼有招揽或客套色彩，并不证明被称呼者的实际销售规模。",
+  "example": "欢迎各位大麦咨询试单。",
+  "ambiguity": "大麦通常指谷物，也可能是同名品牌。须结合卖家、店铺、试单等电商语境；不能仅凭这个词关联票务或判断商家规模。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "frequency": "少见"
  }
 ]

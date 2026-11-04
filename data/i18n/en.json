@@ -5972,6 +5972,86 @@
       "example": "Application-decryption software and a [mobile-system] application package.",
       "ambiguity": "Breaking a physical shell is the literal sense. Authorized research, security analysis and unauthorized repackaging may all mention the term. Authorization, copyright infringement and paid-feature unlocking require separate evidence.",
       "source_sha256": "1d94bf68e4ffac91eed7512f1d7e37121d6fb279a0839280231db82b8ea60687"
+    },
+    "dajin_virtual_rewards": {
+      "gloss": "Farming virtual rewards",
+      "definition": "In virtual-reward or task-platform discussions, repeatedly completing activities to obtain coins or other rewards in pursuit of income.",
+      "mechanism": "“Gold” refers to virtual coins or redeemable benefits, while “farming” describes repeated participation. The observed advertisement explains its label through watching advertisements for coins, without verifying reward value, cash withdrawal or claimed earnings.",
+      "example": "Reward farming: watching advertisements to collect coins.",
+      "ambiguity": "The Chinese term also occurs in games for acquiring virtual currency and in literal metalworking. Activities and rules vary; the term alone implies neither cheating nor guaranteed profit.",
+      "source_sha256": "aa1b03574d52edbded467f75e01a658965791c62eebee0668ce06f894de0bc97"
+    },
+    "damai_seller_form": {
+      "gloss": "Seller homophone: “dà mài”",
+      "definition": "In Chinese e-commerce discussions, a homophonic spelling of “major seller,” also used as a general form of address for sellers.",
+      "mechanism": "The character for barley is pronounced like the character for selling. The observed review-service advertisement addresses potential seller clients this way. The complimentary or promotional label does not establish their actual sales volume.",
+      "example": "Sellers are welcome to inquire about a trial order.",
+      "ambiguity": "The written expression normally means barley and can be a brand name. Require seller, store or trial-order context; it alone identifies neither a ticketing service nor merchant size.",
+      "source_sha256": "12db215ab6a8f452d3fc3ae0f0591bed97df26349163a522be98f76ac2c0e539"
+    },
+    "qiangqian_logistics": {
+      "gloss": "Forced delivery-status signing",
+      "definition": "In logistics-service advertisements, a label for arranging a parcel’s tracking record to show a signed-for delivery status.",
+      "mechanism": "“Signing” refers to a logistics status. The observed advertisement lists remote forced signing alongside rapid signing and empty-parcel services. It gives no implementation method and does not prove that the recipient received a parcel.",
+      "example": "Remote delivery-status signing; rapid signing.",
+      "ambiguity": "In contract discussions, the same Chinese expression can mean being forced to sign a document. Ordinary parcel signing is not inherently fabricated. Check actual delivery, the recipient and the origin of the tracking record.",
+      "source_sha256": "66614b069536c0489d19a4e3c8bbad0cf6c08b24f79b7ed4a11a94431e723786"
+    },
+    "chunvka_bank": {
+      "gloss": "“Virgin” bank card",
+      "definition": "In card and fund-transfer trading, a bank-card category advertised as newly opened or not yet used for the relevant business.",
+      "mechanism": "The metaphor concerns a card’s usage history. The observed request pairs a clean card with this label, without specifying whether it means newly opened, no recorded transactions or no use in a particular activity. It guarantees no absence of account risk.",
+      "example": "A clean card is wanted, preferably an unused one.",
+      "ambiguity": "The label may also concern gift cards, SIM cards or other card products. Clarify the scope of “unused.” A newly opened or previously unused bank card can still carry legal, identity or fund-related risks.",
+      "source_sha256": "762cf7db094ee120b253bc5aeddbb02c1bcc9bb1454fdac1a30b956fd2b94392"
+    },
+    "carding_activity": {
+      "gloss": "Payment-card fraud activity",
+      "definition": "In payment-card fraud contexts, the use of stolen or illicitly obtained card data for fraudulent activity.",
+      "mechanism": "The term describes an activity, distinct from a card security code, a card-data package or account credentials. The observed hacking advertisement lists carding as a service without demonstrating a transaction or any successful result.",
+      "example": "Carding and selling carded tools.",
+      "ambiguity": "In ordinary English, carding can refer to preparing textile fibers or checking identity documents. Require payment-card data and fraud context; the presence of “card” in a product or transaction is insufficient.",
+      "source_sha256": "a9c64f7610c3b27cbf502dc189d4cbf0ff0402c2098a5fbc57846f66719192d8"
+    },
+    "huyi_weibo": {
+      "gloss": "Reciprocal follower removal",
+      "definition": "Social-platform community shorthand for two users each removing the other from their own followers.",
+      "mechanism": "Yi abbreviates removing a follower. It describes reciprocal use of follower-removal functions, separately from huqu, in which both users unfollow each other.",
+      "example": "Huyi: each user removes the other from their followers.",
+      "ambiguity": "Ordinary account management may use this term. It does not establish fake followers, automation or rule evasion. Removing a follower differs in direction from unfollowing. A claim of no account harm does not prove there is no platform risk.",
+      "source_sha256": "d0226b8853b9197f23defab64cb86dd2f2cbbaaa4605beabda5cb9e9a9135a1f"
+    },
+    "huqu_weibo": {
+      "gloss": "Reciprocal unfollowing",
+      "definition": "Social-platform community shorthand for two users unfollowing each other.",
+      "mechanism": "Qu abbreviates quguan, meaning to unfollow. Each person stops following the other, separately from one-sided actions, mutual following or reciprocal follower removal.",
+      "example": "Huqu: both users unfollow each other.",
+      "ambiguity": "Ordinary social-relationship management may use the term. It does not establish engagement manipulation or malicious activity. Suggested following durations and operation counts reflect user experience, not platform guarantees or universal safe limits.",
+      "source_sha256": "85d001956addf0b7490febdf3f872dffa01c9538dfb222cbb23191e346067b26"
+    },
+    "shuang_unfollow": {
+      "gloss": "Unfollow-and-remove action",
+      "definition": "In Weibo follower-management discussions, unfollowing a user and removing that user from one’s own followers.",
+      "mechanism": "Shuang, meaning double, groups two directions of relationship management into one label: stop following the other user and remove them as a follower. It does not require both people to act.",
+      "example": "Shuang: unfollow and remove the follower.",
+      "ambiguity": "Ordinary uses meaning a pair or double are different and require follower-management context to distinguish. Normal relationship management may use this sense. It guarantees neither invisibility nor the absence of account effects.",
+      "source_sha256": "eaae4c7268ccc5c3d6347ff2b1c2540a48d1e53034a9f4a2eb474c92ebc8ce2d"
+    },
+    "wuhen_unblock": {
+      "gloss": "Block-then-unblock label",
+      "definition": "A Weibo community label for blocking a user and subsequently unblocking them.",
+      "mechanism": "Users call this sequence traceless. The label describes the pair of actions without establishing what records the platform keeps or whether the other user notices.",
+      "example": "Wuhen: block, then unblock.",
+      "ambiguity": "Private browsing, leaving no visible marks and clean-history business licenses are different senses. The label guarantees neither anonymity nor log deletion or immunity from account controls, and does not establish an intent to evade rules.",
+      "source_sha256": "e437b398f3f1a34054f3b457ff7548459b155abcca01c8fd8d2fadc99e902ec2"
+    },
+    "shanghao_account": {
+      "gloss": "Account-harm slang",
+      "definition": "Social-account management slang for actions that may adversely affect account standing, ranking weight or usability.",
+      "mechanism": "The account is figuratively treated as something that can be injured. The term is used when discussing potential effects of following, unfollowing or follower removal. It is an experiential summary rather than a verified fixed rule.",
+      "example": "Could removing many followers harm the account?",
+      "ambiguity": "Physical injury and damaged numbering are different senses. Ordinary users may discuss account standing too. A labeled action need not actually cause a restriction, and suggested time periods or counts are not universal platform thresholds.",
+      "source_sha256": "60fee21dd4238d221ec7edfef8337fcb8d99afc63ce3e7bc626acd4c0c2417c5"
     }
   },
   "families": {
