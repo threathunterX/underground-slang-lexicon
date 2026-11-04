@@ -286,11 +286,12 @@
       "example": "Turnkey gaming platform | Official turnkey-platform site for [brand]; launch a version and receive benefits | Exchange source-code setup; landing-page development."
     },
     "baox": {
-      "gloss": "Itemized risk guarantees",
-      "definition": "A family of promises formed by guarantee plus a risk item, listing outcomes the seller agrees to bear.",
-      "mechanism": "Taken together, these promises form a risk inventory from the attacker's perspective. Volume guarantees cover supply; judicial guarantees cover buyers' losses from judicial freezes; risk-control guarantees promise that channels will not be blocked; card-loss guarantees compensate for frozen cards; authenticity guarantees cover genuine data; and login guarantees cover account access. Breaches have explicit penalties, such as compensation starting at 8,888 U for risk-control problems.\n\nMore detailed guarantees indicate more recurrent risks: the existence of card-loss guarantees itself shows that participants' cards are frequently frozen.",
-      "example": "Both parties post deposits; volume and judicial-freeze guarantees. Risk-control problems incur direct fines and compensation. / Authenticity guaranteed, but absence of prior leakage is not.",
-      "source_sha256": "a5e2249afd852b08d04f63ef369de4c87ab63885f5733287435c7c3903705c74"
+      "gloss": "Risk-specific trading assurances",
+      "definition": "A family of trading assurances formed with 保 plus a risk item, describing responsibility that an advertiser claims to accept. The conditions depend on the advertisement or agreement.",
+      "mechanism": "The existing labels refer to volume, freezing or other controls, card losses, data authenticity and login status. The new 保料 example expressly offers a 48-hour period in which freezing is assigned to the advertiser. The separate twentyfold-compensation claim concerns mixing other sources; it is not a universal multiplier for freezing losses. A list of promises does not establish uniform penalties, risk frequency or actual fulfillment.",
+      "example": "保料 for 48 hours; freezing within 48 hours counts as our responsibility [advertised assurance].",
+      "ambiguity": "Ordinary quality and after-sales promises also use 保, and 保料 may concern material quality elsewhere. Here it is limited to a collection-service advertisement’s time-bounded freezing responsibility. It does not establish an absence of freezing or an actual payment, or make 48 hours or twentyfold compensation universal rules.",
+      "source_sha256": "b75490a37a045c248ba4b07bb5464c5be452009b6c918808d2d0225f07da1c66"
     },
     "baozhaohui": {
       "source_sha256": "acb0f5644e7aac9a267a2e9a28b75c575eab9086a880b746da296695763229a8",
@@ -1870,11 +1871,12 @@
       "source_sha256": "8d81fa6edeb8865d79e2e0ea7c51d3369acfa6244dd617fe34bc0076ef225049"
     },
     "guzhuan": {
-      "gloss": "Securities-transfer cover",
-      "definition": "Using stock or securities transfers as cover for deposits or fund routing, often classified as a special registered fund type or USDT-return scenario.",
-      "mechanism": "Frequent, high-value securities-channel transfers provide a setting in which such movements are harder to isolate, so this appears as a special fund category for advance reporting.",
-      "example_note": "No publishable example containing this term has yet been obtained.",
-      "source_sha256": "eaf68de5b9a0d0d58a221553994a6b5f1489768d33718323afc8bc9ac9c6bf46"
+      "gloss": "Stock-lead conversion (scheme-advertising usage)",
+      "definition": "In the observed investment-scheme advertising, a label for converting or handing off stock-related customer leads to a scheme.",
+      "mechanism": "The advertisement offers to receive Hong Kong or US stock-related volume and says it suits guzhuan customers who could not be converted to a scheme. The usage concerns customer conversion and subsequent handling, rather than merely a transfer between securities accounts. Its claims about genuine stocks and purchases through a customer’s own broker remain advertiser statements; they verify neither transactions, fund provenance, platform identity, nor compliance.",
+      "source_sha256": "a40ffccef1bd380d7604bf37f6807c1930d792359d815857bb1ad117b65513ea",
+      "example": "Suitable for guzhuan customers; customers who could not be converted to a scheme can be handed over [advertisement excerpt].",
+      "ambiguity": "In ordinary finance, guzhuan may also abbreviate equity or securities transfers or refer to related systems. Distinguish lead conversion from money transfer. The word alone proves neither securities-based fund routing, money laundering nor fraud, and a meaning in one context is not a universal definition."
     },
     "haiwaicang": {
       "gloss": "Overseas warehouse account attribute",
@@ -2158,11 +2160,12 @@
       "source_sha256": "20233af5bc00309d5fdb5bb9d9538a66e18dea038313fffc79071b1f0eb98db4"
     },
     "huntai": {
-      "gloss": "Mixed-platform data bundle",
-      "definition": "Data from multiple platforms sold together rather than as a single-platform dataset, described as a way to protect the illicit supplier's sources.",
-      "mechanism": "Mixing platforms prevents buyers obtaining a complete slice from one platform. Sellers use it to shield upstream sources by making the origin of a leak harder to infer.",
-      "example_note": "Visible examples contain real identifiers such as accounts, order numbers or business names and cease to be meaningful after redaction, so no example is included.",
-      "source_sha256": "96baeb8bf0aba5df19ed3f018a72bae4ba60ee13ca780b1c6425a71fff68ab18"
+      "gloss": "Mixed-source or mixed-batch data bundle",
+      "definition": "A data-trade label for a bundle, or a supply arrangement, mixing records from different platforms or batches.",
+      "mechanism": "The observed debt-collection data advertisement pairs mixed-platform labels with selling three years together without year or month selection. This supports a mixed-bundle sense. The label does not show whether single-platform data is also sold, why the seller mixed the records or whether a buyer can trace their origin; source protection and untraceability must not be stated as universal facts.",
+      "example": "New mixed bundle; mixed-platform records from [years] sold together.",
+      "ambiguity": "Require data-supply or record-batch context; stage or equipment contexts can use the characters differently. Mixing does not establish authenticity, completeness or untraceability. The platform list, record count and advertised years in this example are not verified.",
+      "source_sha256": "cef2d7a7df2af9c4c1bb013481e910096ffaf9951e01439913edca4ec02ce848"
     },
     "huoma": {
       "gloss": "Redirectable QR code",
@@ -2784,12 +2787,12 @@
       "source_sha256": "7e77a0c9dab7d51311163c9bbfe35980ee4a4aa99a42f4eb340c3f4b93f83475"
     },
     "laoche": {
-      "gloss": "Established supply relationship",
-      "definition": "A stable, long-term supply-and-demand relationship described as a vehicle, with old, new and dedicated vehicles distinguished by duration and exclusivity.",
-      "mechanism": "The vehicle metaphor expands from a single opportunity to a supply relationship. Supporting old vehicles means guarantees for long-term partners; supporting new ones means subsidies. Dedicated vehicles with guaranteed volume indicate exclusive channels. This reflects channel management and customer segmentation beyond isolated trades.",
-      "ambiguity": "Used cars and chauffeured transport are ordinary contexts using the same words; require guaranteed-volume or volume-taking language.",
-      "example": "Support established vehicles, assist new vehicles / Dedicated vehicles with guaranteed volume; new and established fleets welcome.",
-      "source_sha256": "cbd266a35ff48351c1976461b5e98b3cb58ede6b02481736a2d105a97b90bda6"
+      "gloss": "Familiar recurring deal; established trading partner",
+      "definition": "In shopping-tip posts, a familiar deal that recurs during promotions. In cooperation recruitment, it can also refer to an established trading partner.",
+      "mechanism": "The observed shopping post pairs a classic 老车 with every major sale and a particular shoe-price calculation, identifying a recurring product opportunity. Earlier cooperation examples use 老车 for an ongoing relationship. Distinguish product purchases from partner recruitment; neither establishes an evolution in channel management, stable returns or guaranteed support. 新车, 专车, 包养 and 小车 describe other tiers or conditions rather than interchangeable synonyms.",
+      "example": "A familiar recurring deal at each major sale [shopping excerpt]; support for established and new partners [cooperation usage].",
+      "ambiguity": "Ordinary old vehicles, secondhand cars and hired rides are other uses. A shopping 老车 need not be a long-term supplier, and a partner 老车 need not be a repeated product offer. The wording establishes neither a price, resale margin, safe cooperation nor fulfilled subsidies.",
+      "source_sha256": "07ab52079032db0ac48b1af6b2347a2c70b6845acced0bcac68a058d74ff49fe"
     },
     "laochou": {
       "gloss": "Promotional draw mutual-help activity",
@@ -2858,9 +2861,9 @@
       "gloss": "Leaked data or credentials",
       "definition": "A collective term for leaked personal information or account credentials, graded by freshness, completeness and origin.",
       "mechanism": "First-hand material is newly leaked and unused, commanding the highest price; conventional material has been resold repeatedly. Downstream uses include unauthorized charges, scam targeting and bulk login. Sources include database leaks, individual victims, e-commerce customers and hijacked traffic. Origin determines fields, uses and the defensive intervention point, often offering more actionable information than freshness.",
-      "ambiguity": "料 is extremely common for materials or ingredients in manufacturing, food and construction. Single-character matching is nearly unusable; require compounds such as first-hand, conventional or database material. In payment-channel rules, 混料 can also mean mixing in transaction volume from business categories outside the agreed scope, rather than mixed personal records. Read the business restrictions and surrounding context; 料 or 混料 alone does not establish personal-data trading.",
+      "ambiguity": "料 is extremely common for materials or ingredients in manufacturing, food and construction. Single-character matching is nearly unusable; require compounds such as first-hand, conventional or database material. In payment-channel rules, 混料 can also mean mixing in transaction volume from business categories outside the agreed scope, rather than mixed personal records. Read the business restrictions and surrounding context; 料 or 混料 alone does not establish personal-data trading. Bulk-SMS advertisements can also introduce accepted business or campaign categories with 可接料子, for example education-refund or loan campaigns. Such a list does not specify whether the supplied object is message copy, recipient records or other business material; the word alone does not establish trading in leaked personal information.",
       "example": "Search “latest data pays a high unit price” | online-loan collection data, directly supplied by the operation.",
-      "source_sha256": "34d1d8ac399d7a47882fc627fe55bd6175e0fcea7836c892b609fb98725e2726"
+      "source_sha256": "4441b5552684d03053ebae6337d74bc51af237ef39a6af71308ec2a33f8d5c8c"
     },
     "liaoshang": {
       "gloss": "Personal-data supplier",
@@ -2893,12 +2896,12 @@
       "source_sha256": "8fd532a7d13e8beb2f9dff78351aa25c6022378c64d51ef5e577776d21020d6f"
     },
     "lingkuan": {
-      "gloss": "Obfuscated promotional red-envelope wording",
-      "definition": "Homophonic or visually similar spellings of red envelope and red-envelope rain.",
-      "mechanism": "Red-envelope promotional language is a moderation focus. Altered spellings direct users to claim and combine offers, often alongside location or timing instructions such as upper right or every hour.",
-      "ambiguity": "虹包 and 荭包 are not ordinary words and have relatively high discriminatory value. 包雨 may occur in weather-related text.",
-      "example": "Claim red-envelope rain at upper right / Rainbow-envelope rain every hour; stackable.",
-      "source_sha256": "383be9aba375975abb3e73836cb12447937937063aa912ec9b09c6264c274e9f"
+      "gloss": "Altered spellings of promotional red packets",
+      "definition": "Homophonic or visually altered spellings of 红包 and 红包雨, including 虹包, 荭包, 洪包 and 包雨, with 虹笣 also observed.",
+      "mechanism": "虹, 荭 and 洪 stand for 红. In the observed offer post, 虹笣 appears with claiming instructions, amounts and red-packet symbols, supporting 笣 for 包. Earlier red-packet-rain spellings may occur with time, location or stacking instructions. These are text mappings, not proof of deliberate filter evasion, successful claiming or valid offer stacking.",
+      "example": "Extra promotional red packets, written 虹笣 [offer excerpt].",
+      "ambiguity": "Red packets and red-packet rain also occur in ordinary promotions; 包雨 can occur in other text such as weather descriptions. Require amount, claiming or promotion context. An isolated character is insufficient, and an altered spelling proves neither a valid offer nor misconduct.",
+      "source_sha256": "c4567fbc535d1a1a9d97820ca90615492f958a164ded4d41d456ba26029e05b5"
     },
     "lingshoufufang": {
       "gloss": "Zero-down-payment property",
@@ -2915,12 +2918,12 @@
       "source_sha256": "385633b4ccfda01fc986ab282969611e91faeb65b81571c01067df79fac4ab73"
     },
     "lingyuan": {
-      "gloss": "Zero-cost promotional order",
-      "definition": "Ordering goods or gifts with the full cost covered by discounts, requiring no outlay.",
-      "mechanism": "An extreme form of sample and gift arbitrage: gifts are obtained in bulk at designated addresses, the main goods returned or resold, and gifts sold at market prices. It is also a major form of bulk extraction of new-user and subsidy offers. O噜 substitutes letter O for zero and 噜 for 撸, often in calculations saying gift resale makes the purchase effectively free.",
-      "ambiguity": "Official free trials and free-order promotions legitimately use zero yuan; the wording alone cannot distinguish abuse.",
-      "example": "Order zero-cost samples directly; any address accepted.",
-      "source_sha256": "1ef23a6e12536f1ca7c713636da48f99e0eb575e84f5154abcfce19f610f6a10"
+      "gloss": "Zero-cost offer or no-upfront-payment task label",
+      "definition": "A zero-spend product offer or purchase whose cost is offset by discounts or gift value. Spellings such as 零撸 and 0鲁 also label reward tasks involving advertisements, searches or game trials.",
+      "mechanism": "Product uses concern discounts, samples or gift-value calculations; task uses concern rewards for completing actions. The observed advertisement uses 0鲁 in its body for tasks such as viewing ads, searching and game trials, with 鲁 standing for 撸. Zero commonly conveys a no-upfront-payment promotion, but it does not establish all fees, membership conditions or time costs. Do not import merchandise-return or resale scenarios into every reward-task use.",
+      "example": "Zero-cost sample order [product context]; arrange your time around updated 0鲁 tasks [task context].",
+      "ambiguity": "Legitimate samples, gifts and reward tasks may use these labels. Cost-offset calculations, orders with no payment and reward tasks are different processes; zero does not mean a zero reward. The wording and advertised reward figures do not establish the absence of hidden costs, time investment or withdrawal requirements, or guarantee payment or misconduct.",
+      "source_sha256": "6f9fe105fb3d791a5d7d332c756754e24968dac455f3742ad5ad3abccc5867ef"
     },
     "linkable": {
       "gloss": "Account linkable to payment apps",
@@ -3491,10 +3494,12 @@
       "source_sha256": "c6a5a97b697a4462d92572d07dd415f03258b00e6e1e0d33c308190313eb6db1"
     },
     "pojiezhibai": {
-      "gloss": "Claimed guaranteed payment-account identity lookup",
-      "definition": "A claim of a 100% success rate for uncovering identity information behind [payment-platform] accounts.",
-      "example": "Claimed top-tier guaranteed account-identity lookup, including common names others cannot obtain; subscriber details and fresh or previously used data accepted, online all day, instant results.",
-      "source_sha256": "7047849949b3d27458882d7042916d3cdd15e35c85702c9d0111b151ee20e0b8"
+      "gloss": "Advertised payment-account identity lookup",
+      "definition": "A personal-record lookup service label claiming access to identity details associated with an Alipay account.",
+      "mechanism": "Zhi abbreviates Alipay in the observed lookup-service menu. The label advertises access through cracking, but the source supplies no method, exact output fields or successful result. Its hundred wording and capability claims must not be presented as a guarantee of success.",
+      "example": "Pojie zhibai; reverse lookup from a generic payment platform collection code [parallel menu labels].",
+      "ambiguity": "Adjacent labels for telecom or other lookup products require separate review. This wording does not establish an exploit, universal coverage or fulfilled advertising claims.",
+      "source_sha256": "875f7d8f86a7d3453b04e429220b7e3653070094aadde20a03f32123f2fffee5"
     },
     "puhaokexia": {
       "gloss": "Ordinary accounts eligible to order",
@@ -3870,16 +3875,20 @@
       "source_sha256": "d12adafc4acfaa7a993105483951ddea66d7970276d7a632fa34fb38d7412c38"
     },
     "seliao": {
-      "gloss": "Sexual-content traffic-lure materials",
-      "definition": "Images, videos or script packs used to attract traffic with sexual content.",
-      "example": "Sexual-content material seeks personal, business or [payment platform] receiving codes; bank cards also acceptable; code-based exchange rate is high.",
-      "source_sha256": "90ea143ea0a803e4d59b2373e2b4e6c2dfc186b8f08f40fd5787889ff58082ef"
+      "gloss": "Funds or business volume categorized by adult-streaming source",
+      "definition": "In the observed payment-collection recruitment post, a label for funds or business volume associated with adult-streaming and related business sources.",
+      "mechanism": "The post pairs 色料 collection with payment instruments, a claimed adult-streaming-only source and freezing responsibility. This supports a funds or incoming-business classification rather than only images, videos or script packages. The correction is limited to this payment context and does not verify source purity, transactions or an actual flow of funds.",
+      "example": "Recruiting payment-code collectors for 色料 [business-recruitment excerpt].",
+      "ambiguity": "The same Chinese word may refer to ordinary coloring materials. Any use for adult-content promotional materials requires its own source; this example neither disproves such uses everywhere nor supports applying them to a collection advertisement. The similar spelling 涩料 must be assessed in context and is not interchangeable in every use. The label proves neither unlawful origin nor an absence of risk.",
+      "source_sha256": "cb373c62f05e653ff8b1af20ac26eed1e640b849331fd3851527d16dfbfeb7d9"
     },
     "seliao2": {
-      "gloss": "Sex-related high-risk funds or data",
-      "definition": "Funds or data originating from pornography, hookup or related sexual-service contexts, classified internally as a high-risk source.",
-      "example": "ACS, quick payments, anonymous submissions supported; channels accept BC, sexual-source material, capital JP and large regions",
-      "source_sha256": "13d34dcac64af9a8f4a12f1361758eda7fefcd8230ac7397971bb108269781a1"
+      "gloss": "Adult-business-source funds or incoming business",
+      "definition": "In payment-collection or channel contexts, a source-category label for funds or incoming business associated with adult-related services.",
+      "mechanism": "This sense concerns a business-source category rather than a file format or content-package specification. A new example of the similar spelling 色料 provides compatible collection context through payment tools, a claimed adult-streaming source and freezing responsibility. It does not verify individual fund origins, every similar spelling or the level of risk, or establish criminal proceeds.",
+      "example": "Channel accepts BC and 涩料 [menu excerpt].",
+      "ambiguity": "Use collection and payment-channel context to identify the funds or business sense. The similar word 色料 may concern content or ordinary coloring materials elsewhere. Assess the words separately rather than equating them by spelling alone. Hookup-related services, another seller category or high risk are not universal properties.",
+      "source_sha256": "5f9f6fe1d0fc36db8324e8a1503653bf5a3a79e1e9eae3d6ef458a335957f97b"
     },
     "semrastro": {
       "gloss": "Without a trace",
@@ -4264,11 +4273,12 @@
       "source_sha256": "b923ae0680fcf2968d767ce36935e63f44759ab788e9417bfd0bc7b9847d2813"
     },
     "shuangya": {
-      "gloss": "Deposits from both trading parties",
-      "definition": "An escrow arrangement requiring both buyer and seller to place a deposit with the guarantor.",
-      "mechanism": "A one-sided deposit constrains only the seller. Two-sided deposits also penalize buyer default, making breach costs symmetrical where contracts are absent. Such support generally indicates a larger transaction.",
-      "example": "Individuals and crews; smooth deposits, large volumes; judicial and complaint coverage; two-sided deposit escrow supported; attractive rates",
-      "source_sha256": "33d48aa5037053f5b3db89713c07b33bbe5359fcdb6c1766c6ce3659e26913ea"
+      "gloss": "Deposits posted by both trading parties",
+      "definition": "An escrow arrangement in which both trading parties each post a deposit with a guarantor.",
+      "mechanism": "双押 describes both parties posting deposits; custody duties and remedies depend on their agreement. The observed parcel-service post pairs public-group reporting with private-group 双压, supporting 压 as a homophonic spelling of 押. It specifies neither deposit amounts, forfeiture conditions, transaction size nor actual fulfillment. The word 双 does not establish fully symmetric penalties.",
+      "example": "Individual operators or teams; high volume and claimed assurances, with 双押 available [existing advertisement excerpt].",
+      "ambiguity": "双压 can ordinarily mean two kinds of pressure. Read it as 双押 only with deposit, escrow and private trading-group context. The alias example does not establish an actual deposit, an effective guarantee or automatic forfeiture if either party abandons a deal.",
+      "source_sha256": "c6024ff3dafe62cb75de0f99afa398f250e3bf903fcf6d2643411033d4773cc7"
     },
     "shuifang": {
       "gloss": "Dedicated money-laundering team",
@@ -5748,12 +5758,12 @@
       "source_sha256": "9cc63ec1ebe1bf62f9be6e62e37a5dae96c6afafd4480ab9924fe2f5a03ac44e"
     },
     "xiaofeiquan_hidden_form": {
-      "gloss": "Obfuscated spelling of 消费券 (shopping voucher)",
-      "definition": "In shopping-offer wording, altered spellings of shopping voucher (消费券): 哨/曊/巻 replace 消/费/券, while 肖菲券 substitutes 肖菲 for 消费.",
-      "mechanism": "Texts for the same product, price and order-combination wording alternate between 哨曊巻 and 消费券, providing a direct written-form comparison. Reposts and matched templates are conservatively treated as one source group. The spelling does not identify a new promotion mechanism or verify voucher usability. Another offer uses 肖菲券 in voucher-claiming and amount context, supporting 肖菲 as a spelling of 消费. This is another written form of the same voucher name.",
+      "gloss": "Altered spellings of 消费券 (shopping voucher)",
+      "definition": "Altered spellings of shopping voucher (消费券) in shopping-offer wording, including 哨曊巻, 肖菲券, and 肖費卷.",
+      "mechanism": "Matched product, price, and order-combination texts alternate between 哨曊巻 and 消费券, allowing a direct form comparison. Reposts and matched templates are conservatively one source group; they establish neither a new promotion mechanism nor usable vouchers. Voucher-claiming and amount context also supports 肖菲券. A shoe offer says no 肖費卷 is needed: 肖 substitutes for 消, 費 is traditional 费, and 卷 substitutes for 券. This is another form of the same voucher name; script mixing alone does not establish evasion intent.",
       "example": "哨曊巻万能凑單 — “shopping-voucher order combination” in altered characters [excerpt].",
       "ambiguity": "This records a correspondence in the specific shopping context. It does not classify the characters as standardized variants or establish evasion intent, a genuine transaction or misconduct.",
-      "source_sha256": "ffdbe3f417e66fec874bef56fc993f92c20f30ae22ced64f46d0a41be3997737"
+      "source_sha256": "f094e2367d507ffb08dda5b5a2524310f692270f103f4f7d2ccab712a4608516"
     },
     "taojinbi_hidden_form": {
       "gloss": "Altered spelling of 淘金币 (shopping reward coins)",
@@ -5850,6 +5860,54 @@
       "example": "Accepting diverted business orders.",
       "ambiguity": "This does not mean fast order fulfillment. The observed post only offers to accept business transferred from elsewhere. It does not identify the original owner, authorization, commission arrangement or an actual transaction. The term alone establishes neither misappropriation, a disclosure of secrets nor a particular unlawful act.",
       "source_sha256": "b0f984ce9ccabbbc8fbe186f0dd3de49cf88bc99f441dff60f9eeaa4e6d830b2"
+    },
+    "chuxinshoucun_store": {
+      "gloss": "Leaving a store’s initial probation phase",
+      "definition": "In e-commerce store discussions, completing the initial probation or restricted phase and moving to the next operating stage.",
+      "mechanism": "The expression borrows the game metaphor of leaving a beginner training area. The observed merchant-service menu pairs early departure from this phase with upgrading to a mall store. It supplies no eligibility thresholds or method, so it does not establish that the advertised service can secure early approval or bypass platform rules.",
+      "example": "Early exit from the beginner phase for Southeast Asian stores; mall-store upgrade.",
+      "ambiguity": "The expression also occurs in gaming and general growth metaphors. Require store or merchant context. Probation conditions vary by market, store and account type; this example does not describe one universal platform policy.",
+      "source_sha256": "6307377edb5340f1623888ec58c27bcfa1700fb84aa0b18f6c67d67b68e67bb3"
+    },
+    "ngebid_driver": {
+      "gloss": "Being on duty and taking ride-hailing jobs",
+      "definition": "Indonesian motorcycle ride-hailing driver slang for being online awaiting jobs or working trips.",
+      "mechanism": "A colloquial verb derived from English bid is used by drivers for their working activity or state. The observed post contrasts earning money through trips, after completing five that morning, with earning stars through content. It supports the driver-work sense without establishing auctions, modified apps or fictitious orders.",
+      "example": "Ngebid dapet duit: earn money by taking trips.",
+      "ambiguity": "In auctions, advertising and other trading contexts, the word can still concern bidding. Ordinary driver work is not cheating; this entry explains the occupational usage without labeling the speaker or platform unlawful.",
+      "source_sha256": "9fdf44286f042ce4aa2780ac7199e733e1f46aa0b88b3187b7aebbc48927863c"
+    },
+    "huahu_credit": {
+      "gloss": "Borrower with a busy or cluttered credit file",
+      "definition": "Loan-broker slang for a borrower whose credit file is considered busy or cluttered with numerous inquiries or applications.",
+      "mechanism": "Hua figuratively describes a complicated credit history, while hu labels a borrower category. The observed lending-channel title lists huahu alongside adverse-credit borrowers and collateral-free lending. That context fits the occupational usage but supplies no individual credit report or actual approval result.",
+      "example": "Adverse-credit borrowers, huahu and collateral-free lending [channel labels].",
+      "ambiguity": "This is not a standardized official credit grade and sets no inquiry-count threshold. It does not necessarily imply arrears or inability to obtain credit. Brokers may use it loosely for numerous applications, inquiries or existing borrowing; the label does not make normal credit activity unlawful.",
+      "source_sha256": "ce59cb80bb7c61a4b6f2134b78da2102079ae4465f05370d0469f6aaf153d465"
+    },
+    "kongfang_loan": {
+      "gloss": "Collateral-free lending",
+      "definition": "A private-lending slang term for loans offered without pledged collateral.",
+      "mechanism": "Kong indicates the absence of a collateral requirement, while fang refers to lending. The observed channel lists it with loans, short-term high-interest lending and private borrowing. This identifies a product category without supplying screening, guarantee, interest or repayment terms.",
+      "example": "Kongfang loans; private lending [channel labels].",
+      "ambiguity": "No collateral does not mean no screening, no repayment obligation, no guarantor, low interest or guaranteed approval. The label alone does not establish contract terms, fees, collection practices or legality. Other technical contexts can use the same characters in ordinary senses.",
+      "source_sha256": "8432532d718202e9302f8465f924f17ac84c484b55a9142c22a97689521bd7f8"
+    },
+    "seqiao_homophone": {
+      "gloss": "Homophonic spelling of sex-related blackmail",
+      "definition": "A homophonic spelling of se qiao, a shorthand term for sex-related blackmail.",
+      "mechanism": "涩 and 色 are both pronounced sè. The observed bulk-SMS advertisement lists the spelling as an accepted business category, fitting a substitution in the established shorthand. It supplies no imagery, threat, contact method, payment or settlement arrangement, so the label must not be expanded into a complete criminal workflow.",
+      "example": "Accepted categories: [other businesses], 涩敲 and merchandise sales [menu excerpt].",
+      "ambiguity": "A menu label does not prove that a service occurred or that the spelling deliberately evades detection. It does not establish recorded video, fabricated images, stolen contacts, a victim-data source or a laundering channel. This is distinct from adult-content marketing or paid sexual services.",
+      "source_sha256": "3921bcadf5152a19fd8997ef152a5c983e764d414f65e3001385369a1db8227f"
+    },
+    "iddai_loan": {
+      "gloss": "Apple-account-linked phone loan",
+      "definition": "In lending advertisements, a label for a type of phone loan conditioned on linking or controlling an Apple device account.",
+      "mechanism": "In this established usage, ID points to the Apple device account rather than a generic identity-document number. The historical snapshot only lists the category in a lending-channel directory; it does not describe that advertisement’s account arrangement, checks, disbursement, collection, or device locking. Existing police material is used only to calibrate the conventional category name.",
+      "example": "Lending-service directory: ID dai [excerpt].",
+      "ambiguity": "Require lending and device-account context; ID remains a generic identifier elsewhere. The label alone does not establish device control, an actual loan, a victim incident, or software capabilities. Specific arrangements and risks require their own original evidence.",
+      "source_sha256": "950ee682608431b1f5a44a9c7eba95d3416671fd1f68c73b7866a3c181111066"
     }
   },
   "families": {

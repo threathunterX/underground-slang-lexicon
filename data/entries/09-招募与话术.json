@@ -396,5 +396,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "ngebid_driver",
+  "term": "ngebid",
+  "aka": [],
+  "category": "招募与话术",
+  "lang": "id",
+  "definition": "印尼网约摩托司机口语中，指上线候单、接单跑活。",
+  "mechanism": "由英语bid形成的口语动词在司机群体中用作工作状态或活动称呼。所见帖子用早上完成五趟、跑单挣钱与制作内容获星的对比来描述日常工作，支持候单接单的行业义；不据此认定使用外挂、虚假订单或参与竞价。",
+  "example": "Ngebid dapet duit.〔跑单挣钱。〕",
+  "ambiguity": "在拍卖、广告或其他交易语境中仍可能表示竞价。正常跑单本身不属于作弊；词条仅解释司机行业用语，不把说话人或平台标为违法。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
