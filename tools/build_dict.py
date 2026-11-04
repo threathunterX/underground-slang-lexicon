@@ -524,7 +524,7 @@ FAMILIES = [
     ('盘', '业务来源与骗局形态',
      ['pankou', 'zhipan', 'zijinpan', 'shazhupan']),
     ('户', '账户按主体性质区分，直接对应风控强度',
-     ['gonghu', 'sihu', 'heihu', 'jiabai', 'jinjian', 'lajihu', 'kaihu']),
+     ['gonghu', 'sihu', 'heihu', 'jiabai', 'jinjian', 'lajihu', 'kaihu', 'huahu_credit']),
     ('单', '任务与订单的流转环节',
      ['baodan', 'shangdan', 'chadan', 'zuodan', 'budan', 'huidan', 'zuodanqun',
       'chudan', 'yuantouchudan', 'jingjiapaidan', 'abdan', 'paodan', 'heidan', 'jiaodan', 'feidan_diversion']),
