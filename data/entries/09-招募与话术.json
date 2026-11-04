@@ -382,5 +382,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "c_quan_cvv",
+  "term": "C圈",
+  "aka": [],
+  "category": "招募与话术",
+  "lang": "zh",
+  "definition": "在所见CVV撸货、钓鱼等课程招募文案中，对相关技术业务交流圈子的自称。",
+  "mechanism": "文案先使用C圈自称，随后列出CVV、钓鱼和支付通道相关课程，以此限定所指领域；不展开C的词源，也不把课程介绍当作真实技术能力或收益证明。",
+  "example": "技术才是C圈的第一生产力",
+  "ambiguity": "字母C也可出现在编程、等级或其他社群名称中。本条只解释明确伴随CVV等业务的自称，不涵盖所有C圈，不据此判断任何成员的行为或身份。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

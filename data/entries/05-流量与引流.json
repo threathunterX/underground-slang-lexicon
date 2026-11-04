@@ -1356,5 +1356,33 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "shuixia_marketing",
+  "term": "水下",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "达人或素人营销语境中，对不经过平台报备渠道的推广合作或内容投放的称呼。",
+  "mechanism": "所见资源广告把报备与水下并列，用以区分合作渠道。水下在这里使用水面以下的隐喻；广告本身不说明具体付费、商业披露或平台许可条件，也不验证其宣称的内容产量。",
+  "example": "素人铺量｜KOC/UGC 报备+水下",
+  "ambiguity": "通常指水面以下，也常见于摄影、潜水、工程等语境。本义须结合达人、素人、KOC/UGC及报备等营销表述，不能仅凭该词认定违规或恶意活动。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "dianhao_account",
+  "term": "点号",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "账号处置服务广告中，对使指定平台账号被封禁这一服务的称呼。",
+  "mechanism": "所见广告先称提供账号即可封号，再将封号与点号并列。这里只解释广告如何称呼服务，不推断采用举报、攻击或内部权限等哪种手段，也不验证是否能够成功。",
+  "example": "各类平台：封号、点号〔脱敏改写〕",
+  "ambiguity": "一般语境中点号可能涉及点选号码、编号或标点等操作，须结合明确的封号服务文案辨别。前后拼接的普通账号风控文章不属于这一词义的证据。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
