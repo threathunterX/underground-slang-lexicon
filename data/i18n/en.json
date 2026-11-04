@@ -411,10 +411,12 @@
       "example": "Order boosting, negative-review removal, visitors, reviews."
     },
     "bufazhan": {
-      "gloss": "No idle-capacity penalty",
-      "definition": "An operator’s promise that a processing team or channel will not face forfeiture or a reduced commission rate because of queuing, inactivity or insufficient transaction volume.",
-      "example": "Recruiting QR-to-USDT and card-to-USDT teams or intermediaries; operator and funds assured; high volume, no idle-capacity penalty",
-      "source_sha256": "830ab301222375c62d35cf442859a3cd358975e9d9d91939d1ab47bdb4fe2353"
+      "gloss": "Assurance of work rather than idle waiting",
+      "definition": "In cash-collection crew or processing-channel recruitment, an operator’s claim that teams will have work to accept rather than be left idle waiting for orders.",
+      "mechanism": "The observed recruitment post pairs cash orders and dispatches from operators with never being left idle. Another post groups the related wording with assurances about empty trips and volume. Standing as punishment is an idle-waiting metaphor here; the wording does not establish forfeiture or commission-reduction rules.",
+      "example": "Cash orders of different sizes are available; teams will never be left waiting idle.",
+      "ambiguity": "Ordinarily this can mean exemption from a standing punishment. This entry is limited to the workload assurance in the observed recruitment context. The posts neither verify delivery nor establish immunity from deposit forfeiture, commission cuts or a right to compensation. Any separate punitive sense requires its own evidence.",
+      "source_sha256": "241749cb5948a973029dc0dc6952d5bf3edf88653e23cff22e2bcfcb6b85f967"
     },
     "bufenghao": {
       "gloss": "Account-ban-free claim",
@@ -759,12 +761,12 @@
       "source_sha256": "f40c1d147714f75d066c1f6b7516c60cb6cba6063d8faa43851a47ba2dc5691b"
     },
     "cvv": {
-      "gloss": "Payment card verification data",
-      "definition": "A bank-card verification value; in illicit trade, a stand-in for complete payment-card data usable for unauthorized purchases.",
-      "mechanism": "CVV refers to card details and verification information; BIN identifies issuer and card-number ranges; fullz includes the cardholder's identity details. Downstream uses include card-not-present fraud and acquiring goods through unauthorized payments.",
-      "ambiguity": "CK in ordinary text can also abbreviate a brand or Cookie; assess it in payment context.",
-      "example": "CVV goods-acquisition lessons; phishing lessons.",
-      "source_sha256": "bbe9de338055df60d0735db9ed6ea645ffec5632513c10dda731cd7693573d7f"
+      "gloss": "Card verification value; card-data product label in trading posts",
+      "definition": "Usually a payment-card verification value or security code. In the observed card-data sales posts, CVV is also used as a product label for payment-card details.",
+      "mechanism": "The primary post names the goods as Selling Ccs / Cvv and lists carding alongside online shopping, online payment and booking as intended uses. A separate sales menu uses CVV FULLS as a product description. Keep the verification code, the card-data merchandise and the fraudulent activity distinct. Neither the label nor a seller's claim proves a complete field set, usable balance, account access or a completed unauthorized transaction.",
+      "ambiguity": "CVV also occurs in legitimate payments, security and fraud-awareness discussions. A mention alone does not establish illicit trade. The security code commonly requested for online card payments is normally a three- or four-digit code on the card; it is not an SMS code, PIN or CK/cookie. Carding names payment-card fraud activity rather than a code or data record. The historical alias fullz, also spelled fulls, can overlap with CVV data packages in some card-selling contexts; this does not equate every identity-data package with CVV or with a legitimate card security code. Read the trading sense with sales, pricing, card-data and intended-use context, and do not import unlisted fields from a translation.",
+      "example": "Selling Ccs / Cvv ... Online payment,Carding,Booking",
+      "source_sha256": "77bc2fa4904a40dfdebdd93352aa409d4e7894bfeff95abd43315e476bfbda67"
     },
     "d": {
       "gloss": "Message me privately",
@@ -5824,6 +5826,30 @@
       "example": "Several thousand units of 肖亮 (sales volume) offered free.",
       "ambiguity": "肖亮 can also be a person's name. Require store, sales-count or metrics-service context; the spelling alone does not establish fake transactions, fabricated reviews or misconduct.",
       "source_sha256": "02179b6dc44eff2cb62384ddc8d532b5f968b11994348886ff4e940589c23229"
+    },
+    "taihong_limit": {
+      "gloss": "Gaming-table betting limit",
+      "definition": "A gambling-industry term for a table betting limit, often stated as an amount.",
+      "mechanism": "The observed live-table advertisement pairs taihong with baccarat and an amount as a betting-limit parameter. Hong does not mean a color or a bonus here. Without complete rules, the advertised amount cannot be read as winnings, payout capacity or a withdrawal guarantee.",
+      "example": "Live baccarat table: taihong [amount].",
+      "ambiguity": "Require gambling-table and wager-amount context. This is distinct from odds, rebates and prizes. Whether the limit applies per wager, to an entire table or to the difference between banker and player bets, as well as the currency and period, depends on explicit rules; the observed advertisement does not resolve those details or verify performance.",
+      "source_sha256": "2dfa6a8addf9ffe25ec8d8e6d62dccefc6fdda889112ec3a53526986af9dcd47"
+    },
+    "siwo_mixed_form": {
+      "gloss": "Coded spelling of message me privately",
+      "definition": "A mixed-letter and near-homophonic spelling of Chinese si wo, inviting someone to message the writer privately.",
+      "mechanism": "S is the initial of si, meaning private. 窝 (wō) resembles 我 (wǒ, me) in sound but differs in tone. The observed store-appeal advertisement first invites readers to send their case and then ends with S窝. This supports a private-contact instruction without establishing an appeal method, a success rate or deliberate filter evasion.",
+      "example": "Sellers who need help: S窝 [message me privately].",
+      "ambiguity": "Require contact or service-solicitation context. Do not map an isolated S or 窝 to a private-message instruction. Private contact itself is not misconduct, and the spelling does not establish a problem with the offered service.",
+      "source_sha256": "8d5c9483ea39e90a8a715b074bd64025aeb007c9308f43e4439f6b4c6f283fae"
+    },
+    "feidan_diversion": {
+      "gloss": "Off-channel deal diversion",
+      "definition": "An industry expression for moving an order or business opportunity away from its original organization, platform or channel to another handler.",
+      "mechanism": "Flying is a metaphor for business leaving its original channel. The observed imitation-exchange-platform advertisement offers to accept such business. It does not identify the original owner, transfer process or commission arrangement, or establish that a transaction took place.",
+      "example": "Accepting diverted business orders.",
+      "ambiguity": "This does not mean fast order fulfillment. The observed post only offers to accept business transferred from elsewhere. It does not identify the original owner, authorization, commission arrangement or an actual transaction. The term alone establishes neither misappropriation, a disclosure of secrets nor a particular unlawful act.",
+      "source_sha256": "b0f984ce9ccabbbc8fbe186f0dd3de49cf88bc99f441dff60f9eeaa4e6d830b2"
     }
   },
   "families": {

@@ -704,5 +704,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "siwo_mixed_form",
+  "term": "S窝",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "私我、私信我的字母与近音混写，用来邀请对方私下联系。",
+  "mechanism": "S取私的拼音首字母，窝（wō）与我（wǒ）读音相近、声调不同。所见店铺申诉服务招揽先说先发我看看，随后用有需要的卖家、S窝收尾，支持把它读为私信联系指令；这不说明申诉手法、成功率或作者有意规避审核。",
+  "example": "有需要的卖家，S窝。",
+  "ambiguity": "需结合联系、发我或服务招揽语境判读，不能把独立字母S或窝字一律映射为私信。私下联系本身不等于违规，混写也不能证明服务有问题。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

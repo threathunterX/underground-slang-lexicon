@@ -527,7 +527,7 @@ FAMILIES = [
      ['gonghu', 'sihu', 'heihu', 'jiabai', 'jinjian', 'lajihu', 'kaihu']),
     ('单', '任务与订单的流转环节',
      ['baodan', 'shangdan', 'chadan', 'zuodan', 'budan', 'huidan', 'zuodanqun',
-      'chudan', 'yuantouchudan', 'jingjiapaidan', 'abdan', 'paodan', 'heidan', 'jiaodan']),
+      'chudan', 'yuantouchudan', 'jingjiapaidan', 'abdan', 'paodan', 'heidan', 'jiaodan', 'feidan_diversion']),
     ('商', '供给侧的角色分工',
      ['kashang', 'mashang', 'liaoshang', 'ushang', 'caishang', 'dingjihaoshang']),
     ('代X', '把每个需要真人出面的动作都外包出去',
