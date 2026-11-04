@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->553<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->554<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->553<!--/n_amb--> of the <!--n_all-->835<!--/n_all--> entries carry one (<!--p_amb-->66<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->554<!--/n_amb--> of the <!--n_all-->835<!--/n_all--> entries carry one (<!--p_amb-->66<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**
@@ -224,7 +224,7 @@ No third-party dependencies.
   - `medium`: the meaning is largely settled, but usage varies or the boundaries are unclear — interpret it in context
   - `to-verify`: insufficient evidence, or not yet reviewed entry by entry; everything merged in v0.2 sits here while review continues
 
-  <!--n_tv-->520<!--/n_tv--> entries are currently marked to-verify.
+  <!--n_tv-->521<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
 - **Every example is sanitized**: <!--n_ex-->709<!--/n_ex--> entries carry real usage, and
   <!--n_note-->114<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).

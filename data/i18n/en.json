@@ -734,11 +734,13 @@
       "source_sha256": "ef5713e6eeaf234c98ad29ea85725be61f3e5548f48c0e2e7f3d5ab0df7dc381"
     },
     "coudantui": {
-      "gloss": "Threshold filler then return",
-      "definition": "Adding a filler item to reach a promotion threshold, then returning it after receiving the discount.",
-      "mechanism": "Threshold discounts assume all items are retained. Keeping only the desired item while returning the filler effectively applies the discount below the threshold. Communities describe this as a standard procedure (“add one, then return”); merchants bear return-shipping and fulfillment costs.",
-      "example": "Add one filler item; return it afterward.",
-      "source_sha256": "65e643d6e484980f6f380c29972e2d5a6b89b1da6f7657bd61833afaedda2c85"
+      "gloss": "Add filler items, then return them",
+      "definition": "Adding filler items to reach a spending threshold for a promotion, then returning those filler items; 退凑 abbreviates the step of returning them.",
+      "mechanism": "In 退凑, 凑 stands for filler items. Deal instructions list coupons, target items and filler items together, then say “pay together, then return the fillers” or “after ordering, return the filler items,” linking those actions into a sequence. This describes the wording; it does not mean every platform preserves the original discount or that the advertised rebates or profits have been paid.",
+      "example": "Add one filler item; pay together, then return the filler.",
+      "example_note": "The original character 咐 is understood as paying in this context. The example records the wording and does not verify the discount or refund outcome.",
+      "ambiguity": "An ordinary return or a change of mind after a purchase is insufficient to establish this usage. The context must show that an item was added to fill out an order and was then to be returned. The wording does not establish a breach of any particular platform rule or guarantee a successful refund.",
+      "source_sha256": "eac1a0f83b37a888355a2849bfe17ab99e51605d60dfe58477cbc7629937ce72"
     },
     "cunnei": {
       "gloss": "Domestic or inside the country",
