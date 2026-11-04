@@ -191,12 +191,12 @@
       "source_sha256": "664575efbc2899c1220950e7bcbb8761aa28831c7e13f678526d2d1daed71b6c"
     },
     "banzhuan": {
-      "gloss": "Arbitrage or gray-market work",
-      "definition": "Originally low-skill manual labor or cross-market cryptocurrency arbitrage; in recruitment pitches, broadly refers to gray-market projects promising quick income.",
-      "mechanism": "Deliberately borrows associations with hard work and legitimate arbitrage to reduce participants’ perception of illegality. “Black-USDT arbitrage” actually involves holding and forwarding funds, exposing participants to money-laundering liability.",
-      "ambiguity": "Common benign uses include programmers joking about their work and discussions of cryptocurrency arbitrage, so false positives are frequent.",
-      "example": "Black-USDT arbitrage project; easily take more than 50,000 a day",
-      "source_sha256": "21983b9d7d0c94c258c3a5a66940c6c3fcfdfb8bc09fbea98e5714a26a7cc40d"
+      "gloss": "Game-resource farming; income-oriented work",
+      "definition": "In game trading, repeatedly acquiring and accumulating in-game resources or account assets for sale in pursuit of income. The Chinese term also occurs as a joke about labor, in cryptocurrency arbitrage and in project-recruitment pitches.",
+      "mechanism": "The game sense compares repeated resource accumulation with moving bricks. The observed text contrasts holding one’s own accounts and resources, with the associated output and price risks, with paid work on another player’s requested tasks. This explains the terms without verifying market size, earnings, platform guarantees or whether the advertised items can actually be traded. Recruitment pitches can also use the label for other projects; examine the actual tasks and money flows rather than inferring illicit transfers from the name alone.",
+      "ambiguity": "The expression can concern ordinary manual work, workplace jokes, game-resource production or legitimate arbitrage. It does not itself establish scripts, cheating, money laundering or high earnings. Check the object traded, actual conduct and platform rules; game-resource income is distinct from cryptocurrency price-spread trading.",
+      "example": "Resource farming means holding one’s own accounts and resources; task grinding provides services requested by the account holder.",
+      "source_sha256": "49369875b3e6b07c1f3c4a25528dcaecd0ff26bb81217a9e8debe1d6ce7f93f9"
     },
     "baobai": {
       "gloss": "Marketplace whitelisting application service",
@@ -1046,12 +1046,12 @@
       "source_sha256": "2abea06d89ff575526b6611a7876474cbdcb6ace281dc367164167ec84a0233b"
     },
     "dibao": {
-      "gloss": "Steady low-margin orders",
-      "definition": "Borrowing the expression for minimum subsistence benefits, it describes thin-margin offers with stable resale prices that can be ordered repeatedly each day.",
-      "mechanism": "Labels profit and stability: “subsistence-level volume,” “daily subsistence” or “quick subsistence” means only tens of yuan per order but a stable spread and repeatable volume. Like “pork-trotter rice,” it jokingly describes low profit; dibao emphasizes reliability and repeatability, while the latter emphasizes a small one-off gain.",
-      "ambiguity": "Usually refers to actual minimum-living benefits in welfare news or personal accounts. The profit sense requires order prices, market quotes, the meat emoji or volume context.",
+      "gloss": "Small routine promotional or resale returns",
+      "definition": "Borrowed from the Chinese name for minimum-income support, slang for small routine returns from promotions or resale that participants regard as repeatable.",
+      "mechanism": "Labels profit and stability: “subsistence-level volume,” “daily subsistence” or “quick subsistence” means only tens of yuan per order but a stable spread and repeatable volume. Like “pork-trotter rice,” it jokingly describes low profit; dibao emphasizes reliability and repeatability, while the latter emphasizes a small one-off gain.\n\nPromotion posts also use the label for small daily bank offers, beyond resale order margins. It is a self-deprecating description of small routine returns; amounts and repeatability depend on the actual offer terms and are not guaranteed income.",
+      "ambiguity": "The ordinary meaning is minimum-income social assistance and must be distinguished in public-policy reporting and personal accounts. Promotion, offer and resale discussions can use the metaphor for small daily returns without order reporting, quoted purchase prices or volume trading. The word alone proves neither abusive arbitrage, payment received nor long-term availability.",
       "example": "Order 10 × 40 = 400 [profit emoji]; low-margin volume | trade-in subsidy, daily subsistence.",
-      "source_sha256": "ba0c809f3e39c79e9c05bda3b28b8d9335d8843de82d2ee17dd20854dc7625ab"
+      "source_sha256": "b8a3e5d053e5c254f9538e4c2d1ac22e97846ae4d23c1e8186debc01558dd947"
     },
     "dibu": {
       "gloss": "Local-government consumer subsidy",
@@ -1200,9 +1200,10 @@
     "duxiangfujie": {
       "gloss": "Exclusive reusable verification number",
       "definition": "A buyer exclusively controls a phone number and can repeatedly receive verification codes, retaining it through renewal payments to avoid concurrent use by other buyers.",
-      "mechanism": "Adds exclusivity to reusable number access. The buyer renews the number periodically, preventing another buyer from using it on the same platform and triggering controls. It is a premium tier of reusable access.",
+      "mechanism": "Adds exclusivity to reusable number access. The buyer renews the number periodically, preventing another buyer from using it on the same platform and triggering controls. It is a premium tier of reusable access. Standalone 复接 refers only to receiving verification codes again or repeatedly, and advertisements may list it alongside registration and number rebinding. It alone promises neither exclusive number use, renewable long-term retention nor receipt of every code.",
       "example": "US/UK/Indonesia and other countries: exclusive repeat reception + renewal retention; stable WS registration.",
-      "source_sha256": "59ee58ad6a1fb8fe16db9ea87b9f90cfa955a923e0d5b842e7c182c66bf12d4a"
+      "ambiguity": "Signal multiplexing in communications engineering is a different sense. Repeat code receipt in an SMS service is not automatically exclusive reusable access. Exclusivity and number-retention duration require context; the label guarantees neither code delivery nor verification success.",
+      "source_sha256": "99e48f55643c7383ac96ebf0a4e9ad5216f27c2b119d850a6fe728b466a59758"
     },
     "editveis": {
       "gloss": "Editable document templates",
@@ -1323,10 +1324,10 @@
     "fancha": {
       "gloss": "Reverse identifier lookup",
       "definition": "Deriving one identifier from another known item, written “A反B,” meaning use A to find B.",
-      "mechanism": "“反” is highly productive: platform account to phone number, messaging-account reverse lookup, courier reverse lookup and home-address reverse lookup. Mappings between identifiers become products priced per record, sometimes a few yuan each. For defenders, these expressions reveal which associations are accessible and which linkage may have leaked.",
-      "ambiguity": "Reverse lookup also appears in legitimate verification and reverse-index work. The single character has no discriminatory value; evaluate the A-to-B pattern.",
+      "mechanism": "“反” is highly productive: platform account to phone number, messaging-account reverse lookup, courier reverse lookup and home-address reverse lookup. Mappings between identifiers become products priced per record, sometimes a few yuan each. For defenders, these expressions reveal which associations are accessible and which linkage may have leaked.\n\nLookup advertisements also use “[messaging account] reverse-chā,” where 差 replaces 查 in an account-identifier query list. The pronunciation differs in tone, so this is a near-sound substitution rather than a complete homophone. The excerpt specifies neither each query’s output fields nor a success rate.",
+      "ambiguity": "Reverse lookup also appears in legitimate verification and reverse-index work. The single character has no discriminatory value; evaluate the A-to-B pattern. The altered written form 反差 ordinarily means contrast and commonly describes people or content styles; those uses do not mean reverse lookup. Consider this spelling only in an account-identifier and information-query list, not across unrelated contexts.",
       "example": "[Platform] account to phone number [price] | household registration, messaging-account-to-phone lookup.",
-      "source_sha256": "ba9a1ab8502ecaf8f40f646246f2c0202b3e13e9ff6f530494f565b8dfa1cbd7"
+      "source_sha256": "f2e7fc14351e1012545157868671d2e48689df19c5e1e446d4ec98f48aa5c8ab"
     },
     "fancuishou": {
       "gloss": "Paid anti-collection service",
@@ -1353,13 +1354,13 @@
       "source_sha256": "ed5a870f1bb242c55aa126c1f4991c1dee30a71b9379ae5d0725ea393e4f98ea"
     },
     "fangguanlian": {
-      "gloss": "Isolated browser-fingerprint environment",
-      "definition": "A tool maintaining separate network and browser-fingerprint environments for accounts; account trades price whether the environment can be transferred.",
-      "mechanism": "Platforms use device and browser fingerprints to link accounts. Such tools maintain stable separate environments; migration preserves login characteristics after transfer and is presented as avoiding association detection. They also serve ordinary compliant multi-store operations and are sold to legitimate merchants. In account-sale advertisements, the relevant issue is concealing transfer, not inherent illegality of the tool.",
-      "ambiguity": "Multi-account management and team collaboration are genuine merchant needs; most mentions concern ordinary business.",
+      "gloss": "Anti-detect browser / isolated account environment",
+      "definition": "Browsers used to manage and isolate browser-fingerprint environments for different accounts, often alongside network settings. Products may also be distinguished by whether environments can be transferred.",
+      "mechanism": "Platforms use device and browser fingerprints to link accounts. Such tools maintain stable separate environments; migration aims to preserve login characteristics after transfer to reduce association detection, without guaranteeing successful migration, separate network addresses or evasion of detection. They also serve ordinary compliant multi-store operations and are sold to legitimate merchants. In account-sale advertisements, the relevant issue is concealing transfer, not inherent illegality of the tool.",
+      "ambiguity": "Multi-account management and team collaboration are genuine merchant needs; most mentions concern ordinary business. English discussions may call these anti-detect browsers. The label describes a purpose rather than proving that a browser alone provides separate network addresses or validating a forum author’s numerical illustration.",
       "example": "Environment migration / directly held accounts available for inspection anytime.",
       "region": "Cross-border seller-account trading",
-      "source_sha256": "ca1ea22bea43cea1ecf0a9d4926254d62d09ede64016d6638c2b292e9e62ce5f"
+      "source_sha256": "72c7678526418a24cbbf85e3796f11ea04628bbb1a599e720eb54a6c2312773e"
     },
     "fangka": {
       "gloss": "Putting SIMs into service",
@@ -1394,10 +1395,10 @@
     "fanlu": {
       "gloss": "Arbitrage turning into loss",
       "definition": "Losing money on an attempted promotion exploit through clawbacks, deductions or resale prices falling below cost; the opposite of profiting from “撸.”",
-      "mechanism": "Appears in risk warnings: wrong face values can cause reseller deductions, low-participation promotions may be clawed back, and oversupply or price drops can put purchase costs above resale prices. It describes platform controls, counterparty action and market reversals from the arbitrageur’s perspective.",
-      "ambiguity": "“撸” has unrelated vulgar colloquial meanings. Outside promotion communities, the phrase may concern other content; require ordering, free-item or cashback context.",
+      "mechanism": "Appears in risk warnings: wrong face values can cause reseller deductions, low-participation promotions may be clawed back, and oversupply or price drops can put purchase costs above resale prices. It describes platform controls, counterparty action and market reversals from the arbitrageur’s perspective. Also written 反薅, describing the deal seeker’s intended benefit turning into a cost or loss. Whether it concerns rebate conditions, extra spending or another cause depends on the full promotional context.",
+      "ambiguity": "“撸” has unrelated vulgar colloquial meanings. Outside promotion communities, the phrase may concern other content; require ordering, free-item or cashback context. 反薅 may also broadly mean taking a benefit back from someone else. Require the intended-deal-turned-loss context for this sense.",
       "example": "Check face values when submitting orders; errors can turn the deal into a loss.",
-      "source_sha256": "ee13a364029d7dfdff6a356b66c8667389aaaf324424918803eab7be59c086cf"
+      "source_sha256": "6d599c2f9e11a33ed2ccc036b582b0c6355bdea0e6ea0d4bf6946da9d379af01"
     },
     "fanshui": {
       "gloss": "Gambling turnover rebate",
@@ -1417,10 +1418,10 @@
     "fanxin": {
       "gloss": "Repurposing an old listing",
       "definition": "Reworking an old ASIN listing and relisting it as a new product.",
-      "mechanism": "“Internal refurbishment” is offered alongside shop checks, recovery and appeals, with promised turnaround times and claimed internal platform access. English-language communities use Remap for the corresponding service.",
-      "ambiguity": "Ordinarily means refurbished goods or devices, common in consumer complaints. This sense concerns relisting old links and needs listing, ASIN or publication context.",
+      "mechanism": "“Internal refurbishment” is offered alongside shop checks, recovery and appeals, with promised turnaround times and claimed internal platform access. English-language communities use Remap for the corresponding service.\n\nObserved listing-service advertisements also divide offers by listing state: “technical refurbishment” labels work on healthy or dog-page listings, while “forced refurbishment” labels a claimed option when listing creation returns errors. These are advertised service tiers, not technical methods or proof of internal access, restoration or a stated success rate.",
+      "ambiguity": "Ordinarily means refurbished goods or devices, common in consumer complaints. This sense concerns relisting old links and needs listing, ASIN or publication context. Treat the two additional labels only within this listing/ASIN-service context; they are not interchangeable descriptions of every refurbishment service. Expressions such as “4+1” or “7+1 refurbishment” in food-delivery advertising remain unexplained in the present material and are not merged into this sense.",
       "example": "Direct internal listing refurbishment; feedback within 24 hours.",
-      "source_sha256": "7c58ab4b5b63f9497b54e37eb63d4c2c770ffd263e58d954c378e251bc1d337e"
+      "source_sha256": "ca87127c814fc4f1d3fa26d9331cef29f9551cd2f6cb4541623bbb26f3ea4b06"
     },
     "farenbulianxi": {
       "gloss": "Original representative will not intervene",
@@ -1704,10 +1705,10 @@
     "gongqun": {
       "gloss": "Public trading group",
       "definition": "A publicly joinable trading group; “private group” means an invitation-only or paid core group.",
-      "mechanism": "A tiered structure: public groups attract traffic and carry advertisements, while private groups conduct trades and sensitive exchanges. Public groups are more visible but offer less substantive information.",
+      "mechanism": "A tiered structure: public groups attract traffic and carry advertisements, while private groups conduct trades and sensitive exchanges. Public groups are more visible but offer less substantive information. The directory also uses 公裙 alongside the ordinary 公群 label: 裙 replaces 群 in a homophonic spelling, rather than naming a different group category.",
       "ambiguity": "Aliases include extremely common words such as channel, large group and private group, creating wide false-positive exposure. The specific term “公群” is more characteristic of this ecosystem; generic forms require escrow, deposits or directory context. Some escrow platforms also use gongqun for trading groups listed in their own directory and recognized by the platform. They state that coverage is limited to trades reported in advance within the group, rather than the group owner’s personal reputation or private-message trades. Such public groups can also host actual trades and should not all be treated as traffic-acquisition venues only. An ordinary public group does not automatically receive platform coverage, and a platform’s statement does not establish that it can honor the guarantee.",
       "example": "Exchange-service public groups / this group’s business.",
-      "source_sha256": "37e440ff447b4e55e92d02820e58ae6d57e167f23be8833a9a6a66a9273ae1f5"
+      "source_sha256": "487a17853bb6f7bc5f8353cc9dc6fa0dd6c4fe9c2eec72acb6febd5ae7c4cc80"
     },
     "gongqunbaobei": {
       "gloss": "Public-group transaction registration",
@@ -1897,17 +1898,17 @@
       "gloss": "Homophonic resale-price spelling",
       "definition": "A homophone spelling of hangqing, or market price, denoting the current buyback quote used after net or order prices to calculate profit.",
       "mechanism": "Usually appears as net cost X, Hangqing Y, with the difference as per-order profit. It also occupies positions corresponding to rising, current or real-time market prices. Forwarded versions of the same tip use this spelling or the ordinary word while retaining identical prices. Related homophones exist. An earlier interpretation as a Hangzhou clearance price was contradicted by these parallel texts, with no comparable city-abbreviation-plus-clearance pattern observed.",
-      "ambiguity": "It has no common ordinary literal meaning. The standalone Hangzhou abbreviation is unrelated; require net-price or ordering-price quotations.",
+      "ambiguity": "The existing parallel-text evidence maps this spelling to “market price,” not Hangzhou clearance. As with the ordinary word, a posted price need not be a guaranteed buyback offer: it may be a seller’s reference selling price, while settlement depends on arrival date, actual selling price and agreed deductions. The difference between two quoted numbers is therefore only a conditional price spread, not automatically realized net profit. Isolated characters are insufficient to identify this sense.",
       "example": "Net cost 143.6; buyback quote 160.8",
-      "source_sha256": "4f42f76bb5beb13e9d4b59b3f046f87a06875b510461b1437efe322c0bb9f064"
+      "source_sha256": "a88492e6dc534d656d8989ad273acdd77dc6cf90dbf1e1f48ecd494a50063be8"
     },
     "hangtao": {
       "gloss": "Bank-specific account credential bundle",
       "definition": "A complete package of account details and credentials for a particular bank, named bank name + set and priced per set.",
       "mechanism": "A set is the market's unit, usually including a card, identity elements, online-banking credentials and a settlement card, allowing receipt and payment. Bank-specific names indicate differing methods and configurations, with prices varying according to perceived control strength.",
-      "ambiguity": "In shopping-arbitrage posts, applying cards means paying with discounted supermarket or E-gift cards to lower costs, unrelated to bank-account bundles. Require bank names, settlement cards or limits.",
+      "ambiguity": "In shopping offers, the same expression can mean applying a discounted payment card, which is separate from a bank-card package. Even in bank-related advertisements, a “set” does not guarantee complete identity details, online-banking credentials or a ready-to-use payment account. The observed “credit-card sets” explicitly pair debit and credit cards and distinguish them from single cards. Check whether the offer concerns card combinations or account credentials. Neither a bank name nor “set” establishes complete credentials, a bypass method, control strength or the seller’s actual capability.",
       "example": "[Bank] account set + settlement card / [Bank] set, credit card from 8000 / Need one hundred sets; instant receipt and payout; limits ignored.",
-      "source_sha256": "f24b17d89a466740317785788c1ba3cf582db45309faaf8c2afaffc22575453f"
+      "source_sha256": "509c1ab0260dc8b8d55536089c26e0a7bde37d7ed3fe8735dac8b62d537316ff"
     },
     "haoche": {
       "gloss": "High-margin promotion opportunity",
@@ -2177,11 +2178,12 @@
       "source_sha256": "c4f5a5183951a4e8d2d2e970480ed94a87cf041e13501b1c33ec236a1fd930f2"
     },
     "huozhong": {
-      "gloss": "Huozhong group or project codename",
-      "definition": "A codename for underground groups or projects in the Huozhong series.",
-      "ambiguity": "The word, meaning spark or kindling, is common imagery and appears in song and film titles. Cross-border communities also use it as a dating-app nickname. Group or project codenames typically co-occur with account vendors, follower inflation or similar terms.",
-      "example": "[Social platform], fb, [social platform], Huozhong, professional-networking app, Badou, Bumble",
-      "source_sha256": "f2f0aa875be23e800210c09e79981550cced2098098e3f1cd36f371d037cffc0"
+      "gloss": "Chinese nickname for Tinder",
+      "definition": "A Chinese translated nickname for the dating app Tinder, used in account-service and other online discussions.",
+      "ambiguity": "The ordinary word means kindling or a metaphorical spark and can name works, projects or groups. Require an explicit Tinder pairing or an unambiguous dating-app account context. Nearby account vendors or follower services alone do not identify an underground project, and the nickname does not establish misconduct.",
+      "example": "Tinder accounts with membership, advertised using the Chinese nickname 火种 [account-ad excerpt].",
+      "source_sha256": "f55e1d82f690a867888f91eef67cff3bec891e271adf46a277361a979f1f0b43",
+      "mechanism": "The observed account price list places Tinder and 火种 together before account specifications such as verification and membership, directly supporting a Chinese nickname for the dating app. The word does not identify a project batch in this context, and the advertisement does not establish account provenance or service authenticity."
     },
     "hutui": {
       "gloss": "Mutual group or channel promotion",
@@ -2657,11 +2659,11 @@
     },
     "kongbao": {
       "gloss": "Empty-parcel fulfillment fraud",
-      "definition": "Sending empty parcels or parcels containing only filler to generate genuine tracking numbers for fabricated transactions.",
-      "mechanism": "Platforms use delivery confirmation to validate transactions. Empty parcels supply trackable waybills and signatures so fake orders can settle; courier outlets and parcel-dispatch services are upstream suppliers.",
-      "ambiguity": "Vacuum packaging contains the same Chinese character sequence and is the main false-positive source. Use combinations meaning empty-parcel dispatch or empty-parcel website.",
-      "example_note": "Almost all observed matches are vacuum packaging, the very false-positive source described here; no publishable underground example is available.",
-      "source_sha256": "c17862e8bf4fd7488175bcc2a783c8c29ff6f4544d84da73dc18fca311d46b58"
+      "definition": "In trading discussions, an empty parcel, a parcel containing only filler, or a logistics arrangement without the corresponding ordered goods.",
+      "mechanism": "Platforms use delivery confirmation to validate transactions. Empty parcels supply trackable waybills and signatures so fake orders can settle; courier outlets and parcel-dispatch services are upstream suppliers. Another observed arrangement describes empty logistics to the order’s registered address while the actual goods go to a separate warehouse. Empty refers to the mismatch between that logistics arrangement and the ordered goods; it does not imply that no real goods exist anywhere or establish the parcel contents, actual dispatch or delivery.",
+      "ambiguity": "Vacuum packaging contains the same Chinese character sequence and is the main false-positive source. Use combinations meaning empty-parcel dispatch or empty-parcel website. Ordinary empty-box collection, split deliveries and after-sales handling of missing items are not automatically this use. Require context indicating a mismatch between ordered goods and the logistics arrangement.",
+      "example": "Empty logistics is arranged to the order address while the actual goods go to a separate warehouse.",
+      "source_sha256": "b2f155e50318b5c25d67ca2e435233785eb0e13aa6398c45200e890d02afd998"
     },
     "kongbushoufei": {
       "gloss": "No result, no fee",
@@ -2898,11 +2900,11 @@
     },
     "lingkuan": {
       "gloss": "Altered spellings of promotional red packets",
-      "definition": "Homophonic or visually altered spellings of 红包 and 红包雨, including 虹包, 荭包, 洪包 and 包雨, with 虹笣 also observed.",
-      "mechanism": "虹, 荭 and 洪 stand for 红. In the observed offer post, 虹笣 appears with claiming instructions, amounts and red-packet symbols, supporting 笣 for 包. Earlier red-packet-rain spellings may occur with time, location or stacking instructions. These are text mappings, not proof of deliberate filter evasion, successful claiming or valid offer stacking.",
+      "definition": "Homophonic or visually altered spellings of 红包 and 红包雨, including 虹包, 荭包, 洪包 and 包雨, with 虹笣 also observed. 虹苞 is another observed form.",
+      "mechanism": "虹, 荭 and 洪 stand for 红. In the observed offer post, 虹笣 appears with claiming instructions, amounts and red-packet symbols, supporting 笣 for 包. Earlier red-packet-rain spellings may occur with time, location or stacking instructions. These are text mappings, not proof of deliberate filter evasion, successful claiming or valid offer stacking. Another promotion uses “red packets” followed by 虹苞 as the claim-code label, directly mapping the altered form to 红包 within the same text. 虹 and 苞 replace 红 and 包 respectively. Also observed are 哄包 and the Chinese-pinyin hybrid 虹'bāo; interpret them as red-packet forms only with promotional, claiming or amount context.",
       "example": "Extra promotional red packets, written 虹笣 [offer excerpt].",
       "ambiguity": "Red packets and red-packet rain also occur in ordinary promotions; 包雨 can occur in other text such as weather descriptions. Require amount, claiming or promotion context. An isolated character is insufficient, and an altered spelling proves neither a valid offer nor misconduct.",
-      "source_sha256": "c4567fbc535d1a1a9d97820ca90615492f958a164ded4d41d456ba26029e05b5"
+      "source_sha256": "3d8150370cfe5b6dbdb8e82b3b5a2145bd6b8b8b8656c2c6775fac7cb3f80eff"
     },
     "lingshoufufang": {
       "gloss": "Zero-down-payment property",
@@ -2943,10 +2945,10 @@
     "liuping": {
       "gloss": "Paid review or removal manipulation",
       "definition": "Cashback or payment in return for specified reviews or removal of existing negative reviews.",
-      "mechanism": "Manipulates both new and existing reviews: paid positive reviews and purported real-person tests add favorable content, while negative-review deletion removes unfavorable content. The same providers often offer fabricated-order services.",
+      "mechanism": "Manipulates both new and existing reviews: paid positive reviews and purported real-person tests add favorable content, while negative-review deletion removes unfavorable content. The same providers often offer fabricated-order services. Some review services contrast delayed posting with concentrated five-star reviews on the listing day. This is a service schedule, not proof of authenticity, compliance with platform rules or avoidance of detection. Such service copy calls machine- or automation-based metric manipulation 机刷 and contrasts it with a buyer pool, a set of buyers organized for purchases and reviews. The two expressions describe an execution method and a resource collection respectively. Claims of real buyers, safety or evading detection remain seller claims.",
       "ambiguity": "Ordinary review incentives sit at platform-rule boundaries and must be assessed against the platform's policies.",
       "example": "Cashback for positive reviews / Fabricated orders and negative-review deletion",
-      "source_sha256": "bae505fff43746688b7f764999eede419595cded781958aa33059fa9e5a8a7bd"
+      "source_sha256": "b35148f1913267bfbe8ea086ff1dc11389f2a8b001c585b7f7b314b9f10ab744"
     },
     "liushui": {
       "gloss": "Account transaction records",
@@ -3029,10 +3031,12 @@
       "source_sha256": "fabc02d8d7b6a38cacd5a73459b234d0672f2f7fa04d952e72ca7e8c02dd7cfc"
     },
     "mache": {
-      "gloss": "Code-operation crew",
-      "definition": "A crew operating card resources in bulk, named by business type, such as redemption-code, ticketing-code or navigation-platform code crews.",
+      "gloss": "Code-resource participant or crew; also written 马车",
+      "definition": "A participant or crew handling code-based resources. In payment recruitment, it is listed alongside card crews for the party supplying or operating payment codes.",
       "example": "Mobile code crew; passphrase; ATM withdrawal.",
-      "source_sha256": "0ae94823e8ccbdc6d6d66766af04ac4df18b4c3157e826b5bd8eae614fa0c687"
+      "source_sha256": "12bacaa4757e51753ef9cce86457f80a33d6416b6ea26c574323b5a9ad682e9d",
+      "mechanism": "Here, the element for vehicle refers to a participant or organization rather than transport. One payment directory writes 马车卡车 and refers to supplying codes and cards, then explicitly uses 卡车码车 later in the same body. This directly maps 马车 to 码车. Codes and cards are parallel resources, so a code crew should not simply be defined as a card crew. The text does not show payment implementation, fund provenance or completed transactions.",
+      "ambiguity": "马车 ordinarily means a horse-drawn carriage. Code can mean a verification, ticket or redemption code, so identify the actual resource and business. This variant is supported in payment recruitment by a same-body 码车 comparison; it does not automatically cover all code services or establish actual fund handling or illegality."
     },
     "magisk": {
       "gloss": "Android rooting and module framework",
@@ -3438,10 +3442,10 @@
     "pingtaidaicheng": {
       "gloss": "Platform and business nicknames",
       "definition": "Nicknames for messaging platforms and business types that avoid keyword detection of their actual names.",
-      "mechanism": "Airplane refers to a messenger with a paper-plane logo; bat and potato refer to other encrypted messengers; spinach is a homophone for gambling. Asking buyers to add an airplane avoids platform-name detection and addresses informed insiders.\n\nThe nicknames also indicate the intended audience's familiarity with overseas encrypted communication tools.",
-      "ambiguity": "Airplanes, bats, potatoes and spinach are ordinary everyday objects. Require add, contact, channel, account or similar context.",
+      "mechanism": "Airplane refers to a messenger with a paper-plane logo; bat and potato refer to other encrypted messengers; spinach is a homophone for gambling. Asking buyers to add an airplane avoids platform-name detection and addresses informed insiders.\n\nThe nicknames also indicate the intended audience's familiarity with overseas encrypted communication tools.\n\nAn account price list explicitly writes “Line [赖] accounts,” mapping 赖 to the messenger name Line through a near-sound Chinese nickname. This records the name mapping without proving deliberate filter evasion or misconduct from platform use itself. Account or content-service posts also use 火种 (fire seed) for Tinder, 灵魂 (soul) as a literal loan translation of Soul, and 小红薯 (little sweet potato) as a near-sound nickname for Xiaohongshu. Require the same post’s platform, account or posting-service context; ordinary uses of these words do not establish the platform reference. 某品会 masks the first character of 唯品会, with its accompanying platform short link narrowing the reference. Not every use of 某 names this platform.",
+      "ambiguity": "Airplanes, bats, potatoes and spinach are ordinary everyday objects. Require add, contact, channel, account or similar context. 赖 ordinarily relates to reliance, denial or a surname. The isolated character is insufficient: require an explicit Line mapping or an unambiguous account/contact-app context.",
       "example": "Only channel: [link]; add airplane to buy | [Search engine], [business messenger], bat, potato, airplane",
-      "source_sha256": "646b665fe3d799d57365ca7a21bcde056041f3646a0842ad3ea8b04429093867"
+      "source_sha256": "5a2403dc0be217b5999a8d41e130f851045090063b18c728ebf49898fd0f445b"
     },
     "pingtaifenqiji": {
       "gloss": "Installment-platform secondhand device",
@@ -3793,10 +3797,10 @@
     "run": {
       "gloss": "Abbreviated profit notation",
       "definition": "A shortened form of profit placed after order prices and market quotes to state per-order or total earnings.",
-      "mechanism": "A compact quotation convention, like meat or sheets as profit notation: order 334, market 352, profit 18; three orders per account, 15 times 3 equals 45; total profit 36.",
-      "ambiguity": "The character is common in moist, lubricate or rosy, and internet slang also uses it for emigration. Only quotation patterns such as the character plus a number or total profit are discriminative.",
+      "mechanism": "A compact quotation convention, like meat or sheets as profit notation: order 334, market 352, profit 18; three orders per account, 15 times 3 equals 45; total profit 36.\n\nSettlement-sharing posts also substitute the homophone 闰 for 润. A quoted amount such as “22.5 闰回” beyond purchase cost denotes an agreed profit or promotional-benefit share to be returned. Interpret 闰回 as returning that share only in the surrounding settlement context; it does not establish realized earnings.",
+      "ambiguity": "The character is common in moist, lubricate or rosy, and internet slang also uses it for emigration. Only quotation patterns such as the character plus a number or total profit are discriminative. 闰 ordinarily refers to leap years or months. Neither the isolated character nor an amount establishes illicit profit; distinguish a quoted share, actual settlement and calendar usage.",
       "example": "Order at 334; current market 352; profit 18",
-      "source_sha256": "78955679a416f083c8b17e84f173a3945430b9e5abb138eeefab298599218135"
+      "source_sha256": "ef6a797d44ab17d14e6386fbe60addb8e82c9c20baa8ccd898ea06d58afe71a2"
     },
     "ruqunyanzheng": {
       "gloss": "Timed group-entry verification",
@@ -4020,12 +4024,12 @@
       "source_sha256": "d00c0dbd6b1ea7a6d221f8cb3892dd9d67e0029423dfdf12befa0e29ec142c99"
     },
     "shazhupan": {
-      "gloss": "Relationship-based investment scam",
-      "definition": "A scam that cultivates trust over time under the guise of romance or friendship, then induces victims to invest money.",
-      "mechanism": "A cultivation stage uses real-person conversation to build attachment and trust; an extraction stage directs victims to fake investment or gambling platforms.\n\nIt also appears as a prohibited category for payment channels. Explicit exclusions of relationship scams, telecom fraud and investment schemes show other underground operators rejecting these high-value, heavily investigated cases.",
-      "ambiguity": "Raising pigs and slaughtering pigs have literal agricultural and food meanings, which predominate in the observed material.",
+      "gloss": "Pig-butchering scam; trust-based financial trap",
+      "definition": "A scam that cultivates trust over time or creates an apparently credible trading opportunity, induces victims to commit funds, and then extracts those funds.",
+      "mechanism": "A cultivation stage uses real-person conversation to build attachment and trust; an extraction stage directs victims to fake investment or gambling platforms.\n\nIt also appears as a prohibited category for payment channels. Explicit exclusions of relationship scams, telecom fraud and investment schemes show other underground operators rejecting these high-value, heavily investigated cases.\n\nIndustry commentary also uses “TRO pig-butchering scheme” for an alleged arrangement that lures sellers into stocking supposedly popular goods and later seeks payments through infringement disputes. In this use, apparent commercial credibility attracts investment without requiring romance or a prior personal relationship. The label records the commentator’s assessment and verifies neither a particular case nor collusion.",
+      "ambiguity": "Raising pigs and slaughtering pigs have literal agricultural and food meanings, which predominate in the observed material. Industry commentary may extend the metaphor to seller-targeted purchase inducement and payment demands rather than romance-investment fraud. A TRO or intellectual-property case is not inherently fraudulent. Examine the dispute, evidence and conduct separately; the label alone does not establish a sham case.",
       "example": "No relationship-investment scams, no investment schemes, no fraud | Deliberately passing relationship-scam material to a payment crew",
-      "source_sha256": "eb17c6efdc505f15df473dded22181e08f696de6a59da82bbcb09a2c70726adf"
+      "source_sha256": "e4323fd31978c77432af3e7d44dd3c066693cdd3e027c67b1c932ad36504cec5"
     },
     "shebaoshuju": {
       "gloss": "Social and medical insurance records",
@@ -4291,10 +4295,10 @@
     "shuijun": {
       "gloss": "Paid coordinated engagement and chat",
       "definition": "People and services hired to post comments, interactions or conversations according to instructions to manufacture opinion and trust.",
-      "mechanism": "Sold with fake followers and simulated conversations as an end-to-end service, segmented by target audience and language. Fake chats use people posing as genuine users in groups or private messages to endorse scams or gambling. Live human-generated dialogue is harder to identify than simple review manipulation. One-device-one-IP and refund guarantees indicate standardized separation and delivery assurances.",
-      "ambiguity": "Widely used in media and public debate to discuss the phenomenon itself. Statements rejecting fake followers may come from someone opposing such services.",
+      "mechanism": "Sold with fake followers and simulated conversations as an end-to-end service, segmented by target audience and language. Fake chats use people posing as genuine users in groups or private messages to endorse scams or gambling. Live human-generated dialogue is harder to identify than simple review manipulation. One-device-one-IP and refund guarantees indicate standardized separation and delivery assurances.\n\nThe observed directory places “group actors, audience reception and group shills” in a recruitment description and also uses 群拖 as a corresponding spelling. In that context, a group shill poses as an ordinary participant to build atmosphere or trust. Directory labels alone verify neither a script, an operating method nor an actual result.",
+      "ambiguity": "Widely used in media and public debate to discuss the phenomenon itself. Statements rejecting fake followers may come from someone opposing such services. The group-shill labels require group-role simulation or service-recruitment context; they do not cover every group member, moderator or ordinary recommender. 群拖 is treated as a spelling variant only in the paired directory descriptions, not as a rule for other expressions containing 拖.",
       "example": "Fake followers and coordinated fake chat; download, registration and deposit package; one device per IP; refund if unsuccessful / Stock-investor and multilingual engagement teams.",
-      "source_sha256": "ea29095235d7ff85911e49488fb2ab00e2e41c016ba71e3de70c499264aa28a1"
+      "source_sha256": "96acd1597f290d69406d54f9d8d8d694bae764032af258205685c5311512e776"
     },
     "shuiwusanjiantao": {
       "gloss": "Three-piece tax-document package",
@@ -4345,9 +4349,9 @@
       "gloss": "Banned unusable account",
       "definition": "An account banned by a platform and no longer usable. “Will not die” or “unlikely to die” advertises survival, a central account-rental/proxy-operation selling point.",
       "mechanism": "A ban destroys account value, so providers promise survival. Deposits and settlement terms are designed around this central rental/proxy-operation risk.",
-      "ambiguity": "Can ordinarily mean an abandoned account. The relevant sense is platform banning, particularly advertised negative guarantees such as “will not die.”",
+      "ambiguity": "The term can also describe an abandoned account or one with an unusable function, and does not always mean a ban or inability to log in. In payment-service advertisements, “reviving a dead account” can appear alongside claims to overcome an unsupported payment, indicating an unavailable or restricted payment function. The source identifies neither the cause nor a successful workaround. Check login access, account bans and payment availability separately. Negative promises such as “will not die” are advertising language, not a necessary condition for recognizing the term.",
       "example": "Aged [social platform] accounts still have some chance of being banned.",
-      "source_sha256": "da05f90cd91c36be4771fe26ab69972ffbee6d4725db147ac9e870bbc3f6c3be"
+      "source_sha256": "7b8d7dcbb5a3d6494585dabad8d3b0dfff8b9c10f4f9b045f454de831f06b36a"
     },
     "sihu": {
       "gloss": "Personal bank account",
@@ -4726,7 +4730,8 @@
       "definition": "A livestream sustained by looping materials or automation without a person appearing live.",
       "mechanism": "Continuously occupies livestream traffic at low labor cost for product links, private-channel acquisition or gambling promotion. Sold as projects with materials/tutorials and assurances of platform tolerance and no bans; those assurances are themselves useful indicators.",
       "example": "Unattended livestream_platform tolerated_no violation or ban_dual revenue channels.",
-      "source_sha256": "1e919c538c97b41201d696ba183b56cfd4ca981b7bf4b64e9f39cede7f83f9bb"
+      "source_sha256": "f285607331b200e78604fecd8de508d18913910923f760dd4a422d37c28584cf",
+      "ambiguity": "A stream without an on-camera human presenter may be ordinary product presentation, a live product camera or an authorized virtual persona; automated replies need not be deceptive. The label, looping material or reduced labor cost alone establishes neither gambling promotion, infringement, platform approval nor a rule violation. Check the content, identity presentation, permissions, traffic destination and applicable platform rules. A reported news item does not independently verify a platform’s current availability or authorization, and advertising promises of no bans do not establish compliance."
     },
     "wushi": {
       "gloss": "Claimed immunity to specified restrictions",
@@ -4891,9 +4896,9 @@
       "gloss": "Payment per download or registration",
       "definition": "Promotion fees settled by the number of completed downloads or registrations.",
       "mechanism": "Turns acquisition into per-action billing. Providers focus on installation or registration counts rather than genuine use, driving bulk accounts, device-farm control and induced downloads. One-stop offerings bundle download, registration and first deposit.",
-      "ambiguity": "CPA is a standard digital-advertising settlement model widely used legitimately.",
+      "ambiguity": "CPA is a standard advertising model, and download or registration promotion can be legitimate. Payment-service advertisements also place the same Chinese label beside login-, link- and scan-based payment categories while discussing large-value products and rates. Those labels cannot automatically be interpreted as acquisition fees per installation. The observed texts do not explain the payment category’s exact entry point, settlement method or implementation. Keep that meaning unresolved rather than inferring it from nearby payment or remote-control language.",
       "example": "Download, registration and top-up, one-stop service | Group guidance, payment per download",
-      "source_sha256": "ba3ad49843713d6518ebe59db549013de6b708b6a9587b8aae9f7295005c4237"
+      "source_sha256": "1024eff8e0b5a54c6aec85b7c57fb4473946de4f8b9d461e19ec6bd573a52313"
     },
     "xiehaozhuanwang": {
       "gloss": "Mobile number portability status",
@@ -4906,10 +4911,10 @@
     "xiepin": {
       "gloss": "Homophone and lookalike substitution",
       "definition": "Replacing a key character with a similar-sounding or similar-looking one so people can read the meaning while literal machine matching fails.",
-      "mechanism": "Recurring substitutions include 亓/员→元, 圿→价, 实符→实付, 订丹→订单, 项木→项目, 虹包→红包, 简届/简阶→简介, 卷/奍→券, 荬→买, 咔→卡, 构→购, 桃/掏→淘, 奔→本, 饭→返, 箪→单, 兔→免, 呛→抢, 鲨→杀, 值→直, 冻→动, 块→快, and 打→大. Examples include shopping-cart or flash-buy wording, altered platform names, cost, rebates and live-stream labels; Japanese characters 間 and 単 may occur alongside them. Pinyin Tao substitutes for 套, ke for 客, and U for 邮. Reposts of the same offer across groups often preserve an original version beside an altered one, enabling direct comparison. Usually one character in a highly detectable key noun is changed.",
-      "ambiguity": "Dialect characters, mixed simplified/traditional writing and typing errors can look similar. Assess whether substitutions recur consistently in the same type of expression.",
+      "mechanism": "Recurring substitutions include 亓/员→元, 圿→价, 实符→实付, 订丹→订单, 项木→项目, 虹包→红包, 简届/简阶→简介, 卷/奍→券, 荬→买, 咔→卡, 构→购, 桃/掏→淘, 奔→本, 饭→返, 箪→单, 兔→免, 呛→抢, 鲨→杀, 值→直, 冻→动, 块→快, and 打→大. Examples include shopping-cart or flash-buy wording, altered platform names, cost, rebates and live-stream labels; Japanese characters 間 and 単 may occur alongside them. Pinyin Tao substitutes for 套, ke for 客, and U for 邮. Reposts of the same offer across groups often preserve an original version beside an altered one, enabling direct comparison. Usually one character in a highly detectable key noun is changed. Additional observed substitutions include 威信 for 微信, 知付宝 for 支付宝, 倞栋 for 京东, 埴僠间 for 直播间 (livestream room), 荟.员 for 会员 (member), 实铭 for 实名 (real-name verification), 法仁 for 法人 (legal entity or its representative as described in context), 收易 for 收益 (returns), and 秒莎 for 秒杀 (flash sale or instant kill, depending on context). Mixed Chinese, initials and pinyin forms include 实w/实wu for 实物 (physical goods), 福li for 福利 (perks), 任wu for 任务 (tasks), and 代B for 代币 (tokens). Do not automatically read w as ten thousand in 实w or treat 代B as a particular cryptocurrency. Also observed are 荟员→会员 (membership) and 半忦→半价 (half price), without creating a new membership or pricing category. Financial-promotion text writes 理财 (wealth management) as the similar-sounding 里才. The same body also uses 理财 explicitly, and its list of financial products fixes the meaning. 肖費劵 is a sound-and-shape variant of 消费券 (consumer voucher), with 費 as the traditional form of 费. These mappings recover the text, without validating offer rules, financial products, benefits or a motive for the spelling.",
+      "ambiguity": "Dialect characters, mixed simplified/traditional writing and typing errors can look similar. Assess whether substitutions recur consistently in the same type of expression. Ordinary promotions, platform references, typing mistakes and mixed character variants may produce these forms. Recording a textual correspondence does not establish an intention to evade moderation or involvement in improper activity.",
       "example": "Actual payment 64 yuan / Subject to the order / Illicit U, arbitrage project.",
-      "source_sha256": "99b7e36587043e01250d78f4ce3f5653a8f2d5ac1558485d3d4ce02d12924040"
+      "source_sha256": "e128d4d15ae8c379acc33813ace3066c29566909ee6c971b79587f540668b3b6"
     },
     "xieyihao": {
       "gloss": "Protocol-client controlled account",
@@ -4950,9 +4955,9 @@
       "gloss": "Current buyback market price",
       "definition": "A product's current purchase quote in the resale market, the other price used to assess an arbitrage margin.",
       "mechanism": "Buyback traders update quotes daily, and participants choose order volume accordingly. Prices vary by model, color and batch. Forwarding groups may substitute homophones to evade keyword detection. Order and resale prices often appear as a pair; a downward arrow means order only at or below the stated cost. Their difference is the per-order margin.",
-      "ambiguity": "Standard financial and commodity-market language with a high false-positive rate.",
+      "ambiguity": "A standard term for market conditions or prices in finance, ordinary commerce and resale, not evidence of arbitrage or misconduct. The existing description as a current buyback price and its price-difference calculation has limits: a quoted market price may instead be the seller’s reference selling price, with settlement based on the price at arrival and additional deductions. Check whose quote it is, its effective date, fees and settlement rules. A posted quote is neither a guaranteed buyback price nor proof that the difference from purchase cost is realized net profit.",
       "example": "Current market quote / Reference market price",
-      "source_sha256": "f480e985af2a97242affc274ce76ec5dd192986c0944be72fbfb7416be46f54b"
+      "source_sha256": "d6eb2040aabda281693801b04d52af466f797dc082f19396a4b628096c116e64"
     },
     "xueji": {
       "gloss": "Education and employer records",
@@ -5245,9 +5250,9 @@
       "gloss": "Tracking uploaded before collection",
       "definition": "Uploading shipment tracking before actual parcel collection to create the appearance of dispatch.",
       "mechanism": "Early upload attaches a genuine tracking number in advance; false upload fabricates tracking. Both aim to pass shipping-time requirements and accompany virtual-warehouse dispatch.",
-      "ambiguity": "Advance entry is also ordinary logistics-system terminology; require virtual-warehouse or shipping-deadline context.",
+      "ambiguity": "Advance entry is also ordinary logistics-system terminology; require virtual-warehouse or shipping-deadline context. Industry reports also use the expression for bulk first scans based on a driver handover record at partner warehouses. A genuine handover record does not inherently mean fabricated pickup or tracking. Check physical handover, actual scan times and platform records rather than inferring a false dispatch from the label alone. The report does not independently verify a platform’s current policy or assessment outcome.",
       "example": "Tracking appears early to avoid late-shipment disputes.",
-      "source_sha256": "4cab63d4a71ce244f4432cc490a0e54f3b169ace0ffc610c357c451f5d2eaae0"
+      "source_sha256": "f35aa46ede51a7360d5f8fa3c0760afe3b0c9b2b64c2e26aae6065e2af77a42a"
     },
     "yushouche": {
       "gloss": "Coordinated presale arbitrage group",
@@ -5351,7 +5356,8 @@
       "definition": "A service tier in which real people, rather than bots, converse with targets using real devices.",
       "mechanism": "A packaged scam-conversion stage: bots are cheap but easily recognized, while human conversations on real devices seek to pass behavioral controls and build trust. Priced per seat or conversion. District refers to an operating team by business line.",
       "example": "Stocks division / Revenue sharing / Investment advice / Fee refunds",
-      "source_sha256": "7abb9d7a54cc29e106d917715edd1556c7b0e042068e350cbf011889c4732f65"
+      "source_sha256": "9bb402317b109f948a262c8b1f837bbb56e2d6b787727084f0b1795a3649dbc8",
+      "ambiguity": "In data-service directories, “base material” can appear with receipts, transaction-record images, identity documents and deposit images, labeling data or supporting documents rather than a human conversation service. Its occurrence, an operating-area label or nearby chat services alone proves neither human conversations on real devices, per-seat pricing nor successful avoidance of platform controls. Check each directory’s usage separately; culinary base ingredients are unrelated."
     },
     "zhenshibujiao": {
       "gloss": "Genuine supplementary contribution records",
@@ -5391,11 +5397,12 @@
       "source_sha256": "9bfe8934b9787ec6fd591803c3e7663f196602565cd3fe593794d52fdd48e155"
     },
     "zhiping": {
-      "gloss": "Review without purchase or browsing",
-      "definition": "Posting a review directly without purchasing or browsing.",
-      "mechanism": "Bypasses a purchased-item eligibility check. Cross-border cheating menus price positive/negative direct reviews per job alongside customer photos, AB orders and empty-parcel orders.",
+      "gloss": "Direct review; also written 直平",
+      "definition": "In e-commerce review services, usually a direct review not premised on a genuine purchase; service labels also spell it 直平.",
+      "mechanism": "An observed cross-border e-commerce service list includes 直平测评. 平 and 评 are homophones, and the review-service context supports mapping the spelling to 直评. The label identifies the service category and variant; it does not establish actual purchasing or browsing behavior, or a bypass of platform eligibility checks.",
       "example": "Customer photos, address redirection, postcards, removing hidden status and ad clicks; direct positive/negative reviews, Q&A videos and questions, related videos, cart/wishlist additions and report clicks.",
-      "source_sha256": "8c1c18bf3633fff185dfa2a54e15905d5e87294e77c41ecfeb818ec0a38c133d"
+      "source_sha256": "429c432f02d6cf06d9a05f56d4791060027ac891b7d2bc473300a54ab43da65d",
+      "ambiguity": "平 has ordinary meanings elsewhere, so require an e-commerce review or testing-service context. A genuine customer submitting a review directly is not thereby posting a false review. Authenticity, eligibility checks and implementation require separate evidence."
     },
     "zhixia": {
       "gloss": "Ordering directly to a resale buyer",
@@ -5889,10 +5896,10 @@
     "kongfang_loan": {
       "gloss": "Collateral-free lending",
       "definition": "A private-lending slang term for loans offered without pledged collateral.",
-      "mechanism": "Kong indicates the absence of a collateral requirement, while fang refers to lending. The observed channel lists it with loans, short-term high-interest lending and private borrowing. This identifies a product category without supplying screening, guarantee, interest or repayment terms.",
+      "mechanism": "Kong indicates the absence of a collateral requirement, while fang refers to lending. The observed channel lists it with loans, short-term high-interest lending and private borrowing. This identifies a product category without supplying screening, guarantee, interest or repayment terms. Loan-eligibility advertising also substitutes the homophone 空方. In a phrase accepting people who have previously used 空方, it refers to a borrowing history of this kind; the wording does not validate approval promises.",
       "example": "Kongfang loans; private lending [channel labels].",
-      "ambiguity": "No collateral does not mean no screening, no repayment obligation, no guarantor, low interest or guaranteed approval. The label alone does not establish contract terms, fees, collection practices or legality. Other technical contexts can use the same characters in ordinary senses.",
-      "source_sha256": "8432532d718202e9302f8465f924f17ac84c484b55a9142c22a97689521bd7f8"
+      "ambiguity": "No collateral does not mean no screening, no repayment obligation, no guarantor, low interest or guaranteed approval. The label alone does not establish contract terms, fees, collection practices or legality. Other technical contexts can use the same characters in ordinary senses. 空方 also has an ordinary securities-market sense, so do not map it without lending, eligibility or loan context.",
+      "source_sha256": "74a21e46ebaa7e60632d31180251139a6443df33477357a95153333c29070a90"
     },
     "seqiao_homophone": {
       "gloss": "Homophonic spelling of sex-related blackmail",
@@ -5937,10 +5944,10 @@
     "sifen_inactive": {
       "gloss": "Inactive follower inventory",
       "definition": "Follower and group-member trading slang for inactive followers used mainly to fill numbers rather than provide normal interaction.",
-      "mechanism": "Dead describes follower activity or engagement. Listings alongside live-person recruitment distinguish inventory tiers without establishing how the accounts were obtained or whether they are genuine.",
+      "mechanism": "Dead describes follower activity or engagement. Listings alongside live-person recruitment distinguish inventory tiers without establishing how the accounts were obtained or whether they are genuine. Zombie followers is also used as a label for such follower resources. It may emphasize absent normal interaction or fake/low-quality accounts added mainly for a count. The label does not identify whether the accounts are human-operated, inactive or automated.",
       "example": "Fake or inactive followers; live-person recruitment offered separately.",
-      "ambiguity": "Ordinary account-management discussions also use the term for followers who rarely interact. Inactive, fake and automated followers are not necessarily the same; a real person may be inactive.",
-      "source_sha256": "f7f354d80c52f2351169baf279c7751f2cbb11260f42e5ce2d48e69091a26c5e"
+      "ambiguity": "Ordinary account-management discussions also use the term for followers who rarely interact. Inactive, fake and automated followers are not necessarily the same; a real person may be inactive. The colloquial ranges of dead followers and zombie followers overlap. Inactive real followers or new users with default avatars are not automatically fake accounts.",
+      "source_sha256": "d7852eaf9cfb76ff21dcdb3891d694c4f991963a3f92c1bcd181ad76c464969e"
     },
     "tizi_proxy": {
       "gloss": "Proxy or VPN nickname",
@@ -5976,11 +5983,11 @@
     },
     "dajin_virtual_rewards": {
       "gloss": "Farming virtual rewards",
-      "definition": "In virtual-reward or task-platform discussions, repeatedly completing activities to obtain coins or other rewards in pursuit of income.",
-      "mechanism": "“Gold” refers to virtual coins or redeemable benefits, while “farming” describes repeated participation. The observed advertisement explains its label through watching advertisements for coins, without verifying reward value, cash withdrawal or claimed earnings.",
+      "definition": "In virtual-reward, task-platform or game discussions, repeatedly completing activities to obtain coins, other rewards or tradable resources in pursuit of income.",
+      "mechanism": "“Gold” refers to virtual coins or redeemable benefits, while “farming” describes repeated participation. The observed advertisement explains its label through watching advertisements for coins, without verifying reward value, cash withdrawal or claimed earnings. In gaming, it also includes accumulating resources with trading value and selling them for real-world income. The resources need not be a currency named gold, and the activity need not involve cheats.",
       "example": "Reward farming: watching advertisements to collect coins.",
-      "ambiguity": "The Chinese term also occurs in games for acquiring virtual currency and in literal metalworking. Activities and rules vary; the term alone implies neither cheating nor guaranteed profit.",
-      "source_sha256": "aa1b03574d52edbded467f75e01a658965791c62eebee0668ce06f894de0bc97"
+      "ambiguity": "The Chinese term also occurs in games for acquiring virtual currency and in literal metalworking. Activities and rules vary; the term alone implies neither cheating nor guaranteed profit. Distinguish advertisement-reward tasks from producing and selling game resources through context. The source supports the usage without verifying income claims.",
+      "source_sha256": "3bf70b39b972303bfd9b07ba330d5e86e099dbe019ef6ecb9dba24a4769549f1"
     },
     "damai_seller_form": {
       "gloss": "Seller homophone: “dà mài”",
@@ -6053,6 +6060,190 @@
       "example": "Could removing many followers harm the account?",
       "ambiguity": "Physical injury and damaged numbering are different senses. Ordinary users may discuss account standing too. A labeled action need not actually cause a restriction, and suggested time periods or counts are not universal platform thresholds.",
       "source_sha256": "60fee21dd4238d221ec7edfef8337fcb8d99afc63ce3e7bc626acd4c0c2417c5"
+    },
+    "kaimo_document": {
+      "gloss": "Document-template creation",
+      "definition": "In document-packaging services, creating a template for the layout of a particular bank’s account statements.",
+      "mechanism": "The Chinese word for a mold is applied to a document template. The observed advertisement links local-bank statements in paper and electronic form with template creation, without establishing tools, implementation or acceptance.",
+      "example": "Local-bank statements are offered, with a template to be prepared.",
+      "ambiguity": "Literal mold-making, prototyping and legitimate document design are different contexts. Require the surrounding document-packaging context; a template proves neither authenticity nor service effectiveness.",
+      "source_sha256": "1a294de01d8f829ae800e132e252287a2a45b5c8b230474ed219e7236d8e0c8e"
+    },
+    "heikuan_withholding": {
+      "gloss": "Withholding users’ funds",
+      "definition": "In gambling-platform complaints, slang for a platform withholding money owed to users and refusing payout.",
+      "mechanism": "The Chinese verb implies pocketing or disowning a payment. The observed exposure title alleges widespread nonpayment; it records the complainant’s wording rather than a verified finding.",
+      "example": "A user complains that the platform is withholding the payout.",
+      "ambiguity": "Different from a black-colored product version or money of illicit origin. Delay or a dispute alone does not establish misappropriation; transaction and payment records matter.",
+      "source_sha256": "cb4255f7e421386869bb5179445548fc336a3354598592f869d67b608741a2a8"
+    },
+    "beiqiang_network": {
+      "gloss": "Blocked by network filtering",
+      "definition": "Internet slang for a website, domain, IP address or network node becoming inaccessible from a network because of filtering or access restrictions.",
+      "mechanism": "A wall metaphor describes a network-access barrier. The observed page warns that a redirect link may be blocked, without establishing the affected location, cause or duration.",
+      "example": "This redirect link may be blocked by network filtering.",
+      "ambiguity": "Outages, expired links, service-region differences and account bans can look similar. A failed connection alone does not establish filtering or guarantee that a tool will restore access.",
+      "source_sha256": "36094f5725b450204a4519e7650d1535f5187953ed74955bdf0e0e9ee9f319b1"
+    },
+    "mogai_modification": {
+      "gloss": "Extensive unofficial modification",
+      "definition": "Colloquial Chinese for substantial unofficial changes to a device or program that alter or extend its intended functions.",
+      "mechanism": "The expression emphasizes departures from the original design. The observed drone discussion refers to hardware changes, so the term is not restricted to software cracking. Claimed effects remain unverified.",
+      "example": "This device has undergone extensive unofficial modification.",
+      "ambiguity": "The expression also occurs in legitimate hobby projects, art and game modifications. It establishes neither illegality nor circumvention of safety controls; the object, changes and effects require separate evidence.",
+      "source_sha256": "60b3acbc007fab28c8c914b467665ebe1d394f2277a9f2ce08a5602c310be66b"
+    },
+    "guidanbao_fraud": {
+      "gloss": "Fraudulent guarantor",
+      "definition": "A derogatory label in transaction-exposure discussions for a sham or dishonest guarantor participating in or assisting a seller’s fraud.",
+      "mechanism": "The modifier gives the guarantor role a deceptive meaning. The observed title links a false tobacco seller and such a guarantor in an alleged joint scam, without proving the case or common control.",
+      "example": "An exposure post alleges collusion between a seller and a fraudulent guarantor.",
+      "ambiguity": "Ordinary guarantees, mistakes and poor service are not automatically this sense. The label requires transaction context and establishes neither a completed fraud nor a particular movement of funds.",
+      "source_sha256": "96bdcb07671b4ef6e6551e2c356a4df6412b243b42d959fba3b58b1211462dcd"
+    },
+    "unalive_euphemism": {
+      "gloss": "Death-related euphemism",
+      "definition": "English internet slang used euphemistically for killing or death; a reflexive verbal construction can refer to suicide.",
+      "mechanism": "Social-media usage substitutes the word for direct death-related wording. In the observed account, transitive and reflexive forms refer respectively to killing others and suicide. Grammar and context determine the sense, not whether the account is true or why it was written.",
+      "example": "The post uses “unalived” as a euphemism for “killed.”",
+      "ambiguity": "The word can appear in news, education, games, jokes or requests for support; it does not itself establish a threat, crime or encouragement of self-harm. Distinguish an ordinary adjectival meaning of lifeless or lacking life through context.",
+      "source_sha256": "d34a789549b177ce246f718d0c63fef184b1353d6e8b719ee8c1836c7633b610"
+    },
+    "ewhoring_impersonation": {
+      "gloss": "Online-intimacy impersonation fraud",
+      "definition": "A term in online-fraud research and underground trading for impersonating others and using their media to simulate online intimate interaction for financial gain.",
+      "mechanism": "The label concerns misleading identity and interaction. An Italian-language advertisement lists related media packs and a voice bot. Original research calibrates the sense; the advertisement does not establish a seller’s completed conduct.",
+      "example": "The advertisement lists an ewhoring media pack.",
+      "ambiguity": "Not every form of online sex work, consensual adult-media sale, role-play or research is covered. Distinguish the activity from media packs and tools; mentioning the term in research does not imply offending.",
+      "source_sha256": "e74ca6b3f5365bf55e2bba00f5ccc6401397d01d97c20062b25102c0b6ee6edd"
+    },
+    "facebook_jail": {
+      "gloss": "Facebook account-restriction slang",
+      "definition": "An informal English expression for Facebook restrictions on an account or functions such as posting and interacting.",
+      "mechanism": "The jail metaphor describes restricted account use. The observed content uses the complete phrase as a search keyword; a first-person author’s report of posting restrictions calibrates the narrow sense. Scope and duration vary.",
+      "example": "The user says they are in Facebook jail.",
+      "ambiguity": "Literal imprisonment and titles of creative works are different contexts. The phrase establishes neither a rule violation nor a permanent ban or fixed restoration time, and validates no restriction-removal service.",
+      "source_sha256": "de14ad4f08b123c6612772462711fc698049508e4841dceb48f8a8baaa0f9cb5"
+    },
+    "baipiao_free_use": {
+      "gloss": "Getting or using something free",
+      "definition": "Chinese internet slang for obtaining or using goods, content, services or other resources without paying; baipiao dang refers to such users.",
+      "mechanism": "The expression has broadened to free access. The observed channel description pairs permanent free access with the user label, without establishing authorization or the legality of how resources were obtained.",
+      "example": "The free-content channel attracts users who do not pay.",
+      "ambiguity": "It can describe legitimate trials, public offers, jokes or criticism. It does not inherently mean theft, fraud, copyright infringement or a sexual transaction. Conditions and authorization require separate evidence.",
+      "source_sha256": "1bf4416b1fdd942a05b226c9c7ba5d3c6915102eca5ea6e0f5517662c89f24bc"
+    },
+    "xiaoyanjing_views": {
+      "gloss": "Content views, nicknamed “little eyes”",
+      "definition": "In Xiaohongshu content-operations slang, a name for the content-read or view-count metric.",
+      "mechanism": "The nickname stands for a content-read or view count. The observed creator-recruitment post explicitly puts it after “average reads,” while listing a separate likes requirement. It therefore concerns views rather than likes. The text does not define deduplication or establish equivalence to view metrics on other platforms.",
+      "example": "Average reads (“little eyes”) must meet the recruitment requirement; likes are counted separately.",
+      "ambiguity": "The same Chinese expression can describe small eyes, a nickname or an eye icon on another platform. Require Xiaohongshu, post and read/view-metric context. It also occurs in ordinary content operations and alone establishes neither fabricated views nor improper marketing.",
+      "source_sha256": "1ab8b02dda91380194c4bcc6335df1200b3759a8a921e2fb0f20b4095a3561ad"
+    },
+    "baimao_whitehat": {
+      "gloss": "White-hat security researcher",
+      "definition": "A security-industry role label for a researcher who improves defenses through authorized vulnerability research and help with remediation.",
+      "mechanism": "The hat-and-color label identifies a security-research role associated with protective goals and ethical boundaries. The observed speech calls it a profession and connects it with finding and eliminating potentially harmful vulnerabilities. The label specifies no research technique and proves no individual’s actual authorization.",
+      "example": "White-hat researchers help improve security by finding vulnerabilities.",
+      "ambiguity": "A literal white hat or a nickname can use the same Chinese words. Distinguish research from malicious intrusion through the target, authorization scope, conduct and disclosure, rather than a self-description. Calling oneself a white hat provides no exemption from authorization requirements, and the word hacker alone establishes no misconduct.",
+      "source_sha256": "005526abc6c2c7ad7e98e73759c4e44cb53360609684b51d23dbffcfde8a2e65"
+    },
+    "leida_game": {
+      "gloss": "Game-position radar",
+      "definition": "In game-assistance advertisements, a name for an additional tool advertised for displaying positions of game characters or targets.",
+      "mechanism": "The name borrows radar’s target-detection image for an additional position display. The observed directory pairs it with coordinate-reading and web-display claims. This explains the advertised tool category without verifying its data source, access capability, implementation or effectiveness.",
+      "example": "Web radar [label in a game-assistance advertisement].",
+      "ambiguity": "Physical radar, an official game minimap and legitimate built-in radar features are different uses. Distinguish them through references to additional assistance or coordinate displays. The word alone establishes neither actual cheating nor evasion of detection.",
+      "source_sha256": "9df0f53fb1b1ca55f54967924f4df5aa8c75c1750a4cc72b99aa9b30b68c6229"
+    },
+    "wadong_security": {
+      "gloss": "Finding security vulnerabilities",
+      "definition": "Security-research slang for finding vulnerabilities in software or systems.",
+      "mechanism": "A vulnerability is figuratively a hole, and digging means searching for or studying it. The source places practical hole-digging alongside a vulnerability-discovery workflow for system applications and frameworks. Discovery is distinct from exploitation.",
+      "example": "Discussing AI-assisted vulnerability finding and discovery workflows.",
+      "ambiguity": "Construction and physical digging are literal uses. Authorized testing, research conferences and ordinary security discussions may use this expression. The term establishes neither authorization status nor a successful intrusion or discovery.",
+      "source_sha256": "684571436107848a407cb0dcc56d79f61c5de071abde036a4c8810d7c3858bf2"
+    },
+    "blackhat_seo": {
+      "gloss": "Search-ranking manipulation SEO",
+      "definition": "An industry label for search optimization that manipulates content visibility or rankings through practices contrary to a search service’s rules.",
+      "mechanism": "The black-hat metaphor identifies a rule-violating category of search optimization. The source advertises the complete phrase without specifying methods. It does not refer to every form of SEO or verify the seller’s claimed capability or results.",
+      "example": "The advertisement offers “Blackhat Seo” services.",
+      "ambiguity": "SEO also includes legitimate website optimization. Literal hats, event names and research about the term are different contexts. Examine search visibility, ranking and actual conduct; a seller’s label alone establishes neither a website’s violation nor control over search results.",
+      "source_sha256": "dbda95309b052c1d46de4b4abfff61d7f04c7928467bacdbc2695e7c9f517e5d"
+    },
+    "warm_up_account": {
+      "gloss": "Building an account’s activity history",
+      "definition": "In account operations, accumulating use, transactions or reviews so that an account appears to have an established history of normal activity and reputation.",
+      "mechanism": "The warm-up metaphor concerns building an account history first. The source uses “warmed up the account” for earlier sales and reviews while asking about the risk of later counterfeit sales. The wording establishes neither reduced ban risk nor a fixed duration, count or technical procedure.",
+      "example": "The seller says they have “warmed up” the account through earlier activity.",
+      "ambiguity": "Literal heating, exercise warm-ups and ordinary preparation are different senses. Account development can be legitimate; the phrase alone establishes neither counterfeiting, automation nor successful evasion. Distinguish account age, transaction history and the platform’s actual assessment.",
+      "source_sha256": "f36325da899f4c7e8a17dada32a1872fc1d2ff69c57cc1719f7011434b042b93"
+    },
+    "dashuju_shashu": {
+      "gloss": "Data-driven overpricing of established customers",
+      "definition": "In online-consumption discussions, a colloquial term for using customer profiles, purchase history or preferences to quote higher prices to established or less price-sensitive users.",
+      "mechanism": "The expression transfers the metaphor of exploiting familiar customers’ trust or dependence to data-driven differential pricing. The observed consumer alert lists the complete label as a pricing trap, without comparative evidence for a particular quote or proof about a particular platform.",
+      "example": "A consumer alert warns about data-driven overpricing among other pricing traps.",
+      "ambiguity": "Supply and demand, product specifications, eligibility for an offer, timing and service conditions can also produce different prices. A difference alone does not establish this practice. Data analysis, personalized recommendations and ordinary promotions are not inherently covered; compare transaction conditions and reasons for the difference.",
+      "source_sha256": "8dc745b9f502e9b52725f38978db66a2795ac9a3334f5bf933fac0f610299357"
+    },
+    "cengchuan_returns": {
+      "gloss": "Wear-and-return abuse",
+      "definition": "In online clothing-return discussions, slang for briefly wearing purchased goods and returning them in pursuit of free use.",
+      "mechanism": "The Chinese verb ceng figuratively suggests obtaining use without paying, distinguishing temporary wear followed by return from ordinary fitting. Merchants may use the expression when discussing tamper-evident tags. The label alone establishes neither the intent behind a particular return, what use occurred nor whether a refund was obtained.",
+      "example": "A merchant adds tamper-evident tags to clothing to deter wear-and-return abuse.",
+      "ambiguity": "An ordinary return after trying on an ill-fitting item, a return for a defect or an unsubstantiated merchant allegation is not automatically wear-and-return abuse. Require context indicating actual temporary wear followed by return in pursuit of free use. The expression does not determine whether a return restriction is legally valid.",
+      "source_sha256": "a39add00a0b150dd9816171ff76987d1cea600f6c88978b713fe16ec810f2051"
+    },
+    "liaozhan_card_data": {
+      "gloss": "Payment-card data marketplace",
+      "definition": "In payment-card data trading, a website or online marketplace selling card data, commonly discussed alongside CVV data and card fraud.",
+      "mechanism": "The Chinese element for material refers to payment-card data, while station refers to its online trading venue. An observed research-video title places the term in the CVV-fraud supply chain. The title does not establish that a particular site is operating, that data work or that a transaction occurred.",
+      "example": "A research title discusses card-data marketplaces in a CVV-fraud supply chain.",
+      "ambiguity": "Distinguish literal material depots, general information websites and references in legitimate payment-security research. Require explicit card-data, CVV or fraud context; mentioning the term or research is not participation in trading.",
+      "source_sha256": "a148e9f4c3314fe0a3dccfe7c0819a29631845afc3e50ca9fdfbd4fe8967bd12"
+    },
+    "shougong_shangcai_menu": {
+      "gloss": "Manual online-menu entry",
+      "definition": "In food-delivery store services, manually entering, editing and listing menu or dish information online.",
+      "mechanism": "The expression for serving a dish is extended to placing dish information in an online store menu. The observed advertisement lists it with store-copying services, price adjustments and storefront setup, supporting a menu-entry sense without establishing implementation, image rights or completed delivery.",
+      "example": "Store services include manual menu entry and dish-information updates.",
+      "ambiguity": "Physically serving food is the literal sense. Legitimate merchants may also maintain their own menus manually. The term or nearby price-adjustment advertising alone establishes neither infringement, deceptive trading, improper prices nor API abuse.",
+      "source_sha256": "a1d33e62e8daa9cfb7d7fe96485e6e14f5d4a03a31dd08e49a5b32b0b600e997"
+    },
+    "huhang_game": {
+      "gloss": "In-game escort service",
+      "definition": "In game-service trading, a label for players providing protection, guided play and goal-oriented help during a match.",
+      "mechanism": "It borrows the real-world image of an escort protecting others during a journey. Recruitment posts use it to seek players who provide this protective form of guided play. Its scope may differ from ordinary companionship or someone logging into a customer’s account to complete goals; the name alone does not establish how the service is delivered.",
+      "example": "Recruiting players for an in-game escort service.",
+      "ambiguity": "Escorting ships or vehicles is a literal use, and ordinary teammates may also protect one another. Require game-service, guided-play or staff-recruitment context. The label alone establishes neither cheating tools, account sharing, guaranteed extraction nor fixed in-game returns.",
+      "source_sha256": "6939f5819beaa38abe9e0b97606439320941ce2200db517a5ab53bb84138fff0"
+    },
+    "pew_firearm": {
+      "gloss": "Firearm or shooting euphemism",
+      "definition": "In English online usage, a shooting sound used euphemistically for a firearm; the observed form “pewing” can denote shooting or a shooting act.",
+      "mechanism": "An imitated sound stands for the weapon or associated act. In the observed account, “a pew” names an object and “do a pewing” names an alleged act in the same sentence. This explains the language rather than establishing possession or an actual shooting; the speaker denies the allegation.",
+      "example": "The account uses “a pew” and “pewing” when describing a police report.",
+      "ambiguity": "A pew ordinarily means a church bench, while pew-pew can simply be a game, play or sound imitation. Require weapon, police-report or shooting context. The wording establishes neither a threat, possession, a particular attack scale nor deliberate moderation evasion. The observed verbal form is not a rule for every occurrence of the same spelling.",
+      "source_sha256": "3e0fe1c42f8728aa8fbbed5a757193b955e99aed2a55ec773e2d60ce5674b0fb"
+    },
+    "logi_access_ru": {
+      "gloss": "Account-access data bundles",
+      "definition": "In Russian account and data trading, a colloquial label for bundles of account-access data or records, which may include login credentials.",
+      "mechanism": "The ordinary log-or-record word is used for a deliverable account-data category. The observed account-service advertisements list it with accounts, proxies and cookies, without specifying fields or acquisition. They do not establish theft, transfer capability or successful verification bypass.",
+      "example": "The advertisement offers an account with access data, proxies and cookies.",
+      "ambiguity": "The same Russian word is common for legitimate system logs, audit records and troubleshooting. Require account- or data-bundle delivery context rather than inferring theft or usability from the word alone. Cookies are a separately listed object, not device fingerprints or payment accounts.",
+      "source_sha256": "adffda772c3af8097bf7e6ed9f17d1573f983a043abdd6a0231000d4cd5ca779"
+    },
+    "log_access_it": {
+      "gloss": "Account-access data sold as “Log”",
+      "definition": "In Italian account-trading price lists, a label for a platform account’s login or access data offered as a product.",
+      "mechanism": "The borrowed log-or-record word labels account-access data. The observed price list separately offers Log for payment, delivery and commerce accounts. It does not mean a bank statement, and specifies neither data fields, acquisition nor access permissions.",
+      "example": "The price list offers Log under separate platform labels.",
+      "ambiguity": "Log is also ordinary Italian computing vocabulary for software logs, access records and technical discussion. Require account-data delivery and pricing context. The product label proves neither theft, login validity nor payment access; data for different platforms are not all online-banking credentials.",
+      "source_sha256": "5eb013ce2a1cd63941627a304601de333b7bf08aba3ad84e6fc6c7fe1ee8547d"
     }
   },
   "families": {
