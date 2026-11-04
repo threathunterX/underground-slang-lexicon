@@ -410,5 +410,20 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "chongchang_attendance",
+  "term": "充场",
+  "aka": [],
+  "category": "招募与话术",
+  "lang": "zh",
+  "definition": "招募人员按约定到场、以补足活动或业务现场人数的兼职称呼。",
+  "mechanism": "以人数、到场时间、地点和报酬组织参与者；“证券充场”等招募把行业名称放在充场之前，但不因此说明到场后的具体任务。",
+  "example": "证券充场，需〔人数〕，约定到场时间和报酬。",
+  "ambiguity": "活动观众、展会与普通推广也可有此类招募。是否涉及开户、实名授权或虚假业绩须另核实际要求，不能由“充场”自动推出，也不能把报价当作已经支付的工资。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]

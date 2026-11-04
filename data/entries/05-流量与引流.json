@@ -1384,5 +1384,20 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "sifen_inactive",
+  "term": "死粉",
+  "aka": [],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "粉丝或群成员交易中，对不活跃、主要充当人数而不提供正常互动的粉丝资源的俗称。",
+  "mechanism": "“死”修饰的是粉丝的活动或互动状态。与“拉活人”等服务并列时，描述资源档次的区别；它不直接给出账户的技术来源或真实性。",
+  "example": "假粉、死粉；另有拉活人服务。",
+  "ambiguity": "正常运营讨论也用来描述长期不互动的关注者。死粉、假粉与机器人并非必然相同：真人长期不活跃也可能被这样称呼，不能仅凭标签认定刷量或自动化。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
