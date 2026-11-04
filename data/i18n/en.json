@@ -2,7 +2,8 @@
   "coverage": "full",
   "status": "AI-assisted translation; human review pending",
   "languages": {
-    "ar": "Arabic"
+    "ar": "Arabic",
+    "fr": "French"
   },
   "entries": {
     "0weigui": {
