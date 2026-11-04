@@ -6244,6 +6244,14 @@
       "example": "The price list offers Log under separate platform labels.",
       "ambiguity": "Log is also ordinary Italian computing vocabulary for software logs, access records and technical discussion. Require account-data delivery and pricing context. The product label proves neither theft, login validity nor payment access; data for different platforms are not all online-banking credentials.",
       "source_sha256": "5eb013ce2a1cd63941627a304601de333b7bf08aba3ad84e6fc6c7fe1ee8547d"
+    },
+    "jiatui": {
+      "gloss": "Feigned return for a retention reward",
+      "definition": "In e-commerce deal posts, signaling an intention to return an item to obtain a retention cash reward without actually completing the return.",
+      "mechanism": "The observed posts treat this retention reward as an additional saving, sometimes express it as an amount, and warn that it is not available to every account. This entry explains only that narrow term; it does not verify whether a reward was paid or whether any platform currently offers it.",
+      "ambiguity": "In ordinary usage, the wording may also describe a fraudulent return, a refund that has not arrived, or returning counterfeit goods. Those uses do not automatically have the meaning given here. Context about a retention cash reward or additional savings is required; the term alone establishes neither fraud nor a realized profit.",
+      "example_note": "The observed examples include product details, links and specific promotional parameters, so no procedural example is provided.",
+      "source_sha256": "fed8afbd301a64f0da1d6c678c528d6a9f89790a013c92b91c3d1d21d3a2ae0f"
     }
   },
   "families": {
