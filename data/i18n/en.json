@@ -5908,6 +5908,70 @@
       "example": "Lending-service directory: ID dai [excerpt].",
       "ambiguity": "Require lending and device-account context; ID remains a generic identifier elsewhere. The label alone does not establish device control, an actual loan, a victim incident, or software capabilities. Specific arrangements and risks require their own original evidence.",
       "source_sha256": "950ee682608431b1f5a44a9c7eba95d3416671fd1f68c73b7866a3c181111066"
+    },
+    "yangka_credit": {
+      "gloss": "Credit-card cultivation",
+      "definition": "Credit-card community slang for managing card use, repayment and related behavior over time to maintain account standing or seek a higher limit.",
+      "mechanism": "The verb yang treats a credit card as something to cultivate. References to cultivation guides or tracking sheets alongside limit-increase tools concern card-management practices or services, without identifying the methods used.",
+      "example": "Card-cultivation guides, tracking sheets and limit-increase tools.",
+      "ambiguity": "It can describe ordinary card management. Repayment and cash-out services may also use the label, so the actual conduct must be distinguished. Keeping SIM cards active or cultivating online accounts involves different objects. No guide or tool name proves that a limit will increase.",
+      "source_sha256": "53c2caf3e6c4679d3811be3e3b0c12f76a8f79c548e5389b9378b947146db1f0"
+    },
+    "nazhan_site": {
+      "gloss": "Gaining control of a website",
+      "definition": "Website-security slang for gaining control permissions over a target website.",
+      "mechanism": "Zhan means a website and na means obtaining control. The term can name a goal or result of penetration work. It differs from the use of infiltration to mean advertising directed at a site’s visitors, and specifies no vulnerability, method or privilege level.",
+      "example": "Website penetration and takeover work; submit the site for assessment.",
+      "ambiguity": "Authorized security testing and teaching also use the term. An advertisement does not establish a successful compromise, database access or the highest server privileges.",
+      "source_sha256": "9e7d234dce4a3ece147dc81b26d3a4b9146945c38e37dc37c2cdc5880d6d6fa6"
+    },
+    "chongchang_attendance": {
+      "gloss": "Paid attendance to fill headcount",
+      "definition": "Recruitment slang for attending an event or business venue by arrangement to fill its headcount.",
+      "mechanism": "Recruitment specifies attendance numbers, time, location and compensation. A sector qualifier, such as securities, identifies the setting without establishing what participants will do there.",
+      "example": "Securities-event attendance recruits: [headcount], arranged hours and compensation.",
+      "ambiguity": "Ordinary event audiences, exhibitions and promotions may recruit this way. Account opening, identity authorization or fabricated performance require separate evidence. An offered wage is not proof of payment.",
+      "source_sha256": "34254772c9fdb5addf30cb3ffcb0dbdbcd004e836669cfe43f590c227d78ed71"
+    },
+    "sifen_inactive": {
+      "gloss": "Inactive follower inventory",
+      "definition": "Follower and group-member trading slang for inactive followers used mainly to fill numbers rather than provide normal interaction.",
+      "mechanism": "Dead describes follower activity or engagement. Listings alongside live-person recruitment distinguish inventory tiers without establishing how the accounts were obtained or whether they are genuine.",
+      "example": "Fake or inactive followers; live-person recruitment offered separately.",
+      "ambiguity": "Ordinary account-management discussions also use the term for followers who rarely interact. Inactive, fake and automated followers are not necessarily the same; a real person may be inactive.",
+      "source_sha256": "f7f354d80c52f2351169baf279c7751f2cbb11260f42e5ce2d48e69091a26c5e"
+    },
+    "tizi_proxy": {
+      "gloss": "Proxy or VPN nickname",
+      "definition": "A figurative nickname for proxy, VPN and similar tools used to get past network access restrictions.",
+      "mechanism": "A ladder represents getting over an access barrier. Alongside VPN, restriction-bypassing and trial offers, it describes intended use without specifying a protocol or configuration.",
+      "example": "VPN or access-bypassing ladder; trial available.",
+      "ambiguity": "Physical ladders and learning-progression metaphors are different senses. VPNs also support ordinary enterprise remote access. Neither the word nor VPN use alone establishes illegality, safety, availability or anonymity.",
+      "source_sha256": "34e12515896da051e427487c14b490ab3885161b9422d374057dfc335ab21630"
+    },
+    "ruchi_traffic": {
+      "gloss": "Entering a traffic-distribution pool",
+      "definition": "E-commerce operations shorthand for a product card entering the scope of a platform’s search or recommendation traffic distribution.",
+      "mechanism": "The pool is a figurative set of products or content eligible for distribution. Entering it concerns inclusion or eligibility, separately from impressions, clicks and sales.",
+      "example": "Product cards entering the pool to obtain organic marketplace traffic.",
+      "ambiguity": "Pooling funds is a different industry sense. Ordinary merchants use the term too. Inclusion, search visibility, traffic and sales are distinct, and inclusion guarantees no ranking, sustained exposure or orders.",
+      "source_sha256": "39409164a6768fd408160324de4b8b733487fcc31cac1bc39c8a8e1a773d566c"
+    },
+    "kongshao_ads": {
+      "gloss": "Ad spend with little useful return",
+      "definition": "Advertising slang for continued budget consumption without the expected useful traffic or clicks.",
+      "mechanism": "Burning represents spending money and empty emphasizes disappointing traffic or click results. The actual campaign data must be examined; the term does not identify a particular cheating method.",
+      "example": "Check for wasted ad spend and examine traffic and clicks.",
+      "ambiguity": "Heating equipment without a load is a literal sense. Ordinary campaigns may perform poorly. Zero clicks, low conversion and no sales are distinct; the term sets no numerical threshold and proves neither click fraud nor stolen budget.",
+      "source_sha256": "08361df3ff7cd4213c695917940500eba43389de94be5656739be439b684a8c4"
+    },
+    "zake_ios": {
+      "gloss": "iOS application decryption slang",
+      "definition": "iOS reverse-engineering slang for decrypting or unpacking a protected application.",
+      "mechanism": "The shell represents an encryption or protection layer. The term describes processing that exposes analyzable program content. It does not imply that the application has been modified or every feature restriction removed.",
+      "example": "Application-decryption software and a [mobile-system] application package.",
+      "ambiguity": "Breaking a physical shell is the literal sense. Authorized research, security analysis and unauthorized repackaging may all mention the term. Authorization, copyright infringement and paid-feature unlocking require separate evidence.",
+      "source_sha256": "1d94bf68e4ffac91eed7512f1d7e37121d6fb279a0839280231db82b8ea60687"
     }
   },
   "families": {

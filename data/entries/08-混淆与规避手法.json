@@ -734,5 +734,20 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "tizi_proxy",
+  "term": "梯子",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "网络交流中，对用于突破网络访问限制的代理、VPN等工具的形象代称。",
+  "mechanism": "把跨越访问障碍比作借助梯子翻越阻隔；与VPN、翻墙、试用等词共现时，通常描述工具用途，未说明具体协议或配置。",
+  "example": "VPN、翻墙梯子，提供试用。",
+  "ambiguity": "日常的实体梯子、学习进阶比喻与此不同。VPN还可用于企业远程访问，不能把所有VPN使用或该词出现直接判作违法；工具名称和广告均不保证安全、可用或匿名。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
