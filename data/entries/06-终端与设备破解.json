@@ -65,7 +65,7 @@
   "definition": "主流的安卓 root 与模块化框架，中文社群常称“面具”。",
   "mechanism": "以“系统无痕”方式提供 root 并支持隐藏，是绕过应用 root 检测的常用工具；配套模块可改设备号、过完整性校验。",
   "example": "Magisk 模块 / 临时 root 转面具",
-  "ambiguity": "属公开的开源工具，绝大多数讨论为普通用户自用。",
+  "ambiguity": "Magisk 是公开的开源工具，多数讨论涉及个人自用。“面具”也有普通的脸部遮盖物之义，在社交账号清单里还可指应用 Grindr。须结合安卓、root 或模块等上下文判断。",
   "related": [
    "jiebl",
    "root",

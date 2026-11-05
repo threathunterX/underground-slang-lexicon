@@ -719,7 +719,7 @@ fenfa,分发,免签分发|应用分发,zh,,终端与设备破解,把安装包投
 frp,FRP,账号锁绕过|Google锁,zh,,终端与设备破解,出厂重置保护，用于防止设备被盗后重置使用；黑产指绕过该保护的服务。,「FRP」是安卓的出厂重置保护，本身是正当的防盗功能，正常的机型与刷机讨论里大量出现。本词条指的是绕过该保护的服务，需看是否在卖「解锁」。,jiebl|root|shuaji|sm,high,较常见
 jiebl,解BL,解锁BL|Bootloader解锁,zh,,终端与设备破解,解锁安卓设备的 Bootloader，以便刷入第三方系统或获取 root 权限。,开发者与极客的正常刷机、折腾需求占相当比例。,frp|magisk|qiyeqian|root|shebeizhiwen|shuaji,high,少见
 leida_game,雷达,,zh,,终端与设备破解,游戏辅助广告中，对额外呈现游戏角色或目标位置信息的定位显示工具的称呼。,实体雷达、游戏官方小地图和正常内置雷达功能也可能同形。需结合额外辅助、坐标显示等具体语境区分；不由词语认定作弊已发生，也不推定所有名为雷达的工具都绕过检测。,,to-verify,少见
-magisk,Magisk,面具|KSU|KernelSU,zh,,终端与设备破解,主流的安卓 root 与模块化框架，中文社群常称“面具”。,属公开的开源工具，绝大多数讨论为普通用户自用。,jiebl|root|shebeizhiwen,high,常见
+magisk,Magisk,面具|KSU|KernelSU,zh,,终端与设备破解,主流的安卓 root 与模块化框架，中文社群常称“面具”。,Magisk 是公开的开源工具，多数讨论涉及个人自用。“面具”也有普通的脸部遮盖物之义，在社交账号清单里还可指应用 Grindr。须结合安卓、root 或模块等上下文判断。,jiebl|root|shebeizhiwen,high,常见
 mianfa,免杀,过毒|报毒处理|加固,zh,,终端与设备破解,对恶意程序做处理使其不被杀毒软件与应用商店检出。,"""加固""是移动应用安全的正规技术服务，开发者讨论常见。",diaoyu|fenfa|hvnc|luodiye|mianfeimailei|mianping|pingzheng|qiyeqian|rouji,high,少见
 miaobo,秒拨,动态IP|住宅IP|代理IP,zh,,终端与设备破解,通过快速重拨宽带获取大量不同住宅 IP 的手法，也泛指此类代理资源。,住宅代理与动态 IP 是正规网络产品，企业采集与跨境访问合法使用。,checkout_vi|fangguanlian|jifang|modapk|podun|qunkong|shebeizhiwen|socks5|xieyihao|zire,high,少见
 modapk,mod,mod apk|aplikasi mod|mod terbaru,id,印尼网约车与外卖生态,终端与设备破解,被二次修改的平台客户端，内置原版没有的自动化与绕过功能。,"""mod"" 在游戏社区泛指模组，在论坛中也指版主，是高误报词；mod apk 即被修改的安装包，是字面说法，单独命中零判别力，需与网约车或外卖平台名、terbaru、sortir、fake GPS 等共现，属生态交易词而非语义偏移黑话。",alattempur|amannotif|dingwei|fenfa|joki|mianbaka|miaobo|orderanfiktif|qiyeqian|qunkong|qushuiyin|root|setbid|shebeizhiwen|waigua|zhuceji,to-verify,少见

@@ -3044,9 +3044,9 @@
       "gloss": "Android rooting and module framework",
       "definition": "A widely used Android rooting and modular framework, commonly called “面具” in Chinese communities.",
       "mechanism": "Provides systemless root and hiding capabilities, commonly used to avoid app root detection; associated modules can alter device identifiers or pass integrity checks.",
-      "ambiguity": "A public open-source tool; most discussion concerns ordinary personal use.",
+      "ambiguity": "Magisk is a public open-source tool, and most discussions concern personal use. 面具 is also the ordinary word for a face covering. In social account listings, it can refer to the app Grindr. Look for Android, root or module terminology to establish the intended meaning.",
       "example": "Magisk module / temporary root converted to Magisk.",
-      "source_sha256": "d1614b3c0b3997f8a2972f9582bd2d6fcb5a731a89e8fcc0fbe4ec41b6d2a7c8"
+      "source_sha256": "779b02725b45bd2f730cb63eea4ab4104ebb82142491587984daf931024daf7d"
     },
     "mailei": {
       "gloss": "Deliberate transaction reliability test",
