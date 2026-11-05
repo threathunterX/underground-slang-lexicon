@@ -4439,5 +4439,18 @@
   "confidence": "to-verify",
   "related": [],
   "first_seen": "v0.4"
+ },
+ {
+  "id": "pingchu",
+  "term": "平出",
+  "lang": "zh",
+  "category": "电商与营销套利",
+  "definition": "转卖商品时，指按接近购入成本的价格卖出，商品本身预计不赚或少赚差价。",
+  "mechanism": "有的套装报价将主商品和赠品分开估价：主商品的参考售价接近购入价，利润主要指望另售赠品。",
+  "example": "板子平出，送的笔是纯利润。",
+  "ambiguity": "普通二手交易也会这样说。两笔价格接近只能说明报价里的估算，不能确认商品已卖出或扣除费用后能够保本。",
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]

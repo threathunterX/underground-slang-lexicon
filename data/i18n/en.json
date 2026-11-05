@@ -3465,6 +3465,14 @@
       "example": "Anyone other than the names above = FRAUD",
       "source_sha256": "5c0b4e3a5dc7a0284615be9955df15adfe801868a4ae64999261e2ec872d2568"
     },
+    "pingchu": {
+      "gloss": "Resell at roughly cost",
+      "definition": "In resale, to sell an item at close to its purchase price, expecting little or no margin on the item itself.",
+      "mechanism": "Some bundle offers price the main item and the free gift separately. If the main item is expected to resell for about its purchase price, the seller expects most of the profit to come from selling the gift.",
+      "example": "“The tablet should sell for about what it cost. The free stylus is pure profit.”",
+      "ambiguity": "The phrase is also used in ordinary secondhand sales. Similar purchase and resale quotes are only an estimate. They do not confirm a sale or that the seller will break even after fees.",
+      "source_sha256": "e1bc9476e57e2a1567261a486b3b5845bf90efbbc5b387999db4abe38e59d650"
+    },
     "pingguoimzhuanyongliao": {
       "gloss": "iMessage-targeted user data",
       "definition": "iMessage is the messaging service on Apple's phones. Suppliers filter for iOS users, allowing downstream groups to send fraudulent, marketing or advertising messages to users with the feature enabled.",
