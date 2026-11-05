@@ -4425,5 +4425,19 @@
   "confidence": "to-verify",
   "frequency": "较常见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "fandadingjin",
+  "term": "反打定金",
+  "aka": [],
+  "lang": "zh",
+  "category": "电商与营销套利",
+  "definition": "锁价回收报价中，供货方先把定金付给承诺收货的一方，交货后再按约结算货款。",
+  "mechanism": "“反打”说的是定金的付款方向。收货方给出收货价与交货期限，交货者为锁定报价先付定金。实际是否收货、退还或扣留定金取决于双方约定。",
+  "ambiguity": "普通买卖常见买方为留货付定金，这里的付款方是交货者。“反打”在竞争或游戏中也可指反击，须有收货报价和定金上下文。",
+  "example_note": "原用例含商品、报价与联系方式，省略例句。",
+  "confidence": "to-verify",
+  "related": [],
+  "first_seen": "v0.4"
  }
 ]
