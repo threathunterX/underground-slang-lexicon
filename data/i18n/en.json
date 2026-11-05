@@ -1233,10 +1233,10 @@
     "emoji": {
       "gloss": "Emoji and symbol substitution",
       "definition": "Using emoji or special symbols instead of words and numbers to convey prices, quantities and action instructions.",
-      "mechanism": "Examples include 🉐 for obtain, 🈴 for combined total, 💰 before prices, circled or keycap digits for quantity tiers, and ⭕🔹⚠ as bullets. This both evades text detection and makes spam more conspicuous. In resale deal posts, 🚗 represents an arbitrage opportunity, 🐶东 replaces an e-commerce platform name, and 🍑 uses the sound of peach to stand for another platform. ♻ marks a buying price and 🛫 signals a rising market. In buying and selling posts, 🐟 can stand for Xianyu, a secondhand marketplace. Sellers sometimes use the fish symbol in place of the platform name when discussing messages, orders or delivery.",
-      "ambiguity": "Emoji are ubiquitous in ordinary marketing and social communication; they signal obfuscation only when substituting for key words. The symbol can also denote an animal, a game or phishing. Even when it refers to the secondhand marketplace, it can be an ordinary shopping abbreviation.",
+      "mechanism": "Examples include 🉐 for obtain, 🈴 for combined total, 💰 before prices, circled or keycap digits for quantity tiers, and ⭕🔹⚠ as bullets. This both evades text detection and makes spam more conspicuous. In resale deal posts, 🚗 represents an arbitrage opportunity, 🐶东 replaces an e-commerce platform name, and 🍑 uses the sound of peach to stand for another platform. ♻ marks a buying price and 🛫 signals a rising market. In buying and selling posts, 🐟 can stand for Xianyu, a secondhand marketplace. Sellers sometimes use the fish symbol in place of the platform name when discussing messages, orders or delivery. In a list of payment methods, 🌸呗 can stand for 花呗 (Huabei), a consumer-credit service. The flower symbol replaces the character 花.",
+      "ambiguity": "Emoji are ubiquitous in ordinary marketing and social communication; they signal obfuscation only when substituting for key words. The symbol can also denote an animal, a game or phishing. Even when it refers to the secondhand marketplace, it can be an ordinary shopping abbreviation. Flowers are also common decorations. Recognizing the name of a payment method does not establish that a transaction will be accepted.",
       "example": "💰 discount: 17.5 gets 500 ml / 🔹 order ①, total 2390 ml, actual payment 83.9.",
-      "source_sha256": "3da7661718eaf7081bb3c37dde83265c62a3f30b635acf1bb20b4733e638a8ff"
+      "source_sha256": "2fc41bdf4e5527e345141f737a7ea2af4bf3dd518ae86ea1a895f08505cc53c0"
     },
     "ercika": {
       "gloss": "Reused SIM resource",
