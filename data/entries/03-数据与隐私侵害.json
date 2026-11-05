@@ -3906,5 +3906,18 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "baotongxunlu",
+  "term": "爆通讯录",
+  "aka": [],
+  "lang": "zh",
+  "category": "数据与隐私侵害",
+  "definition": "催收用语，指把催收从借款人本人扩大到其通讯录联系人，借联系亲友等第三方给借款人施压。",
+  "ambiguity": "投诉人提到被威胁“爆通讯录”，并不说明联系人已被联系。单纯通讯录泄露、本人收到催款提醒也不足以判断发生了这种行为。",
+  "example": "威胁爆通讯录，通知家里人。",
+  "confidence": "medium",
+  "related": [],
+  "first_seen": "v0.4"
  }
 ]

@@ -17,7 +17,7 @@
   <sub><a href="https://www.threathunter.cn">中文站</a> ｜ <a href="https://www.threathunter.com">English</a></sub>
 </p>
 
-[![词条数](https://img.shields.io/badge/词条-838-blue)](https://lexicon.threathunter.com/?lang=zh#browse)
+[![词条数](https://img.shields.io/badge/词条-839-blue)](https://lexicon.threathunter.com/?lang=zh#browse)
 [![分类](https://img.shields.io/badge/分类-9-green)](https://lexicon.threathunter.com/?lang=zh#panorama)
 [![语种](https://img.shields.io/badge/语种-9-yellow)](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)
 [![关联边](https://img.shields.io/badge/关联边-5293-orange)](https://lexicon.threathunter.com/?lang=zh#network)
@@ -79,11 +79,11 @@
 | --- | --- | --- |
 | 内容 | 词 + 风险等级 | 词 + 释义 + 机制 + 真实用例 + **歧义说明** + 关联词 |
 | 组织方式 | 平铺 | 按产业链位置分九类，另按语素分 18 个构词法词族 |
-| 歧义处理 | 无 | 标注正常语境下的含义与实测误报来源（已覆盖 <!--n_amb-->557<!--/n_amb--> 条） |
+| 歧义处理 | 无 | 标注正常语境下的含义与实测误报来源（已覆盖 <!--n_amb-->558<!--/n_amb--> 条） |
 | 混淆写法 | 一般不收 | **专门成类**，是判别力最高的一批特征 |
 | 用法 | 命中即告警 | 区分高精度规则与需组合判定的低判别力词 |
 
-**最关键的差异是"歧义说明"。** <!--n_all-->838<!--/n_all--> 条词条中 <!--n_amb-->557<!--/n_amb--> 条标注了歧义（<!--p_amb-->66<!--/p_amb-->%），因为大量黑话的字面形式与正常用语完全重合：
+**最关键的差异是"歧义说明"。** <!--n_all-->839<!--/n_all--> 条词条中 <!--n_amb-->558<!--/n_amb--> 条标注了歧义（<!--p_amb-->67<!--/p_amb-->%），因为大量黑话的字面形式与正常用语完全重合：
 
 - "养卡"绝大多数是汽车**小保养卡**
 - "空包"的主要命中来源是**真空包装**
@@ -95,7 +95,7 @@
 > **v0.2 批次仍在补字段。** 本版新增的 <!--n_v2-->352<!--/n_v2--> 条来自另一批整理，其中 <!--n_tv_v2-->352<!--/n_tv_v2--> 条的 `confidence` 仍为 `to-verify`；
 > `mechanism` 已补 <!--n_mech_v2-->149<!--/n_mech_v2--> 条（<!--p_mech_v2-->42<!--/p_mech_v2-->%），歧义说明覆盖 <!--p_amb_v2-->33<!--/p_amb_v2-->%，
 > 都低于 v0.1 那 <!--n_v1-->333<!--/n_v1--> 条（`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%、歧义说明 <!--p_amb_v1-->86<!--/p_amb_v1-->%），
-> 所以全库歧义覆盖率暂时被摊薄到 <!--p_amb-->66<!--/p_amb-->%。按 `first_seen` 字段可以区分两批：
+> 所以全库歧义覆盖率暂时被摊薄到 <!--p_amb-->67<!--/p_amb-->%。按 `first_seen` 字段可以区分两批：
 > v0.1 是已复核的，v0.2 是待复核的。欢迎一起补齐，方式见 [更新与贡献](#更新与贡献)。
 
 把这些词直接塞进风控规则，换来的是一堆误报和被冤枉的用户。词典把这部分讲清楚，比多收一百个词更有用。
@@ -137,7 +137,7 @@ graph LR
 
 | 分类 | 词条 | 链条位置 |
 | --- | --- | --- |
-| [数据与隐私侵害](https://lexicon.threathunter.com/?lang=zh#cat=0) | <!--cat:数据与隐私侵害-->125<!--/cat:数据与隐私侵害--> | 上游：身份与通信数据原料 |
+| [数据与隐私侵害](https://lexicon.threathunter.com/?lang=zh#cat=0) | <!--cat:数据与隐私侵害-->126<!--/cat:数据与隐私侵害--> | 上游：身份与通信数据原料 |
 | [身份与认证绕过](https://lexicon.threathunter.com/?lang=zh#cat=1) | <!--cat:身份与认证绕过-->171<!--/cat:身份与认证绕过--> | 把数据加工成可用账号 |
 | [终端与设备破解](https://lexicon.threathunter.com/?lang=zh#cat=2) | <!--cat:终端与设备破解-->32<!--/cat:终端与设备破解--> | 为账号提供可信设备环境 |
 | [电商与营销套利](https://lexicon.threathunter.com/?lang=zh#cat=3) | <!--cat:电商与营销套利-->176<!--/cat:电商与营销套利--> | 变现：平台补贴与权益 |
@@ -149,7 +149,7 @@ graph LR
 
 另有按语素组织的 **[构词法词族索引](https://lexicon.threathunter.com/?lang=zh#families)**（18 个词根：`料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`）——按分类看的是产业链位置，按词根看的是语言的生成规则。后者对持续使用更有用：新词往往沿着同样的构词法出现，看它属于哪个词根，就能大致判断它在链条上的位置。
 
-**按语种**（[非中文词条索引](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)）：<!--langs-->中文 749 ｜ 英文 29 ｜ 葡萄牙语 36 ｜ 印尼语 11 ｜ 越南语 7 ｜ 他加禄语 3 ｜ 俄语 1 ｜ 法语 1 ｜ 意大利语 1<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
+**按语种**（[非中文词条索引](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)）：<!--langs-->中文 750 ｜ 英文 29 ｜ 葡萄牙语 36 ｜ 印尼语 11 ｜ 越南语 7 ｜ 他加禄语 3 ｜ 俄语 1 ｜ 法语 1 ｜ 意大利语 1<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
 
 <!--n_edge-->5293<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1761<!--/n_cross--> 条跨越分类，尚无关联词的条目仍可按分类查阅。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**协议号**、**公群**、**人头**<!--/hubs-->。
 
@@ -231,7 +231,7 @@ python3 tools/build_viz.py     # 重建 docs/ 下的词条图谱
 
   目前 <!--n_tv-->524<!--/n_tv--> 条标为待核实。
 - **拿不准就标出来，不给一个看起来确定的错误释义。** 证据不足以判断词义的词，宁可不收也不硬写。
-- **用例一律脱敏**：<!--n_ex-->711<!--/n_ex--> 条带真实用例；另有
+- **用例一律脱敏**：<!--n_ex-->712<!--/n_ex--> 条带真实用例；另有
   <!--n_note-->115<!--/n_note--> 条取不到可发布用例，用 `example_note` 写明原因（如「空包」的命中几乎全是「真空包装」，即其误报来源本身）。
 - **构建时自动校验**，任何一项不过都无法生成词典：
   - 结构：id 格式合规且唯一、词条名唯一、别名不冲突、关联双向对称、不留悬空引用
