@@ -1339,6 +1339,14 @@
       "example": "Under the banner of debt negotiation and resisting collection | claims to handle arrears but requires advance payment.",
       "source_sha256": "0f4fb31c3a06609237dfb17ed5ba88ce1fdbac1ec12e9bce4610ef5b7969d671"
     },
+    "fandadingjin": {
+      "gloss": "Supplier-paid deposit on a buyback offer",
+      "definition": "In a fixed-price buyback offer, the supplier pays a deposit to the prospective buyer before delivering the goods and settling the purchase price.",
+      "mechanism": "反打 marks the direction of the deposit. The buyer quotes a price and a delivery deadline. The supplier pays the deposit to secure that quote. Whether the goods are accepted and the deposit returned or withheld depends on the agreement.",
+      "ambiguity": "In an ordinary sale, it is often the buyer who pays a deposit to reserve goods. Here the party delivering the goods pays. In competition or gaming, 反打 can mean a counterattack, so a buyback offer and a deposit are important context.",
+      "example_note": "The original examples include product details, prices and contact information and are omitted.",
+      "source_sha256": "12d28e0b7bb9608385cc5c3c4e9866fa3a67a59ed3bee08e27a3ca92d99bdeb6"
+    },
     "fangfeng": {
       "gloss": "Ban and warning avoidance",
       "definition": "Techniques or services intended to keep links, domains or accounts from platform bans or red warning blocks.",
