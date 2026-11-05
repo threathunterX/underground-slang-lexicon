@@ -224,7 +224,7 @@ No third-party dependencies.
   - `medium`: the meaning is largely settled, but usage varies or the boundaries are unclear — interpret it in context
   - `to-verify`: insufficient evidence, or not yet reviewed entry by entry; everything merged in v0.2 sits here while review continues
 
-  <!--n_tv-->524<!--/n_tv--> entries are currently marked to-verify.
+  <!--n_tv-->525<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
 - **Every example is sanitized**: <!--n_ex-->712<!--/n_ex--> entries carry real usage, and
   <!--n_note-->115<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
