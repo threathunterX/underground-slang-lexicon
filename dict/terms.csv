@@ -876,7 +876,7 @@ daifu_rare_form,玳伐,,zh,,混淆与规避手法,“代付”的变形写法，
 damai_seller_form,大麦,,zh,,混淆与规避手法,电商交流中对“大卖”或大卖家的同音替字称呼，也可用作对卖家的泛称。,大麦通常指谷物，也可能是同名品牌。须结合卖家、店铺、试单等电商语境；不能仅凭这个词关联票务或判断商家规模。,,to-verify,少见
 diaohao,掉号,,zh,,混淆与规避手法,账号在使用中掉出登录状态。与顶号不同，掉号多因平台风控或设备异常触发，广告以「不封号不掉号」作为稳定性承诺。,,guale|shaihao,to-verify,少见
 dingdan,订丹,丹,zh,,混淆与规避手法,“订单”的谐音写法，“丹”替代“单”。,“丹”作为人名、药名、地名极常见，须以“订丹”整词检索。,juanyu|qiyuan|shifu|xiepin,high,较常见
-emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。,cijian|cunnei|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,high,
+emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑|🐟,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。 鱼形符号也可能指动物、游戏或钓鱼。即使确指二手平台，也可能只是普通买卖中的简写。,cijian|cunnei|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,high,
 fangfengkong,防风控操作,至少间隔|防止被风控|慢慢来,zh,,混淆与规避手法,为避免触发平台风控而对操作节奏与顺序做的刻意控制。,"""循序渐进""""慢慢来""是日常用语，语料中大量出现在育儿、健身与行业评论文本里，单独命中无判别力。",amannotif|chenglv|cijian|podun|rukouzhiyin|yihaoliangdan|zerowidth,high,少见
 fanhb,返HB,HB,zh,,混淆与规避手法,在购物返款报价中，HB可用作“红包”的拼音首字母。“返HB”表示商家称会返还红包。,HB也常出现在商品型号、铅笔硬度和链接字串中。在其他返款文案里，只有金额与HB相邻也不足以确定全称。,,to-verify,较常见
 huatizimu,花体与同形字母,数学字母符号|同形字母|𝗖𝗛𝗘𝗖𝗞.𝗢𝗨𝗧|𝒑𝒍𝒖𝒔|cαpped,zh,,混淆与规避手法,用 Unicode 里外形像拉丁字母和数字的加粗、斜体等数学字母符号，或希腊字母等同形字符，替换关键词里的字母与数字。,花体字母在社交平台的个人简介和标题排版中大量用于装饰，单独出现不构成信号；需看它是否集中落在品牌名、交易动作与价格这些易被检测的位置，并与其他规避手法同时出现。,abbrev_en|cijian|emoji|xiepin|yitizi|zerowidth,medium,较常见
