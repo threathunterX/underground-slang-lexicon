@@ -1135,6 +1135,14 @@
       "example": "[City] cash-package drop booking | [Region] unattended drop.",
       "source_sha256": "cb904507684c9ec1921dc82679275faa125174ac92a23674e7435d0b3b089db0"
     },
+    "donat_ru": {
+      "gloss": "In-game currency top-up",
+      "definition": "In a Russian-language mobile-game catalogue, донат can mean a real-money purchase of a specified amount of in-game currency.",
+      "mechanism": "When донат labels a category and the listings pair an amount of virtual currency with a real-money price for each game, it refers to those top-ups.",
+      "ambiguity": "In fundraising or livestreaming, донат can also mean a voluntary donation or a tip to a streamer. The price and item listed distinguish a currency purchase. Confirming delivery would require a transaction record.",
+      "example_note": "The original offer named the games, prices and store, so the example is omitted.",
+      "source_sha256": "2de0d1cb6f8ca875faeea20af5aaeebfae2a85b3d8011afae193a34e98ff1166"
+    },
     "dongka": {
       "gloss": "Bank-account freeze",
       "definition": "A case-linked account freeze by police or a bank, a principal risk for participants in illicit payment channels.",

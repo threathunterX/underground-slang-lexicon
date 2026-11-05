@@ -751,6 +751,7 @@ chirou,吃肉,稳稳吃肉,zh,,交易与担保行话,拿到利润；在通道语
 chushou,出,收|大量收,zh,,交易与担保行话,极简的交易意向标记：“出”为出售，“收”为收购；英文圈对应 WTS / WTB。,单字“出”“收”在中文中无法有效检索，须作为“出+标的”的模式使用。,d|gongxu|huishou|yishou|zoudanbao,high,常见
 d,d,滴|私|pm,zh,,交易与担保行话,“私聊我”的极简写法，用单个字母规避联系方式类关键词检测。,单字母在文本中出现极频繁，仅在“需要d”“有d”等固定句式中才具判别力。,chushou|cijian|fangxinling|gongxu|japri|jianjie|pingtaidaicheng|pv|shuangxiang|zerowidth,high,常见
 daigan_game,代肝,,zh,,交易与担保行话,游戏服务语境中，替玩家完成需要耗时投入或反复游玩内容的代劳服务。,此处的“肝”不是器官本义。该服务称谓也可见于普通游戏交易，不能据此认定作弊、自动化或违法；所见推广评测的评分、安全性与服务效果未经本条验证。,,to-verify,
+donat_ru,донат,мобильный донат,ru,,交易与担保行话,俄语手游商品目录中的用法，指花真钱购买指定数量的游戏币。,在公益筹款或直播语境中，донат 也可指自愿捐款或给主播打赏。要辨认游戏币购买义，需结合价目和所列商品；是否实际到账另需交易记录。,,to-verify,
 fache,发车,专线发车|开车,zh,,交易与担保行话,一批业务正式开始执行；在数据与通道语境中指开始发单。,"拼单、团购与出行语境中""发车""极常用。",chedui|daxiaoche|gongxu|haoche|huidan|kache|laoche|mache|makache|naxianche|shangche|shouliang|shouxusuiche|uche|xianjinche|yushouche|zhaoche,high,较常见
 feidan_diversion,飞单,,zh,,交易与担保行话,将订单或业务机会脱离原有单位、平台或渠道，另交其他承接方处理的行业说法。,不同于快速完成订单。本例只支持招揽转来的业务，未交代原业务归属、是否获授权、分成或实际成交；不能凭该词认定侵占、泄密或具体违法行为。,,to-verify,
 garansi,garansi,garansi login|garansi 1 bulan,id,,交易与担保行话,"印尼语""保修""，指卖家对所售账号或工具承诺的有效期保障。",garansi 是印尼语日常词（商品保修），电商与零售中大量出现，单独命中零判别力；需与账号或工具出售、garansi login、按保修期定价等共现，属生态交易词而非语义偏移黑话。,baox|japri|jixiao|mailei|mianche|penipuan,to-verify,少见

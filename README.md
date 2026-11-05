@@ -16,7 +16,7 @@
   <sub><a href="https://www.threathunter.com">English</a> ｜ <a href="https://www.threathunter.cn">中文站</a></sub>
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-839-blue)](https://lexicon.threathunter.com/?lang=en#browse)
+[![Entries](https://img.shields.io/badge/entries-840-blue)](https://lexicon.threathunter.com/?lang=en#browse)
 [![Categories](https://img.shields.io/badge/categories-9-green)](https://lexicon.threathunter.com/?lang=en#panorama)
 [![Languages](https://img.shields.io/badge/languages-9-yellow)](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)
 [![Relations](https://img.shields.io/badge/relations-5293-orange)](https://lexicon.threathunter.com/?lang=en#network)
@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->558<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->559<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->558<!--/n_amb--> of the <!--n_all-->839<!--/n_all--> entries carry one (<!--p_amb-->67<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->559<!--/n_amb--> of the <!--n_all-->840<!--/n_all--> entries carry one (<!--p_amb-->67<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**
@@ -138,13 +138,13 @@ graph LR
 | [E-commerce & promotion arbitrage](https://lexicon.threathunter.com/?lang=en#cat=3) | <!--cat:电商与营销套利-->176<!--/cat:电商与营销套利--> | Monetization: platform subsidies and perks |
 | [Traffic & lead diversion](https://lexicon.threathunter.com/?lang=en#cat=4) | <!--cat:流量与引流-->52<!--/cat:流量与引流--> | Monetization: steering traffic to gambling, fraud and porn |
 | [Payment channels & money laundering](https://lexicon.threathunter.com/?lang=en#cat=5) | <!--cat:资金通道与洗钱-->186<!--/cat:资金通道与洗钱--> | Downstream: cashing out and laundering proceeds |
-| [Trading & escrow jargon](https://lexicon.threathunter.com/?lang=en#cat=6) | <!--cat:交易与担保行话-->44<!--/cat:交易与担保行话--> | Support: market rules for trading resources |
+| [Trading & escrow jargon](https://lexicon.threathunter.com/?lang=en#cat=6) | <!--cat:交易与担保行话-->45<!--/cat:交易与担保行话--> | Support: market rules for trading resources |
 | [Obfuscation & evasion](https://lexicon.threathunter.com/?lang=en#cat=7) | <!--cat:混淆与规避手法-->35<!--/cat:混淆与规避手法--> | Support: defeating detection |
 | [Recruitment & scripts](https://lexicon.threathunter.com/?lang=en#cat=8) | <!--cat:招募与话术-->17<!--/cat:招募与话术--> | Support: labor supply |
 
 There is also a **[morphological family index](https://lexicon.threathunter.com/?lang=en#families)** organized by word root (18 roots: `料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`). Categories show where a word sits in the supply chain; roots show how the language generates words. The roots are more useful over time: new words tend to follow the same patterns, so knowing which root a word belongs to tells you roughly where it sits in the chain.
 
-**By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)): <!--langs-->Chinese 750 · English 29 · Brazilian Portuguese 36 · Indonesian 11 · Vietnamese 7 · Tagalog 3 · Russian 1 · French 1 · Italian 1<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
+**By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)): <!--langs-->Chinese 750 · English 29 · Brazilian Portuguese 36 · Indonesian 11 · Vietnamese 7 · Tagalog 3 · Russian 2 · French 1 · Italian 1<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
 
 Of the <!--n_edge-->5293<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1761<!--/n_cross--> cross categories, and entries without related-term links remain available by category. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **协议号**, **公群**, **人头**<!--/hubs-->.
 
@@ -224,10 +224,10 @@ No third-party dependencies.
   - `medium`: the meaning is largely settled, but usage varies or the boundaries are unclear — interpret it in context
   - `to-verify`: insufficient evidence, or not yet reviewed entry by entry; everything merged in v0.2 sits here while review continues
 
-  <!--n_tv-->525<!--/n_tv--> entries are currently marked to-verify.
+  <!--n_tv-->526<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
 - **Every example is sanitized**: <!--n_ex-->712<!--/n_ex--> entries carry real usage, and
-  <!--n_note-->115<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
+  <!--n_note-->116<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
 - **Automatic checks at build time** — the lexicon won't build if any of them fails:
   - Structure: well-formed, unique ids and unique titles, no alias conflicts, symmetric relations, no dangling references
   - **Sanitization**: every prose field (definition, mechanism, ambiguity, example and the rest) is scanned for real identifiers — phone numbers, ID numbers, wallet addresses, account handles, links, business names, named platforms and banks — and for any information about corpus size
