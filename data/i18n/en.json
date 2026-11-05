@@ -2331,12 +2331,12 @@
       "source_sha256": "0cb27ac5948531b751e5d1e932c7f0a8165713e876eef701e4a1b3d0b2c046d9"
     },
     "jiaodan": {
-      "gloss": "Submitting voucher settlement proof",
-      "definition": "Completing voucher buyback settlement by submitting full codes or screenshots to the buyer for checking and payment.",
-      "mechanism": "The closing step of voucher recovery: full codes/screenshots are supplied as required after redemption. Like “报单,” it concerns delivery, but 报单 usually registers a job while 交单 specifically submits proof.",
-      "ambiguity": "A standard document-delivery term in trade and logistics; require voucher-code or buyback context.",
-      "example": "Copy the complete voucher code to submit for settlement.",
-      "source_sha256": "d03e4d004f175b98117c06b2bcb16d51bae4eeb0072fc9b90808a3213d00bacd"
+      "gloss": "Submitting proof for an order task",
+      "definition": "Submitting the proof requested by the party handling an order task so they can check it.",
+      "mechanism": "For voucher buybacks, the proof may be the full voucher code or a screenshot. Some tasks involving orders for physical goods call for submission after a tracking number is issued, together with a note identifying the relevant order plan. 报单 usually emphasizes registering a task, while 交单 emphasizes submitting the requested proof.",
+      "ambiguity": "In trade and logistics, 交单 can also mean handing over commercial documents. The buyback or order-placement context indicates what proof is involved. The word alone does not establish that payment has been made.",
+      "example": "Copy the complete voucher code to submit as proof.",
+      "source_sha256": "e67be41f4fe472b9172951fe4538cdff7aa75432cb25c635e7e9ba6771af371d"
     },
     "jiaya": {
       "gloss": "Fake deposit or escrow scam",
@@ -3787,9 +3787,9 @@
       "gloss": "Compromised remotely controlled device",
       "definition": "A victim device implanted with remote-control software and controllable by another party.",
       "mechanism": "An endpoint for remote data theft and fraud. Activity on the victim’s own device has a naturally matching device/network environment and may avoid environment-comparison controls. Procurement requests list compromised devices alongside street-promotion and interception channels, treating them as bulk traffic and computing resources.",
-      "ambiguity": "The Chinese word also means broiler chicken and is common in food and farming, which dominate many matches.",
+      "ambiguity": "In food and farming contexts, 肉鸡 usually means a broiler chicken. In device security, distinguish the means of control from the device being controlled. 远控 can refer to software or the act of remote control, including authorized administration. Interpret it as 肉鸡 only when the context identifies a device that someone else has taken control of.",
       "example": "Project: seeking compromised devices, street-promotion and interception channels.",
-      "source_sha256": "0baa9002fd56bfb148608cbeebc1675eafe5f049c72056dd59ee2b127ac97e0f"
+      "source_sha256": "53d6fc929d7f9f6224595739c497a02b742696a124fd18c44fb4765eb3b73d8f"
     },
     "rouliao": {
       "gloss": "Claimed lower-risk funds source",
@@ -4016,6 +4016,14 @@
       "mechanism": "Parallel to directing people to accounts/groups or adding volume. Pricing uses successfully delivered people or money, with per-person quotes in the tens of yuan. It marks handover from acquisition to monetization: the front end recruits, the back end exploits, and delivery determines settlement.",
       "example": "Self-heating, livestreams, delivery to groups or QR codes; unit price [range].",
       "source_sha256": "989a39fd41c60af200e055e46870b16f1841f763b089dc626b038f4538fe451d"
+    },
+    "shangpinchengli": {
+      "gloss": "“The deal price works” after a product name",
+      "definition": "In discount offers, 成立了 immediately after the product name means the poster believes the listed discounts bring that item to the quoted price.",
+      "mechanism": "Some offers spell out 价格成立 (“the price works”). Others give only the product name and 成立了, then list the store credit, coupons or subsidies and the resulting price. The implied subject is the discounted price or offer.",
+      "example": "“The down jacket deal price works.”",
+      "ambiguity": "成立了 alone does not identify this shorthand. It has ordinary uses for founding a company, forming a contract or substantiating a claim. An offer using the phrase does not establish that a discount applied, a purchase went through or a resale will turn a profit.",
+      "source_sha256": "aa769b5fc0de5eafa5019b3fc04b5166f78ef2b250decd61202d65bf42f89e51"
     },
     "shangya": {
       "gloss": "Posting a group trading deposit",
@@ -4964,10 +4972,10 @@
     "xingqing": {
       "gloss": "Current buyback market price",
       "definition": "A product's current purchase quote in the resale market, the other price used to assess an arbitrage margin.",
-      "mechanism": "Buyback traders update quotes daily, and participants choose order volume accordingly. Prices vary by model, color and batch. Forwarding groups may substitute homophones to evade keyword detection. Order and resale prices often appear as a pair; a downward arrow means order only at or below the stated cost. Their difference is the per-order margin.",
+      "mechanism": "Buyback traders update quotes daily, and participants choose order volume accordingly. Prices vary by model, color and batch. Forwarding groups may substitute homophones to evade keyword detection. The purchase price and the market reference price often appear side by side. After a purchase price, ↓ or ⬇️ can stand for 下单 (place an order). 人人可⬇️ means anyone can place an order. A ↔ after the market figure can stand for 左右 (approximately). The rest of the quote indicates whether a maximum purchase price applies. The difference between the two quoted prices is only an estimated spread.",
       "ambiguity": "A standard term for market conditions or prices in finance, ordinary commerce and resale, not evidence of arbitrage or misconduct. The existing description as a current buyback price and its price-difference calculation has limits: a quoted market price may instead be the seller’s reference selling price, with settlement based on the price at arrival and additional deductions. Check whose quote it is, its effective date, fees and settlement rules. A posted quote is neither a guaranteed buyback price nor proof that the difference from purchase cost is realized net profit.",
       "example": "Current market quote / Reference market price",
-      "source_sha256": "d6eb2040aabda281693801b04d52af466f797dc082f19396a4b628096c116e64"
+      "source_sha256": "fc376249e78ec854fc81b57c104e83a4937ee7a0ae194cde93ee8649c95fd390"
     },
     "xueji": {
       "gloss": "Education and employer records",

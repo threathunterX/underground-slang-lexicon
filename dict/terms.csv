@@ -559,7 +559,7 @@ jiama,加码,,zh,,电商与营销套利,增加抽奖码的数量以提高中奖�
 jiangshi,清理僵尸,僵尸链接,zh,,电商与营销套利,清除长期无主或失效的商品链接，「僵尸」指这类残留链接。,僵尸粉、僵尸号、僵尸游戏等泛用词，单字面无平台指向。,fanxin|gaipinpai|tijian,to-verify,少见
 jianguanji,监管机,,zh,,电商与营销套利,iPhone 监管版（企业 MDM 锁机）—— 黑产工作机首选,「监管机」绝大多数是「监管机构」的一部分，与设备无关。本义指企业MDM锁定的iPhone，需与「锁机」「激活」「工作机」等共现。,caifengji|gongzuoji|hongzhaji|pingtaifenqiji|shebeizhiwen|shuaji|yinhangji|zulinji,to-verify,较常见
 jianlou,捡漏,,zh,,电商与营销套利,抢购错误定价、清仓或异常低价商品以赚取差价。,古玩、二手收藏的正常行话，平台也常设官方「捡漏」频道，字面无法区分。,fuhuo|loudong|ludhuo|xingqing,medium,少见
-jiaodan,交单,券码交单,zh,,电商与营销套利,券码回收的结算动作：把券码或截图完整提交给回收方核验结算。,贸易与物流语境「交单」为标准术语（单据交付），需与券码、回收语境共现。,baodan|fanlu|huishou,to-verify,少见
+jiaodan,交单,券码交单,zh,,电商与营销套利,按收单方的要求提交任务凭证，供对方核对。,贸易和物流中也用“交单”指交付业务单据。须结合回收或代下单任务判断凭证类型；仅凭“交单”二字无法确定是否已经结款。,baodan|fanlu|huishou,to-verify,少见
 jiatui,假退,,zh,,电商与营销套利,电商优惠报单中，以退货意向获取留单红包、实际不完成退货的做法。,普通语境也可泛指虚假退货、退款未到账或以假货退回等情况；这些都不能直接套用本条释义。须有留单红包、额外优惠等上下文，不能仅凭词形认定欺诈事实或获利。,,to-verify,
 jingxidou,京喜豆,,zh,,电商与营销套利,京喜独立的豆（不同于〔某电商平台〕豆）,「京喜豆」本身是平台的积分名称，正常的优惠讨论会提到。本义指它作为互助兑换标的的那层用法，需与「回」「换」「团」等共现。,guobu|laochou|xiaochengxushui,to-verify,较常见
 jintuikuan,仅退款,全额仅退款,zh,,电商与营销套利,平台允许的只退款不退货机制；被恶意利用时成为白拿商品的手段。,平台规则与消费者正当维权大量提及该词。,50on|budan|comerdegraca|coudantui|cupim|daiweiquan|drop2|esquema|esquemalindo|esuopei|golpe|mandacarrinhoedrop|pv|trampar|trampo|tropa|yipeishi,high,较常见
@@ -606,6 +606,7 @@ rukouzhiyin,入口指引,首页搜标题|横幅进|日入口|删除空格|改地
 run,润,闰|闰回,zh,,电商与营销套利,「利润」的截略写法，跟在下单价、行情后标出每单或总计利润。,单字「润」日常极常见（滋润、润滑、红润），网络用语里还指出走移民；只有「润＋数字」「总润」这类报价句式才有判别力，单字不可直接匹配。 闰在日常通常用于闰年、闰月；不能只凭单字或金额判断非法获利，须区分报价分成、实际结算和日历语境。,rouemoji|xingqing|zhang|zhujiaofan,to-verify,少见
 shaitu,晒图,晒单|评价晒图,zh,,电商与营销套利,按要求上传购买凭证或使用图片以领取额外返现。,「晒图」是正常的购物分享与返现活动要求，优惠讨论里大量出现。本义指按要求上传凭证以领取额外返现的作业步骤，需与任务报价共现。,abdan|baodan|bianma|buhu|cdian|chadan|daifapinglun|fanxin|gangenmai|hejia|liuping|majiaodan|suocang|tiyanfen|xianyuxihuo|yongbu|yuli|zhiping|zhongcaobutie|zhuanzhangmoniqi|zishua|zuodan,high,较常见
 shangdan,上单,速速上单|放单,zh,,电商与营销套利,把任务或订单提交给组织方执行，是任务流转的起始动作。,"""上单""在电子竞技中指对战位置，游戏讨论中极常见。",baodan|chadan|chaobu|hexiao|majiaodan|shangfen|shangfu|shangfushouu|shanghao|shangka|shangya|xiaoche|zuodan|zuodanqun,high,较常见
+shangpinchengli,商品名＋成立了,,zh,,电商与营销套利,优惠报价把“成立了”直接接在商品名后，表示发帖人认为列出的优惠条件能使该商品达到所报价格。,只凭“成立了”三个字无法识别这种省略。公司成立、合同成立或主张成立都是普通用法。商品报价中的说法也不能证明折扣已生效、订单已成交或转售能获利。,,to-verify,较常见
 shifu,实符,实符x员|实苻,zh,,电商与营销套利,“实付”的变形写法，指叠加优惠后实际支付金额；“员”同样是“元”的替代写法。,“实符”在正常中文中几乎不成词，命中即高度可疑，是优质检测特征。,dingdan|emoji|haoche|juanyu|lingkuan|qiyuan|shibu|shika|shikaxuka|shishijiesuan|xiepin|zerowidth,high,常见
 shougong_shangcai_menu,手工上菜,,zh,,电商与营销套利,外卖店铺服务中，指人工录入、编辑并上架线上菜单或菜品信息。,餐厅实际端菜是字面义；正常商家也可人工维护自己的菜单。不能仅由该词或同帖价格调整断定侵权、虚假经营、价格违规或平台接口滥用。,,to-verify,少见
 shuadan,刷单,刷单盘|刷单任务,zh,,电商与营销套利,以虚假交易制造销量与好评的行为；在诈骗语境中也指以“刷单返利”为名的骗局。,受害者求助与媒体报道会大量提及该词，不能据此判定发布者为加害方。,abdan|budan|buhu|cdian|daifapinglun|fanxin|gangenmai|gufan|hejia|kongbao|liuping|orderanfiktif|shualiwu|suocang|tiyanfen|xianyuxihuo|yuli|zhiping|zishua|zuodan,high,常见
@@ -729,7 +730,7 @@ nazhan_site,拿站,,zh,,终端与设备破解,网站攻防行话，指取得目�
 nfz,禁飞区解锁,NFZ|解锁限飞|FCC解锁,zh,,终端与设备破解,绕过无人机的地理围栏与功率限制，使其在受限空域飞行或超限发射。,厂商提供正规的解禁申请流程，用户对围栏策略的讨论与吐槽占绝大多数，是高误报词；风险信号在于提供改固件或破解工具。,root|shuaji,high,较常见
 qiyeqian,企业签,超级签|TF签|掉签|重签,zh,,终端与设备破解,绕过应用商店审核分发移动应用的签名方式，按稳定性与价格分档。,企业内部分发自有应用是苹果与安卓官方支持的正规用法。,alattempur|baowang|fenfa|jiebl|luodiye|mianfa|modapk,high,较常见
 root,Root,提权|越狱|临时root,zh,,终端与设备破解,获取移动设备的最高权限，取得后可修改系统行为与设备标识。,Root 是移动开发与极客社群的标准词汇，正常刷机、折腾与开发讨论占绝大多数；绝大多数提及属正常用法。风险信号在于与改机、群控、抢单工具同现。,alattempur|dingwei|frp|jiebl|magisk|modapk|nfz|qunkong|shebeizhiwen|shuaji|waigua,high,常见
-rouji,肉鸡,远控|被控端,zh,,终端与设备破解,已被植入远控程序、可被他人操控的受害设备。,"""肉鸡""是常见食品与养殖业词汇，语料中此类用法占多数。",banklogs|cvv|diaoyu|hvnc|jiechi|mianfa|pingzheng|socks5,high,少见
+rouji,肉鸡,远控|被控端,zh,,终端与设备破解,已被植入远控程序、可被他人操控的受害设备。,食品和养殖语境中的“肉鸡”通常指鸡。在设备安全语境中，还须区分控制手段和被控对象：“远控”可指软件或远程操作，授权运维也会用到这个词。只有上下文指向遭他人控制的设备，才适合解作“肉鸡”。,banklogs|cvv|diaoyu|hvnc|jiechi|mianfa|pingzheng|socks5,high,少见
 setbid,setbid,winbid|sortir|sortir mode,id,印尼网约车与外卖生态,终端与设备破解,改版骑手客户端中的订单筛选功能，可按距离、价格自动接单或屏蔽订单。,sortir 是印尼语日常词（筛选），单独命中零判别力；setbid、winbid 是改版客户端里的功能名，字面即设定接单、抢单（bid），属字面说法而非语义偏移黑话，需与 mod、radius（距离半径）、tanpa suspen（不被停号）等共现判定。,alattempur|amannotif|dingwei|joki|modapk|orderanfiktif|waigua,to-verify,少见
 shebeizhiwen,改机,一机一号|设备指纹篡改|一机一IP,zh,,终端与设备破解,篡改设备唯一标识，使同一台物理设备在平台看来是多台不同设备。,「改机」也会作为「修改机型」的一部分出现。本义是篡改设备唯一标识，需与「设备指纹」「虚拟定位」「环境」等共现。,caifengji|chengpinhao|dingwei|fangguanlian|gongzuoji|jianguanji|jiebl|jifang|joki|magisk|mianbaka|miaobo|modapk|pingtaifenqiji|pingzheng|qunkong|root|shuaji|shuijun|socks5|yinhangji|zulinji,high,较常见
 shoujikou,手机口,简易组网|语音中转,zh,,终端与设备破解,用两台设备把境外呼叫转接成境内通话，使诈骗来电显示为本地号码。,"""手机口""字面可被误读为手机接口、手机开口；绝大多数提及属正常用法。须结合""租账号""""语音中转""等共现词判定。",hongzhaji|jifang|kuozhanma|maochi|rentou|shiminka|xiake|yewuyuan|yuanqu,high,少见
