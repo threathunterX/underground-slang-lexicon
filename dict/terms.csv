@@ -331,6 +331,7 @@ tuobang,脱绑,,zh,,身份与认证绕过,解除账号与手机号的绑定关�
 vcam,vcam,vượt sinh trắc học|virtual camera,vi,,身份与认证绕过,越南语圈对虚拟摄像头工具的简称，用于绕过生物识别与人脸核验。,vcam 是 virtual camera（虚拟摄像头）的缩写，属工具名而非黑话，直播与视频会议软件里是正常功能；按「纯平台/商品名不立条」的口径只作语境共现信号，单独命中零判别力，需与 vượt sinh trắc học（过生物识别）、eKYC、人脸核验等共现。,aihuanlian|chufashipin|guorenlian|kyc|kycvendor|shualian|xuni,to-verify,少见
 wanfen,万粉,,zh,,身份与认证绕过,带约一万粉丝的成品账号。粉丝量是这类账号的计价分档，按篇接单发稿时档位越高单价越高。,「万粉」也会作为粉丝总量表述的一部分出现（如「300万粉丝」）。本义是按粉丝量定价的成品号档位，需与「实名号」「橱窗号」等账号属性共现。,baofen|dafen|daiqianfen|fakawang|feijishangfen|gangka|gufen|jiefen|jingyanghao|mianbaka|qianfen|qunzukelong|shangfen|shuijun|zhangfen,to-verify,常见
 warm_up_account,warm up an account,warmed up the account,en,,身份与认证绕过,账号经营语境中，通过积累使用、交易或评价等历史，使账号呈现已有正常活动与信誉的状态。,物理加热、运动热身和一般准备是普通用法。账号经营也可有正常用途，不能由该词认定售假、自动化或规避成功；账号注册时间、历史交易和平台对账号的实际评价应分别判断。,,to-verify,
+withdkyc_en,WithdKYC,,en,,身份与认证绕过,认证代办招揽中，对提现环节相关身份验证服务的缩写标签。,原文支持将 Withd 理解为提现相关，但没有说明平台具体要求或服务结果。标签本身不表示已通过验证、已解除提现限制或已完成提现。,,to-verify,
 wufukuanzhengce,无付款政策,付款政策|无政策,zh,跨境电商卖家账号交易,身份与认证绕过,账号没有被平台施加过付款相关的处置记录。,,dianpuguige|guokyc|huikuan|jixiaofen|wuqinquan,high,较常见
 wuqinquan,无侵权,无投诉,zh,跨境电商卖家账号交易,身份与认证绕过,账号没有知识产权投诉记录，是跨境店铺估值里不可逆的减值项之一。,「无侵权」是正常的账号健康状态描述，合规内容里也会出现。本词条收录它是因为它构成跨境店铺的估值项，判定时看是否出现在挂单规格里。,dianpuguige|houtaizaishou|jixiao|jixiaofen|wufukuanzhengce,high,较常见
 wushiip,无视IP,,zh,,身份与认证绕过,账号登录不受 IP 归属地校验限制，可在任意网络环境下使用。,,0weigui|baihao|chengpinhao|ganglao|guangdian|jiancexinlao|jingyang|laobai|lengmenhao|mannian|naiyonghao|qishou|ruwang|shiminka|shoucuo|sihao|xieyihao|yanzhenghao|yimazhideng|youxiangzhideng|zhibohao|zhideng|zhidengxieyiapi|ziti,to-verify,少见
@@ -535,6 +536,7 @@ esquemalindo,Esquema Lindo,,pt,巴西外卖与网约车生态,电商与营销套
 estorno,Estorno,,pt,巴西外卖与网约车生态,电商与营销套利,指交易退款、冲销或撤销记账。欺诈广告可能借这一正常业务术语推销退款分成服务，不能把退款本身视为欺诈。中文圈对应说法：退款、冲销。,正常购物退款、账务纠错和受害者投诉都会出现 estorno。词形或退款请求本身不能证明说话者实施欺诈；需要区分受害者叙述、平台处理与违规服务招揽。,1x1|abbrev_en|chk|consultaveis|cvv|dumps|esquemadeaprovacao|gg|goldcomsaldo|nonvbv|pvcs|viradadesaldo,to-verify,少见
 esuopei,恶意索赔,索赔情报|职业打假,zh,,电商与营销套利,以获取赔付为目的，针对商品描述、标签或资质瑕疵发起的组织化投诉。,正当的消费者维权与监管投诉不属此列，判定需看是否批量、是否以赔付为唯一目的。,daiweiquan|fancuishou|jintuikuan|liuping|yipeishi,high,少见
 fandadingjin,反打定金,,zh,,电商与营销套利,锁价回收报价中，供货方先把定金付给承诺收货的一方，交货后再按约结算货款。,普通买卖常见买方为留货付定金，这里的付款方是交货者。“反打”在竞争或游戏中也可指反击，须有收货报价和定金上下文。,,to-verify,
+fangdanyuan,放单员,,zh,,电商与营销套利,电商测评任务中，对接买手、跟进并核验订单的组织方人员。,此处限定电商测评语境；普通业务中的订单分派、仓储放单岗位也可能用近似称呼。单凭词形不能判断任务是否付费、留评或违规。,,to-verify,
 fangshui,放水,水了|放水不停,zh,,电商与营销套利,平台阶段性放宽风控或加大补贴，使原本受限的操作得以成功。,"""放水""在体育赛事（故意输球）、水利与日常口语中都是常用词。",chaobu|daequan|haoyangmao|lamang|lijianjin|loudong|podun|rukouzhiyin|suoha|taoxian|xiaochengxushui,high,少见
 fanlu,反撸,反薅,zh,,电商与营销套利,薅羊毛不成反而亏钱：收益被平台或回收方追回、倒扣，或行情跌破成本造成亏损，是「撸」的反面。,「撸」在日常口语另有粗俗义，「反撸」脱离羊毛语境可能指向无关内容；需与报单、免单、返现等语境共现。 “反薅”也可能泛指在他人身上重新占回便宜，不能脱离获优惠却损失的语境自动按反撸义理解。,baodan|haoyangmao|jiaodan,to-verify,少见
 fanxin,翻新,内部翻新|技术翻|强翻,zh,,电商与营销套利,把老 ASIN 链接翻新成新品上架。,「翻新」的常见义是二手翻新商品与翻新机，消费维权内容里常见。本义指把老链接改头换面重新上架，需与「链接」「ASIN」「上架」等共现。 “技术翻”“强翻”只在Listing/ASIN链接处理语境中按上述广告标签理解，不能等同所有翻新服务；外卖等场景的“4+1翻新”“7+1翻新”在当前材料中没有展开，不归并到此义。,abdan|bianguo|budan|buhu|cdian|chadan|daifapinglun|gaipinpai|gangenmai|genmai|hejia|jiangshi|kongbao|lianzuo|liuping|shaitu|shuadan|suocang|tijian|tiyanfen|xianyuxihuo|yuli|zhiping|zishua|zituizimai,to-verify,较常见
@@ -571,7 +573,7 @@ jiatui,假退,,zh,,电商与营销套利,电商优惠报单中，以退货意向
 jingxidou,京喜豆,,zh,,电商与营销套利,京喜独立的豆（不同于〔某电商平台〕豆）,「京喜豆」本身是平台的积分名称，正常的优惠讨论会提到。本义指它作为互助兑换标的的那层用法，需与「回」「换」「团」等共现。,guobu|laochou|xiaochengxushui,to-verify,较常见
 jintuikuan,仅退款,全额仅退款,zh,,电商与营销套利,平台允许的只退款不退货机制；被恶意利用时成为白拿商品的手段。,平台规则与消费者正当维权大量提及该词。,50on|budan|comerdegraca|coudantui|cupim|daiweiquan|drop2|esquema|esquemalindo|esuopei|golpe|mandacarrinhoedrop|pv|trampar|trampo|tropa|yipeishi,high,较常见
 kaikaili,开卡礼,,zh,,电商与营销套利,开通支付卡或会员即得的赠品，被批量开卡套取。,银行与商户开卡礼遇的正常营销用语。,eka|huishou|xingqing,medium,少见
-kongbao,空包,空包代发|虚假物流|空物流,zh,,电商与营销套利,交易语境中，指空包裹、仅装填充物的包裹，或没有对应订单实物的物流安排。,“真空包装”会命中相同字面，是最主要的误报来源，检索须使用“空包代发、空包网”等组合。 正常空箱回收、货物分批配送或缺件售后并不自动属于本条；须结合订单商品与物流安排不对应的具体表述。,abdan|baodan|budan|buhu|cdian|daifapinglun|danhao|fanxin|gangenmai|hejia|kuaihuangniu|shuadan|suocang|tiyanfen|xianyuxihuo|xunicang|yuli|yushangwang|zhiping|zhuanji|zibian|zishua|zuodan,to-verify,较常见
+kongbao,空包,空包代发|虚假物流|空物流|空单,zh,,电商与营销套利,交易语境中，指空包裹、仅装填充物的包裹，或没有对应订单实物的物流安排。,“真空包装”会命中相同字面，是最主要的误报来源，检索须使用“空包代发、空包网”等组合。 正常空箱回收、货物分批配送或缺件售后并不自动属于本条；须结合订单商品与物流安排不对应的具体表述。 补单发货语境中的“发空单”可指没有对应实物的物流安排；空白单据和没有成交的普通订单不在此列。,abdan|baodan|budan|buhu|cdian|daifapinglun|danhao|fanxin|gangenmai|hejia|kuaihuangniu|shuadan|suocang|tiyanfen|xianyuxihuo|xunicang|yuli|yushangwang|zhiping|zhuanji|zibian|zishua|zuodan,to-verify,较常见
 kongshao_ads,空烧,,zh,,电商与营销套利,广告投放中，对预算持续消耗却未带来预期有效流量或点击的形象说法。,设备无负载加热等是字面用法。正常投放也可能效果欠佳；零点击、低转化和无成交并不完全相同，词语没有统一数值门槛，也不自动证明平台刷量或预算被盗。,,to-verify,少见
 kuaihuangniu,快递黄牛,,zh,,电商与营销套利,倒卖快递运力、账号与系统权限的中间商。,「黄牛」加行业名的构词广泛存在（票务黄牛等），需与单号、系统权限语境共现。,danhao|huangniu|kongbao|yijiwangdian,to-verify,少见
 lamang,拉满,必拉满|拉爆,zh,,电商与营销套利,把某个标的的下单量或可叠加优惠用到上限。,游戏、健身与日常口语中“拉满”泛指到极限，使用极广。,daequan|fangshui|gouwujin|haoche|haoyangmao|lajingzi|lijin|lingwumenkan|loudong|podun|qifei|songdingjin|suoha|weikuanbanjia,high,常见
@@ -776,6 +778,7 @@ japri,japri,jalur pribadi|inbox,id,,交易与担保行话,"印尼语""走私人�
 jiagongqun,假公群,官方群|导航|不担保群,zh,,交易与担保行话,"冒用知名交易群名义建立的仿冒群，用于骗取买方货款；与之对抗的是实时维护的""导航""名录。","""官方群""""导航""在正常社群与产品中极常用，必须结合""假公群""""担保""等共现词判定。",gongqun|hutui|jiaya|jingyanghao|mailei|paolu|penipuan|shangya|wuyakece|xianbaobei|zoudanbao,high,较常见
 jiaya,假押,,zh,,交易与担保行话,以假押金、假担保名义实施的骗局,,jiagongqun|mailei|mianche|paolu|shangya|wuyakece|zoudanbao,to-verify,少见
 jichang_proxy,机场,,zh,,交易与担保行话,网络代理社群对 VPN 或代理接入服务的俗称。,通常指供航空器起降的机场。网络代理服务义也可用于合法场景，不能单凭这一词形判断风险或违法性。,,to-verify,
+joy_miner_en,joy miner,,en,,交易与担保行话,菲律宾社交媒体的评论认领交易中，卖家对认领商品后不付款或不完成购买的买家的称呼。,这个称呼反映卖家对未履约情况的归类。它不证明买家故意欺诈，也不适用于正常取消、付款延迟争议或字面上的采矿者。,,to-verify,
 kangtou_bukangzha,抗投不抗炸,,zh,,交易与担保行话,支付通道广告中，卖方声称可应对投诉，但将涉诈业务排除并要求追责的业务边界说法。,“炸”在这里结合支付与涉诈规则理解，不泛指所有封号、资金损失或技术攻击；也不能仅凭这一自述判断通道合规。当前为单源用法，未验证广告承诺。,,to-verify,
 liaoshang,料商,一手料商|料源|出料,zh,,交易与担保行话,专门经营个人信息与账号数据的供货方。,"""原料商""""面料商""等正常商贸称谓会命中相同字面。",baozhenbubaolou|caiji|caishang|ccv_vi|dingjihaoshang|fakawang|fenzhi|gongxu|gufen|kashang|liao|maoliao|mashang|shegongku|yishou|yuliao,high,少见
 mailei,埋雷,埋雷测试|埋雷打假,zh,,交易与担保行话,买方故意下一笔测试单或提出索赔，以验证卖方是否真能履约、担保是否真会赔付。,"""埋雷""在军事、游戏与比喻用法（埋下隐患）中常见；绝大多数提及属正常用法。须结合""测试""""打假""""保真""等交易验证语境判定。",anto|baox|garansi|heipingtai|jiagongqun|jiaya|majiaodan|mianche|paolu|shangya|shuangya|wuyakece|yipeishi|zhuanzhangmoniqi|zoudanbao,high,少见
@@ -926,6 +929,7 @@ zerowidth,零宽字符混淆,隐形字符|不可见字符|字符插空,zh,,混�
 banzhuan,搬砖,搬砖项目|U搬砖,zh,,招募与话术,游戏交易语境中，指反复获取、积累游戏内资源或账号资产并通过出售谋取收益；该词也见于劳动自嘲、加密货币套利和项目招募。,正常体力劳动、职场自嘲、游戏资源生产与合法套利讨论均可使用搬砖。它不必然表示脚本、作弊、洗钱或高收益；需看具体交易对象、操作行为和平台规则，不把游戏资源收益与加密资产跨市场价差混为一义。,daiyunying|duidao|guabi|heiu|jianjie|nvpin|paofen|shangan|xuxie|yewuyuan|yuanqu|zhaoxuetu,to-verify,常见
 c_quan_cvv,C圈,,zh,,招募与话术,在所见CVV撸货、钓鱼等课程招募文案中，对相关技术业务交流圈子的自称。,字母C也可出现在编程、等级或其他社群名称中。本条只解释明确伴随CVV等业务的自称，不涵盖所有C圈，不据此判断任何成员的行为或身份。,,to-verify,
 chongchang_attendance,充场,,zh,,招募与话术,招募人员按约定到场、以补足活动或业务现场人数的兼职称呼。,活动观众、展会与普通推广也可有此类招募。是否涉及开户、实名授权或虚假业绩须另核实际要求，不能由“充场”自动推出，也不能把报价当作已经支付的工资。,,to-verify,少见
+chunlv,纯绿,,zh,,招募与话术,招募广告中用来把项目宣传为没有风险或风险很低的隐晦说法。,此处不是对项目作出的实际风险评估。颜色、绿色环保、合规标识等正常语境另解；仅凭这个标签无法确认招募是否合法或交易安全。,,to-verify,
 didi,滴滴,滴滴我,zh,,招募与话术,私聊联系（我）的行动号召用语，广告末尾常见的转化指令。,同名出行平台及拟声词，误报率极高，须与私聊、上车类语境共现。,gongqun|sijia,to-verify,少见
 ewhoring_impersonation,ewhoring,eWhoring,en,,招募与话术,网络欺诈研究及地下交易中，指冒充他人身份、借用他人影像等素材模拟网络亲密互动以牟利的活动。,不等同所有网络性工作、自愿成人影像售卖、角色扮演或讨论该研究的行为。素材包、语音工具与活动本身应区分；研究中出现该词不表示参与犯罪。,,to-verify,少见
 fangxinling,防止失联,防失联|备用微信|置顶,zh,,招募与话术,提前告知备用联系渠道，以应对账号被封禁。,「防止失联」是完全正常的中文表述，任何提醒留备用联系方式的场景都会出现。本义成立需与「封号」「频道」「订阅」等共现。,d|gongqun|hutui|jianjie|lengmenhao|pingtaidaicheng|ruqunyanzheng|shuangxiang|zuodanqun,high,较常见

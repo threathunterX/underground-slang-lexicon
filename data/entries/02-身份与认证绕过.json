@@ -5354,5 +5354,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "withdkyc_en",
+  "term": "WithdKYC",
+  "aka": [],
+  "lang": "en",
+  "category": "身份与认证绕过",
+  "definition": "认证代办招揽中，对提现环节相关身份验证服务的缩写标签。",
+  "mechanism": "所见文案把普通 KYC、提现相关认证和风控处理并列，WithdKYC 用来标示服务所对应的提现场景。",
+  "ambiguity": "原文支持将 Withd 理解为提现相关，但没有说明平台具体要求或服务结果。标签本身不表示已通过验证、已解除提现限制或已完成提现。",
+  "example": "目录并列普通 KYC 和 WithdKYC。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "2026-11-09"
  }
 ]

@@ -1329,5 +1329,19 @@
   "lang": "id",
   "confidence": "to-verify",
   "first_seen": "2026-11-09"
+ },
+ {
+  "id": "joy_miner_en",
+  "term": "joy miner",
+  "aka": [],
+  "lang": "en",
+  "category": "交易与担保行话",
+  "definition": "菲律宾社交媒体的评论认领交易中，卖家对认领商品后不付款或不完成购买的买家的称呼。",
+  "mechanism": "评论里的 mine 表示认领商品；卖家把 joy miner 与 bogus buyer 并列作为交易提醒。",
+  "ambiguity": "这个称呼反映卖家对未履约情况的归类。它不证明买家故意欺诈，也不适用于正常取消、付款延迟争议或字面上的采矿者。",
+  "example": "卖家提醒：“strictly no joy miners”。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "2026-11-09"
  }
 ]

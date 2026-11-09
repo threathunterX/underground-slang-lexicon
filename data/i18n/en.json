@@ -681,6 +681,14 @@
       "example": "[Major telecom operators] filtered operational data, no middleman markup, firsthand prices; inquiries welcome; collection leads; large inventory; clearly secondhand and thirdhand; [region], December 2025: 5846; January 2026: 47608; February: 3300.",
       "source_sha256": "802b5b9d06bdec0270cb8953fc12c0715c7562e80969815216be9b6e9491ad69"
     },
+    "chunlv": {
+      "gloss": "Advertised as risk-free",
+      "definition": "A coded expression in recruitment ads presenting an activity as risk-free or very low risk.",
+      "mechanism": "Listings can place chunlü alongside “no risk” or label an offer a “chunlü project.” It expresses a safety claim made by the advertiser.",
+      "ambiguity": "This is a promotional claim rather than a risk assessment. Color, environmental, or ordinary compliance-label contexts can use similar language. The label does not establish legality or safety.",
+      "example": "A recruitment listing uses the label “chunlü, no risk.”",
+      "source_sha256": "f28a0f62cf439a041f3f1ea547b47a4c94afabd13c3643e3e78e9331cf3c4f0a"
+    },
     "chunxia": {
       "gloss": "Disbursed-loan customer data",
       "definition": "Usually short for customers with completed loan disbursements, or their data, derived from lending disbursement activity.",
@@ -1369,6 +1377,14 @@
       "ambiguity": "In an ordinary sale, it is often the buyer who pays a deposit to reserve goods. Here the party delivering the goods pays. In competition or gaming, 反打 can mean a counterattack, so a buyback offer and a deposit are important context.",
       "example_note": "The original examples include product details, prices and contact information and are omitted.",
       "source_sha256": "12d28e0b7bb9608385cc5c3c4e9866fa3a67a59ed3bee08e27a3ca92d99bdeb6"
+    },
+    "fangdanyuan": {
+      "gloss": "Review-task coordinator",
+      "definition": "The organizer-side worker who liaises with buyers and follows up on and checks their orders in e-commerce review assignments.",
+      "mechanism": "The usage distinguishes the coordinator from buyers who report the status of assigned orders. The coordinator checks whether an assignment met its requirements when an order shows an irregular status.",
+      "ambiguity": "This sense is limited to e-commerce review assignments. Similar wording can refer to ordinary order allocation or warehouse release jobs. The term alone does not establish payment, a posted review, or a rule violation.",
+      "example": "The review-task coordinator checks the buyer’s reported order status.",
+      "source_sha256": "70aed79c359020d3836889430d53d77b5d8948b06b40cd3f3188eef5569ec96e"
     },
     "fangfeng": {
       "gloss": "Ban and warning avoidance",
@@ -2559,6 +2575,14 @@
       "region": "Indonesian ride-hailing and food-delivery ecosystem",
       "source_sha256": "fc4b9d77daa455abf880e6535b955e99d72a28e762da97c120b03e0b956412bf"
     },
+    "joy_miner_en": {
+      "gloss": "Claim-and-no-pay buyer",
+      "definition": "A seller’s term in Philippine comment-to-claim sales for someone who claims an item and then fails to pay or complete the purchase.",
+      "mechanism": "A comment saying “mine” claims an item. Sellers may pair “joy miner” with “bogus buyer” in transaction warnings.",
+      "ambiguity": "The label reflects the seller’s description of an uncompleted purchase. It does not establish fraudulent intent and does not automatically apply to ordinary cancellations, payment disputes, or literal miners.",
+      "example": "A seller warns, “strictly no joy miners.”",
+      "source_sha256": "a2157b47debe24c59e6882163d1dc019f0f58317a8bc9408f5b3ddc3faa02226"
+    },
     "juanyu": {
       "gloss": "Lookalike coupon spellings",
       "definition": "Visual substitutions for “券” (coupon), such as 优惠卷 and 领劵.",
@@ -2727,9 +2751,9 @@
       "gloss": "Empty-parcel fulfillment fraud",
       "definition": "In trading discussions, an empty parcel, a parcel containing only filler, or a logistics arrangement without the corresponding ordered goods.",
       "mechanism": "Platforms use delivery confirmation to validate transactions. Empty parcels supply trackable waybills and signatures so fake orders can settle; courier outlets and parcel-dispatch services are upstream suppliers. Another observed arrangement describes empty logistics to the order’s registered address while the actual goods go to a separate warehouse. Empty refers to the mismatch between that logistics arrangement and the ordered goods; it does not imply that no real goods exist anywhere or establish the parcel contents, actual dispatch or delivery.",
-      "ambiguity": "Vacuum packaging contains the same Chinese character sequence and is the main false-positive source. Use combinations meaning empty-parcel dispatch or empty-parcel website. Ordinary empty-box collection, split deliveries and after-sales handling of missing items are not automatically this use. Require context indicating a mismatch between ordered goods and the logistics arrangement.",
+      "ambiguity": "Vacuum packaging contains the same Chinese character sequence and is the main false-positive source. Use combinations meaning empty-parcel dispatch or empty-parcel website. Ordinary empty-box collection, split deliveries and after-sales handling of missing items are not automatically this use. Require context indicating a mismatch between ordered goods and the logistics arrangement. In discussions about dispatch for artificially boosted orders, the expression “dispatch an empty order” can refer to a shipment record without the corresponding goods. This use excludes blank forms and ordinary orders that never closed.",
       "example": "Empty logistics is arranged to the order address while the actual goods go to a separate warehouse.",
-      "source_sha256": "b2f155e50318b5c25d67ca2e435233785eb0e13aa6398c45200e890d02afd998"
+      "source_sha256": "0ee648a58712c39ede1939dab722ca6f6f1c78efb2124b7d782c74f64959d30d"
     },
     "kongbushoufei": {
       "gloss": "No result, no fee",
@@ -4846,6 +4870,14 @@
       "definition": "Illicit lookup of health-insurance account transactions and medical visits, delivered as a spreadsheet or document.",
       "example": "Immediate results on read; detailed document/spreadsheet health-insurance output; claimed better than social-insurance lookup; failed lookups elsewhere welcome; bulk terms negotiable; second image stamped social-insurance record.",
       "source_sha256": "2a646757780cfca618968fb405e213d42fdb69759964efac09906d19a53946ef"
+    },
+    "withdkyc_en": {
+      "gloss": "Withdrawal-related KYC service",
+      "definition": "A shorthand label in proxy verification ads for identity verification associated with withdrawals.",
+      "mechanism": "The observed ad lists ordinary KYC, withdrawal-related verification, and risk-control services separately. WithdKYC identifies the withdrawal context.",
+      "ambiguity": "The wording supports reading “Withd” as withdrawal-related, but does not specify platform requirements or results. It does not establish completed verification, removal of withdrawal restrictions, or a successful withdrawal.",
+      "example": "A listing puts ordinary KYC and WithdKYC side by side.",
+      "source_sha256": "bd8c61300615095ba9c1ae41fca2ae63e99e1ac4aedae2a16b3b997dd5f29027"
     },
     "wufukuanzhengce": {
       "gloss": "No payment-policy enforcement history",
