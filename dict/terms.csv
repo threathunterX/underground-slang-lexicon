@@ -285,6 +285,7 @@ mesclo,Mesclo,Mesclado,pt,巴西外卖与网约车生态,身份与认证绕过,�
 mianbaka,免拔卡,免拔卡刷|免换卡,zh,,身份与认证绕过,无需更换 SIM 卡即可访问按地区限制的境外应用。,,bangka|chengpinhao|cunzhenka|ercika|fakawang|fangka|geye|guitaika|jiaka|liuka|mianfeimailei|mianping|modapk|qianfen|shangka|shebeizhiwen|shika|shikaxuka|socks5|wanfen|xiaka|xieyihao|xuka|yaliaoka|yuanshengxiaodian|yunzhuanka|yuyinka|zhibohao,high,少见
 mishudizhi,秘书地址,,zh,,身份与认证绕过,公司注册代理（公司秘书）提供的挂靠地址，用于批量注册公司主体。,公司秘书服务的正常业务术语。,batiefr|quantiziliao,to-verify,少见
 naiyonghao,耐用号,,zh,,身份与认证绕过,能长期使用不易被封的账号。卖点建立在注册年限长、无违规记录之上，按「年号」计价，常与老白号、实名号一起出售。,,0weigui|beianhao|ganglao|guangdian|haiwaihao|jiancexinlao|jingyang|lanbiao|laobai|lengremenzhanghao|mannian|manyue|qihao|qishou|ruwang|sanrenhao|shiminka|shoucuo|wushiip|yimazhideng|youxiangzhideng|zhideng|zhidengxieyiapi|ziti,to-verify,常见
+nokos,nokos,,id,,身份与认证绕过,印尼语账号服务交易中，对供应用注册或验证码接收使用的号码资源的俗称，缩自nomor kosong。,不等于停机号码、自动发货或免密登录；具体应用是否可用、号码归属和服务期限须另行核实，不能由词头认定违法或保证验证码送达。,,to-verify,
 otp,OTP,2FA|验证码绕过,zh,,身份与认证绕过,一次性动态口令；在黑产语境中指针对该口令的截取、诱骗与绕过手法。,"OTP、2FA 在安全技术与产品文档中是标准术语，正规的身份验证讨论占绝大多数；风险信号在于与""拦截""""转发""""面板""等获取手段同现，而非该词本身。",106tuozhanma|bomber|daidiao|daishoufa|diaoyu|duijiema|duxiangfujie|fama|gaohuima|hongzhaji|huimalv|jiechi|jiema|kuozhanma|laimalv2|maochi|pingzheng|quanma|smmpanel|yanzhenghao|yihaoyilianjie|yikasanma|yikayilianjie|yukoufei|yuyinma,high,常见
 otrisovka_ru,отрисовка,,ru,,身份与认证绕过,俄语证件交易中的行话，指制作仿造证件图像的服务，也可指制成的证件图像。,在设计、绘图和软件显示中，отрисовка 也指普通绘制或渲染。须结合仿造证件图像的交易上下文，不能把正常设计、图像修复或证件扫描统称为造假。该词也不等于可编辑模板本身或代办核验的全部流程。,,to-verify,少见
 paoliang,跑量,,zh,,身份与认证绕过,大批量走单。号商与接码平台以此招募代理，按量给价，与「量大管饱」「寻跑量代理」同类表述。,,chadan|chenglv|fangliang|feilv|geye|jialiang|liao|paoa|paodan|paofen|paolu|sanhei|shazhupan|shouliang|tongdao|yinhangjuliang|zouliang,to-verify,较常见
@@ -629,6 +630,7 @@ tropa,Tropa,,pt,巴西外卖与网约车生态,电商与营销套利,原意'部�
 unban,unban,unban method|appeal service,en,,电商与营销套利,"账号解封服务，等同于中文的""解封""。",「unban」是英文普通词，游戏与社群的正常讨论里常见（如某游戏在某国解禁），作「账号解封服务」讲也是字面义，单独命中零判别力；需与 method、报价、账号交易语境共现，属生态交易词而非语义偏移黑话。,chengpinhao|dailshiming|jiefeng|smmpanel,to-verify,较常见
 weikuan,尾款,,zh,,电商与营销套利,预售订单的第二笔付款，是预售套利锁定低价后的收口环节。,电商预售的标准流程词，「尾款人」为大众网络用语，误报率高。,weikuanbanjia|yushouche,medium,少见
 weikuanbanjia,尾款半价,名额半价|半价名额,zh,,电商与营销套利,预售活动中限量提供的尾款半价资格，按名额先后发放。,「尾款半价」是预售活动的正规玩法，正常的抢购讨论会命中。本义指把名额当作可交易资源，需与「抢」「名额」「代」等共现。,daequan|lamang|lijin|songdingjin|suoha|weikuan|xiaofeiquan,high,较常见
+xiache_offer,下车,,zh,,电商与营销套利,优惠报单与转售语境中，对完成手中券卡或商品的处置、结束这一轮持有或参与的比喻说法。,通常指离开交通工具，也可泛指结束一项参与；正常购物和投资讨论同样会用。这里仅解释优惠报单和回收语境，不由该词判定违法，不把不同场景的完成环节混为一谈。,,to-verify,
 xiake,下课,,zh,,电商与营销套利,一轮作业结束并结算。多见于按时计酬的「手机口」类作业，广告以「下课秒结」强调当场结账。,「下课」是上课结束的日常用法，需结合「秒结」「结算」「计时」等共现词判定。,gongqun|miaojiemiaoda|shangya|shoujikou|xiaka|xialaanzhuang|xiazaifu,to-verify,较常见
 xiankuanhuishou,先款回收,,zh,,电商与营销套利,先打款后发货的回收方式（防客户拖延/换货）,,aisi|dangmian|haoche|hongdian|huishou|miaomai|xingqing|zulinji,to-verify,少见
 xianyudailiao,闲鱼代聊,,zh,,电商与营销套利,付费帮〔某电商平台〕卖家代聊客户,,abbrev_en|daix|gongqun|gongya|shouxin|sifang|yitiaolong,to-verify,常见
@@ -709,6 +711,7 @@ shuijun,水军,假粉|假聊|水军假聊|真人假聊|群托|群拖,zh,,流量�
 shuixia_marketing,水下,,zh,,流量与引流,达人或素人营销语境中，对不经过平台报备渠道的推广合作或内容投放的称呼。,通常指水面以下，也常见于摄影、潜水、工程等语境。本义须结合达人、素人、KOC/UGC及报备等营销表述，不能仅凭该词认定违规或恶意活动。,,to-verify,
 sifen_inactive,死粉,僵尸粉,zh,,流量与引流,粉丝或群成员交易中，对不活跃、主要充当人数而不提供正常互动的粉丝资源的俗称。,正常运营讨论也用来描述长期不互动的关注者。死粉、假粉与机器人并非必然相同：真人长期不活跃也可能被这样称呼，不能仅凭标签认定刷量或自动化。 “僵尸粉”与“死粉”的口语范围有交叉，不能把所有不活跃的真人关注者或默认头像新用户一律认定为虚假账号。,,to-verify,少见
 smmpanel,panel,SMM panel|SMS panel|OTP panel,en,,流量与引流,自助下单面板，按条按量出售社交互动数据、短信下发或验证码相关服务。,"""panel"" 是英文通用词（控制面板、壁板），SMM panel 也是社媒营销行业的字面叫法，单独命中零判别力；需结合 SMM、SMS、OTP 等限定词与按量报价判定，属生态交易词而非语义偏移黑话。",bomber|followers|hongzhaji|jiema|liuping|otp|unban|xiazaifu|yinliu,to-verify,常见
+suntik_sosmed,suntik sosmed,,id,,流量与引流,印尼语社媒服务广告中，指为账号或内容增加关注、点赞等互动指标的服务。,suntik通常指注射；此处须与社媒指标和服务语境结合理解。称谓本身不证明增量来自真实用户或机器人，也不保证效果。,,to-verify,
 tiaopinglun,条评论,按条计价评论|评论单,zh,,流量与引流,按条计价出售的评论发布服务，常标注单价与平台。,「条评论」在正常的电商运营讨论里极常见（「一个有2万条评论的链接」）。本义是按条计价出售的评论发布服务，必须与单价、平台名共现才成立。,bocai|budan|chadan|followers|liuping|setui|shuijun|yinliu|zire,high,较常见
 toug,投顾,荐股|股票大区,zh,,流量与引流,本指投资顾问；在黑灰产语境中指以荐股为名的诱导与诈骗环节。,持牌投顾与财经内容属正常业务，是高误报词。,fencheng|fenzhi|gufen|huashu|jiucai|neimuliao|pankou|sanwang|shazhupan|yinliu|zhenrenjingliao|zhuaqu|zijinpan,medium,常见
 wuhen_unblock,无痕,,zh,,流量与引流,微博用户交流中，对先拉黑某用户、再解除屏蔽这一组操作的称呼。,隐私浏览、清洁无痕、无痕执照等是不同含义。该称呼不保证匿名、删除日志或免受风控，也不能由词语推定有规避平台规则的目的。,shanghao_account|shuang_unfollow,to-verify,少见
@@ -899,12 +902,13 @@ jianjie,简届,简阶|看简届|看我简阶,zh,,混淆与规避手法,“简介
 jin_rare_form,琻,凎|唫,zh,,混淆与规避手法,购物优惠文案中代替“金”的罕字或非标准写法，包括琻、唫、凎，见礼琻、礼唫及桃凎芘等表达。,须结合礼金、金币或购物抵扣语境解读；姓名、汉字字源、字形或其他位置的同字不自动属于此用法。各字在规范字典中的读音与字源关系不由本条作断言。,,to-verify,
 juanyu,卷,劵|优惠卷|领劵|神劵,zh,,混淆与规避手法,“券”的形近替代写法，常见“优惠卷”“领劵”。,“卷”本身是高频常用字（卷子、卷入），须结合“优惠卷、领劵、神劵”等组合检索。,daequan|dingdan|lingkuan|qiyuan|shifu|xiepin,high,
 kexue_shangwang,科学上网,魔法上网,zh,,混淆与规避手法,对借助 VPN 或代理跨越网络访问限制的委婉称呼。,“科学上网”也可按字面用于合理、有效使用互联网的讨论；“魔法”常见于游戏、文学与修辞。须结合 VPN、代理、翻墙等语境理解，不能单凭词形认定违法或恶意活动。,,to-verify,
+ling_coupon_form,翎,,zh,,混淆与规避手法,优惠券文案中“领、领取”的混字写法，可见于“先翎”等表达。,“翎”的普通含义是鸟羽。这里只记录特定领券语境的文字对应，不把所有同字用法视为黑话，也不从非标准写法推断作者规避意图。,,to-verify,
 lingkuan,虹包,包雨|荭包|洪包|虹笣|虹苞|虹'bāo|哄包,zh,,混淆与规避手法,红包、红包雨的谐音或形近写法，包括虹包、荭包、洪包、包雨，也见虹笣。 亦见“虹苞”。,红包和红包雨常用于正常促销；包雨也可能出现在天气等其他文本中。必须结合金额、领取或促销语境，不把同字一律判为此写法，也不把文字变形当成优惠真实有效或一定违规的证明。,daequan|juanyu|qiyuan|shifu|xiepin,to-verify,常见
 noelsa,no elsa,elsa|walang elsa,tl,菲律宾转卖圈,混淆与规避手法,"用动画角色 Elsa 代指账号""被冻结""（frozen）：""no elsa"" 即承诺不会被冻结，""rent elsa"" 指出租已被冻结的折扣账号。",Elsa 是常见人名与动画角色名，脱离该社群语境无任何风险含义。,xiepin|zerowidth,medium,少见
 pew_firearm,pew,pewing,en,,混淆与规避手法,英语网络语境中，用射击拟声委婉指枪支；所见“pewing”形式可指射击或枪击行为。,pew通常也指教堂长椅，pew-pew可只是游戏、玩耍或模仿音效。须结合武器、报警或射击语境区分；用词本身不证明威胁、实际持枪、特定攻击规模或作者刻意规避审核。pewing在此按相关动词化形式处理，不扩展为所有同形用法。,,to-verify,
 qiyuan,亓,员|兀,zh,,混淆与规避手法,“元”的形近替代字，用于金额表述。,“亓”是罕用姓氏与古字，正常文本中极少出现，判别力高。,dingdan|emoji|juanyu|lingkuan|rouemoji|shifu|xiepin|yitizi|zhang,high,常见
 rouemoji,🥩 作金额单位,肉|一个肉|小本大肉|🍖,zh,,混淆与规避手法,牛排表情在报单里可指预计利润或收益金额，既能跟在金额后，也能写在利润数前，或在谈论收益时替代“利润”一词。,餐饮、食谱和日常聊天中的牛排表情常指食物。判断金额义要看相邻文字是否在比较成本、报价或收益。单凭这个表情无法判断交易性质或实际获利。 肉腿表情也常指肉食、餐品或作为项目符号装饰，只有处于收益数值或价差语境时才按利润解读。,chirou|dibao|emoji|feizhi|kawei|qiyuan|run|xiepin|yihaoliangdan|yitizi|yongbu|zerowidth|zhang|zhujiaofan,medium,常见
-seqiao_homophone,涩敲,,zh,,混淆与规避手法,色敲的同音替字写法；色敲指色情相关的敲诈。,该形式出现在业务清单中，不证明服务已实施或作者有意规避检测。不能仅据此断言涉及裸聊录制、合成照片、窃取通讯录、某种受害者数据或洗钱通道。与色情引流或付费成人服务不是同一个概念。,,to-verify,
+seqiao_homophone,涩敲,色敲|se敲,zh,,混淆与规避手法,色敲的同音替字写法；色敲指色情相关的敲诈。,该形式出现在业务清单中，不证明服务已实施或作者有意规避检测。不能仅据此断言涉及裸聊录制、合成照片、窃取通讯录、某种受害者数据或洗钱通道。与色情引流或付费成人服务不是同一个概念。,,to-verify,
 shaihao,筛号,,zh,,混淆与规避手法,批量预检号码状态，剔除空号、已注册号，提高后续接码或群发的有效率。有专门的筛号软件与平台承接。,,diaohao|shailao,to-verify,少见
 siwo_mixed_form,S窝,,zh,,混淆与规避手法,私我、私信我的字母与近音混写，用来邀请对方私下联系。,需结合联系、发我或服务招揽语境判读，不能把独立字母S或窝字一律映射为私信。私下联系本身不等于违规，混写也不能证明服务有问题。,,to-verify,
 taojinbi_hidden_form,桃凎芘,,zh,,混淆与规避手法,购物优惠文案中“淘金币”的混字写法，以桃、凎、芘分别替换淘、金、币。,普通植物、化学或字形讨论中的同字不能套用本义。整体串不等于单字金；这里只解释购物语境中的非标准写法，不把品牌或普通优惠机制本身当作新黑话。,,to-verify,

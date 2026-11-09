@@ -2963,6 +2963,14 @@
       "example": "5% promotional credit, capped at 30; claim only during the 28 hours from 20:00 tonight to 24:00 tomorrow",
       "source_sha256": "8fd532a7d13e8beb2f9dff78351aa25c6022378c64d51ef5e577776d21020d6f"
     },
+    "ling_coupon_form": {
+      "gloss": "Variant spelling for claiming a coupon",
+      "definition": "A character substitution for 领 (claim or receive) in coupon copy, including expressions such as 先翎.",
+      "mechanism": "Coupon amounts or coupon-entry context support reading 翎 as the action of claiming a coupon. This does not establish a new discount mechanism or verify that an offer works.",
+      "ambiguity": "The ordinary meaning of 翎 is a feather. This entry records the written correspondence in a specific coupon context; it does not classify every use of the character as slang or infer an intention to evade controls.",
+      "example_note": "The original sentence, which contains a specific product, prices and links, is omitted.",
+      "source_sha256": "3f6e3b994e563921487d73061c1e9d72bafc13212457407516ca70308a996ee8"
+    },
     "lingkuan": {
       "gloss": "Altered spellings of promotional red packets",
       "definition": "Homophonic or visually altered spellings of 红包 and 红包雨, including 虹包, 荭包, 洪包 and 包雨, with 虹笣 also observed. 虹苞 is another observed form.",
@@ -3397,6 +3405,13 @@
       "example": "100% sure processing, no elsa | frozen account open for rent (price checking only).",
       "region": "Philippine resale communities",
       "source_sha256": "1680a8d3b0d56816441d6b64478dd3b3e390166892bfd03ffc4dede0c5d991f8"
+    },
+    "nokos": {
+      "gloss": "number resource for account verification",
+      "definition": "In Indonesian account-service trading, a colloquial label for phone-number resources offered for app registration or verification-code reception, shortened from nomor kosong.",
+      "ambiguity": "This does not mean a disconnected number, automated delivery, or passwordless login. Availability for a particular app, number ownership, and service duration require separate verification. The label alone establishes neither illegality nor guaranteed code delivery.",
+      "example_note": "Specific transaction information is omitted; only the narrow meaning is retained.",
+      "source_sha256": "f5c0067b5a13a402b78454653bd9d3e71a8209b081c16b78efdf21d92a6cdd1c"
     },
     "nonvbv": {
       "gloss": "Card without 3DS verification",
@@ -4545,6 +4560,13 @@
       "region": "Brazilian payments and ride-hailing ecosystem",
       "source_sha256": "7a4596aa52fbd66db9ff90a838ec963e898b0562f719dbf712e091626801e9c6"
     },
+    "suntik_sosmed": {
+      "gloss": "social-media boosting",
+      "definition": "In Indonesian social-media service ads, a service offered to increase followers, likes, or other engagement metrics.",
+      "ambiguity": "Suntik usually means an injection. Interpret this expression only in a social-media metrics and services context. The label neither establishes whether real users or bots produce the increase nor guarantees results.",
+      "example_note": "Specific transaction information is omitted; only the narrow meaning is retained.",
+      "source_sha256": "934039f1fa705dabb1c5b4b57d5d9d2b8688fe5574951f7497249365998e5103"
+    },
     "suocang": {
       "gloss": "Artificially locking competitors' inventory",
       "definition": "Artificially locking a competing product's inventory as marketplace manipulation.",
@@ -4861,6 +4883,14 @@
       "mechanism": "A no-deposit sample reduces first-transaction trust costs. Sellers concede this benefit to secure business where contracts are absent.",
       "example": "[Consumer-finance institution], loans, mothers, insurance and three-illicit-category data; no-deposit testing, minimum test 3k",
       "source_sha256": "ca580a5d7971522110f658c16db764b5487278c972286b08211804211ee39b86"
+    },
+    "xiache_offer": {
+      "gloss": "Finishing a round of deal participation",
+      "definition": "In deal listings and resale offers, a metaphor for disposing of the coupons, gift-card balance or goods one holds, ending that round of holding or participation.",
+      "mechanism": "In a coupon or gift-card offer, it can refer to using that value on a suitable product; in a buyback quote, it can refer to goods finding a taker. The exact endpoint depends on context. The phrase alone does not prove that goods were sold, payment was made or profit was earned.",
+      "example": "没下车的抓紧 — Those who have not finished this round, act soon [deal-listing excerpt].",
+      "ambiguity": "The ordinary meaning is getting out of a vehicle, and the phrase can also broadly mean ending participation. It also occurs in normal shopping and investment discussions. This entry covers deal listings and buyback contexts only: the word does not establish illegality or make different completion stages equivalent.",
+      "source_sha256": "7bec0dbef8a6714ac9ffe3c04a58a890f90078aaba34a854aa57751fc13f9629"
     },
     "xiaka": {
       "gloss": "Removing SIMs from service",
@@ -6011,10 +6041,10 @@
     "seqiao_homophone": {
       "gloss": "Homophonic spelling of sex-related blackmail",
       "definition": "A homophonic spelling of se qiao, a shorthand term for sex-related blackmail.",
-      "mechanism": "涩 and 色 are both pronounced sè. The observed bulk-SMS advertisement lists the spelling as an accepted business category, fitting a substitution in the established shorthand. It supplies no imagery, threat, contact method, payment or settlement arrangement, so the label must not be expanded into a complete criminal workflow.",
+      "mechanism": "涩 and 色 are both pronounced sè. The observed bulk-SMS advertisement lists the spelling as an accepted business category, fitting a substitution in the established shorthand. It supplies no imagery, threat, contact method, payment or settlement arrangement, so the label must not be expanded into a complete criminal workflow. A parcel-fulfilment directory uses both 色敲 and se敲 for the same type of listing. In the latter spelling, the pinyin letters se replace 色. This mapping is based only on the directory transcription; the individual advertisements and services have not been verified.",
       "example": "Accepted categories: [other businesses], 涩敲 and merchandise sales [menu excerpt].",
       "ambiguity": "A menu label does not prove that a service occurred or that the spelling deliberately evades detection. It does not establish recorded video, fabricated images, stolen contacts, a victim-data source or a laundering channel. This is distinct from adult-content marketing or paid sexual services.",
-      "source_sha256": "3921bcadf5152a19fd8997ef152a5c983e764d414f65e3001385369a1db8227f"
+      "source_sha256": "c730c111f79d102a7c3c60ed4a0a7fe0ebeac988430f6f94536b0fe00d471505"
     },
     "iddai_loan": {
       "gloss": "Apple-account-linked phone loan",
