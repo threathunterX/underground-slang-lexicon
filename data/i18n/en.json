@@ -2865,9 +2865,9 @@
       "gloss": "Aged account with normal history",
       "definition": "A long-registered account with ordinary historical activity, considered more likely to pass controls and receive larger discounts.",
       "mechanism": "Platforms differentiate coupons and access by account profiles, making aged accounts arbitrage resources. Their contrast with new or flagged accounts affects success on the same offer.",
-      "ambiguity": "Product codes, established customers and other legitimate expressions can produce similar literal matches.",
+      "ambiguity": "Product codes, established customers and other legitimate expressions can produce similar literal matches. “养号” can also refer to the process of maintaining an account over time and building up a usage history; it is not always synonymous with an aged account. A description such as “an account-maintenance period of 1–30 days” does not by itself establish that an account was registered long ago, has passed risk controls, or can receive larger discounts. A seller’s descriptions of account status and results remain claims rather than verified facts.",
       "example": "Last year's aged account; prioritize going all in",
-      "source_sha256": "52e4a05515c442531ac51a394e27090c341b201eec3c47fa7a0588444bdf3ed9"
+      "source_sha256": "ff4aa025991bcbe215f463619c3cd55ff285c6e9f2f32516df5d9ccc8569e545"
     },
     "laras": {
       "gloss": "Borrowed or impersonated identities",
@@ -6049,10 +6049,10 @@
     "iddai_loan": {
       "gloss": "Apple-account-linked phone loan",
       "definition": "In lending advertisements, a label for a type of phone loan conditioned on linking or controlling an Apple device account.",
-      "mechanism": "In this established usage, ID points to the Apple device account rather than a generic identity-document number. The historical snapshot only lists the category in a lending-channel directory; it does not describe that advertisement’s account arrangement, checks, disbursement, collection, or device locking. Existing police material is used only to calibrate the conventional category name.",
+      "mechanism": "In this established usage, ID points to the Apple device account rather than a generic identity-document number. The historical snapshot only lists the category in a lending-channel directory; it does not describe that advertisement’s account arrangement, checks, disbursement, collection, or device locking. Existing police material is used only to calibrate the conventional category name. Service directories also use ID贷款; another directory specifies 苹果ID贷款, supporting this fuller form of the existing name. These are second-hand service listings, not evidence that an advertiser issued a loan or controlled a device.",
       "example": "Lending-service directory: ID dai [excerpt].",
       "ambiguity": "Require lending and device-account context; ID remains a generic identifier elsewhere. The label alone does not establish device control, an actual loan, a victim incident, or software capabilities. Specific arrangements and risks require their own original evidence.",
-      "source_sha256": "950ee682608431b1f5a44a9c7eba95d3416671fd1f68c73b7866a3c181111066"
+      "source_sha256": "34918a67c3c8ad5d2caeb4f6a5c636f155ee6b898be12e71016cf4649f464534"
     },
     "yangka_credit": {
       "gloss": "Credit-card cultivation",
