@@ -860,6 +860,14 @@
       "example": "Accepting USDT for third-party payment / use pay-for-a-friend",
       "source_sha256": "28e9348e0bd2d485a1b6c5de08164063f1303588c2a67be4ed8490b3638b4ff7"
     },
+    "daigua_ecom": {
+      "gloss": "Outsourced account operation",
+      "definition": "In e-commerce promotion groups, a term for having another person or a managed service keep a promotion account available and run tasks on its behalf.",
+      "mechanism": "The observed task confirmation distinguishes joining the service, restoring an expired account, and renewing the managed arrangement. Task execution also appears in the same context. The term denotes ongoing delegated operation.",
+      "ambiguity": "In other settings, 代挂 may refer to listing an item for someone, hanging something on their behalf, or keeping a game running for them. The sense here is limited to e-commerce promotion accounts. A service message does not verify account authorization, task outcomes, or eligibility for discounts.",
+      "example_note": "A promotion task confirmation uses 代挂 and 更新代挂 alongside account status and task handling. Instructions and account identifiers are omitted.",
+      "source_sha256": "612255129ddb751ba9f6e7171a7f4836fd7967dfb4913391dd2a91cc62daf78f"
+    },
     "daihuan": {
       "gloss": "Debt repayment by proxy",
       "definition": "A service repaying credit-card or consumer-credit bills, in this context using cashed-out funds to cover bills and repeatedly defer the debt.",
@@ -3406,6 +3414,14 @@
       "example": "Ordinary high-risk flows, [payment platform] limit-ignoring code crews, delayed-settlement energy-code crews; within 5k, 10k or 20k; group transfers and premium accounts; [bank] limit bypass; bank aggregation; smooth large-value channels",
       "source_sha256": "977d3ef2829e084a4359006b216ad17da86261e7004ea1a8adf2b26ff466f1e7"
     },
+    "netcrack_id": {
+      "gloss": "Access advertised as “Netflix Crack”",
+      "definition": "In Indonesian-language digital-service trade, a short label for Netflix account access advertised as “Netflix Crack.”",
+      "mechanism": "Menus use both “Netflix Crack” and the contracted “Netcrack.” The short label can distinguish items marketed as cracked access from ordinary paid subscriptions.",
+      "ambiguity": "This describes a seller’s label. It does not establish an official plan, a specific technical method, a proven compromise, account provenance, authorization, or delivery.",
+      "example_note": "The original appears alongside prices and contact information, so no example is reproduced.",
+      "source_sha256": "e85dd003662dcb37cdfb42df70ca0e42921489d1a9dcd16a498ef242fd8a40a1"
+    },
     "nfz": {
       "gloss": "Drone geofence or power unlocking",
       "definition": "Bypassing drone geofences and transmission-power limits to fly in restricted airspace or transmit beyond limits.",
@@ -4782,6 +4798,14 @@
       "ambiguity": "Uncheck means clearing a checkbox in interfaces/development, while unchecked and Vietnamese chưa check literally mean not yet checked. Neither is discriminating alone; require CCV, CCN, live or card-checker context. This is ecosystem trading vocabulary.",
       "example": "CCV NON UNCHECK.",
       "source_sha256": "79f26579829847d9a7163f8d81348e31e5fd62840591d14a722851e36fd2b7c6"
+    },
+    "upsubs_id": {
+      "gloss": "Channel subscriber boosting",
+      "definition": "A short service label in Indonesian-language social-service menus for increasing a channel’s subscriber count.",
+      "mechanism": "The source pairs upsubs with ch (“channel”). Other menus distinguish channel subscriber boosting from group membership, views, and reactions.",
+      "ambiguity": "This is not a paid subscription upgrade or a generic label for all follower growth. The wording does not establish subscriber authenticity, source, or retention.",
+      "example_note": "The original appears alongside prices and contact information, so no example is reproduced.",
+      "source_sha256": "6c3903a7d69d859ade4ddd279506d474b38d499e5b123bc721ad83f85f1642da"
     },
     "ushang": {
       "gloss": "Stablecoin-to-fiat exchange dealer",
