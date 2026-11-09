@@ -2680,6 +2680,15 @@
       "ambiguity": "Positioning is common in e-commerce rankings and unrelated. The time-window interpretation in this entry has not been directly confirmed by an example and remains to be verified.",
       "source_sha256": "f472e12f5bd7c6ecf64656661897878e7976c246fec513da543cfaf130662e16"
     },
+    "kebsos": {
+      "gloss": "Social-media engagement service category",
+      "definition": "Trade shorthand in Indonesian service menus for a category of social-media engagement services or its ordering channel.",
+      "mechanism": "One menu calls its ordering channel Kebsos. The same text lists follower and like services and uses suntik sosmed for boosting engagement. Web Kebsos also appears as a label for a related web offering.",
+      "ambiguity": "The services covered depend on the menu. The sources do not spell out the shorthand. The label alone does not establish the site’s functions, how a seller delivers a service or whether it works.",
+      "example": "Bot Order Kebsos",
+      "example_note": "The ordering label is retained with account and contact details removed.",
+      "source_sha256": "8abe392a409045f7cba4f6c897ddccbf175cb67126ceab4db9a1430ac2c4fe45"
+    },
     "kegongsi": {
       "gloss": "Shell company for credit or transfers",
       "definition": "An entity without staff, premises or genuine operations, used to package business credentials and turnover for corporate loans or fund routing.",
@@ -3435,6 +3444,14 @@
       "definition": "Fiction aimed at female readers, including romance, pure-love stories and time-travel fiction.",
       "example_note": "Visible examples contain real identifiers such as accounts, order numbers or business names and become incoherent after redaction, so no example is included.",
       "source_sha256": "315fe35417d5cc973d3ecd0a493ce156c5b7d0e1a8345e7be2bd6339e889b9e5"
+    },
+    "one_profile_one_user": {
+      "gloss": "One profile, one user",
+      "definition": "Shorthand in Indonesian subscription resale listings for a tier with one user assigned to one viewing profile.",
+      "mechanism": "The listing expands 1P1U as 1 profil 1 user and 1P2U as 1 profil 2 user. P denotes a viewing profile and U denotes a user. The two tiers allow different numbers of users per profile.",
+      "ambiguity": "The labels describe quotas advertised by a seller. Simultaneous viewing, device limits and platform authorization depend on separately stated rules.",
+      "example_note": "The source spells out both tiers as 1 profil 1 user and 1 profil 2 user. Prices and ordering details are omitted.",
+      "source_sha256": "e90c1609adb35327f15160cfca34c9678f634278c05e1cff97a0ba321f8ec0a2"
     },
     "orderanfiktif": {
       "gloss": "Fictitious order",
