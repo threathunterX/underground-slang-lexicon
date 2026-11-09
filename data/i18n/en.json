@@ -3035,9 +3035,9 @@
       "gloss": "Resale liquidity or turnover speed",
       "definition": "How quickly advertised goods can be sold to buyers and converted back into cash; fast flow means they are bought soon after arrival.",
       "mechanism": "A liquidity label listed after acquisition cost, market price and profit. Colors or configurations of the same model can sell at different speeds. Next-day arrival and fast flow combine delivery speed with resale speed, indicating a short cash cycle. Like instant sale, it describes sale speed, but on a variable rather than extreme scale.",
-      "ambiguity": "Normally fluid flow or hydrological velocity, also used in bandwidth and livestream traffic. Require acquisition price, market price and resale context.",
+      "ambiguity": "Normally fluid flow or hydrological velocity, also used in bandwidth and livestream traffic. The resale sense requires acquisition price, market quotes and buyback context. 流苏 normally means a tassel; in such quotes it can be a homophonic spelling of 流速. The form alone does not turn a description of decorative tassels into resale jargon or establish an intent to evade detection.",
       "example": "Tablet market price 2300, fast turnover | Prefer red; other colors sell slowly.",
-      "source_sha256": "32ce0532de14cd0b1fb46db3be14ac0564846c1fcf9478506bef56acae6fa400"
+      "source_sha256": "55ea377efce485e26929021fb606ed8c695d523377e7d1d960d9f6a40356d9f2"
     },
     "loginnovo": {
       "gloss": "New account or login",
@@ -3257,11 +3257,11 @@
     },
     "miaomai": {
       "gloss": "Instant resale",
-      "definition": "How quickly goods can be sold to a buyback buyer; instant sale means they are taken as soon as listed.",
+      "definition": "A way of saying that goods can be sold quickly in a buyback or resale market. 秒卖 and 秒出 emphasize ease of resale rather than guaranteeing an actual sale time.",
       "mechanism": "Together with net cost and market quote, sale speed informs profit, liquidity and risk. It directly determines capital turnover.",
-      "ambiguity": "Legitimate secondhand sellers also describe easy sales this way. Require profit calculations combining net cost and market quotes.",
+      "ambiguity": "Legitimate secondhand sellers also use 秒卖 and 秒出 to describe easy sales; neither implies an illegal transaction. Interpret them alongside net cost, market quotes and the goods being sold. Phrases about instantly issuing an order, generating an image or sending a payment concern production or payment speed and are outside this resale sense. Advertising claims about speed do not prove a completed sale or fulfillment.",
       "example": "Net cost 286; buyer offers 389; sells within minutes",
-      "source_sha256": "615d596de96d8d65fba47aa13d728caf730af0113e6b4737a0f3236f116dc3fa"
+      "source_sha256": "2bd09e45242f0994878965e4fed8a55455a9ca503811186abca0cbe8deec7656"
     },
     "miaopi": {
       "gloss": "Instant loan-approval pitch",
