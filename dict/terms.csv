@@ -285,6 +285,7 @@ mesclo,Mesclo,Mesclado,pt,巴西外卖与网约车生态,身份与认证绕过,�
 mianbaka,免拔卡,免拔卡刷|免换卡,zh,,身份与认证绕过,无需更换 SIM 卡即可访问按地区限制的境外应用。,,bangka|chengpinhao|cunzhenka|ercika|fakawang|fangka|geye|guitaika|jiaka|liuka|mianfeimailei|mianping|modapk|qianfen|shangka|shebeizhiwen|shika|shikaxuka|socks5|wanfen|xiaka|xieyihao|xuka|yaliaoka|yuanshengxiaodian|yunzhuanka|yuyinka|zhibohao,high,少见
 mishudizhi,秘书地址,,zh,,身份与认证绕过,公司注册代理（公司秘书）提供的挂靠地址，用于批量注册公司主体。,公司秘书服务的正常业务术语。,batiefr|quantiziliao,to-verify,少见
 naiyonghao,耐用号,,zh,,身份与认证绕过,能长期使用不易被封的账号。卖点建立在注册年限长、无违规记录之上，按「年号」计价，常与老白号、实名号一起出售。,,0weigui|beianhao|ganglao|guangdian|haiwaihao|jiancexinlao|jingyang|lanbiao|laobai|lengremenzhanghao|mannian|manyue|qihao|qishou|ruwang|sanrenhao|shiminka|shoucuo|wushiip|yimazhideng|youxiangzhideng|zhideng|zhidengxieyiapi|ziti,to-verify,常见
+netcrack_id,Netcrack,,id,,身份与认证绕过,印尼语数字服务交易中，对被广告称为「Netflix Crack」的 Netflix 账号访问商品的简称。,仅描述广告用语。不等于官方会员方案、某种固定技术手段或已证实的账号失陷；不能由词名推断账号来源、卖方能力、授权或实际交付。,,to-verify,
 nokos,nokos,,id,,身份与认证绕过,印尼语账号服务交易中，对供应用注册或验证码接收使用的号码资源的俗称，缩自nomor kosong。,不等于停机号码、自动发货或免密登录；具体应用是否可用、号码归属和服务期限须另行核实，不能由词头认定违法或保证验证码送达。,,to-verify,
 otp,OTP,2FA|验证码绕过,zh,,身份与认证绕过,一次性动态口令；在黑产语境中指针对该口令的截取、诱骗与绕过手法。,"OTP、2FA 在安全技术与产品文档中是标准术语，正规的身份验证讨论占绝大多数；风险信号在于与""拦截""""转发""""面板""等获取手段同现，而非该词本身。",106tuozhanma|bomber|daidiao|daishoufa|diaoyu|duijiema|duxiangfujie|fama|gaohuima|hongzhaji|huimalv|jiechi|jiema|kuozhanma|laimalv2|maochi|pingzheng|quanma|smmpanel|yanzhenghao|yihaoyilianjie|yikasanma|yikayilianjie|yukoufei|yuyinma,high,常见
 otrisovka_ru,отрисовка,,ru,,身份与认证绕过,俄语证件交易中的行话，指制作仿造证件图像的服务，也可指制成的证件图像。,在设计、绘图和软件显示中，отрисовка 也指普通绘制或渲染。须结合仿造证件图像的交易上下文，不能把正常设计、图像修复或证件扫描统称为造假。该词也不等于可编辑模板本身或代办核验的全部流程。,,to-verify,少见
@@ -521,6 +522,7 @@ coudantui,凑完退,凑单退|凑1 凑完退|凑退|退凑,zh,,电商与营销�
 cupim,Cupim,,pt,巴西外卖与网约车生态,电商与营销套利,专指专门薅取平台营销补贴的羊毛群体，如专属优惠券套利群。中文圈对应说法：白蚁、专业薅羊毛者。,,50on|comerdegraca|drop|drop2|esquema|esquemalindo|golpe|haoyangmao|huashu|jintuikuan|mandacarrinhoedrop|pv|trampar|trampo|tropa,to-verify,少见
 daequan,大额券,神券|店铺大额券|内部优惠券,zh,,电商与营销套利,面额显著高于常规的优惠券，是套利利润的主要来源。,商家正常的大额满减促销同样使用该词。,chaobu|coudantui|dafu|dangkou|dashuangwai|dashuju|daxiaoche|dianpuruhui|fangshui|gouwujin|guobu|haoche|haoyangmao|huangniu|juanyu|lamang|lijianjin|lijin|lingkuan|lingwumenkan|loot|loudong|maoliao|miaomai|rukouzhiyin|songdingjin|weikuanbanjia|xiaofeiquan|xingqing,high,常见
 dafu,大佛,,zh,,电商与营销套利,黑产维权/退款后续业务中的高级操作者,,daequan|dashuangwai|dashuju|datouzhao|daxiaoche,to-verify,少见
+daigua_ecom,代挂,,zh,,电商与营销套利,电商优惠活动中，委托他人或托管服务保持活动账号可用并代跑任务的说法。,在其他场景可指代挂商品、代别人悬挂物件或游戏代挂机。这里只解释电商活动账号语境。服务回执不能确认账号授权、实际任务成效或能否获得优惠。,,to-verify,
 daiweiquan,代理维权,代理投诉|费用减免|监管投诉施压,zh,,电商与营销套利,以服务形式代人向企业与监管部门投诉，目标是获得费用减免或赔付。,**这是最需要谨慎对待的一类。**语料中绝大多数相关文本是消费者的真实投诉——办理时未告知违约金、改套餐困难、自动续费扣款等，诉求正当。这些法定要件措辞本身绝不能作为风险信号使用；只有在出现按件收费、批量代办、话术模板售卖等特征时，才构成代理维权产业。,daibaobei|daifapinglun|daishou|daix|esuopei|fancuishou|hongzhaji|jintuikuan|liuping|yipeishi,medium,较常见
 dajin_virtual_rewards,打金,,zh,,电商与营销套利,虚拟奖励、任务平台或游戏语境中，指反复完成活动以获取金币等奖励或可交易资源，并以此谋取收益。,游戏中也常用打金指获取虚拟货币，实物金属加工亦可出现同形字。具体任务、奖励和规则随平台而异，不能把所有打金等同作弊或保证盈利。 应结合具体语境区分观看广告取奖励与游戏资源生产出售；本文仅支持行业用法，不验证获利承诺。,,to-verify,少见
 dangkou,档口,回收档口,zh,,电商与营销套利,线下批发摊位或回收店面，是套利所得商品变现的实体节点。,"""档口""是批发市场与餐饮业的通用词，正常商业讨论极多。",daequan|gouwujin|haoyangmao|huangniu|huishou|miaomai|xiaoche|xingqing,high,少见
@@ -718,6 +720,7 @@ smmpanel,panel,SMM panel|SMS panel|OTP panel,en,,流量与引流,自助下单面
 suntik_sosmed,suntik sosmed,,id,,流量与引流,印尼语社媒服务广告中，指为账号或内容增加关注、点赞等互动指标的服务。,suntik通常指注射；此处须与社媒指标和服务语境结合理解。称谓本身不证明增量来自真实用户或机器人，也不保证效果。,,to-verify,
 tiaopinglun,条评论,按条计价评论|评论单,zh,,流量与引流,按条计价出售的评论发布服务，常标注单价与平台。,「条评论」在正常的电商运营讨论里极常见（「一个有2万条评论的链接」）。本义是按条计价出售的评论发布服务，必须与单价、平台名共现才成立。,bocai|budan|chadan|followers|liuping|setui|shuijun|yinliu|zire,high,较常见
 toug,投顾,荐股|股票大区,zh,,流量与引流,本指投资顾问；在黑灰产语境中指以荐股为名的诱导与诈骗环节。,持牌投顾与财经内容属正常业务，是高误报词。,fencheng|fenzhi|gufen|huashu|jiucai|neimuliao|pankou|sanwang|shazhupan|yinliu|zhenrenjingliao|zhuaqu|zijinpan,medium,常见
+upsubs_id,upsubs,,id,,流量与引流,印尼语社交服务目录中，为频道增加订阅者的服务简称。,不等于升级付费订阅，也不泛指任何涨粉。原文不能证明订阅者是否真实、来自何处或是否能留存。,,to-verify,
 wuhen_unblock,无痕,,zh,,流量与引流,微博用户交流中，对先拉黑某用户、再解除屏蔽这一组操作的称呼。,隐私浏览、清洁无痕、无痕执照等是不同含义。该称呼不保证匿名、删除日志或免受风控，也不能由词语推定有规避平台规则的目的。,shanghao_account|shuang_unfollow,to-verify,少见
 wurenzhibo,无人直播,无人值守直播|挂机直播,zh,,流量与引流,无真人出镜、用循环素材或自动化程序维持的直播间。,没有真人主播出镜也可能是正常商品展示、实时商品镜头或获授权的虚拟形象等形式，自动回复亦不必然用于欺骗。不能仅凭“无人直播”、循环素材或降低人力成本就认定赌博推广、侵权、平台默许或违规；需核对内容、身份呈现、授权、引流去向和适用平台规则。材料中的新闻转述不构成对某平台当前开放范围或许可的独立核实；“不封号”等广告保证也不证明合规。,chengpinhao|daiyunying|followers|qushuiyin|wuxuyanjing|yinliu,to-verify,较常见
 xiaoyanjing_views,小眼睛,,zh,,流量与引流,小红书内容运营口语中，对内容阅读量或浏览量指标的称呼。,人体小眼睛、昵称和其他平台的眼睛图标也可能出现同形词。应结合小红书、笔记、阅读或浏览指标判断。正常内容经营也使用这一称呼；词形本身不证明刷量、虚假互动或违规营销。,,to-verify,

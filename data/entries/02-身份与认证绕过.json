@@ -5368,5 +5368,17 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "2026-11-09"
+ },
+ {
+  "id": "netcrack_id",
+  "term": "Netcrack",
+  "lang": "id",
+  "category": "身份与认证绕过",
+  "confidence": "to-verify",
+  "definition": "印尼语数字服务交易中，对被广告称为「Netflix Crack」的 Netflix 账号访问商品的简称。",
+  "mechanism": "同一类菜单使用完整的「Netflix Crack」及合写的「Netcrack」。后者也可出现在不同账号访问商品的条目中，用来区分卖方标为 crack 的品类和普通付费会员。",
+  "ambiguity": "仅描述广告用语。不等于官方会员方案、某种固定技术手段或已证实的账号失陷；不能由词名推断账号来源、卖方能力、授权或实际交付。",
+  "example_note": "原文与报价、联络信息混排，省略示例。",
+  "first_seen": "2026-11-09"
  }
 ]
