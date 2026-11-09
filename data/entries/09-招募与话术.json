@@ -442,5 +442,19 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "frequency": "少见"
+ },
+ {
+  "id": "chunlv",
+  "term": "纯绿",
+  "aka": [],
+  "lang": "zh",
+  "category": "招募与话术",
+  "definition": "招募广告中用来把项目宣传为没有风险或风险很低的隐晦说法。",
+  "mechanism": "广告会把“纯绿”与“无风险”并列，也会称某类招募为“纯绿项目”。它表达发布者的安全性宣传。",
+  "ambiguity": "此处不是对项目作出的实际风险评估。颜色、绿色环保、合规标识等正常语境另解；仅凭这个标签无法确认招募是否合法或交易安全。",
+  "example": "招募目录里的项目标签：“纯绿无风险”。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "2026-11-09"
  }
 ]
