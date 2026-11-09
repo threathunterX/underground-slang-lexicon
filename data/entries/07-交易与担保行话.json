@@ -1289,5 +1289,32 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "famhead_en",
+  "term": "famhead",
+  "aka": [],
+  "category": "交易与担保行话",
+  "lang": "en",
+  "definition": "订阅转售中指家庭订阅主账号的档位称呼，与受邀加入的成员名额相区别。",
+  "mechanism": "价目把主账号角色与个人订阅、成员名额等分别报价；此称谓解释交付对象，不证明卖方实际拥有控制权或能够持续履约。",
+  "ambiguity": "family head在日常英语中可指一家之主；此处仅解释订阅账号交易义。具体权限、成员人数与交付方式须看平台及交易条款，不能由这个标签推定。",
+  "example": "famhead 1 bulan",
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "xieyiqiu",
+  "term": "协议球",
+  "aka": [],
+  "category": "交易与担保行话",
+  "lang": "zh",
+  "definition": "卖料广告中对所谓事先约定赛果的球赛及其内幕投注信息的称呼。",
+  "mechanism": "卖方以掌握比赛内幕为卖点，把这个球赛称谓用于投注信息或推荐。这里记录的是广告中的称呼，不说明比赛确实被操纵、消息真实或跟注能够获利。",
+  "example": "各大联赛协议球，一手内幕消息〔广告用语节选〕",
+  "ambiguity": "体育新闻、纪律规则和反假球讨论中也会使用这个称谓，不属于地下圈专有。需区分对协议或操纵比赛的讨论、卖方的内幕宣称与已查实的事实；泛称内幕料不必都涉及事先约定赛果。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
