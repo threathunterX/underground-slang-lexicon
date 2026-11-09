@@ -2466,9 +2466,9 @@
       "gloss": "Rented-number SMS verification",
       "definition": "Renting another person's phone number through a platform to receive SMS verification codes for bulk registration or verification.",
       "mechanism": "An initial stage in bulk account production: card sellers supply numbers, a code platform distributes access, and downstream clients obtain codes per message. Quotes often specify unbanning, physical SIMs or country.",
-      "ambiguity": "Developers testing SMS channels can use similar services; assess whether the offer targets bulk registration.",
+      "ambiguity": "Developers testing SMS channels can use similar services; assess whether the offer targets bulk registration. The spelling 码接 also occurs alongside 卡接 in advertisements soliciting funds-related business. Such text does not describe the use of SMS verification codes, so the spelling alone does not establish that SMS-code reception is intended; the specific business meaning requires further contextual review.",
       "example": "SMS verification-code platform / Physical SIMs, code-based registration, unbanning.",
-      "source_sha256": "3b249e3c6c8afc7761842922bbacfa3039c0aa0e45f080d8796851b34b10d9a1"
+      "source_sha256": "b6607fc50dbe4fe68ca15fb37ead79ce14364e3dfcee32ecb98638bd02524d33"
     },
     "jiesuanka": {
       "gloss": "Cash-out receiving account",
@@ -5795,11 +5795,11 @@
     },
     "zouyu": {
       "gloss": "Trading through a resale platform",
-      "definition": "Completing a trade through a secondhand marketplace, with y abbreviating the Chinese fish word in its name.",
-      "mechanism": "An escrow option in buying channels: supporting y means buyers can use a resale platform's protected transaction and delivery process, reducing advance-payment risk.",
-      "ambiguity": "The literal string has no ordinary meaning. With buying or trading context it has relatively high discriminatory value.",
-      "example": "Buying group receives goods; resale-platform transactions supported.",
-      "source_sha256": "9c19c9695b1c5c6eb0596184e0162a88a13c044d3c0a5b134a366b180fc396c2"
+      "definition": "Completing a trade through the secondhand marketplace Xianyu (闲鱼), with y abbreviating 鱼, the Chinese word for fish in its name.",
+      "mechanism": "An escrow option in buyback channels: “supports trading through y” promises that buyers can use a secondhand platform’s protected transaction and receipt process to reduce advance-payment risk.",
+      "example": "A buyback group receives goods and supports transactions through a resale platform.",
+      "ambiguity": "Legitimate secondhand trades and fraud-prevention reminders also use these expressions. The wording alone does not establish illegality or that a platform guarantee will be honored. 走咸鱼 is a homophonic spelling of 走闲鱼 and must be interpreted in a trading, payment or receipt-confirmation context. References to salted fish as food, animals or a disengaged attitude to life do not have this sense.",
+      "source_sha256": "ff94e317b0f3bc9f65dbb4ab167e998cd6e9f136d6cdc9010d2f16b04343db22"
     },
     "zulinji": {
       "gloss": "Device from a rental platform",
