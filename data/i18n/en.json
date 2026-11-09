@@ -1401,6 +1401,14 @@
       "example": "Pure gambling/card-game balance withdrawals; releasing volume.",
       "source_sha256": "3ed31b18b3a4d6d95e102a39e3a54a3b0924c6aadb12889b670ef04b6dcb34e4"
     },
+    "fangliao": {
+      "gloss": "supply order-payment resources",
+      "definition": "A phrase used in recruitment ads for settlement through physical goods when the source side supplies the payment resources for an order to be handled.",
+      "mechanism": "The ads distinguish supplying the payment resources from receiving and handling the goods. The term itself does not specify the origin or form of the resources.",
+      "ambiguity": "This use differs from adding raw ingredients or releasing information online. The entry is limited to recruitment for settlement through physical goods and does not establish the nature of the funds or whether any transaction took place.",
+      "example_note": "The source example is omitted because it contains solicitation and identifying details.",
+      "source_sha256": "8c33104ce026eb38de715c27f28d4246bd9d68e532f541696b4cb29033fe30bf"
+    },
     "fangshui": {
       "gloss": "Temporary easing of platform controls",
       "definition": "A platform temporarily relaxes controls or increases subsidies, allowing previously restricted activity to succeed.",
@@ -2628,6 +2636,14 @@
       "example": "Card-opening gifts bought back per item; stable market prices.",
       "source_sha256": "f8c879c5dbbe611c39c71d18c9c92b41546d846f274db961cdaadaf03bf32a34"
     },
+    "kajie": {
+      "gloss": "bank-card-based receipt channel",
+      "definition": "Shorthand in recruitment ads for receiving funds through bank cards or their associated bank accounts.",
+      "mechanism": "Ads may list this channel alongside receipt by QR code. Settlement in stablecoins is described separately and is not implied by this term.",
+      "ambiguity": "The entry covers recruitment to receive funds and excludes uses referring to a SIM receiving SMS messages. The ads do not verify card types, procedures, or actual capabilities.",
+      "example_note": "The source example is omitted because it contains solicitation and identifying details.",
+      "source_sha256": "9694cc2b0e885192674f1420fae9ff97f22629b55bf22fb0d71924427383a372"
+    },
     "kakou": {
       "gloss": "Card-not-present debit channel",
       "definition": "Card-not-present charging channels involving bank cards and [card network].",
@@ -2908,6 +2924,14 @@
       "ambiguity": "Ordinary terms for raw-material or fabric suppliers can contain the same characters.",
       "example": "Firsthand data suppliers preferred | Firsthand data supplier for all industries.",
       "source_sha256": "5d3900f725c372553762261a1ffda714e7b191a2e8502d4a0b134e09d2e330a3"
+    },
+    "liaozhu": {
+      "gloss": "source-side supplier of funds or business",
+      "definition": "The party that supplies funds or business to be handled by an operator in ads for cash handover or payment channels.",
+      "mechanism": "The label separates the party supplying the business from the party receiving it or carrying out delivery.",
+      "ambiguity": "The supplied material is not necessarily leaked data, and the supplier need not be the registered account owner. The term does not establish direct sourcing, the nature of funds, or anyone’s actual identity.",
+      "example_note": "The source example is omitted because it contains solicitation and identifying details.",
+      "source_sha256": "4e1538f5fa86c2fef79eab41152c2e3098c2b1116757f03a743f9256b47dc67c"
     },
     "liaoziduiwei": {
       "gloss": "Data matching buyer requirements",
@@ -6331,6 +6355,7 @@
   },
   "families": {
     "水": "The same character has several senses: an exploitable allowance as a noun, relaxed restrictions in 放水, a watermark in 去水印, and an intermediary thank-you payment in 茶水.",
-    "卡": "Account and card resources differentiated by tier, location and risk-control status; in records-lookup advertisements, 开卡 also names a bank-account-records query service."
+    "卡": "Account and card resources differentiated by tier, location and risk-control status; in records-lookup advertisements, 开卡 also names a bank-account-records query service.",
+    "料": "Data and credentials in some uses, and resources supplied for a funds-handling transaction in others. The exact meaning depends on the form and context."
   }
 }
