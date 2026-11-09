@@ -1583,5 +1583,16 @@
   "confidence": "to-verify",
   "first_seen": "2026-11-09",
   "example": "Bot Order Kebsos"
+ },
+ {
+  "id": "sefen",
+  "term": "色粉",
+  "lang": "zh",
+  "category": "流量与引流",
+  "confidence": "to-verify",
+  "definition": "引流招募中，对通过成人内容渠道聚集或招募的目标受众流量的称呼。",
+  "mechanism": "招募文案把这类受众与其他来源的线索分开称呼，所见用法与成人内容直播等引流语境相邻。",
+  "ambiguity": "「色粉」也可指有色粉末。只有在收粉、出粉或相关引流语境下才按本义理解。广告用语无法证实受众个人偏好、资料交付、交易完成或转化结果。",
+  "example": "引流招募文案：「色粉大量收……色播……」"
  }
 ]

@@ -3994,6 +3994,14 @@
       "example": "Overnight data; minimum volume 1000; covers most platforms. QR-scan applications plus some post-loan data, or online applications plus some post-loan data; actual post-loan availability varies by platform.",
       "source_sha256": "e63032631daaddeb818a97e8a4518191071c9901e57179066362fc577e0bdcfe"
     },
+    "sefen": {
+      "gloss": "Audience leads from adult-content traffic",
+      "definition": "In lead-generation recruitment, a label for target audience traffic gathered or recruited through adult-content channels.",
+      "mechanism": "Recruitment ads label this audience separately from leads from other sources. The observed usage appears alongside contexts such as traffic generation through adult-content streams.",
+      "ambiguity": "色粉 can also mean colored powder. Use the lead-generation sense only in contexts involving the acquisition or supply of audience leads or similar activity. Advertisement wording does not verify personal preferences, delivery of data, completed transactions, or conversion outcomes.",
+      "example": "Lead recruitment advertisement: “Buying 色粉 in volume … adult-content streaming …” [excerpt].",
+      "source_sha256": "7edca626c324ffd7d216e3e59d63c2ac24b2c458a9eff6dc963d6dfda6a60e43"
+    },
     "selfieverif": {
       "gloss": "Identity-document selfie verification service",
       "definition": "Verification using a selfie while holding an identity document; in black-market trade, materials or proxy services prepared to pass that step.",
