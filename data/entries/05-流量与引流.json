@@ -1569,5 +1569,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "term": "kebsos",
+  "category": "流量与引流",
+  "definition": "印尼语社媒服务菜单中，用来标记互动服务类别或其订购入口的行话。",
+  "mechanism": "有菜单将 Kebsos 用作订购入口名称，同一正文列出关注和点赞服务，并用 suntik sosmed 指增加互动指标。也可见 Web Kebsos，用于称呼相关网页产品。",
+  "ambiguity": "具体覆盖哪些项目以菜单所列为准。原文没有展开拼写，单凭标签无法判断网页的功能、供应商的交付方式或服务是否有效。",
+  "related": [],
+  "example_note": "保留服务入口的文字标签，省略账号和联络方式。",
+  "id": "kebsos",
+  "lang": "id",
+  "confidence": "to-verify",
+  "first_seen": "2026-11-09",
+  "example": "Bot Order Kebsos"
  }
 ]

@@ -1316,5 +1316,18 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "term": "1P1U",
+  "category": "交易与担保行话",
+  "definition": "印尼语订阅转售广告中，指一个用户对应一个观看档案的档位速记。",
+  "mechanism": "原文将 1P1U 展开为 1 profil 1 user，并将 1P2U 展开为 1 profil 2 user。两种写法以 P 表示观看档案，以 U 表示用户，同一档案对应的用户数不同。",
+  "ambiguity": "档位描述的是卖家所列的配额。是否可同时观看、能用几台设备以及平台是否授权，取决于另行说明的规则。",
+  "related": [],
+  "example_note": "原文分别用 1 profil 1 user 和 1 profil 2 user 解码两个档位。省略价格与订购信息。",
+  "id": "one_profile_one_user",
+  "lang": "id",
+  "confidence": "to-verify",
+  "first_seen": "2026-11-09"
  }
 ]
