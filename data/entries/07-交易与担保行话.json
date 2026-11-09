@@ -1273,5 +1273,21 @@
   "confidence": "to-verify",
   "related": [],
   "first_seen": "v0.4"
+ },
+ {
+  "id": "reps_en",
+  "term": "reps",
+  "aka": [],
+  "category": "交易与担保行话",
+  "lang": "en",
+  "definition": "服饰转售语境中，对仿制品牌商品的行话称呼，来自 replicas 的缩写。",
+  "mechanism": "把商品类别省称为 reps，用来与品牌正品区分。所见讨论把 fake reps 与正品零售价相连；这一用法说明说话者如何称呼商品，不证明某件商品的真伪或某笔交易已经发生。",
+  "example": "selling reps",
+  "example_note": "保留原文中的短语，去除发言者信息；原帖是转售讨论，未核验具体商品。",
+  "ambiguity": "reps 也可指 representatives（代表、客服人员）或 repetitions（重复次数）。复刻、复制本身还可用于正规授权商品；须有仿制品牌商品与正品对照的上下文，不能只凭该词判定售假。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
