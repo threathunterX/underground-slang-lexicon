@@ -3406,6 +3406,15 @@
       "example": "OTP PANEL",
       "source_sha256": "6f39545a221ac95d24ddcea6f465bbfa153d597db50cb9a1af0d0848e95e3ba0"
     },
+    "otrisovka_ru": {
+      "gloss": "Document-image fabrication",
+      "definition": "In Russian document-trading slang, the service of creating fabricated identity-document images, or the resulting images.",
+      "mechanism": "The ordinary word for drawing becomes a name for a fabricated-document service and its products. The original uses both “отрисовка of documents” and the plural alone for images submitted for verification. The term does not guarantee passing verification; an advertisement does not establish that the service works or that a document is authentic.",
+      "example": "Document-image fabrication",
+      "example_note": "The original phrase mixes similar-looking letters and corresponds to the standard spelling отрисовка документов. Only the phrase is retained; branding and contact information have been removed.",
+      "ambiguity": "In design, illustration and software display, отрисовка can mean ordinary drawing or rendering. Require the context of trading fabricated document images; ordinary design, image restoration and document scanning are not inherently forgery. The term is also distinct from an editable template itself or the entire process of outsourced verification.",
+      "source_sha256": "231d3dff12b68065c5abdb91f9254054b849377325bda373cdeb95f998ad651c"
+    },
     "pankou": {
       "gloss": "Gambling betting operation",
       "definition": "The betting side of a gambling platform, or the entity operating it.",
@@ -3781,6 +3790,15 @@
       "definition": "A record-lookup efficiency claim: buyers submit the requested information and receive results quickly. The person may also mean an insider.",
       "example": "Nationwide medical-insurance and social-security contributions, employer and payment records available; good panel, instant service all day, year-round; instant when online; 150r record-lookup support",
       "source_sha256": "e97061c71f47e603f6ccc791d74f90536bce42e5f90a5431ce5307ac737feb0d"
+    },
+    "reps_en": {
+      "gloss": "Replica goods",
+      "definition": "In clothing-resale contexts, slang for imitation branded goods, shortened from replicas.",
+      "mechanism": "The product category is shortened to reps to distinguish it from authentic branded goods. The observed discussion connects fake reps with retail prices. This shows how a speaker refers to the goods; it does not establish the authenticity of a particular item or that a transaction occurred.",
+      "example": "selling reps",
+      "example_note": "A short phrase from the original is retained with speaker information removed. The source is a resale discussion; the particular goods were not verified.",
+      "ambiguity": "Reps can also mean representatives, including customer-service staff, or repetitions. Replica terminology can also describe officially licensed products. Require context contrasting imitation branded goods with authentic ones; the word alone does not establish counterfeit selling.",
+      "source_sha256": "e84556112eb8599164acfa3603b93529fb583a27216a151f96de91338db76ceb"
     },
     "rijie": {
       "gloss": "No daily settlement cut-off",
@@ -5003,10 +5021,10 @@
     "xingqing": {
       "gloss": "Current buyback market price",
       "definition": "A product's current purchase quote in the resale market, the other price used to assess an arbitrage margin.",
-      "mechanism": "Buyback traders update quotes daily, and participants choose order volume accordingly. Prices vary by model, color and batch. Forwarding groups may substitute homophones to evade keyword detection. The purchase price and the market reference price often appear side by side. After a purchase price, ↓ or ⬇️ can stand for 下单 (place an order). 人人可⬇️ means anyone can place an order. A ↔ after the market figure can stand for 左右 (approximately). The rest of the quote indicates whether a maximum purchase price applies. The difference between the two quoted prices is only an estimated spread. Some electronics posts shorten a market quote in the thousands of yuan to its first two digits. 行情46出头 can mean a little over 4,600 yuan, and 行情28多 a little over 2,800 yuan. Check the order price, the stated spread or another price written out in the same post to establish the scale. Both 出头 and 多 mean “a little over” here. Neither expression alone tells readers how many digits are missing.",
+      "mechanism": "Buyback traders update quotes daily, and participants choose order volume accordingly. Prices vary by model, color and batch. Forwarding groups may substitute homophones to evade keyword detection. The purchase price and the market reference price often appear side by side. After a purchase price, ↓ or ⬇️ can stand for 下单 (place an order). 人人可⬇️ means anyone can place an order. A ↔ after the market figure can stand for 左右 (approximately). The rest of the quote indicates whether a maximum purchase price applies. The difference between the two quoted prices is only an estimated spread. Some electronics posts shorten a market quote in the thousands of yuan to its first two digits. 行情46出头 can mean a little over 4,600 yuan, and 行情28多 a little over 2,800 yuan. Check the order price, the stated spread or another price written out in the same post to establish the scale. Both 出头 and 多 mean “a little over” here. Neither expression alone tells readers how many digits are missing. 航情 is another observed spelling, replacing 行 with the homophone 航. The same price notice may use 行情 first and 航情 later for the product quote. This spelling does not itself establish an intention to evade detection or guarantee a stable price.",
       "ambiguity": "A standard term for market conditions or prices in finance, ordinary commerce and resale, not evidence of arbitrage or misconduct. The existing description as a current buyback price and its price-difference calculation has limits: a quoted market price may instead be the seller’s reference selling price, with settlement based on the price at arrival and additional deductions. Check whose quote it is, its effective date, fees and settlement rules. A posted quote is neither a guaranteed buyback price nor proof that the difference from purchase cost is realized net profit.",
       "example": "Current market quote / Reference market price",
-      "source_sha256": "8ec57030b2b0b3655e9c6c9302f0bbf5ef95b28b9cba6df0f3d408e831f325ee"
+      "source_sha256": "4bf9b1de86dbc260330b606abb0499111ee1a753c41da97d7c156b06d28c5352"
     },
     "xueji": {
       "gloss": "Education and employer records",
@@ -6301,6 +6319,14 @@
       "ambiguity": "In ordinary usage, the wording may also describe a fraudulent return, a refund that has not arrived, or returning counterfeit goods. Those uses do not automatically have the meaning given here. Context about a retention cash reward or additional savings is required; the term alone establishes neither fraud nor a realized profit.",
       "example_note": "The observed examples include product details, links and specific promotional parameters, so no procedural example is provided.",
       "source_sha256": "fed8afbd301a64f0da1d6c678c528d6a9f89790a013c92b91c3d1d21d3a2ae0f"
+    },
+    "zuoye": {
+      "gloss": "Ready-to-follow shopping deal plan",
+      "definition": "In communities sharing shopping deals, a prepared purchase combination or savings plan that others can follow.",
+      "mechanism": "A plan may combine product choices, quantities, stackable discounts and an estimated final price. 参考作业 (a plan to use as a reference) and 老作业 (an existing plan) refer to combinations and steps that readers can reuse; they do not guarantee that another shopper will obtain the same price.",
+      "ambiguity": "This does not refer to school exercises, occupational operations or ordinary work tasks, and brand names containing 作业 should also be excluded. Other online communities also use the word for a plan to follow. This entry is limited to shopping-deal posts that spell out a combination or sequence of steps. Ordinary consumers use it too; the term does not establish fraud or the validity of an offer.",
+      "example_note": "The original examples contain specific products, prices and coupon links, so no example is reproduced.",
+      "source_sha256": "d5ccebfff3b1f3073b5a96c9cc428721136d10db5de46802565ea6c92be61735"
     }
   },
   "families": {
