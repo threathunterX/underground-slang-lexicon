@@ -1556,5 +1556,18 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "suntik_sosmed",
+  "term": "suntik sosmed",
+  "lang": "id",
+  "category": "流量与引流",
+  "definition": "印尼语社媒服务广告中，指为账号或内容增加关注、点赞等互动指标的服务。",
+  "ambiguity": "suntik通常指注射；此处须与社媒指标和服务语境结合理解。称谓本身不证明增量来自真实用户或机器人，也不保证效果。",
+  "example": "",
+  "example_note": "省略具体交易信息，仅保留狭义释义。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]

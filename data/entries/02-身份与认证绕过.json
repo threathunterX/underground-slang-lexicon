@@ -5341,5 +5341,18 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "nokos",
+  "term": "nokos",
+  "lang": "id",
+  "category": "身份与认证绕过",
+  "definition": "印尼语账号服务交易中，对供应用注册或验证码接收使用的号码资源的俗称，缩自nomor kosong。",
+  "ambiguity": "不等于停机号码、自动发货或免密登录；具体应用是否可用、号码归属和服务期限须另行核实，不能由词头认定违法或保证验证码送达。",
+  "example": "",
+  "example_note": "省略具体交易信息，仅保留狭义释义。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
