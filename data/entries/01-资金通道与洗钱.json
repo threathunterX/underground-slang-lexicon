@@ -5809,5 +5809,50 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "frequency": "少见"
+ },
+ {
+  "id": "kajie",
+  "term": "卡接",
+  "aka": [],
+  "lang": "zh",
+  "category": "资金通道与洗钱",
+  "definition": "资金承接招募中，以银行卡或其关联银行账户作为收款通道的简称。",
+  "mechanism": "在资金业务广告里可与码接并列，用于区分承接渠道。回 U 是另行描述的结算结果，词本身不承诺结算方式。",
+  "ambiguity": "此释义限于资金承接语境。号码卡接收短信等正常语境不在此列，所见广告也未证实卡种、具体手续或业务能力。",
+  "example_note": "原例含业务招揽和可识别细节，省略。",
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4",
+  "related": []
+ },
+ {
+  "id": "liaozhu",
+  "term": "料主",
+  "aka": [],
+  "lang": "zh",
+  "category": "资金通道与洗钱",
+  "definition": "现金交割或支付通道招募中，向承接方提供待处理资金或业务来源的一方。",
+  "mechanism": "在现金车与支付通道的招募语境中，这个标签用来区分供给业务的一方和执行交付或承接的一方。",
+  "ambiguity": "此处的料不必是泄露资料，料主也不等于账户的实名所有人。用词本身不足以认定是否为直接来源、资金性质或实际身份。",
+  "example_note": "原例含业务招揽和可识别细节，省略。",
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4",
+  "related": []
+ },
+ {
+  "id": "fangliao",
+  "term": "放料",
+  "aka": [],
+  "lang": "zh",
+  "category": "资金通道与洗钱",
+  "definition": "实物结算招募中，业务来源方把待承接的订单支付资源投入业务的说法。",
+  "mechanism": "所见招募用语把供给支付资源和承接方负责的收货交付分开，词本身不说明具体资金来源或支付资源形态。",
+  "ambiguity": "与制造、烹饪中的投放原料及网上释放消息不同。此释义限于实物结算招募，不能据此推断资金性质或业务实际发生。",
+  "example_note": "原例含业务招揽和可识别细节，省略。",
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
