@@ -1606,5 +1606,22 @@
   "ambiguity": "不等于升级付费订阅，也不泛指任何涨粉。原文不能证明订阅者是否真实、来自何处或是否能留存。",
   "example_note": "原文与报价、联络信息混排，省略示例。",
   "first_seen": "2026-11-09"
+ },
+ {
+  "id": "jaseb_id",
+  "term": "jaseb",
+  "aka": [
+   "𝙅𝘼𝙎𝙀𝘽"
+  ],
+  "lang": "id",
+  "category": "流量与引流",
+  "definition": "印尼语社群推广中对代为散发推广消息服务的缩称，来自 jasa sebar。",
+  "mechanism": "把 jasa（服务）与 sebar（散播）截短后缩合成服务标签；目录中的全称与缩称并列，广告尾署也使用这一写法。样式字母变体仍表示同一称谓。",
+  "ambiguity": "一般社群互推也可使用这个称谓。它不表示一定采用自动群发、未经同意发送或某种具体工具，也不能单凭称谓确认广告内容、卖方能力或违法事实。",
+  "example": "Jaseb / jasa sebar",
+  "example_note": "仅保留全称与缩称对应，省略后续缩写、商号及联系方式。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
