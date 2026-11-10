@@ -2305,6 +2305,15 @@
       "example": "ACCOUNT OPENING SERVICE / BANK ACCOUNT • E-WALLET • MERCHANT QR.",
       "source_sha256": "3b5b5584060854d2ec317df5b732002bd4f829686d0d5de2fb2581c8584cb220"
     },
+    "jaseb_id": {
+      "gloss": "Promotional message distribution service",
+      "definition": "An Indonesian community-promotion shorthand for a service that distributes promotional messages on someone else’s behalf, contracted from jasa sebar.",
+      "mechanism": "The label contracts parts of jasa (service) and sebar (spread). Service listings place the shortened form beside its full phrase, and promotional posts also use it in their closing attribution. The stylized lettering represents the same label.",
+      "ambiguity": "The label can also occur in ordinary community cross-promotion. It does not establish automated mass messaging, unsolicited distribution, any particular tool, the truth of advertised content, a seller’s capabilities or unlawful activity.",
+      "example": "Jaseb / jasa sebar",
+      "example_note": "Only the pairing of the short form and full phrase is retained; the following abbreviation, business names and contact details are omitted.",
+      "source_sha256": "b4c8e44c860f3e8dff14e73969fad42342fdee673ba8e25087c34a2c41f73c05"
+    },
     "jiabai": {
       "gloss": "Whitelisting to bypass review",
       "definition": "Adding an entity to a whitelist so its application or transactions avoid ordinary review and restrictions.",
