@@ -1873,10 +1873,10 @@
     "gufan": {
       "gloss": "Fixed-price resale settlement",
       "definition": "A settlement arrangement in which the buyer of goods pays the order placer a pre-agreed fixed price regardless of the market price on arrival.",
-      "mechanism": "A price lock in scalper ordering and resale. Participants fund orders and send goods to, or order directly to, a buyer's address. The buyer quotes a fixed purchase price before ordering and pays it after delivery, contrasted with settlement at the arrival-day market price. Participants avoid falling-price risk; the buyer assumes price fluctuations. Some locked-price orders require a deposit per unit. An earlier interpretation as fake-order turnover creation did not fit the context.",
-      "ambiguity": "Return is common in fake-order and rebate contexts; this term requires resale context such as purchase price, market price, arrival or address. Pricing alone is ordinary language; numeric fixed-price buying alongside order cost, delivery deadlines and deposits denotes the price lock.",
+      "mechanism": "A price lock in scalper ordering and resale. Participants fund orders and send goods to, or order directly to, a buyer's address. The buyer quotes a fixed purchase price before ordering and pays it after delivery, contrasted with settlement at the arrival-day market price. Participants avoid falling-price risk; the buyer assumes price fluctuations. Some locked-price orders require a deposit per unit. An earlier interpretation as fake-order turnover creation did not fit the context. In resale quotations, gu plus an amount and shou (buy) can abbreviate a fixed purchase price. Xian bu gu means that the settlement price is not being locked in yet.",
+      "ambiguity": "Return is common in fake-order and rebate contexts; this term requires resale context such as purchase price, market price, arrival or address. Pricing alone is ordinary language; numeric fixed-price buying alongside order cost, delivery deadlines and deposits denotes the price lock. The single character gu must be read with resale prices, market quotations or settlement context. Ordinary uses meaning fixed or firm, firmware, and fixed-amount tiers in payment channels do not carry this price-locking sense.",
       "example": "Fixed return 1059 / Choose fixed pricing if worried about a fall.",
-      "source_sha256": "49cc5a5b4be5f0d966a33a83337f898de463aff0047a3888e91f44f0e84b0a6e"
+      "source_sha256": "e25bdabe50c522ca8b2738fded2b724514e3c3e57b8c7b3fa7f93040d28f26ff"
     },
     "gufen": {
       "gloss": "Audience-segmented prospect data",
