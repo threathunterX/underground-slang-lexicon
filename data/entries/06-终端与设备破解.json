@@ -794,5 +794,36 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "esi_battery",
+  "term": "饿死",
+  "aka": [],
+  "category": "终端与设备破解",
+  "definition": "电池维修语境中，对严重亏电后无法正常启用状态的俗称。",
+  "confidence": "to-verify",
+  "mechanism": "常与激活、解锁等维修字样并列，用来描述待修电池的状态；词语本身不说明具体维修办法。",
+  "ambiguity": "也可指生物缺食死亡或日常夸张。电池用法可见于正常维修，不等于非法改装；不能据此确定具体故障原因、是否永久损坏或激活是否有效。",
+  "example": "电池饿死激活",
+  "related": [],
+  "first_seen": "v0.4",
+  "frequency": "少见"
+ },
+ {
+  "id": "softloop_en",
+  "term": "softloop",
+  "aka": [
+   "softloops"
+  ],
+  "lang": "en",
+  "category": "终端与设备破解",
+  "definition": "Android 修改与故障讨论中，对设备启动后又因软件异常反复重启的俗称。",
+  "mechanism": "所见用法把不兼容的软件接口调用与这一故障相连；softloops 是动词形式，表示使设备陷入该状态。此处解释故障称谓，不表示某个工具已被验证会造成或修复故障。",
+  "ambiguity": "不等于硬件损坏、设备彻底无法启动，也不能把所有重启问题都归为同一种原因。普通开发、测试和设备维护也使用这个词，不自动表示恶意修改或绕过行为。",
+  "example": "softloops the phone",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "frequency": "少见",
+  "related": []
  }
 ]
