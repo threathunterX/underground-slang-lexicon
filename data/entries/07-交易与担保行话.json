@@ -1358,5 +1358,22 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "related": []
+ },
+ {
+  "id": "xiahu",
+  "term": "下户",
+  "aka": [
+   "包下户"
+  ],
+  "category": "交易与担保行话",
+  "lang": "zh",
+  "definition": "银行开户服务中指申请办成、成功取得所申请的账户。",
+  "mechanism": "服务广告把「包下户」与「开户不成功全额退款」对举，前者是服务方对开户结果的承诺。这里只解释办理结果的称呼，不表示申请已获批准。",
+  "example": "资料齐全包下户，开户不成功全额退款。",
+  "ambiguity": "日常工作中也可指到住户家中走访或调查。银行开户广告中的这一用法不证明账户属于非法用途、材料造假或审核被绕过。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
