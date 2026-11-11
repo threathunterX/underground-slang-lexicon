@@ -5382,5 +5382,19 @@
   "ambiguity": "仅描述广告用语。不等于官方会员方案、某种固定技术手段或已证实的账号失陷；不能由词名推断账号来源、卖方能力、授权或实际交付。",
   "example_note": "原文与报价、联络信息混排，省略示例。",
   "first_seen": "2026-11-09"
+ },
+ {
+  "id": "empass_id",
+  "term": "empass",
+  "aka": [],
+  "lang": "id",
+  "category": "身份与认证绕过",
+  "definition": "印尼语账号交易中，email 与 password 的合写，指一组用于账号登录的邮箱地址和密码。",
+  "mechanism": "账号访问菜单将 empass 与 cookies 配套列出，并与只提供 cookies 的档位区分；该词描述登录凭证的组成。",
+  "ambiguity": "正常账号注册和登录讨论中也可使用这个简称。它不等于已盗取的账号、可用凭证或破解成功；不能仅凭词形推断来源、授权、实际访问能力或失陷事实。",
+  "example_note": "原文与平台名、报价及联络信息混排，省略例句。",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
