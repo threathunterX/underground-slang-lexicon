@@ -1344,5 +1344,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "2026-11-09"
+ },
+ {
+  "id": "nogar_id",
+  "term": "nogar",
+  "aka": [],
+  "lang": "id",
+  "category": "交易与担保行话",
+  "definition": "印尼语数字订阅交易中，no garansi（无售后保证）的合写，标示卖方不提供所述保证的档位。",
+  "mechanism": "同类订阅菜单把 nogar 与 full garansi 对举；它说明售后保证条件，不表示无广告或官方套餐等级。",
+  "ambiguity": "无保证是普通交易属性；这里解释的是需要解码的合写标签。实际售后范围取决于具体条款，不能由这个标签推断账号来源、授权状况或卖方履约能力。",
+  "example_note": "原文夹杂平台名、报价与联络信息，省略例句。",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
