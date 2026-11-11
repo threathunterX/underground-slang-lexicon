@@ -3484,10 +3484,10 @@
       "gloss": "Account not made in virtual machine",
       "definition": "A discount-account specification stating it was not bulk-registered in a virtual-machine or cloned-app environment and can log in directly through the official app.",
       "mechanism": "Virtual machines and multiple-instance environments support bulk registration but may be more easily detected and frozen. Sellers use not-VM/non-VM status as a premium feature alongside direct login and sure processing.",
-      "ambiguity": "VM is generic technical vocabulary with no discriminatory value alone. Require discount specifications (428c/205c), FS or direct-login context; this is ecosystem trading vocabulary.",
+      "ambiguity": "VM is generic technical vocabulary with no discriminatory value alone. Require discount specifications (428c/205c), FS or direct-login context; this is ecosystem trading vocabulary. In the example, 205c and 428c are shorthand for the respective discount caps. The c stands for capped. The discount percentage, cap, and seller's price are separate.",
       "example": "FS 60% 205C NOT VM MADE | direct login, non-VM.",
       "region": "Philippine resale communities",
-      "source_sha256": "efa173cce636dc94e8c2f82743cfb9ed908d862f46f0efc11a11f7fe2110952d"
+      "source_sha256": "2e1adb2dbeca936f6178b4b66a8baa873fd3eaa0169d63703af8e5f718e086d8"
     },
     "nvpin": {
       "gloss": "Female-oriented fiction",

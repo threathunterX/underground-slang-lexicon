@@ -1123,7 +1123,7 @@
   "definition": "折扣账号的规格标注：账号不是在虚拟机或分身环境里批量注册的，可以直接在官方 App 登录。",
   "mechanism": "批量注册折扣账号常借虚拟机或多开环境完成，这类账号更容易被平台识别冻结；卖家以「not VM made」「non VM」作溢价卖点，与 direct log in、sure processing 一起出现。",
   "example": "FS 60% 205C NOT VM MADE ｜ direct log in non vm",
-  "ambiguity": "VM 在技术语境泛指虚拟机，单独命中零判别力；需与折扣规格（428c、205c）、FS、direct log in 共现，属生态交易词。",
+  "ambiguity": "VM 在技术语境泛指虚拟机，单独命中零判别力；需与折扣规格（428c、205c）、FS、direct log in 共现，属生态交易词。 示例里的「205c」「428c」是相应金额的折扣上限速记，c 对应 capped。折扣比例、上限及卖家售价分别理解。",
   "related": [
    "noaccess_tl"
   ],
