@@ -5875,5 +5875,19 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "frequency": "常见"
+ },
+ {
+  "id": "ximi",
+  "term": "洗米",
+  "aka": [],
+  "lang": "zh",
+  "category": "资金通道与洗钱",
+  "definition": "资金流转语境中对洗钱、掩饰资金来源的替称。",
+  "mechanism": "把清洗米粒的日常说法转用于资金“洗白”。相关招揽与风险揭示文字可使用这一称谓，词本身不说明具体手法或实际参与者。",
+  "ambiguity": "日常厨房语境通常就是淘米；人名、绰号或搜索关键词也不能单独证明洗钱活动。所见转录标题仅支持这一替称的狭义解释，未核验其所指事件或视频内容。",
+  "example_note": "原例来自混合内容目录，含招揽及可识别信息，省略。",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
