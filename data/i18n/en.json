@@ -3642,10 +3642,10 @@
       "gloss": "Supplier or service connection",
       "definition": "A supply connection: a seller claiming to provide e-commerce refund services, discount codes or accounts with claimed coupons.",
       "mechanism": "Uses the English slang meaning source or connection, including the plug emoji. Refund posts advertise themselves as your plug, with same-day approval and pay-first-refund-later promises.",
-      "ambiguity": "Plug commonly means an electrical connector or promotion, and slang also broadly means a supplier. Require refund, method, codes or related context.",
+      "ambiguity": "Plug commonly means an electrical connector or promotion, and slang also broadly means a supplier. Require refund, method, codes or related context. In ordinary creator-program tutorials, “plug you on how to…” can mean showing readers how to take part. A plug emoji and discount code can also occur in ordinary promotions. Look for an actual offer of proxy refunds, coupon-bearing accounts, or similar services in the text.",
       "example": "refund plug 🔌 same day approval",
       "region": "South Africa and Kenya: e-commerce refund communities",
-      "source_sha256": "55c6df354d80aab4795c7cbed4f5368af085072cda6cf33e686cbbd99ea21fcd"
+      "source_sha256": "1388fff169338c4ab4e3dad8569aabf759038f0a4bf1790eb60aee9c8924bcb4"
     },
     "podun": {
       "gloss": "Risk-control block bypassed",
@@ -4047,10 +4047,10 @@
     "sefen": {
       "gloss": "Audience leads from adult-content traffic",
       "definition": "In lead-generation recruitment, a label for target audience traffic gathered or recruited through adult-content channels.",
-      "mechanism": "Recruitment ads label this audience separately from leads from other sources. The observed usage appears alongside contexts such as traffic generation through adult-content streams.",
+      "mechanism": "Recruitment ads label this audience separately from leads from other sources. The observed usage appears alongside contexts such as traffic generation through adult-content streams. Recruitment directories also write this label as se粉 or 涩粉, replacing 色 with its pinyin or a homophone.",
       "ambiguity": "色粉 can also mean colored powder. Use the lead-generation sense only in contexts involving the acquisition or supply of audience leads or similar activity. Advertisement wording does not verify personal preferences, delivery of data, completed transactions, or conversion outcomes.",
       "example": "Lead recruitment advertisement: “Buying 色粉 in volume … adult-content streaming …” [excerpt].",
-      "source_sha256": "7edca626c324ffd7d216e3e59d63c2ac24b2c458a9eff6dc963d6dfda6a60e43"
+      "source_sha256": "550765e8ef8c8a6498a0fb4a2c5a57a7f4f32afc18f1a9a7e726629dd9b57b31"
     },
     "selfieverif": {
       "gloss": "Identity-document selfie verification service",
@@ -6588,10 +6588,50 @@
     "gaomi": {
       "gloss": "Earn money (promoter slang)",
       "definition": "In referral or side-gig recruitment, to earn a commission or other payment for promotion. Here, 米 stands for money.",
-      "mechanism": "After describing commissions and payout terms, a promotion listing uses 搞米 to refer to the income participants hope to earn.",
+      "mechanism": "After describing commissions and payout terms, a promotion listing uses 搞米 to refer to the income participants hope to earn. Ad-viewing reward promotions can also use 赚米. The same copy uses 赚钱 to describe earning the rewards.",
       "ambiguity": "米 can mean rice or a unit of length and may have other meanings in other settings. The entry covers the full expression in promotion recruitment. The listing does not establish actual earnings, authorization, or payment.",
       "example_note": "The original includes a promotion platform and an invite code, so the example is omitted.",
-      "source_sha256": "fcfb2f0d1e45a2df3029eb990b73c73a477b85969311e98ad29a3b8759242695"
+      "source_sha256": "8c0db8b5929e78266113176c092ca22f950f388bd635328e3232ed789b75021d"
+    },
+    "weiche": {
+      "gloss": "Last chance in a promotion",
+      "definition": "A term used in shopping-deal groups for the last round or final window to participate in a promotion.",
+      "mechanism": "The vehicle metaphor refers to a chance to participate. The term often appears with a reminder to join soon or wait for the next promotion.",
+      "ambiguity": "This use refers to a time window. It does not establish the official cutoff, eligibility, or availability of the offer. Transport uses retain their ordinary meanings.",
+      "example_note": "The original example contains specific platform or transaction details and has been omitted.",
+      "source_sha256": "bc66f99dfdfcaa124fe76f2db8b7866e4d58426f3ed6b6661305b6c65a081127"
+    },
+    "klad_ru": {
+      "gloss": "Dead-drop handover",
+      "definition": "In Russian-language in-person trading, a handover in which an item is left at an agreed hidden location for the other party to collect separately.",
+      "mechanism": "A Russian-language handover advertisement lists клад alongside delivery by taxi and by mail, immediately after discussing the handover of an original device. Here it labels a way to deliver a physical item.",
+      "ambiguity": "In ordinary Russian, клад can mean buried valuables or treasure. The handover sense depends on delivery and collection context.",
+      "example_note": "The original example contains specific platform or transaction details and has been omitted.",
+      "source_sha256": "f0fd758c3f83446ff1b17f0f36e65519cba69bffef8a09729ef512dbd06bbd6f"
+    },
+    "vine_bianti": {
+      "gloss": "Vine-related review manipulation through listing variations",
+      "definition": "A term in seller discussions about review abuse for improperly changing product variation relationships to alter displayed review counts, ratings, or visibility of negative reviews.",
+      "mechanism": "The observed discussion uses the term when product variation relationships affect how existing reviews are aggregated or displayed.",
+      "ambiguity": "Vine can name a legitimate review program, and product variations ordinarily group different specifications. Look for context involving an intent to alter review presentation.",
+      "example_note": "The source is a seller discussion about compliance. The example is omitted.",
+      "source_sha256": "f87bd3ef205654868522e2c91b5437c3663338fef8235a158d9d194570a52d47"
+    },
+    "shangxiafen": {
+      "gloss": "Up/down ledger adjustment",
+      "definition": "Paired terms in a payment-running agent menu for increasing or decreasing a recorded amount.",
+      "mechanism": "The observed interface distinguishes the two directions with plus and minus signs and labels the options as agent-only.",
+      "ambiguity": "In gaming or betting, similar wording can refer to changing scores or chips. This entry is limited to the observed payment-running menu. The accounting field, unit, and actual funds flow require separate evidence.",
+      "example_note": "The original example is omitted because it contains interface commands.",
+      "source_sha256": "10dc350f6789422c6b8658ff017ac7342e6e47016e03175bc718ad25ad96d872"
+    },
+    "1b_id": {
+      "gloss": "One month (subscription shorthand)",
+      "definition": "In Indonesian digital subscription resale listings, B after a number stands for bulan (month): 1B means one month and 3B means three months.",
+      "mechanism": "A price list may place 1B, 3B and similar forms between a plan name and its price, or spell out bulan. The number gives the subscription length advertised by the seller in months.",
+      "ambiguity": "In English monetary notation, B can mean billion; elsewhere it can mark a tier or model. This entry covers the duration shorthand in Indonesian subscription listings. A listing does not establish the actual subscription term or the seller’s fulfillment.",
+      "example_note": "The original example contains platform names and prices and is omitted.",
+      "source_sha256": "ee14ab3797165f266d1f11d2f94fe42e6ab6cf1331daebfd7538e8863f455b94"
     }
   },
   "families": {

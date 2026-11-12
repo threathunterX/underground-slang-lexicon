@@ -5889,5 +5889,19 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "related": []
+ },
+ {
+  "id": "shangxiafen",
+  "term": "上下分",
+  "aka": [],
+  "lang": "zh",
+  "category": "资金通道与洗钱",
+  "definition": "跑分代理界面里，用来称呼增加或减少记账数额的成对操作。",
+  "mechanism": "所见界面把两个方向用加号、减号区分，并注明仅代理可用。这个称呼标示界面上的记账方向。",
+  "ambiguity": "博彩或游戏也可能用上下分指筹码或积分的增减。本义限于所见跑分菜单，记账字段、单位及实际资金流需另有证据。",
+  "example_note": "原例包含具体界面指令，例句省略。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "2026-11-12"
  }
 ]
