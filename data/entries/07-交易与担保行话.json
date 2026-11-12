@@ -1375,5 +1375,19 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "fullgar_id",
+  "term": "fullgar",
+  "aka": [],
+  "lang": "id",
+  "category": "交易与担保行话",
+  "definition": "印尼语数字订阅交易中，full garansi 的合写，标示卖方为所售套餐提供其所称的完整售后保障。",
+  "mechanism": "同一价目表用 fullgar 标记售后范围，并在另一套餐写出 full garansi。保障可能只覆盖卖方列出的故障，期限和次数随套餐而异。",
+  "ambiguity": "这是报价中的卖方保障标记，不能据此认定实际履约、平台官方保修、无条件退款或覆盖所有故障。与表示无售后保证的 nogar 意义相反。",
+  "example_note": "原例含平台名称、套餐和报价细节，省略。",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
