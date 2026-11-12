@@ -339,6 +339,7 @@ withdkyc_en,WithdKYC,,en,,身份与认证绕过,认证代办招揽中，对提�
 wufukuanzhengce,无付款政策,付款政策|无政策,zh,跨境电商卖家账号交易,身份与认证绕过,账号没有被平台施加过付款相关的处置记录。,,dianpuguige|guokyc|huikuan|jixiaofen|wuqinquan,high,较常见
 wuqinquan,无侵权,无投诉,zh,跨境电商卖家账号交易,身份与认证绕过,账号没有知识产权投诉记录，是跨境店铺估值里不可逆的减值项之一。,「无侵权」是正常的账号健康状态描述，合规内容里也会出现。本词条收录它是因为它构成跨境店铺的估值项，判定时看是否出现在挂单规格里。,dianpuguige|houtaizaishou|jixiao|jixiaofen|wufukuanzhengce,high,较常见
 wushiip,无视IP,,zh,,身份与认证绕过,账号登录不受 IP 归属地校验限制，可在任意网络环境下使用。,,0weigui|baihao|chengpinhao|ganglao|guangdian|jiancexinlao|jingyang|laobai|lengmenhao|mannian|naiyonghao|qishou|ruwang|shiminka|shoucuo|sihao|xieyihao|yanzhenghao|yimazhideng|youxiangzhideng|zhibohao|zhideng|zhidengxieyiapi|ziti,to-verify,少见
+xiadian,下店,下号,zh,,身份与认证绕过,卖家店铺的注册或入驻申请通过审核，取得获准开通的店铺账号。,正常、合规的店铺注册讨论和代办服务也会使用这些说法，不能据此认定造假或绕过审核。“下号”在游戏或聊天等其他语境可能表示退出账号；“下店”也不能仅凭字面解释成下架或关闭店铺。须结合入驻申请、审核、驳回与注册结果判断。,,to-verify,少见
 xiaka,下卡,,zh,,身份与认证绕过,卡商将SIM卡移出猫池设备，停止接码服务,「下卡」在卡料广告里多是「名下卡」的一部分（指某人名下的银行卡），与本义无关。本义是卡商把SIM卡移出设备停止供码，需结合猫池、接码语境判定。,bangka|cunzhenka|ercika|fangka|gangka|gongwangbuqi|guitaika|jiaka|jiesuanka|liuka|liushui|mianbaka|shika|shikaxuka|shouka|xiake|xialaanzhuang|xiazaifu|xuka|yaliaoka|yileika|yunzhuanka|yuyinka|zhuanka,to-verify,较常见
 xianhao,现号,,zh,,身份与认证绕过,已注册、过审、可即时交割的存量账号。,「现房」「现货」等正常商业用语的同构词，需与账号、店铺交易语境共现。,batiefr|guale|qiyehao|quantiziliao|xueshenghao|yishen|yishou,medium,少见
 xianlu,线路,,zh,,身份与认证绕过,接码平台中承接特定平台或地区的服务线路，稳定性与回码率按线路区分。,「线路」是输电、物流、eSIM等场景的常用词，需结合接码语境判定。,tongdao,to-verify,较常见

@@ -6560,6 +6560,14 @@
       "example": "Complete documents; account opening guaranteed, with a full refund if it fails.",
       "ambiguity": "In everyday work, 下户 may also mean visiting or surveying a household. This use in a bank account-opening advertisement does not establish illicit use, falsified documents, or bypassed checks.",
       "source_sha256": "16d8c194d2073864425d24a9f4eb7f094972243202e5fc9cbd287e12ed388635"
+    },
+    "xiadian": {
+      "gloss": "Seller-account approval",
+      "definition": "Approval of a seller’s store registration or onboarding application, granting permission to open the store account.",
+      "mechanism": "Here, 下 refers to obtaining an approved application result. Onboarding copy contrasts repeated rejections after submitting documents with difficulty getting a store approved. In the same store-registration context, 注册未下店 (registration not yet approved) is paired with 包申诉包下号 (promising an appeal and account approval), so 下号 can refer to obtaining an approved seller account. 包下店 and 包下号 are promises made by a service provider; they do not establish internal privileges or the ability to deliver.",
+      "example": "Store registration not yet approved; appeal and account approval promised.",
+      "ambiguity": "These expressions also occur in ordinary, compliant discussions and services for store registration. Their use does not establish falsified documents or bypassed checks. In gaming, chat or other contexts, 下号 may mean logging out. Do not read 下店 as delisting or closing a store solely from its characters. Look for the application, review, rejection and registration-result context.",
+      "source_sha256": "c89d4ddecc836a4383b65ac51b19e5c6d1faac856a73a27b411315b305893ac8"
     }
   },
   "families": {
