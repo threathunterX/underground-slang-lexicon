@@ -1623,5 +1623,21 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "wanfan",
+  "term": "万反",
+  "aka": [
+   "万返"
+  ],
+  "lang": "zh",
+  "category": "流量与引流",
+  "definition": "博彩推广文案中，按每一万投注流水报返还金额的简写。",
+  "mechanism": "“万”标示报价基数，同类文案也把“反”写作“返”。有推广文案将这个报价与分红比例分开列示。“返水”泛指按投注量返还，万反则给出报价口径。",
+  "ambiguity": "须结合投注流水和返还金额的推广语境理解。实际返还、结算对象与报价币种需另有证据。",
+  "example_note": "原例包含博彩招揽与具体报价，例句省略。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "2026-11-12"
  }
 ]

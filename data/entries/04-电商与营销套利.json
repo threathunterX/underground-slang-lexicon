@@ -4532,5 +4532,19 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "related": []
+ },
+ {
+  "id": "gaomi",
+  "term": "搞米",
+  "aka": [],
+  "lang": "zh",
+  "category": "电商与营销套利",
+  "definition": "在拉新或副业推广招募中，指赚取推广佣金或其他报酬；「米」代指钱。",
+  "mechanism": "推广文案在列出佣金和结算条件后，用「搞米」概括参与推广所期待的收入。",
+  "ambiguity": "「米」可指粮食或长度单位，在其他语境也可能有不同含义。这里只收录完整短语在推广招募中的用法，文案不能证明收益、授权或付款。",
+  "example_note": "原文含推广平台与邀请码，例句省略。",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
