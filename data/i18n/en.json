@@ -6632,6 +6632,14 @@
       "ambiguity": "In English monetary notation, B can mean billion; elsewhere it can mark a tier or model. This entry covers the duration shorthand in Indonesian subscription listings. A listing does not establish the actual subscription term or the seller’s fulfillment.",
       "example_note": "The original example contains platform names and prices and is omitted.",
       "source_sha256": "ee14ab3797165f266d1f11d2f94fe42e6ab6cf1331daebfd7538e8863f455b94"
+    },
+    "xianhuoche": {
+      "gloss": "In-stock buying opportunity",
+      "definition": "In shopping-deal and resale posts, a term for a round of buying or a plan advertised as involving goods available from stock.",
+      "mechanism": "Deal posts use the vehicle metaphor for a round people can join. A post may label the opportunity as in-stock in the title and list the product, order price and reference market price below. The corresponding presale term refers to a round advertised as a presale.",
+      "ambiguity": "In car sales the phrase can refer to an actual vehicle available from stock. In a shopping-deal post it describes the seller’s advertised arrangement and does not establish inventory, immediate dispatch or a realizable margin.",
+      "example_note": "The original example is omitted because it contains a specific product, link and prices.",
+      "source_sha256": "b9d7e85f14dfbd8d3757cf5da82030270d291b6cf17361ba432f600a394992f2"
     }
   },
   "families": {
