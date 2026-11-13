@@ -6650,6 +6650,14 @@
       "ambiguity": "This entry records only cancellation of a booking request before ticket sales open. It does not mean a failed booking or returning a successfully booked ticket, and it is not a general term for taking money without providing a service or for payment fraud. The wording does not establish whether fees are reasonable, the service is real, or a buyer has actually cancelled.",
       "example": "A cancellation fee applies when an order is cancelled as 鸽单.",
       "source_sha256": "92e7011bab9fd153f2a8eb23d606a21336f2e839cfea363215b2fed6cd60bdf4"
+    },
+    "wusunlu": {
+      "gloss": "Reward claiming without an advertised loss of principal",
+      "definition": "In deal and reward posts, a way of claiming a reward that the post describes as preserving the participant’s principal.",
+      "mechanism": "A post can call a temporary outlay lossless if it expects the money to be recoverable. The participant may still need to put up money first, with recovery of the principal being the basis for the lossless claim.",
+      "ambiguity": "Here 撸 means claiming rewards and 无损 describes the expected outcome for the principal. Actual recovery, fees, time spent and reward delivery require separate verification.",
+      "example_note": "The original example is omitted because it contains specific institutions, promotion terms and procedural details.",
+      "source_sha256": "749497bfea65bed1a2595550058098e554d14cd5b3a797b2a7ff4f51c525351b"
     }
   },
   "families": {
