@@ -88,7 +88,7 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 - Many people who mention 刷单 (order brushing) are **victims**, not perpetrators
 
 > **The v0.2 batch is still being filled in.** Of the <!--n_v2-->352<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->352<!--/n_tv_v2--> are still `confidence: to-verify`.
-> `mechanism` is filled in for <!--n_mech_v2-->150<!--/n_mech_v2--> of them (<!--p_mech_v2-->43<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->34<!--/p_amb_v2-->%,
+> `mechanism` is filled in for <!--n_mech_v2-->151<!--/n_mech_v2--> of them (<!--p_mech_v2-->43<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->34<!--/p_amb_v2-->%,
 > both below the <!--n_v1-->333<!--/n_v1--> v0.1 entries (`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%, false-positive notes <!--p_amb_v1-->86<!--/p_amb_v1-->%),
 > which is why coverage across the whole lexicon is diluted to <!--p_amb-->68<!--/p_amb-->% for now. Use the `first_seen` field to tell the batches apart:
 > v0.1 has been reviewed, v0.2 is pending review. Help filling the gaps is welcome — see [Updates and contributing](#updates-and-contributing).
@@ -226,8 +226,8 @@ No third-party dependencies.
 
   <!--n_tv-->575<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
-- **Every example is sanitized**: <!--n_ex-->733<!--/n_ex--> entries carry real usage, and
-  <!--n_note-->140<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
+- **Every example is sanitized**: <!--n_ex-->732<!--/n_ex--> entries carry real usage, and
+  <!--n_note-->141<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
 - **Automatic checks at build time** — the lexicon won't build if any of them fails:
   - Structure: well-formed, unique ids and unique titles, no alias conflicts, symmetric relations, no dangling references
   - **Sanitization**: every prose field (definition, mechanism, ambiguity, example and the rest) is scanned for real identifiers — phone numbers, ID numbers, wallet addresses, account handles, links, business names, named platforms and banks — and for any information about corpus size
