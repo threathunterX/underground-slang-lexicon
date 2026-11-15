@@ -470,5 +470,18 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "related": []
+ },
+ {
+  "id": "xiahai_adult",
+  "term": "下海",
+  "lang": "zh",
+  "category": "招募与话术",
+  "definition": "在成人内容宣传中，对转向制作或参与色情内容的委婉称呼。",
+  "mechanism": "所见标题将日常卖货身份与成人表演并置，用此词描述参与这类内容的转变。这里记录的是目录转述的用语，不确认人物经历、内容真实性或实际交易。",
+  "ambiguity": "游泳、出海和从事商业等正常语境也使用这个词。本义项仅限明确的成人内容语境，不能凭词形认定某个人从事性交易或某段内容真实。",
+  "example_note": "原文包含人物标识和露骨描述，省略例句。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
