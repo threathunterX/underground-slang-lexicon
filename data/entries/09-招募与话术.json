@@ -483,5 +483,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "pincha_adult_service",
+  "term": "品茶",
+  "category": "招募与话术",
+  "lang": "zh",
+  "definition": "部分成人服务广告中，对上门性服务的委婉称呼。",
+  "mechanism": "把饮茶活动名称用于成人服务招徕；需结合同文的上门服务说明理解，只解释广告用语，不据此确认服务存在或广告承诺。",
+  "example_note": "省略含招徕信息的原例。",
+  "ambiguity": "品茶通常指品评茶饮，是常见的正常用法。只有同文明确指向成人服务时才考虑这里的委婉义，不能仅凭茶馆、喝茶或城市名称推断。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
