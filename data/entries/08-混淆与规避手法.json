@@ -949,5 +949,20 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "yinshouzhuo_handcuffs",
+  "term": "银手镯",
+  "aka": [],
+  "category": "混淆与规避手法",
+  "lang": "zh",
+  "definition": "在被抓风险的戏谑或警示语境中，对手铐的比喻性称呼。",
+  "mechanism": "借戴在手腕上的首饰来暗指手铐；“喜提银手镯”可用来嘲讽或警示被抓的后果。这里记录的是说话者的表达，不据此认定相关人员已经被捕。",
+  "example": "喜提银手镯，引以为戒。",
+  "ambiguity": "珠宝、穿搭和商品交易中的银手镯通常就是首饰。只有结合被抓、警示后果等上下文才按手铐代称理解；网络玩笑也不能证明发生了实际抓捕或违法行为。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
