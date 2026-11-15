@@ -923,7 +923,7 @@ daifu_rare_form,玳伐,,zh,,混淆与规避手法,“代付”的变形写法，
 damai_seller_form,大麦,,zh,,混淆与规避手法,电商交流中对“大卖”或大卖家的同音替字称呼，也可用作对卖家的泛称。,大麦通常指谷物，也可能是同名品牌。须结合卖家、店铺、试单等电商语境；不能仅凭这个词关联票务或判断商家规模。,,to-verify,少见
 diaohao,掉号,,zh,,混淆与规避手法,账号在使用中掉出登录状态。与顶号不同，掉号多因平台风控或设备异常触发，广告以「不封号不掉号」作为稳定性承诺。,,guale|shaihao,to-verify,少见
 dingdan,订丹,丹,zh,,混淆与规避手法,“订单”的谐音写法，“丹”替代“单”。,“丹”作为人名、药名、地名极常见，须以“订丹”整词检索。,juanyu|qiyuan|shifu|xiepin,high,较常见
-emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑|🐟|🌸呗|任意🍑|筷🔒|🧵时|上🚗,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。 鱼形符号也可能指动物、游戏或钓鱼。即使确指二手平台，也可能只是普通买卖中的简写。 花形图案也常用于装饰。认出支付方式的名称，不能据此确定交易实际获准。 判断“任意🍑”须看前文是否列举支付权益，实际能否抵扣以结算结果为准。 锁形图案也可表示账户或设备锁定，线团图案也可表示缝纫与线材；只有在对应催促语或优惠修饰语中才按上述读法解释，不能机械替换。,cijian|cunnei|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,to-verify,
+emoji,emoji 代字,表情替代|符号代字|圈码数字|🚗|🐶东|🍑|🐟|🌸呗|任意🍑|筷🔒|🧵时|上🚗|⭕|神⭕,zh,,混淆与规避手法,用表情符号或特殊符号替代文字与数字，承载价格、数量与行动指令。,表情符号在正常营销与社交文本中极普遍，仅在替代关键字的位置上才构成混淆信号。 鱼形符号也可能指动物、游戏或钓鱼。即使确指二手平台，也可能只是普通买卖中的简写。 花形图案也常用于装饰。认出支付方式的名称，不能据此确定交易实际获准。 判断“任意🍑”须看前文是否列举支付权益，实际能否抵扣以结算结果为准。 锁形图案也可表示账户或设备锁定，线团图案也可表示缝纫与线材；只有在对应催促语或优惠修饰语中才按上述读法解释，不能机械替换。 圆圈也常用于列项、装饰或表示正确；只有处在领券、券额或优惠名称等语境中，才采用这里的券义。这些读法不证明优惠有效、活动真实或作者有规避意图。,cijian|cunnei|gongjijin|huatizimu|laimalv2|niunai|qiyuan|rouemoji|shifu|sm|xiepin|yitizi|zerowidth,to-verify,
 fangfengkong,防风控操作,至少间隔|防止被风控|慢慢来,zh,,混淆与规避手法,为避免触发平台风控而对操作节奏与顺序做的刻意控制。,"""循序渐进""""慢慢来""是日常用语，语料中大量出现在育儿、健身与行业评论文本里，单独命中无判别力。",amannotif|chenglv|cijian|podun|rukouzhiyin|yihaoliangdan|zerowidth,high,少见
 fanhb,返HB,HB,zh,,混淆与规避手法,在购物返款报价中，HB可用作“红包”的拼音首字母。“返HB”表示商家称会返还红包。,HB也常出现在商品型号、铅笔硬度和链接字串中。在其他返款文案里，只有金额与HB相邻也不足以确定全称。,,to-verify,较常见
 huatizimu,花体与同形字母,数学字母符号|同形字母|𝗖𝗛𝗘𝗖𝗞.𝗢𝗨𝗧|𝒑𝒍𝒖𝒔|cαpped,zh,,混淆与规避手法,用 Unicode 里外形像拉丁字母和数字的加粗、斜体等数学字母符号，或希腊字母等同形字符，替换关键词里的字母与数字。,花体字母在社交平台的个人简介和标题排版中大量用于装饰，单独出现不构成信号；需看它是否集中落在品牌名、交易动作与价格这些易被检测的位置，并与其他规避手法同时出现。,abbrev_en|cijian|emoji|xiepin|yitizi|zerowidth,medium,较常见
@@ -934,7 +934,7 @@ jin_rare_form,琻,凎|唫,zh,,混淆与规避手法,购物优惠文案中代替�
 juanyu,卷,劵|优惠卷|领劵|神劵,zh,,混淆与规避手法,“券”的形近替代写法，常见“优惠卷”“领劵”。,“卷”本身是高频常用字（卷子、卷入），须结合“优惠卷、领劵、神劵”等组合检索。,daequan|dingdan|lingkuan|qiyuan|shifu|xiepin,high,
 kexue_shangwang,科学上网,魔法上网,zh,,混淆与规避手法,对借助 VPN 或代理跨越网络访问限制的委婉称呼。,“科学上网”也可按字面用于合理、有效使用互联网的讨论；“魔法”常见于游戏、文学与修辞。须结合 VPN、代理、翻墙等语境理解，不能单凭词形认定违法或恶意活动。,,to-verify,
 ling_coupon_form,翎,,zh,,混淆与规避手法,优惠券文案中“领、领取”的混字写法，可见于“先翎”等表达。,“翎”的普通含义是鸟羽。这里只记录特定领券语境的文字对应，不把所有同字用法视为黑话，也不从非标准写法推断作者规避意图。,,to-verify,
-lingkuan,虹包,包雨|荭包|洪包|虹笣|虹苞|虹'bāo|哄包,zh,,混淆与规避手法,红包、红包雨的谐音或形近写法，包括虹包、荭包、洪包、包雨，也见虹笣。 亦见“虹苞”。,红包和红包雨常用于正常促销；包雨也可能出现在天气等其他文本中。必须结合金额、领取或促销语境，不把同字一律判为此写法，也不把文字变形当成优惠真实有效或一定违规的证明。,daequan|juanyu|qiyuan|shifu|xiepin,to-verify,常见
+lingkuan,虹包,包雨|荭包|洪包|虹笣|虹苞|虹'bāo|哄包|荭苞,zh,,混淆与规避手法,红包、红包雨的谐音或形近写法，包括虹包、荭包、洪包、包雨，也见虹笣。 亦见“虹苞”。,红包和红包雨常用于正常促销；包雨也可能出现在天气等其他文本中。必须结合金额、领取或促销语境，不把同字一律判为此写法，也不把文字变形当成优惠真实有效或一定违规的证明。,daequan|juanyu|qiyuan|shifu|xiepin,to-verify,常见
 noelsa,no elsa,elsa|walang elsa,tl,菲律宾转卖圈,混淆与规避手法,"用动画角色 Elsa 代指账号""被冻结""（frozen）：""no elsa"" 即承诺不会被冻结，""rent elsa"" 指出租已被冻结的折扣账号。",Elsa 是常见人名与动画角色名，脱离该社群语境无任何风险含义。,xiepin|zerowidth,medium,少见
 pew_firearm,pew,pewing,en,,混淆与规避手法,英语网络语境中，用射击拟声委婉指枪支；所见“pewing”形式可指射击或枪击行为。,pew通常也指教堂长椅，pew-pew可只是游戏、玩耍或模仿音效。须结合武器、报警或射击语境区分；用词本身不证明威胁、实际持枪、特定攻击规模或作者刻意规避审核。pewing在此按相关动词化形式处理，不扩展为所有同形用法。,,to-verify,
 qiyuan,亓,员|兀,zh,,混淆与规避手法,“元”的形近替代字，用于金额表述。,“亓”是罕用姓氏与古字，正常文本中极少出现，判别力高。,dingdan|emoji|juanyu|lingkuan|rouemoji|shifu|xiepin|yitizi|zhang,high,常见
@@ -966,6 +966,7 @@ ngebid_driver,ngebid,,id,,招募与话术,印尼网约摩托司机口语中，�
 qiangshou_guide,枪手,,zh,,招募与话术,付款通道广告中，对承接群内引导等代办工作的人员的称呼。,也可指用枪者、代笔或替考等其他代劳人员，游戏中也有普通用法。须结合群内引导和付款通道语境解读，不能由称谓认定欺骗或违法；这不是新造词的判断。,,to-verify,
 shangan,上岸,带你上岸|一天稳赚,zh,,招募与话术,原指脱离困境（上岸考公、还清负债）；在招募话术中指通过参与项目摆脱经济压力。,“上岸”在考公、考研与还债语境中是极常见的正常表达。,banzhuan|daiyunying|duidao|goutui|guabi|heiu|huashu|jianjie|jiucai|nvpin|ruqunyanzheng|shangche|shangfen|shangfu|shangfushouu|shanghao|shangka|wuxuyanjing|xuxie|yewuyuan|yuanqu|zhaoxuetu|zhuzai,high,常见
 wuxuyanjing,无需经验,学生兼职|日结|在线接单|周岁即可|无工作要求|职位描述模板,zh,,招募与话术,强调零门槛、随时可做、当日结算的招募措辞。,正规的兼职与蓝领招聘广泛使用同类措辞，是高误报词，须结合任务内容判定。,baodan|daiyunying|goutui|heihu|huashu|paofen|rentou|shangan|wurenzhibo|xiankuanhouu|yewuyuan|yuanqu|zhaoxuetu|zhuzai|zuodan,medium,较常见
+xiahai_adult,下海,,zh,,招募与话术,在成人内容宣传中，对转向制作或参与色情内容的委婉称呼。,游泳、出海和从事商业等正常语境也使用这个词。本义项仅限明确的成人内容语境，不能凭词形认定某个人从事性交易或某段内容真实。,,to-verify,
 yewuyuan,业务员,聊客|客服|操作员|聊手|招聊手,zh,,招募与话术,在诈骗与赌博作业中负责与目标对话、推进剧本的一线岗位。,"""业务员""是极常见的正规岗位名称，占相关文本的绝大多数，不能单独作为风险信号。",banzhuan|dafen|daix|dianfu|fencheng|goutui|huashu|jiafahuo|jianjie|kawei|lanjie|paodan|shangan|shoujikou|wuxuyanjing|xianbaobei|yuanqu|zhenrenjingliao|zhuzai,high,常见
 yuanqu,园区,缅北|妙瓦底|西港,zh,,招募与话术,境外从事网络诈骗与赌博的集中作业场所，以具体地名代称。,"""园区""在产业园、科技园、行政区名（如梁园区）中极常见，是高频误报词；地名本身也大量出现在新闻与旅行内容里。",banzhuan|datuixi|gongjianzhuanshu|goutui|huashu|jianpanxiufushi|maizi|rentou|shangan|shoujikou|wuxuyanjing|yewuyuan|zhenrenjingliao|zhuzai,high,常见
 zhaoxuetu,招学徒,全套技术|面授|一单回本,zh,,招募与话术,把作案手法当作培训课程出售，按人收取学费。,正规的职业技能培训、师徒制招募使用相同措辞。,banzhuan|baowang|cvv|daiyunying|diaoyu|ludhuo|mianche|shangan|tie|tongdao|waigua|wuxuyanjing,high,较常见
