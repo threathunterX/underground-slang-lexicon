@@ -6683,6 +6683,14 @@
       "example": "“Getting silver bracelets”—take it as a warning.",
       "ambiguity": "In jewelry, fashion, and product listings, silver bracelets usually mean actual jewelry. Interpret the phrase as a euphemism for handcuffs only when the surrounding text mentions being caught or warns of consequences. An online joke does not prove an actual arrest or unlawful conduct.",
       "source_sha256": "a8e1940ca9cec3a86055bae9753e2e2f1f288c12586ac6a712b2f84d36146c25"
+    },
+    "pincha_adult_service": {
+      "gloss": "Tea-tasting euphemism for adult services",
+      "definition": "In some adult-service advertisements, a euphemism for in-person sexual services at the client’s location.",
+      "mechanism": "The name of a tea-related activity is used to advertise adult services. It must be read alongside the same text’s description of a visit to the client. This explains the advertising language and does not confirm that a service exists or that its promises are fulfilled.",
+      "example_note": "The original example is omitted because it contains solicitation information.",
+      "ambiguity": "Pincha ordinarily means tasting or appreciating tea. Consider this euphemistic sense only when the same text clearly points to adult services; a tea shop, an invitation to drink tea or a city name alone is insufficient.",
+      "source_sha256": "b5d3cba4c07d3fd7aadc4fa6b46b708cb119f984d8e17cacc4034ad8d8f438e0"
     }
   },
   "families": {
