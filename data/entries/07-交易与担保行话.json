@@ -1431,5 +1431,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "kepao",
+  "term": "磕炮",
+  "aka": [],
+  "lang": "zh",
+  "category": "交易与担保行话",
+  "definition": "语音或视频聊天服务中，对远程性互动的俗称。",
+  "mechanism": "用来描述聊天服务的互动性质，而非具体通信工具或付款方式。",
+  "ambiguity": "当前语境将其与语音视频和裸聊并列；不能据此推定线下服务、参与者身份或年龄，也不证明广告承诺真实履行。",
+  "example_note": "省略服务招揽内容。",
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
