@@ -6000,10 +6000,10 @@
     "xiaofeiquan_hidden_form": {
       "gloss": "Altered spellings of 消费券 (shopping voucher)",
       "definition": "Altered spellings of shopping voucher (消费券) in shopping-offer wording, including 哨曊巻, 肖菲券, and 肖費卷.",
-      "mechanism": "Matched product, price, and order-combination texts alternate between 哨曊巻 and 消费券, allowing a direct form comparison. Reposts and matched templates are conservatively one source group; they establish neither a new promotion mechanism nor usable vouchers. Voucher-claiming and amount context also supports 肖菲券. A shoe offer says no 肖費卷 is needed: 肖 substitutes for 消, 費 is traditional 费, and 卷 substitutes for 券. This is another form of the same voucher name; script mixing alone does not establish evasion intent.",
+      "mechanism": "Matched product, price, and order-combination texts alternate between 哨曊巻 and 消费券, allowing a direct form comparison. Reposts and matched templates are conservatively one source group; they establish neither a new promotion mechanism nor usable vouchers. Voucher-claiming and amount context also supports 肖菲券. A shoe offer says no 肖費卷 is needed: 肖 substitutes for 消, 費 is traditional 费, and 卷 substitutes for 券. This is another form of the same voucher name; script mixing alone does not establish evasion intent. In goods-acceptance conditions, 消费卷 appears next to 国补 (government subsidy) and can be read as 消费券 (shopping voucher). This records only 卷 in place of 券; it does not establish deliberate evasion or whether any promotion actually applied.",
       "example": "哨曊巻万能凑單 — “shopping-voucher order combination” in altered characters [excerpt].",
       "ambiguity": "This records a correspondence in the specific shopping context. It does not classify the characters as standardized variants or establish evasion intent, a genuine transaction or misconduct.",
-      "source_sha256": "f094e2367d507ffb08dda5b5a2524310f692270f103f4f7d2ccab712a4608516"
+      "source_sha256": "03f649ffbf20c1f37228f4875b4715ef8a0991669c6434410326a00780a5cd66"
     },
     "taojinbi_hidden_form": {
       "gloss": "Altered spelling of 淘金币 (shopping reward coins)",
