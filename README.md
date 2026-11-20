@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->619<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->620<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->619<!--/n_amb--> of the <!--n_all-->896<!--/n_all--> entries carry one (<!--p_amb-->69<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->620<!--/n_amb--> of the <!--n_all-->896<!--/n_all--> entries carry one (<!--p_amb-->69<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**

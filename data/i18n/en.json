@@ -649,8 +649,9 @@
     "chuanhao": {
       "gloss": "Handset serial or IMEI number",
       "definition": "A handset IMEI or serial number, used for tracing devices in secondhand trading.",
-      "example": "Small screen displays perfectly; battery 85; frame has dents. Dealer price 2,399, retail 2,499; serial ending 8686. Single-item dropshipping supported.",
-      "source_sha256": "7db8ea7b9afb8bbb871a1845e414535c28cc83103842f64974ba27a935b213fe"
+      "example": "Small screen displays perfectly; battery 85; frame has dents. Dealer price 2,399, retail 2,499; serial 8686. Single-item dropshipping supported.",
+      "ambiguity": "In multi-account operations or proxy-network contexts, 串号 can also refer to accounts becoming mixed up or leaving traces that link them, rather than to a handset IMEI. The observed advertisement connects this wording with sharing a network exit point, but it does not establish the actual detection mechanism, any account ban, or the effectiveness of the advertised service.",
+      "source_sha256": "98c9d17f900999afe0871d49a5211ad47aaccede5fb966bac9e580cba810509c"
     },
     "chudan": {
       "gloss": "Delivery of a queried data report",
@@ -6716,7 +6717,7 @@
       "mechanism": "The observed listing uses the word for buyer accounts with history and lists newly registered accounts separately. It also describes the buyer accounts as having sales history, so the exact type of past activity is unclear. The word labels a claimed developed state, without establishing a preparation method, duration, or actual effect on risk checks. The observed spellings that mix Latin and Cyrillic letters are retained.",
       "ambiguity": "Related Russian forms can describe rocking, physical training, or development in general. Interpret this usage only alongside an account and its prior activity. The word alone does not establish theft, unlawful trading, or successful evasion. The listed forms preserve the advertising spellings rather than claiming they are standard Russian; similar expressions in different languages are not automatically equivalent.",
       "example_note": "The advertising sentence is omitted to avoid retaining seller or platform identifiers.",
-      "source_sha256": "c53e7fe5a6628688dacbfb4fbcd258015cd0515cfe27cd6aae3f6fd7005f6f94"
+      "source_sha256": "997c9bef5cf6ac71ef47bbb1a06ba0e98c72d9a57c9de0c44a5e1ba5569f553c"
     },
     "feitian_jiangshi_merge": {
       "gloss": "Flying zombie merge",
