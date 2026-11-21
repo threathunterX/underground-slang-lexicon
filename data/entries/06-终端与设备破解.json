@@ -839,5 +839,18 @@
   "frequency": "少见",
   "first_seen": "v0.4",
   "related": []
+ },
+ {
+  "id": "kami_bootloop",
+  "term": "卡米",
+  "category": "终端与设备破解",
+  "lang": "zh",
+  "definition": "所见系统维护文字中，对设备开机时陷入启动死循环、无法正常进入系统的俗称。",
+  "mechanism": "原文把该称呼与开机死循环（Bootloop）直接对应，用于描述启动故障的结果。这里解释故障称谓，不确认某项系统改动一定会造成或修复故障。",
+  "ambiguity": "普通设备维护、开发和用户求助中也可出现；不表示硬件已经损坏、设备永久报废或存在恶意修改，也不能仅据称呼确定具体故障原因。",
+  "example": "开机卡米死循环",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
