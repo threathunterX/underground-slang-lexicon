@@ -6774,6 +6774,14 @@
       "ambiguity": "Related Russian forms can also describe ordinary rest, settling or storage; interpret this usage alongside an account-sale context. This records a seller’s state label, without confirming the account’s actual age, whether it was stolen, whether the sale is lawful, or any verification outcome.",
       "example_note": "The full advertising sentence is omitted to avoid retaining seller or platform identifiers.",
       "source_sha256": "a0adf22bde2d58a2d4e6af0861357cd50c2073644d9082a24952e4b093003526"
+    },
+    "daochejieren": {
+      "gloss": "another chance to join",
+      "definition": "In shopping-offer or order recruitment notices, a vehicle returning to pick up passengers is used as a metaphor for giving people another chance to place an order and participate.",
+      "mechanism": "The observed wording introduces additional orders and availability, inviting participation once more. It does not establish that the offer had actually ended, or guarantee stock, rebates or earnings.",
+      "ambiguity": "In ordinary transport contexts, the phrase can refer to reversing a vehicle to pick up people. The metaphor can also appear in ordinary shopping or group purchases; the wording alone does not establish improper trading or profit-making capability.",
+      "example": "A final chance for additional orders: another opportunity to join.",
+      "source_sha256": "3634bdfeeb062a73451b796cc4b404fe44aa12a7894db02f83e7413e058f7d15"
     }
   },
   "families": {

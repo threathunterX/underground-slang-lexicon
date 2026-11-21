@@ -4655,5 +4655,19 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "daochejieren",
+  "term": "倒车接人",
+  "aka": [],
+  "lang": "zh",
+  "category": "电商与营销套利",
+  "definition": "优惠或报单通知中，以车辆折返载客作比喻，表示再次给人下单参与的机会。",
+  "mechanism": "所见文案用它介绍补单和仍有货的机会，表达再次招揽参与。它不说明活动此前是否确已结束，也不保证库存、返款或收益。",
+  "ambiguity": "日常交通中可指实际倒车接载人员。普通购物或团购也能使用这一比喻，不能仅凭词语判断交易违规或获利能力。",
+  "example": "最后的补单，倒车接人。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
  }
 ]
