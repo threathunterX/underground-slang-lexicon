@@ -6782,6 +6782,14 @@
       "ambiguity": "In ordinary transport contexts, the phrase can refer to reversing a vehicle to pick up people. The metaphor can also appear in ordinary shopping or group purchases; the wording alone does not establish improper trading or profit-making capability.",
       "example": "A final chance for additional orders: another opportunity to join.",
       "source_sha256": "3634bdfeeb062a73451b796cc4b404fe44aa12a7894db02f83e7413e058f7d15"
+    },
+    "novoregi_ru": {
+      "gloss": "newly registered seller accounts",
+      "definition": "A shortened label for newly registered seller accounts in account-trading advertisements.",
+      "mechanism": "The observed advertisement pairs this label with an English description of fresh seller accounts and lists it separately from accounts with prior activity. It records how the seller classifies the offered accounts, without establishing an age threshold, identity-document type or actual usability. The headword preserves the original mixture of Latin and Cyrillic letters.",
+      "ambiguity": "Related wording may also refer to newly registered users. This entry covers only seller accounts presented as goods. The label alone does not establish account theft, identity-check evasion, an unlawful transaction or the seller’s ability to deliver.",
+      "example_note": "The original advertising sentence is omitted to avoid retaining seller and platform identifiers.",
+      "source_sha256": "1cf51c3e35f5393c9c900cd81c9b046264421cd2d455a457cb7375f1ce485e4e"
     }
   },
   "families": {
