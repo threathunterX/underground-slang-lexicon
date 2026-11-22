@@ -5907,5 +5907,20 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "2026-11-12"
+ },
+ {
+  "id": "yu_daifu",
+  "term": "鱼",
+  "aka": [],
+  "lang": "zh",
+  "category": "资金通道与洗钱",
+  "definition": "代付招募中，对被安排付款的人的称呼。",
+  "mechanism": "用于区分付款的人、提供账号的一方和接收商品的一方。“单鱼”用于按单个此类对象列示金额条件，与按交易次数计数的“单笔”有别。",
+  "ambiguity": "渔业中的“鱼”是字面义，平台名称中的“鱼”也不属于这里的角色称呼。“鱼料”指凭证资料，不能与这里的人混同。仅凭此称呼不能认定对方受骗、资金性质或交易已经完成。",
+  "example_note": "原例含业务招揽及可识别细节，省略。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]

@@ -6792,11 +6792,20 @@
       "ambiguity": "Related wording may also refer to newly registered users. This entry covers only seller accounts presented as goods. The label alone does not establish account theft, identity-check evasion, an unlawful transaction or the seller’s ability to deliver.",
       "example_note": "The original advertising sentence is omitted to avoid retaining seller and platform identifiers.",
       "source_sha256": "1cf51c3e35f5393c9c900cd81c9b046264421cd2d455a457cb7375f1ce485e4e"
+    },
+    "yu_daifu": {
+      "gloss": "person arranged to make a payment",
+      "definition": "In recruitment for payments made on someone else’s behalf, a term for the person arranged to make the payment.",
+      "mechanism": "It distinguishes the person making the payment from the party supplying an account and the party receiving goods. “Single fish” is used to state amount limits per such person, as distinct from limits per transaction.",
+      "ambiguity": "Literal fish in fishing contexts and the character within a platform name are separate uses. “Fish data” refers to credentials and should not be conflated with the person here. The label alone does not establish that the person was deceived, the nature of the funds, or whether a transaction took place.",
+      "example_note": "The example is omitted because it contains business solicitation and identifying details.",
+      "source_sha256": "a06915214cbcdc14cab209a51b7a8561172da944c31e5de39125dea2cb2f9e82"
     }
   },
   "families": {
     "水": "The same character has several senses: an exploitable allowance as a noun, relaxed restrictions in 放水, a watermark in 去水印, and an intermediary thank-you payment in 茶水.",
     "卡": "Account and card resources differentiated by tier, location and risk-control status; in records-lookup advertisements, 开卡 also names a bank-account-records query service.",
-    "料": "Data and credentials in some uses, and resources supplied for a funds-handling transaction in others. The exact meaning depends on the form and context."
+    "料": "Data and credentials in some uses, and resources supplied for a funds-handling transaction in others. The exact meaning depends on the form and context.",
+    "鱼": "Covers phishing methods, credentials and services, as well as a payment-role use that must be distinguished by context."
   }
 }
