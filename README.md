@@ -226,8 +226,8 @@ No third-party dependencies.
 
   <!--n_tv-->593<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
-- **Every example is sanitized**: <!--n_ex-->740<!--/n_ex--> entries carry real usage, and
-  <!--n_note-->151<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
+- **Every example is sanitized**: <!--n_ex-->741<!--/n_ex--> entries carry real usage, and
+  <!--n_note-->150<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
 - **Automatic checks at build time** — the lexicon won't build if any of them fails:
   - Structure: well-formed, unique ids and unique titles, no alias conflicts, symmetric relations, no dangling references
   - **Sanitization**: every prose field (definition, mechanism, ambiguity, example and the rest) is scanned for real identifiers — phone numbers, ID numbers, wallet addresses, account handles, links, business names, named platforms and banks — and for any information about corpus size

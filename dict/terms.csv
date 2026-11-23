@@ -265,7 +265,7 @@ jixiaofen,绩效分,绩效纯白|绿牌|缺陷率,zh,跨境电商卖家账号交
 joki,joki,akun joki|joki akun,id,印尼网约车与外卖生态,身份与认证绕过,"印尼语""代操""，指由他人代为操作账号接单、跑单或完成任务。","""joki"" 在印尼也广泛用于正常的代写、代做服务（joki makalah 代写论文、joki ketik 代打字），需结合是否涉及平台账号判定。「代人操作」本就是 joki 的日常义，用在网约车账号上没有语义偏移，单独命中零判别力；需与 akun、网约车或外卖平台账号、改版客户端等共现，属生态交易词而非语义偏移黑话。",alattempur|chengpinhao|dingwei|modapk|qunkong|setbid|shebeizhiwen|waigua,to-verify,少见
 jusi,拒死,,zh,,身份与认证绕过,卖家资质核验被平台拒绝、申诉入口随之关闭的状态。,字面「拒死」少见，但「拒死不认」等正常搭配也会出现，需与核验、入口、消费法、主体共现。,guokyc|kyc,to-verify,少见
 kache,卡车,,zh,,身份与认证绕过,提供银行卡承接资金的车队。,「卡车」另有「接码资源车」的用法，与此处的收款车队不同，使用前需按上下文区分。,abwushi|buu|chengdui|daiche|daifu|didinaxian|dongka|fache|gongqun|gongqunbaobei|guzhuan|huilv|huilvcha|huiu|jingwaikakou|kahuiu|kakou|kesu|kuaidihuangjin|paofen|shangya|ushang|ushangnaxian|zhaomache,to-verify,较常见
-kaihu,开户,,zh,,身份与认证绕过,为账号开通某项业务权限，或开立收款账户。,「开户」是银行与券商的正当业务用语，必须结合服务清单或卡商语境判定。,daikuanshuju|datouzhao|gonghu|heihu|ibanacc|kaifangjilu|kaihe|lajihu|plcgehu|shegongku|sihu,to-verify,常见
+kaihu,开户,,zh,,身份与认证绕过,在业务语境中指开通账号权限或开立收款账户；部分隐私查询广告也用它称呼查询或提供他人个人资料的服务。,银行、券商及一般网络服务的开户通常是正常注册或业务开通。只有与开盒、查人或个人资料查询等明确语境相连时，才考虑这里的隐私查询用法；不能把所有“免费开户”或“开户机器人”都判为查人服务。,daikuanshuju|datouzhao|gonghu|heihu|ibanacc|kaifangjilu|kaihe|lajihu|plcgehu|shegongku|sihu,to-verify,常见
 kaimo_document,开模,,zh,,身份与认证绕过,流水包装等文书服务中，指为特定银行流水的文书版式制作模板。,工业制模、产品打样或正常文书设计也可使用同形说法；须结合流水包装等具体语境。模板存在不证明材料真实或服务有效。,,to-verify,少见
 kawang,卡网,,zh,,身份与认证绕过,提供SIM卡/接码服务的在线平台,「卡网」多数是跨词截断——「信用卡网贷」「打卡网页」里的「卡」与「网」本不相连。本义是提供接码服务的在线平台，需按整词并结合卡商语境判定。,gongqun,to-verify,较常见
 kawei,卡位,,zh,,身份与认证绕过,号码可用于接码的时段或占用位，决定一张卡能在什么时间窗口内接单。广告以「不卡位置」表示不受此限制。,「卡位」在电商排名语境里是常用词，与本义无关；本词条的时段含义尚未得到用例直接印证，需核实。,dingwei|rouemoji|yewuyuan,to-verify,较常见
