@@ -4676,5 +4676,20 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "biye",
+  "term": "毕业",
+  "aka": [],
+  "lang": "zh",
+  "category": "电商与营销套利",
+  "definition": "优惠分享社群对完成某项优惠或奖励领取的说法。",
+  "mechanism": "“没毕业”用来招呼尚未完成该项优惠领取的人继续参加；也见把中奖后手动领取称为“毕业”。完成条件由具体活动语境限定，不表示所有优惠都已领取。",
+  "ambiguity": "学校毕业、培训结业等仍按通常含义理解。这里限定优惠领取语境，不把其他行业中的毕业用法合并，也不据此认定违规、奖励已经到账或活动仍然有效。",
+  "example": "每月可领一次 没毕业的拿",
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4",
+  "related": []
  }
 ]
