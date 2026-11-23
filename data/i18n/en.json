@@ -3484,7 +3484,7 @@
       "mechanism": "Cards using 3DS send a verification request to the holder, which a card-data buyer cannot complete. Data is therefore graded by non-VBV status, with a clear premium for that tier. The label uses issuer authentication policy as a selection criterion.",
       "ambiguity": "VBV is standard payment-industry terminology. Non-VBV literally means no VBV or 3DS verification and cannot alone distinguish legitimate technical discussion from card-data trading. Require card-data quotations with CC, BIN or CVV. This is ecosystem vocabulary rather than semantically shifted slang.",
       "example": "NON VBV BIN + CC",
-      "source_sha256": "3f8ca9d25f67a1ec6f81a34914baba9261ce6824d77d14ab29a64392f4a1dbe5"
+      "source_sha256": "a7ff7a839a3559ed0773327cf36ea04ad42d7200811f8e94145373bdbb987341"
     },
     "notvm": {
       "gloss": "Account not made in virtual machine",
