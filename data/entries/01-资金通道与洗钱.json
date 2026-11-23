@@ -5808,7 +5808,9 @@
  {
   "id": "carding_activity",
   "term": "carding",
-  "aka": [],
+  "aka": [
+   "Card1ng"
+  ],
   "category": "资金通道与洗钱",
   "lang": "en",
   "definition": "支付卡欺诈语境中，指使用被盗或非法获取的支付卡资料实施欺诈的活动。",
