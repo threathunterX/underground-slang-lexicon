@@ -2676,12 +2676,12 @@
       "source_sha256": "ccc9a8a10bdcd948d7f241c9780790feda97a0dcdf5a405017e78c714c1eaed7"
     },
     "kaihu": {
-      "gloss": "Account or service activation",
-      "definition": "Activating a business permission on an account or opening an account to receive payments.",
-      "mechanism": "Appears alongside records lookups and doxxing in data-service menus, and as a channel’s starting point in financial contexts. Both uses open an entry point for later activity.",
-      "ambiguity": "A legitimate banking and securities term. Evaluate service-menu or account-supplier context.",
-      "example_note": "No publishable example containing this term has yet been obtained.",
-      "source_sha256": "8e6f03a46171f4e1a1b4344549b45892b61a695227f48b9589cf95009bfced94"
+      "gloss": "Account activation; personal-data lookup",
+      "definition": "In business contexts, activating account permissions or opening a payment-receiving account; some privacy-lookup advertisements also use it for services that look up or provide personal information about others.",
+      "mechanism": "The ordinary business use means activating account permissions or opening an account. Privacy-lookup advertisements instead list “开户 robots” alongside “开盒 robots,” location lookup and chat-record lookup, using 开户 to label searches for people or their personal information. The intended object distinguishes these uses; a personal-data lookup should not be interpreted merely as account activation. Advertised lookup options and results are claims, not proof that the information can be obtained, is accurate, or that a privacy violation has occurred.",
+      "ambiguity": "In banking, securities and ordinary online services, 开户 usually means legitimate registration or service activation. Consider the personal-data lookup sense only when it is explicitly linked to doxxing, finding a person or looking up personal records. Neither “free 开户” nor “开户 robot” alone establishes that sense.",
+      "example": "Free personal-data lookup / doxxing robot.",
+      "source_sha256": "1a4074b9b24bea3f1f8d9be24c8ecb0cef11dea632ee1b3f7b39c9a6af0471fd"
     },
     "kaikaili": {
       "gloss": "Card-opening welcome gift",
