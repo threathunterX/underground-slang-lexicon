@@ -1755,9 +1755,10 @@
     "gongan": {
       "gloss": "Law-enforcement system information lookup",
       "definition": "Border control is a lawful exit restriction used by judicial or administrative enforcement authorities to stop people involved in cases from evading investigation, enforcement or legal liability. In this entry, illicit services claim access to public-security, anti-fraud and court systems to obtain citizens' information, determine case involvement and retrieve case details.",
-      "ambiguity": "Public security is a general name for law-enforcement bodies and is common in news and official information. The relevant usage is a service-list item alongside file lookups, criminal investigation or internal access, describing an insider-query channel rather than the institution itself.",
+      "ambiguity": "Public security is a general name for law-enforcement bodies and is common in news and official information. The relevant usage is a service-list item alongside file lookups, criminal investigation or internal access, describing an insider-query channel rather than the institution itself. \"GONG安\" is a pinyin-plus-Chinese mixed form of public security and appears only in internal-access partnership and file-lookup service lists; everyday pinyin input, transliteration and official content do not carry this sense.",
       "example": "Public-security border controls; court border controls with notice; image supplied for a fee; source results the same or next day; tested.",
-      "source_sha256": "b8a76f19dd0e97d7e9222933230032a6c0e24beefc356a85e8e5aca9face7eee"
+      "source_sha256": "1b669444a8ff8c2fde643b2e78287ca134cca05d9a22667518499f89f2ff1f15",
+      "mechanism": "When recruiting internal-access partners, the mixed pinyin-plus-Chinese form \"GONG安\" refers to public security, as in \"recruiting internal staff for cooperation: courier, GONG安, hospital, and other departments with access,\" evading keyword detection for \"公安.\" The mixed form is only meaningful in internal-access or information-lookup recruitment contexts; normal pinyin transliteration does not signal evasion intent."
     },
     "gonghu": {
       "gloss": "Corporate bank account",
