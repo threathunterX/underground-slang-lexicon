@@ -1449,5 +1449,47 @@
   "confidence": "to-verify",
   "first_seen": "v0.4",
   "related": []
+ },
+ {
+  "id": "kongjiang",
+  "term": "空降",
+  "aka": [],
+  "category": "交易与担保行话",
+  "definition": "色情服务中指陪侍人员跨城市上门，行业称“空降”。",
+  "mechanism": "广告以“色空降”招募车队并标价 USDT，表示人员按单上门；与“大小车”等车队行话并列。",
+  "example": "常规色空降大量招能吃量有实力的车队欢迎大小车1500u",
+  "ambiguity": "“空降”通常指人员从空中降落或突击调入，须结合“色、车队、1500u”等语境判定。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "xiuche",
+  "term": "修车",
+  "aka": [],
+  "category": "交易与担保行话",
+  "definition": "嫖娼的隐语，以“修车”代指与陪侍人员发生性交易。",
+  "mechanism": "以“修车资源群”等名义组织嫖客与性服务资源对接，用汽修日常词掩盖真实交易。",
+  "example": "厦门福州泉州修车资源群1k～3k私群主",
+  "ambiguity": "“修车”在绝大多数语境指汽车维修，仅当地域加资源群、私群主等共现时构成隐语。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "xuanfei",
+  "term": "选妃",
+  "aka": [],
+  "category": "交易与担保行话",
+  "definition": "色情服务招募中的隐语，把挑选陪侍人员比作古代帝王选妃。",
+  "mechanism": "频道或群组以“选妃频道”为名组织色情陪侍人选展示与挑选，用古语词规避平台审核。",
+  "example": "苏州选妃频道",
+  "ambiguity": "“选妃”在历史、游戏、综艺语境中指普通选秀或评选，须结合地域频道与色情招募语境判定。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]

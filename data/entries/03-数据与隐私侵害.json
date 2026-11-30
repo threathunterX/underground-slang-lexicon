@@ -3931,5 +3931,19 @@
   "confidence": "medium",
   "related": [],
   "first_seen": "v0.4"
+ },
+ {
+  "id": "anlei",
+  "term": "暗雷",
+  "aka": [],
+  "category": "数据与隐私侵害",
+  "definition": "伪装成正常链接或程序、点开即窃取通讯录等信息的恶意载体。",
+  "mechanism": "以“暗雷 互看通讯录”为卖点，诱导受害者点击后读取通讯录、短信等隐私，用于后续敲诈或催收。",
+  "example": "暗雷 互看通讯录 网贷",
+  "ambiguity": "“暗雷”在游戏与军事语境中指隐藏的地雷或陷阱，须结合互看通讯录、网贷等数据窃取语境判定。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
