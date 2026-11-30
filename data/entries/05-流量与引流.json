@@ -1667,5 +1667,21 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "laotai",
+  "term": "老台",
+  "aka": [
+   "境外老台"
+  ],
+  "category": "流量与引流",
+  "definition": "指境外博彩平台，“老台”即长期运营的赌台或盘口，常以“境外老台”形式出现在代理招募中。",
+  "mechanism": "博彩代理以“境外老台直招代理”招募下级，用“老台”替代“平台/盘口”以降低机器匹配；承接方多为境外园区或电诈窝点。",
+  "example": "诺亚5境外老台直招代理",
+  "ambiguity": "“老台”在闽南语及部分方言中指老前辈或老手，须结合“境外、代理、直招”语境判定。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]
