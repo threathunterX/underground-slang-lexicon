@@ -356,10 +356,10 @@
     "bgbiao": {
       "gloss": "Brand-gating designation",
       "definition": "An Amazon Brand Gating designation advertised as a lifetime buyout that blocks competing offers on the same listing.",
-      "mechanism": "A service sold as buying out brand gating, claiming to restrict other sellers from offering on the buyer's own-brand listings. Its actual effectiveness and compliance remain uncertain. In English-language ads, \"Ungating / Open your brands\" refers to the service of opening brand gates or removing category/brand restrictions; it belongs to the same domain as Brand Gating and is the other side of the same trade.",
-      "ambiguity": "Brand gating is also a legitimate commercial concept within brand protection. \"Ungating\" also generally refers to legitimate compliance processes for removing platform/category restrictions; read it in this sense only when it appears alongside Amazon/Walmart brand-gating service listings.",
+      "mechanism": "A service sold as buying out brand gating, claiming to restrict other sellers from offering on the buyer's own-brand listings. Its actual effectiveness and compliance remain uncertain. In English-language ads, \"Ungating / Open your brands\" refers to the service of opening brand gates or removing category/brand restrictions; it belongs to the same domain as Brand Gating and is the other side of the same trade. In Chinese-language guides, Brand Gating is also written as \"BG 门槛\"; \"双重档\" and \"强门槛（超级档）\" are strength tiers of the same service rather than independent terms.",
+      "ambiguity": "Brand gating is also a legitimate commercial concept within brand protection. \"Ungating\" also generally refers to legitimate compliance processes for removing platform/category restrictions; read it in this sense only when it appears alongside Amazon/Walmart brand-gating service listings. \"BG 门槛\" can be read directly as Brand Gating in Amazon guides; in everyday Chinese, \"门槛\" still means a threshold or condition, so only read it as brand gating when it appears alongside brand-registry or anti-hijacking context.",
       "example": "Lifetime brand-gating buyout, protection across all categories.",
-      "source_sha256": "a02fefe63c25c89de61339b416ce6c76fe1ef19d0050ce732b2f25f7e59b1657"
+      "source_sha256": "ea9e1da304a9f5317cc75bcce22cdbb35398a7c3d19065375b8c171e41258077"
     },
     "bianguo": {
       "gloss": "Listing replaced by dog error page",

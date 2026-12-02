@@ -3751,13 +3751,14 @@
   "term": "BG标",
   "aka": [
    "Brand Gating",
-   "Ungating"
+   "Ungating",
+   "BG 门槛"
   ],
   "category": "电商与营销套利",
   "definition": "亚马逊品牌门槛（Brand Gating）标识，号称可终身买断、用于拦截跟卖。",
-  "mechanism": "以「买断品牌门槛」为卖点的服务：声称开通后限制他人跟卖自有品牌链接，实际效果与合规性存疑。 英文广告中「Ungating / Open your brands」指开通品牌门槛、解除类目或品牌限制的服务，与品牌门槛(Brand Gating)同域，是同一门生意的话术两端。",
+  "mechanism": "以「买断品牌门槛」为卖点的服务：声称开通后限制他人跟卖自有品牌链接，实际效果与合规性存疑。 英文广告中「Ungating / Open your brands」指开通品牌门槛、解除类目或品牌限制的服务，与品牌门槛(Brand Gating)同域，是同一门生意的话术两端。 中文教程常把 Brand Gating 写成「BG 门槛」，与 BG 标同指品牌门槛服务；「双重档」「强门槛（超级档）」是同一服务按防护强度的分档叫法，不是独立新词。",
   "example": "品牌门槛终身买断，全类目防护",
-  "ambiguity": "品牌保护体系的正常商业概念。 Ungating 在英文中也泛指解除平台/类目限制的正常合规流程，须与亚马逊/Walmart 品牌门槛服务清单共现才按本义理解。",
+  "ambiguity": "品牌保护体系的正常商业概念。 Ungating 在英文中也泛指解除平台/类目限制的正常合规流程，须与亚马逊/Walmart 品牌门槛服务清单共现才按本义理解。 「BG 门槛」在亚马逊教程中可直接按 Brand Gating 读；日常语境中「门槛」仍泛指条件或限制，须与品牌备案/防跟卖上下文共现才按本义理解。",
   "related": [
    "gaipinpai",
    "genmai"
