@@ -6726,10 +6726,10 @@
     "feitian_jiangshi_merge": {
       "gloss": "Flying zombie merge",
       "definition": "In cross-border e-commerce service advertising, a label for a service promoted as merging an inactive product listing with a target listing to share reviews.",
-      "mechanism": "The observed copy describes a zombie as an old product listing that is no longer on sale or is inactive, and claims that merging it with a target listing allows existing reviews to be shared. This records the service label, the objects it refers to and its advertised goal. It does not describe implementation steps or verify the merge results, safety, traffic or conversion rates. The usage differs from 清理僵尸 (clearing zombie listings), which refers to removing residual pages. In related copy, 飞天种子 (flying seed) denotes a prepared listing object and is not treated as a direct synonym for the service.",
-      "ambiguity": "Zombie has other meanings in film, games, accounts and follower discussions. Ordinary listing merges do not fall under this entry solely because they involve a merge. The reading requires a specific context involving old product listings and review sharing; link maintenance, brand changes and Remap services are not automatically equivalent. Use of the label in an advertisement does not establish that a transaction occurred, that reviews are authentic or that a platform permits the practice.",
+      "mechanism": "The observed copy describes a zombie as an old product listing that is no longer on sale or is inactive, and claims that merging it with a target listing allows existing reviews to be shared. This records the service label, the objects it refers to and its advertised goal. It does not describe implementation steps or verify the merge results, safety, traffic or conversion rates. The usage differs from 清理僵尸 (clearing zombie listings), which refers to removing residual pages. In related copy, 飞天种子 (flying seed) denotes a prepared listing object and is not treated as a direct synonym for the service. The variant 合并rating is a mixed Chinese–English wording for the same service, promoted as merging the star ratings of several product listings; the observed copy lists only the service name and warranty tiers (7/15-day warranty) without describing implementation.",
+      "ambiguity": "Zombie has other meanings in film, games, accounts and follower discussions. Ordinary listing merges do not fall under this entry solely because they involve a merge. The reading requires a specific context involving old product listings and review sharing; link maintenance, brand changes and Remap services are not automatically equivalent. Use of the label in an advertisement does not establish that a transaction occurred, that reviews are authentic or that a platform permits the practice. In e-commerce, rating refers to star ratings; in normal operations contexts, merging ratings may also mean back-end data merging or statistical aggregation, so the reading requires a context of review sharing, star ratings and inactive listings.",
       "example_note": "The original advertising sentence is omitted to avoid repeating service procedures or retaining identifying details from the advertisement.",
-      "source_sha256": "4787aad9af72f75cc879ac0acf95e6366e767696afddcf6180214b1b336d16f8"
+      "source_sha256": "3af3351fbae118b43ef1e6c29af6af93822ec4113fcef0dbb8dfe480c0f1a2d8"
     },
     "xiaoguozi_computer": {
       "gloss": "Little fruit (Apple-computer nickname)",
@@ -6850,6 +6850,14 @@
       "ambiguity": "In gaming and military contexts \"anlei\" means a hidden mine or trap. Apply the data-theft sense only with contact-viewing or loan-collection context.",
       "example": "暗雷 互看通讯录 网贷",
       "source_sha256": "083f8284ba1542e49bba096920e35c61f9c1ad99de12f508b99ba26ed9348423"
+    },
+    "dianchi_jiesuo": {
+      "gloss": "Battery unlock",
+      "definition": "In drone and remote-controller repair/modification contexts, a label for services that unlock the battery-management chip so cells can be replaced or capacity expanded.",
+      "mechanism": "The observed copy lists battery unlock alongside the principle that replacing cells locks the mainboard, indicating that a cell swap triggers the manufacturer battery-management-system (BMS) lock and the unlock lets the new cells be recognized by the mainboard. 不断电换电芯 (cell swap without power loss) and 电池扩容 (battery capacity expansion) are adjacent service labels in the same modification category. This records the service labels and the operations they refer to; it does not verify post-modification safety, endurance or whether the manufacturer warranty is bypassed.",
+      "example": "Battery unlock; the principle that replacing cells locks the mainboard",
+      "ambiguity": "In phone or electric-vehicle repair contexts, battery unlock may also refer to removing a battery lock or reviving a dead battery, so it cannot be assumed to target drones or to bypass manufacturer protection on the strength of the wording alone. It must co-occur with cell swap, BMS, capacity expansion or drone models.",
+      "source_sha256": "a3653f5c21924b26373dc820ec865012c16cb2c77a29f0e160faba44e4a52f3f"
     }
   },
   "families": {
