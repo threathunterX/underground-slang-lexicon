@@ -6454,6 +6454,14 @@
    "example_note": "The example is omitted because it contains business solicitation and identifying details.",
    "source_sha256": "a06915214cbcdc14cab209a51b7a8561172da944c31e5de39125dea2cb2f9e82"
   },
+  "yuanji": {
+   "gloss": "Original-device (account registration)",
+   "definition": "A selling point in account trading that labels where an account was registered: the account was registered on a physical phone, with one device per account, as opposed to accounts registered or logged in on cloud phones. Often written as 「原机微信」 (original-device WeChat).",
+   "mechanism": "One account dealer’s price list describes its “原机微信【带设备】系列” (original-device WeChat [with device] series) directly as “原机注册、一机一号” — registered on the original device, one device per account — and lists “各种云机号（可帮上云机）” (all kinds of cloud-phone accounts; can help move them onto a cloud phone) on the next line. Another price list from the same seller has the heading “原机原号” and lists “原机精养［带账单］苹果安卓” (carefully maintained on the original device [with billing history], Apple/Android) separately from “云机坦克号” and “帮上云机”. This shows that 原机 is a label for the registration and usage environment, set against cloud phones. Other dealers’ sale lists write “各类原机” (all kinds of original-device accounts) and “原机微信号” (original-device WeChat accounts), alongside account types such as private WeChat accounts and passport-registered WeChat accounts. The sources do not say what “带设备” (with device) actually delivers, so it should not be taken to mean that a physical phone is handed over with the account.",
+   "example": "原机【某社交平台】【带设备】系列 / 原机注册、一机一号〔账号价目节选〕 (Original-device [a social platform] [with device] series / registered on the original device, one device per account [excerpt from an account price list])",
+   "ambiguity": "In second-hand phone, repair and accessory contexts, 「原机」 usually means the original handset or original factory parts and has nothing to do with account trading; read it in this sense only when it modifies WeChat or other accounts in an account sale list. A seller’s 原机 label is only a selling point: it does not prove the account was really registered on a physical phone, and it says nothing about where the account came from or whether it can avoid being banned.",
+   "source_sha256": "c69d08c5ad77a1e52bf00be9a77a7c6159376a7ffda5e0152c9c197ae6f4c9b8"
+  },
   "yuanqu": {
    "gloss": "Overseas scam or gambling compound",
    "definition": "A concentrated overseas workplace for online fraud or gambling, also referenced through particular place names.",
