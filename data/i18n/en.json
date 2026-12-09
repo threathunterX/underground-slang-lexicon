@@ -3013,10 +3013,10 @@
   "juanyu": {
    "gloss": "Lookalike coupon spellings",
    "definition": "Visual substitutions for “券” (coupon), such as 优惠卷 and 领劵.",
-   "mechanism": "Coupon is central promotion vocabulary; substituted characters can evade matching of coupon-related pitches. 劵 is a near-identical malformed form with an extra stroke.",
-   "ambiguity": "卷 is itself common in ordinary words, so search combinations such as 优惠卷, 领劵 or 神劵.",
+   "mechanism": "Coupon is central promotion vocabulary; substituted characters can evade matching of coupon-related pitches. 劵 is a near-identical malformed form with an extra stroke. In shopping deal alerts and coupon-selling posts, 「补贴卷」 means 补贴券 (platform subsidy coupons), typically written as “先领补贴卷” (first claim the subsidy coupon) or “再领480-180元补贴卷” (then claim the 180-off-480 subsidy coupon) followed directly by a coupon link; some alerts write the mixed-character 「补萜卷」 and 「补贴卷」 in the same post.",
+   "ambiguity": "卷 is itself common in ordinary words, so search combinations such as 优惠卷, 领劵 or 神劵. Read 「补贴卷」 as a subsidy coupon only when it appears with claiming wording, spend-and-save amounts or a coupon link; cross-word combinations such as 补贴卷入 (“subsidies get drawn into”) or 补贴卷宗 (“subsidy case files”) are not this sense. Ordinary users also often miswrite 券 as 卷, so this spelling alone does not show an intent to evade detection.",
    "example": "Stack a limited-time random coupon / claim the coupon before buying (using altered coupon characters).",
-   "source_sha256": "adac04db9627449f4581e05caf24c17151df0938a368047962f85df47b9a80b6"
+   "source_sha256": "7575059502fe4be857ab59842b0d8d56bcb77dfa783819e6b56700eecc6dade4"
   },
   "juhema": {
    "gloss": "Payment QR-code resource categories",
@@ -3884,9 +3884,10 @@
   "mingxia": {
    "gloss": "Assets and records under a person's name",
    "definition": "Searching the documents, assets, accounts and companies registered under a particular person's name.",
-   "mechanism": "Instead of identifying a person from a number, it identifies assets from a person: cards, passports, travel history, properties and companies. Used to estimate potential scam proceeds or enrich doxxing and extortion dossiers.",
+   "mechanism": "Instead of identifying a person from a number, it identifies assets from a person: cards, passports, travel history, properties and companies. Used to estimate potential scam proceeds or enrich doxxing and extortion dossiers. Lookup price lists often price 「名下号」 as a separate item next to cards under the person’s name, medical records and hotel-stay records (for example “名下号：1U” or “名下号无遗漏15U”), meaning a search for the mobile numbers registered under someone’s ID.",
+   "ambiguity": "Carriers and regulators offer a legitimate “one-ID check” service for the numbers registered under one’s own ID, and consumer complaints often say “本人名下号码” (numbers registered in my name). Read it in this sense only in per-item lookup price lists that search for other people.",
    "example": "Passport under the person's name plus travel history / Cards under an individual's name",
-   "source_sha256": "b182ae9a02a02a9ce552b71c38cd024373ff0f4a00e46d787e7eef8e2c620f75"
+   "source_sha256": "832144f518836b531454390be2086de179b283df414643c4d74e47ebe40586f7"
   },
   "mishudizhi": {
    "gloss": "Company-secretary registered address",
@@ -4094,10 +4095,10 @@
   "novoregi_ru": {
    "gloss": "newly registered seller accounts",
    "definition": "A shortened label for newly registered seller accounts in account-trading advertisements.",
-   "mechanism": "The observed advertisement pairs this label with an English description of fresh seller accounts and lists it separately from accounts with prior activity. It records how the seller classifies the offered accounts, without establishing an age threshold, identity-document type or actual usability. The headword preserves the original mixture of Latin and Cyrillic letters. When the same advertisement is reposted in different groups it uses new combinations of mixed letters; the aliases are kept exactly as written.",
-   "ambiguity": "Related wording may also refer to newly registered users. This entry covers only seller accounts presented as goods. The label alone does not establish account theft, identity-check evasion, an unlawful transaction or the seller’s ability to deliver. The added mixed-letter aliases are only letter substitutions of the same Russian expression; they do not indicate a different meaning, and reposted copies do not add independent sources.",
+   "mechanism": "The observed advertisement pairs this label with an English description of fresh seller accounts and lists it separately from accounts with prior activity. It records how the seller classifies the offered accounts, without establishing an age threshold, identity-document type or actual usability. The headword preserves the original mixture of Latin and Cyrillic letters. When the same advertisement is reposted in different groups it uses new combinations of mixed letters; the aliases are kept exactly as written. Another spelling, 「Новopеги」, swaps the fourth and fifth letters for Latin o and p; the same advertisement still places it after the English line “Fresh Amazon, Ebay Seller”, matching newly registered seller accounts.",
+   "ambiguity": "Related wording may also refer to newly registered users. This entry covers only seller accounts presented as goods. The label alone does not establish account theft, identity-check evasion, an unlawful transaction or the seller’s ability to deliver. The added mixed-letter aliases are only letter substitutions of the same Russian expression; they do not indicate a different meaning, and reposted copies do not add independent sources. With the mixed letters restored, it is the ordinary Russian abbreviation 「новореги」, which forums and gaming communities also use for newly registered users of any platform; read it in this sense only when it appears alongside seller-account offers.",
    "example_note": "The original advertising sentence is omitted to avoid retaining seller and platform identifiers.",
-   "source_sha256": "dbd2b19c4c32eafe62997a70965ef4622904d26ad9a55772e65fd34a2cf5a7ef"
+   "source_sha256": "98592d3514f988596970825a78e3a7ecbca3a2d118f73d585672d9bc4b6f7ed3"
   },
   "nvpin": {
    "gloss": "Female-oriented fiction",
@@ -4560,10 +4561,10 @@
   "raskachennye_ru": {
    "gloss": "Developed account",
    "definition": "In account-sale advertising, describes the seller’s claimed state of an account that has been developed and has prior activity history.",
-   "mechanism": "The observed listing uses the word for buyer accounts with history and lists newly registered accounts separately. It also describes the buyer accounts as having sales history, so the exact type of past activity is unclear. The word labels a claimed developed state, without establishing a preparation method, duration, or actual effect on risk checks. The observed spellings that mix Latin and Cyrillic letters are retained. Another spelling, 「pаскачeнныe」, begins with a Latin p and ends with a Latin e. The same advertisement places it after “buyer accounts with sales history”, matching the English line “Amazon Buyer accounts with History”.",
-   "ambiguity": "Related Russian forms can describe rocking, physical training, or development in general. Interpret this usage only alongside an account and its prior activity. The word alone does not establish theft, unlawful trading, or successful evasion. The listed forms preserve the advertising spellings rather than claiming they are standard Russian; similar expressions in different languages are not automatically equivalent. The mixed-letter combinations change when the same advertisement is reposted; the added aliases only record actual spellings and do not indicate a new meaning or additional independent sources. Once the mixed letters are decoded, this spelling is an ordinary Russian adjective that can describe something shaken or built up; outside the context of accounts and past activity it should not be read as an account state.",
+   "mechanism": "The observed listing uses the word for buyer accounts with history and lists newly registered accounts separately. It also describes the buyer accounts as having sales history, so the exact type of past activity is unclear. The word labels a claimed developed state, without establishing a preparation method, duration, or actual effect on risk checks. The observed spellings that mix Latin and Cyrillic letters are retained. Another spelling, 「pаскачeнныe」, begins with a Latin p and ends with a Latin e. The same advertisement places it after “buyer accounts with sales history”, matching the English line “Amazon Buyer accounts with History”. Another spelling, 「рacкачeнныe」, uses Latin a, c, e and e as its 2nd, 3rd, 7th and 11th letters; the same advertisement also places it after “buyer accounts with sales history”.",
+   "ambiguity": "Related Russian forms can describe rocking, physical training, or development in general. Interpret this usage only alongside an account and its prior activity. The word alone does not establish theft, unlawful trading, or successful evasion. The listed forms preserve the advertising spellings rather than claiming they are standard Russian; similar expressions in different languages are not automatically equivalent. The mixed-letter combinations change when the same advertisement is reposted; the added aliases only record actual spellings and do not indicate a new meaning or additional independent sources. Once the mixed letters are decoded, this spelling is an ordinary Russian adjective that can describe something shaken or built up; outside the context of accounts and past activity it should not be read as an account state. Written entirely in Cyrillic, the same word is common in fitness, swinging or general “built up” contexts; the letter mixing itself only shows that the seller is evading search, not how developed the account really is.",
    "example_note": "The advertising sentence is omitted to avoid retaining seller or platform identifiers.",
-   "source_sha256": "29800402296f1832503446e121f6c4f466b57a9a967827ae0c0393efca133524"
+   "source_sha256": "c852b07b98d669fb41d1a533d68a2ad53211f5ce57c5502fd425e6fd6fd81f7a"
   },
   "renrouchaxun": {
    "gloss": "Personal-information reverse lookup service",

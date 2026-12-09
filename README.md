@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->643<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->644<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->643<!--/n_amb--> of the <!--n_all-->915<!--/n_all--> entries carry one (<!--p_amb-->70<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->644<!--/n_amb--> of the <!--n_all-->915<!--/n_all--> entries carry one (<!--p_amb-->70<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**
@@ -89,7 +89,7 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 
 > **The v0.2 batch is still being filled in.** Of the <!--n_v2-->352<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->352<!--/n_tv_v2--> are still `confidence: to-verify`.
 > `mechanism` is filled in for <!--n_mech_v2-->154<!--/n_mech_v2--> of them (<!--p_mech_v2-->44<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->36<!--/p_amb_v2-->%,
-> both below the <!--n_v1-->333<!--/n_v1--> v0.1 entries (`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%, false-positive notes <!--p_amb_v1-->86<!--/p_amb_v1-->%),
+> both below the <!--n_v1-->333<!--/n_v1--> v0.1 entries (`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%, false-positive notes <!--p_amb_v1-->87<!--/p_amb_v1-->%),
 > which is why coverage across the whole lexicon is diluted to <!--p_amb-->70<!--/p_amb-->% for now. Use the `first_seen` field to tell the batches apart:
 > v0.1 has been reviewed, v0.2 is pending review. Help filling the gaps is welcome — see [Updates and contributing](#updates-and-contributing).
 
