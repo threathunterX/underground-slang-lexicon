@@ -364,6 +364,7 @@ yimazhideng,一码直登,,zh,,身份与认证绕过,一条验证码就能直接�
 yishen,一审,,zh,,身份与认证绕过,平台对账号或店铺的首轮审核，通过与否直接影响账号售价。,司法语境「一审」为诉讼程序标准用语，误报率高。,guok|saolian|xianhao,to-verify,少见
 yitiaolong,一条龙,,zh,,身份与认证绕过,从号码、注册到实名与功能开通的全链条代办，买方不必自己拼接各环节。覆盖范围随业务而异，广告会逐项列出包办的步骤。,「一条龙」是餐饮、服务业的日常说法，也用于色情与博彩招揽，需看具体所指。,abbrev_en|daix|gongya|jingyanghao|makache|shouxin|xianyudailiao,to-verify,常见
 youxiangzhideng,邮箱直登,,zh,,身份与认证绕过,通过邮箱体系可直接登录的账号资源,,0weigui|baihao|chengpinhao|ganglao|guangdian|jingyang|lanbiao|laobai|lengmenhao|manyue|naiyonghao|qishou|ruwang|shiminka|shoucuo|sihao|wushiip|xieyihao|yanzhenghao|yimazhideng|zhibohao|zhideng|zhidengxieyiapi|ziti,to-verify,少见
+yuanji,原机,,zh,,身份与认证绕过,账号交易中标注注册环境的卖点，指账号在实体手机上原机注册、一台设备对应一个账号，与在云手机上注册或登录的账号相对；常写作「原机微信」。,「原机」在二手手机、维修和配件语境中常指原装机器或原厂配件，与账号交易无关；只有在账号出售清单中修饰微信等账号时才按本义理解。卖家标注原机只是宣传卖点，不证明账号确实在实体手机上注册，也不说明账号来源或能否避免封禁。,,to-verify,
 yuanshengxiaodian,原生小店,原生号|实名号|粉丝号,zh,,身份与认证绕过,在目标国家或地区本地注册、带本地实名信息的店铺或账号。,,baihao|baodeng|chengpinhao|dailshiming|followers|gangka|lengmenhao|mianbaka|qianfen|zhibohao,high,较常见
 yukoufei,预扣费,,zh,,身份与认证绕过,接码下单时先冻结费用，失败后按时限自动退回。不同业务时限不同，拦截卡与短信类的退款等待时间各有约定。,,106tuozhanma|daishoufa|duijiema|duxiangfujie|fama|gaohuima|huimalv|jiema|jifang|kongbushoufei|laimalv2|luodifei|maochi|minganshoufei|otp|quanma|yihaoyilianjie|yikasanma|yikayilianjie|yuyinma,to-verify,少见
 yuyinhao,语音号,,zh,,身份与认证绕过,可接收或触发语音验证码的一类号码资源,,baihao|beianhao|chengpinhao|dinghao|haiwaihao|huiliulaohao|jingyanghao|lengremenzhanghao|qihao|sanrenhao|shanghao|shoucihao|sihao|smhao|xieyihao|xinghao|zhibohao,to-verify,少见
