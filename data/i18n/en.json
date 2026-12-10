@@ -6578,11 +6578,11 @@
   },
   "zerowidth": {
    "gloss": "Zero-width character obfuscation",
-   "definition": "Inserting invisible characters such as zero-width spaces or joiners within words, preserving visual appearance while splitting the text representation.",
-   "mechanism": "A widespread anti-detection method: readers see a complete phrase while programs see fragments separated by invisible characters, defeating literal string matching. Common characters include U+200B, U+200C, U+200D, U+2060 and U+FEFF.",
-   "ambiguity": "Copying, layout tools or rich-text editors can introduce zero-width characters legitimately. Assess density and placement within keywords rather than mere presence.",
+   "definition": "Inserting invisible characters such as zero-width spaces, zero-width joiners or variation selectors within words, preserving visual appearance while splitting the text representation.",
+   "mechanism": "A widespread anti-detection method: readers see a complete phrase while programs see fragments separated by invisible characters, defeating literal string matching. Common characters include U+200B, U+200C, U+200D, U+2060 and U+FEFF. Another variant inserts variation selectors (U+FE00–FE0E, U+E0100–E01EF) and tag characters (U+E0020–E007F) between Chinese characters. These characters exist to select glyph variants or mark language and are invisible on their own, so they can be inserted one per character: in fleet-recruitment posts such as “快递实物车” (courier goods fleet) and “招码车” (recruiting a payment-code fleet), one may sit between every two characters. The observed usage spans account-dealer, payment-running fleet, gift-card cash-out and sex-service lead-generation ads, and when the same template is forwarded to different groups the inserted code points change as well, defeating character-by-character comparison.",
+   "ambiguity": "Copying, layout tools or rich-text editors can introduce zero-width characters legitimately. Assess density and placement within keywords rather than mere presence. Variation selectors also have legitimate uses: U+FE0F commonly follows an emoji to request colour presentation, and ideographic variation sequences starting at U+E0100 select variant glyphs for personal and place names. Both follow a single character, however, and do not appear in runs between every two characters of an ordinary word.",
    "example": "G⁠uaranteed daily p​rofit of t﻿ens of thousands (the separators in this example are invisible characters)",
-   "source_sha256": "fc4217759b40fc06d2622e22c53d1d3e7d4411e2a72a87285f1ef5a914c3fc7e"
+   "source_sha256": "e4cce1d2fbace45cb5088f6fd0875fb08aece649e12f9f0f6af1f88a2ab0fac0"
   },
   "zhang": {
    "gloss": "Hundred-yuan quotation unit",
