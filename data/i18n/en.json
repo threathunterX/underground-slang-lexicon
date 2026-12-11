@@ -5096,9 +5096,9 @@
    "gloss": "Buying identity-registered cards",
    "definition": "Buying other people’s real-name bank or phone cards for fund routing, a direct target of card-misuse crackdowns.",
    "mechanism": "At the upstream end: cards are acquired from individuals, paired with settlement cards and online-banking credentials, and sold as sets to fund-routing operators. Advertisements usually state bulk demand, card type and region without intended use.",
-   "ambiguity": "Legitimate voucher buyback and collectible-card trading use the same wording.",
+   "ambiguity": "Legitimate voucher buyback and collectible-card trading use the same wording. In software licence sales, 「出卡」 can also mean a seller issuing a time-limited usage licence (such as a weekly card). The example seen is an ad for an order-grabbing helper app: “Not listed for now; contact customer service if you need it. Cards issued manually, 88 yuan/week”. The same text says its other products are listed in the shop; this one is not, so customer service issues the card by hand and charges by the week. The card here is a software usage period and has nothing to do with buying or selling bank or phone cards. Check whether the “card” being issued is a physical account card or a software licence; do not conclude from the word 出卡 alone that the case involves card misuse.",
    "example": "Buying cards in bulk | bulk category-I and local-bank cards wanted.",
-   "source_sha256": "c32290513c7a58a8e49736121be60876b62ea2a51631ac1421c69a4b02c8dc8a"
+   "source_sha256": "17e55ba82255f55ab534592a96b0c90f51497e6137d7a9f7d7c752b433040597"
   },
   "shoukuanqianyi": {
    "gloss": "Transferring payment and email control",
