@@ -743,10 +743,10 @@
   "chengpinhao": {
    "gloss": "Ready-to-use account",
    "definition": "An existing account with particular permissions, such as a product showcase, shop or withdrawals, transferred as a complete product.",
-   "mechanism": "The end product of account-related illicit supply chains, assembled through SMS registration, proxy identity verification, face checks and account cultivation, then priced by permissions and follower count.",
-   "ambiguity": "Legitimate account-transfer and managed-operation discussions also use words such as “finished” and “showcase.”",
+   "mechanism": "The end product of account-related illicit supply chains, assembled through SMS registration, proxy identity verification, face checks and account cultivation, then priced by permissions and follower count. English account-sale ads often list “ready account” next to “KYC service” (for example “#WTS KYC SERVICE OR READY ACCOUNT”, followed by a list of exchanges and payment platforms). The first delivers an existing account the seller has already registered and usually verified. The second completes verification for the buyer's own account. A Russian-English version of the ad renders it as “готовые аккаунты” (ready-made accounts). Indonesian sellers also use “ready account” for a short-video platform account that can already livestream and has a shopping cart enabled.",
+   "ambiguity": "Legitimate account-transfer and managed-operation discussions also use words such as “finished” and “showcase.” In ordinary English, “ready account” can just mean an account that is set up and ready to log in. Read it as a ready-made account only when it appears with a sale marker, “KYC service”, a platform list or prices. One seller writes “READY ACCOUNT MEXC OLD / WITHOUT KYC”, so a ready account is not necessarily verified; check the actual description. The phrase alone does not show where an account came from or whether it works.",
    "example": "Native shop / livestream showcase account / accounts with thousands or tens of thousands of followers",
-   "source_sha256": "def6bfd19aad63add09c09ab1597ec6acfd614e9b6100d8f13fec66a08437f5a"
+   "source_sha256": "7b6fc2bd968012ee16070ddfbb6473a5826d5b067c377654c192a3dd0554d4f2"
   },
   "chenmohao": {
    "gloss": "Dormant phone number",
