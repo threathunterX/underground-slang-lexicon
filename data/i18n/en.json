@@ -5051,10 +5051,10 @@
   "shiwuche": {
    "gloss": "Physical-goods receiving and settlement team",
    "definition": "In physical-goods monetization recruitment, a term for people or teams handling receipt, inspection and payment settlement for phones or other tangible goods.",
-   "mechanism": "The observed recruitment links 实物车 with digital products and describes providing a receiving address, inspecting delivered goods, paying back and subsequent resale. 车 denotes a receiving role or team, rather than a vehicle. Advertised profit, safety and fulfillment are not verified.",
+   "mechanism": "The observed recruitment links 实物车 with digital products and describes providing a receiving address, inspecting delivered goods, paying back and subsequent resale. 车 denotes a receiving role or team, rather than a vehicle. Advertised profit, safety and fulfillment are not verified. Money-mule (跑分) recruitment ads also write it in traditional or mixed traditional/simplified characters as «實物車» (also «實物车» and «实物車»). They list it alongside code teams, card teams, 曲綫車 and cash teams, and the same posts often describe the goods, for example “實物手机黃金” (physical phones and gold), so the meaning is the same as 实物车. The traditional form sometimes also has spaces and invisible joiner characters inserted (for example “實 物 車”), so searching only for the simplified form misses these spellings.",
    "example": "Recruiting teams for phones and other physical goods, with payment after receipt and inspection [excerpt].",
-   "ambiguity": "Ordinary logistics, goods sales and lawful resale do not acquire this meaning merely through the words “goods” or “vehicle.” Timing and exchange-rate terms for adjacent cash or crypto-trader services must not be applied to this role; the term does not establish the source of goods or funds.",
-   "source_sha256": "9cc63ec1ebe1bf62f9be6e62e37a5dae96c6afafd4480ab9924fe2f5a03ac44e"
+   "ambiguity": "Ordinary logistics, goods sales and lawful resale do not acquire this meaning merely through the words “goods” or “vehicle.” Timing and exchange-rate terms for adjacent cash or crypto-trader services must not be applied to this role; the term does not establish the source of goods or funds. Traditional characters such as «實物» and «車» are normal writing in Hong Kong, Macao, Taiwan and overseas Chinese. The traditional form alone does not show evasion or this meaning; read it in this sense only when it appears in team-recruitment, money-mule or goods-monetization lists.",
+   "source_sha256": "a6377a0983f016cc0eb0928f20cb1f242baa6558ceb69fd624e9c884da050ce4"
   },
   "shouchi": {
    "gloss": "Photo holding an identity document",
