@@ -5979,5 +5979,23 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "hacker_fund",
+  "term": "Hacker Fund",
+  "aka": [
+   "Hack Fund",
+   "Hacked Fund"
+  ],
+  "category": "资金通道与洗钱",
+  "lang": "en",
+  "definition": "印度卢比（INR）与 USDT 的场外兑换广告中，卖家按资金来源给出售的卢比分档报价时，对声称来自账户入侵、诈骗等非法来源那一档资金的标签。",
+  "mechanism": "出售卢比的广告把可交付的卢比分成 Stock fund、Mixed fund、Gaming fund、Hacker Fund 等档位分别报价，并写明经 IMPS、UPI 或银行账户交付。一份反复转发的价目写“Stock fund rate：1USDT=112-115INR”“Mixed fund rate：1USDT=125-130INR”“Hacker Fund rate：1USDT=135-145 INR”；另一卖家写“HACK FUND 1 USDT = 145 INR”“STOCK FUND 1 USDT = 124 INR”“GAMING FUND 1 USDT = 116 INR”。两份价目都给 Hacker 档最高的兑换数，即同样 1 USDT 能换到更多卢比：卖家声称来源越可疑的资金，折价越多。还有卖家把“Nepal Hacker Fund”与“Fraudulent funds, Mix funds”并列，或列出“Safe Fund / Gaming Fund / Stock Fund / Mixed Fund / Hacked Fund”，可见这些档名是卖家对资金来源类别的自述。对防守方而言，这类分档报价表明有人在用收款账户承接不同来源的资金，再兑换成 USDT 转出。",
+  "example": "Hacker Fund rate： 1USDT=135-145 INR",
+  "ambiguity": "英文 fund 在投资、众筹和公益资助中极常见，hacker fund 也可能指黑客松奖金或安全研究资助；只有出现在卢比与 USDT 兑换报价、按档列汇率时才按这里理解。档名只是卖家的自述，不能据此认定某笔资金确实来自入侵或诈骗，也不说明交易真实发生。Stock、Mixed、Gaming 等其他档名原文未释，这里只记录它们与 Hacker 档并列报价，不推断各自的来源。",
+  "related": [],
+  "confidence": "to-verify",
+  "first_seen": "v0.4",
+  "region": "印度支付生态"
  }
 ]

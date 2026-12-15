@@ -2276,6 +2276,15 @@
    "example": "Suitable for guzhuan customers; customers who could not be converted to a scheme can be handed over [advertisement excerpt].",
    "ambiguity": "In ordinary finance, guzhuan may also abbreviate equity or securities transfers or refer to related systems. Distinguish lead conversion from money transfer. The word alone proves neither securities-based fund routing, money laundering nor fraud, and a meaning in one context is not a universal definition."
   },
+  "hacker_fund": {
+   "gloss": "Hacker fund (INR fund-source tier)",
+   "definition": "In over-the-counter ads exchanging Indian rupees (INR) for USDT, when sellers quote the rupees they sell in tiers by the source of the funds, this is the label for the tier they claim comes from illicit sources such as account intrusion or fraud.",
+   "mechanism": "Ads selling rupees split the rupees on offer into tiers such as Stock fund, Mixed fund, Gaming fund and Hacker Fund, quote each separately, and state delivery through IMPS, UPI or bank accounts. One widely reposted rate card reads “Stock fund rate：1USDT=112-115INR”, “Mixed fund rate：1USDT=125-130INR” and “Hacker Fund rate：1USDT=135-145 INR”; another seller writes “HACK FUND 1 USDT = 145 INR”, “STOCK FUND 1 USDT = 124 INR” and “GAMING FUND 1 USDT = 116 INR”. Both rate cards give the Hacker tier the highest exchange figure, meaning 1 USDT buys more rupees: the more suspect the seller says the source is, the steeper the discount. Other sellers list “Nepal Hacker Fund” next to “Fraudulent funds, Mix funds”, or list “Safe Fund / Gaming Fund / Stock Fund / Mixed Fund / Hacked Fund”, which shows that these tier names are the sellers’ own statements about the category of the funds’ source. For defenders, such tiered quotes indicate that receiving accounts are being used to take in funds from different sources, which are then exchanged into USDT and moved out.",
+   "example": "Hacker Fund rate： 1USDT=135-145 INR",
+   "ambiguity": "The English word fund is extremely common in investment, crowdfunding and charitable grants, and hacker fund can also mean hackathon prize money or security-research funding; read it in this sense only in rupee-to-USDT exchange quotes that list rates by tier. The tier name is only the seller’s own claim: it is not grounds to conclude that any particular funds really came from intrusion or fraud, nor does it show that a transaction actually took place. Other tier names such as Stock, Mixed and Gaming are not explained in the source texts; this entry only records that they are quoted alongside the Hacker tier and does not infer their sources.",
+   "region": "India payments ecosystem",
+   "source_sha256": "f57d156b0ba1791e5ca0c9ab5699bc0f437abada3fe032defe55604a11d3de9b"
+  },
   "haiwaicang": {
    "gloss": "Overseas warehouse account attribute",
    "definition": "A seller's warehouse in the destination country, treated here as an attribute affecting traffic allocation.",
