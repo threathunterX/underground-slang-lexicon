@@ -2130,8 +2130,10 @@
   "gongya": {
    "gloss": "Posted group escrow collateral",
    "definition": "Deposit capacity posted in advance by a public or escrow group, serving as transaction security and a compensation ceiling.",
+   "mechanism": "Escrow groups and solicitations for payment-code laundering (跑分), third-party collection and drop-shipping often write this deposit as “公群在押” (held in the public group) plus an amount, or as “在压” plus an amount, usually counted in U (USDT): for example “公群在押3万U，折合人民币30万（放心做单，做单有保障）” (30,000 U held in the public group, about RMB 300,000; take orders with confidence, orders are covered), “快递代发群在押108888u” (drop-shipping group, 108,888u held), “【在压十万U】” (100,000 U held) in an escrow index, and “跑分包赔，公群在押” (payment-code work with guaranteed compensation, deposit held in the public group) in a cross-promotion rotation. These labels tell order-takers that a deposit is available to pay out if something goes wrong; 「在压」 is a homophone spelling of 「在押」. The deposit is only an advertising claim: it does not confirm that the deposit actually exists, that the amount is accurate, or that it would cover compensation in full.",
+   "ambiguity": "In ordinary usage 「在押」 usually means being held in lawful custody (在押人员 detainees, 在押犯 prisoners in custody), and 「在压」 is also often just a literal combination of characters as in 压力 (pressure) or 压价 (price cutting). Read them as an escrow deposit amount only when they directly follow a public-group or escrow-group name or an amount counted in U, and appear together with words such as taking orders, guaranteed compensation or escrow.",
    "example": "[Group] H team 160; posted collateral 33333U (claimed white funds); buying USDT for third-party payments at par all day; monthly settlement 600U.",
-   "source_sha256": "26cbfbfa43d46e8a2e074477beffafcdb454410eb6ddb2d0e124c73b99b57e5e"
+   "source_sha256": "ca61399d8a664d56a5deb7bfea9dddbb1b0f01a845107ff277f8ad9c43c70505"
   },
   "gongzuoji": {
    "gloss": "Multi-account work phone",
