@@ -871,5 +871,20 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "2026-12-04"
+ },
+ {
+  "id": "esp_cheat",
+  "term": "ESP",
+  "aka": [],
+  "category": "终端与设备破解",
+  "lang": "en",
+  "definition": "游戏作弊程序广告中，对透过墙体等障碍在画面上显示对手、物资、距离与生命值等隐藏信息的“透视”功能的英文称呼。中文圈对应说法：透视、内透。",
+  "mechanism": "所见俄语外挂广告直接写明“Visuals / ESP”即隔墙显示对手、物资、距离与生命值；其他多语种外挂目录把 ESP 与 Aimbot（自动瞄准）、Wallhack（穿墙）并列，并细分出 Player、vehicle、item ESP（人物、载具、物品透视）、ESP 菜单与设置，或以“HIDE ESP”标榜录屏时隐藏透视绘制。词形借自 Extra Sensory Perception（超感知觉）的比喻。这里只解释广告中的功能称呼，不证明所售程序确实具备相应功能，也不说明实现方式或能否躲过检测。",
+  "example": "Player, vehicle & item ESP",
+  "ambiguity": "ESP 在日常英语中最常指超感知觉（extrasensory perception），也是汽车电子稳定程序、常见芯片型号、西班牙（España）以及多种语言中其他缩写的普通写法；只有与外挂、Aimbot、Wallhack、作弊菜单、loader 或游戏辅助同现时，才按透视功能理解。观战、回放或开发调试工具也可能有类似的信息显示，不能仅凭该词认定作弊已经发生。",
+  "related": [],
+  "confidence": "to-verify",
+  "frequency": "较常见",
+  "first_seen": "v0.4"
  }
 ]
