@@ -1532,6 +1532,14 @@
    "example": "Activation of a battery described as “starved to death”.",
    "source_sha256": "8e41dd3d96651a6b0a728920f06315d8b358ae194e0ac73718e6daa04de055b2"
   },
+  "esp_cheat": {
+   "gloss": "ESP (game-cheat see-through feature)",
+   "definition": "In ads for game-cheat programs, the English name for the “see-through” feature that shows hidden information on screen through walls and other obstacles, such as opponents, loot, distance and health. Chinese-language equivalents: 透视 (see-through), 内透.",
+   "mechanism": "A Russian-language cheat ad observed in the corpus states directly that “Visuals / ESP” means showing opponents, loot, distance and health through walls; cheat catalogues in other languages list ESP alongside Aimbot (automatic aiming) and Wallhack (seeing through walls), break it down into Player, vehicle and item ESP (see-through for characters, vehicles and items) and ESP menus and settings, or advertise “HIDE ESP” to hide the see-through overlay during screen recording. The name borrows the metaphor of Extra Sensory Perception. This only explains the feature name used in ads; it does not show that the programs sold actually have that feature, nor how they work or whether they evade detection.",
+   "example": "Player, vehicle & item ESP",
+   "ambiguity": "In everyday English, ESP most often means extrasensory perception; it is also an ordinary abbreviation for a car's electronic stability program, common chip model names, Spain (España) and various other abbreviations in several languages. Read it in the see-through sense only when it co-occurs with cheats, Aimbot, Wallhack, cheat menus, loaders or game assistance tools. Spectator, replay or development and debugging tools may show similar information, so the word alone is not grounds to conclude that cheating has taken place.",
+   "source_sha256": "6d3e71b7c7836f5b40699bb095070d357c7993798608d824601eb58b92c417eb"
+  },
   "esquema": {
    "gloss": "Scheme or workaround",
    "definition": "A frequent term in Brazilian illicit or gray-market contexts for a saleable, repeatable cheating scheme, arbitrage method or bypass process. Chinese equivalents include a scheme or method.",
