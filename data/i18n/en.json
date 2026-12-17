@@ -1862,10 +1862,10 @@
   "followers": {
    "gloss": "Followers and engagement for sale",
    "definition": "Follower, like and comment volumes sold as products.",
-   "mechanism": "Comparable to Chinese follower inflation and planted reviews: bulk-registered or stolen accounts supply interactions, making accounts appear influential for commerce, advertising or scam credibility. Prices vary by platform and claimed real-human status.",
-   "ambiguity": "An ordinary English word; even sold follower counts are literal usage, with no discriminatory value alone. Price, platform or panel context is required. This is ecosystem trading vocabulary rather than semantic-shift slang.",
+   "mechanism": "Comparable to Chinese follower inflation and planted reviews: bulk-registered or stolen accounts supply interactions, making accounts appear influential for commerce, advertising or scam credibility. Prices vary by platform and claimed real-human status. Chinese account dealers call followers produced by scripts or bulk accounts 「机刷粉」 or 「机刷粉丝」 (machine-brushed followers), contrasting them with 「真人自然粉」 (real, organic followers) and 「纯自然流粉丝」 (purely organic-traffic followers): one account shop sells the same kind of [short-video platform] account in two specifications, “纯自然流粉丝与机刷粉丝两类” (purely organic followers and machine-brushed followers), and warns that “纯自然流与机刷粉不是同一类号” (organic and machine-brushed accounts are not the same kind); a code-of-conduct post among account dealers says “机刷粉绝不冒充真人自然粉” (never pass machine-brushed followers off as real organic followers), and a seller tutorial lists “机刷号” (machine-brushed accounts) as an account type that is not recommended because it very easily triggers risk controls.",
+   "ambiguity": "An ordinary English word; even sold follower counts are literal usage, with no discriminatory value alone. Price, platform or panel context is required. This is ecosystem trading vocabulary rather than semantic-shift slang. 「机刷」 is also a literal fragment of ordinary phrases such as 手机刷机 (flashing a phone's firmware) and POS机刷卡 (swiping a card on a POS terminal), so searches produce many false hits; read it in this sense only when it is written together with followers, account tiers or inflation services. The machine-brushed versus organic distinction is the seller's own description of where followers come from and does not establish whether a given account's followers are real.",
    "example": "FOLLOWERS [short-video platform] / [social platform] FOLLOWERS, LIKE, COMMENT.",
-   "source_sha256": "52ba18581b2b192c864559079b705d04dcf21116ed3d96210b4752c4a9cfd0f9"
+   "source_sha256": "5a14a92eb075c61a4e07605b43fc6e8c83084375cf4a416b4fd592493d1c26a3"
   },
   "fragment": {
    "gloss": "Anonymous virtual number",
