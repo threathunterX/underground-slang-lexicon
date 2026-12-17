@@ -1338,9 +1338,10 @@
   "didinaxian": {
    "gloss": "Ride-hailing-front cash collection",
    "definition": "Cash-collection arrangements presented as ride-hailing or errand services, dispersing offline handover risk.",
-   "mechanism": "Ride-hailing and errand-service fronts make offline cash handovers resemble ordinary platform orders, while dividing amounts among multiple workers to disperse handover risk.",
+   "mechanism": "Ride-hailing and errand-service fronts make offline cash handovers resemble ordinary platform orders, while dividing amounts among multiple workers to disperse handover risk. Crew-recruitment posts for money-moving operations also write 「滴滴送现」 (ride-hailing cash delivery) in the cash-withdrawal crew section, alongside “door-to-door cash withdrawal” and “ATM withdrawal”: “Cash-withdrawal crews: no card needed, no judicial freezes, cash withdrawal nationwide, U-merchant model, door-to-door cash withdrawal, 滴滴送现, 滴滴黄金 (ride-hailing gold delivery)”. This refers to the delivery end of the same ride-hailing or errand-service front, where a worker takes the cash to the other party to complete the handover. A similar recruitment post in another supply-and-demand channel uses the same wording, and a navigation list also shows a channel named “recruiting 滴滴送现 crews”.",
+   "ambiguity": "「滴滴」 is the name of a ride-hailing platform and also an onomatopoeia, and 「送现」 can also mean ordinary cash delivery or handing over a cash gift; read it in this sense only in cash-withdrawal crew, money-moving crew recruitment or fund-handling lists. The wording does not show that any ride-hailing platform was actually used, nor does it establish the source of funds or that a handover took place. Uses in sex-service promotion such as 「滴滴修车」 or 「滴滴出击」 are a different usage and are not part of this entry.",
    "example": "Ride-hailing cash-collection drivers nationwide; high volume.",
-   "source_sha256": "232c33645cd31d70e2664b70f770a65ae2839a442101309f16e5a8534887209c"
+   "source_sha256": "2489d08a4759b6b530bf0490e1552f27feb41097f08f0c3a8d0195dd977ddd04"
   },
   "difangyinhang": {
    "gloss": "Regional banking institutions",
