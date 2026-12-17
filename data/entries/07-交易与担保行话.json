@@ -1338,12 +1338,15 @@
  {
   "id": "joy_miner_en",
   "term": "joy miner",
-  "aka": [],
+  "aka": [
+   "joyjoy",
+   "joyjoy miner"
+  ],
   "lang": "en",
   "category": "交易与担保行话",
   "definition": "菲律宾社交媒体的评论认领交易中，卖家对认领商品后不付款或不完成购买的买家的称呼。",
-  "mechanism": "评论里的 mine 表示认领商品；卖家把 joy miner 与 bogus buyer 并列作为交易提醒。",
-  "ambiguity": "这个称呼反映卖家对未履约情况的归类。它不证明买家故意欺诈，也不适用于正常取消、付款延迟争议或字面上的采矿者。",
+  "mechanism": "评论里的 mine 表示认领商品；卖家把 joy miner 与 bogus buyer 并列作为交易提醒。 卖家也写叠词「joyjoy」（或分写 JOY JOY）：多个互不相关的卖家帖分别写“BUGOS MINER & JOY JOY MINER WILL BE POSTED”“Bogus miner/joyjoy miner will be posted”“NO TO JOY MINER‼️WILL POSTED JOYJOY”“No joyjoy miner(auto post)”，与 joy miner、bogus buyer 并列，指的是同一类认领商品后不付款的买家。",
+  "ambiguity": "这个称呼反映卖家对未履约情况的归类。它不证明买家故意欺诈，也不适用于正常取消、付款延迟争议或字面上的采矿者。 「joyjoy」也可作用户名、商品名或普通的欢快叠词；只有在评论认领、付款提醒或“will be posted”公示等交易语境中才按此理解，被点名也不证明买家有欺诈意图。",
   "example": "卖家提醒：“strictly no joy miners”。",
   "related": [],
   "confidence": "to-verify",
