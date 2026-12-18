@@ -2,6 +2,54 @@
   "schema_version": 1,
   "entries": [
     {
+      "id": "aisi",
+      "term": "爱思",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "常见第三方苹果设备检测与管理工具软件简称，工具名本身不构成黑灰产黑话词头（备份包还原手法已由「备份包」词条独立收录）。",
+      "reason_en": "Common name of a third-party iOS management utility rather than a slang headword (session-backup abuse is covered under beifenbao)."
+    },
+    {
+      "id": "baimao_whitehat",
+      "term": "白帽子",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "网络安全行业对获授权合法安全研究人员的正向标准称谓，不属于地下黑灰产黑话。",
+      "reason_en": "Standard cybersecurity industry term for authorized ethical security researchers rather than underground cybercrime slang."
+    },
+    {
+      "id": "baipiao_free_use",
+      "term": "白嫖",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "中文互联网对免费获取或使用资源的泛化日常口语，缺乏黑灰产专属交易边界。",
+      "reason_en": "Broad everyday internet slang for using content or services free of charge without specific cybercrime trade boundaries."
+    },
+    {
+      "id": "bantuoguan",
+      "term": "半托管",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "跨境电商平台官方半托管经营模式的标准业务名称，非黑灰产黑话。",
+      "reason_en": "Official cross-border e-commerce platform semi-managed operating model term rather than underground slang."
+    },
+    {
+      "id": "beiqiang_network",
+      "term": "被墙",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "描述域名或节点受网络过滤限制的通用网络口语，无独立黑灰产交易或欺诈语义。",
+      "reason_en": "General internet vernacular for network blocking or filtering, carrying no distinct underground trading or fraud sense."
+    },
+    {
+      "id": "bianzhuan_device",
+      "term": "变砖",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "消费电子领域对设备故障无法开机的通用大众俗称，不属于黑灰产行话。",
+      "reason_en": "Mainstream consumer-electronics colloquialism for an inoperable bricked device rather than underground jargon."
+    },
+    {
       "id": "booker",
       "term": "booker",
       "lang": "en",
@@ -34,12 +82,36 @@
       "reason_en": "The current sense retains the ordinary action of converting value into spendable funds. The asset and transaction path provide the risk context."
     },
     {
+      "id": "cdian",
+      "term": "C店",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "国内电商行业对个人店铺（C2C）的标准通用简称，无黑灰产词义偏移。",
+      "reason_en": "Standard Chinese e-commerce shorthand for consumer-to-consumer (C2C) shops with no underground sense shift."
+    },
+    {
+      "id": "chuanhao",
+      "term": "串号",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "移动通信行业对手机 IMEI 国际移动设备识别码的标准中文通称，无黑灰产语义偏移。",
+      "reason_en": "Standard Chinese telecom term for a handset IMEI serial number with no coded underground meaning."
+    },
+    {
       "id": "chufen_store",
       "term": "出分",
       "lang": "zh",
       "reviewed_on": "2026-11-01",
       "reason": "店铺服务菜单只限定评分对象，未证明它暗指刷评、伪造交易或不同于字面的操作。",
       "reason_en": "The reviewed usage describes a store-rating service. Changing the business object does not establish a new coded meaning of the general score-related expression."
+    },
+    {
+      "id": "chuxinshoucun_store",
+      "term": "出新手村",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "电商与内容创作者结束平台新手考察期的通用行业比喻，非黑灰产欺诈黑话。",
+      "reason_en": "Common creator and merchant metaphor for passing a platform's newcomer probation stage rather than fraud slang."
     },
     {
       "id": "co_tl",
@@ -66,6 +138,38 @@
       "reason_en": "The current expansion is checkout fee, a transparent service-charge label. No additional coded or specialist sense is established."
     },
     {
+      "id": "daigan_game",
+      "term": "代肝",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "替玩家完成耗时日常任务的游戏代练通用口语，不构成黑灰产欺诈黑话。",
+      "reason_en": "General gaming slang for grinding tasks on a player's behalf rather than underground fraud jargon."
+    },
+    {
+      "id": "damai_seller_form",
+      "term": "大麦",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "跨境电商卖家社群对高销量卖家的日常谐音昵称，不属于对抗检测或黑灰产术语。",
+      "reason_en": "Everyday cross-border merchant community nickname for high-volume sellers rather than evasion or fraud slang."
+    },
+    {
+      "id": "dashuju_shashu",
+      "term": "大数据杀熟",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "大众媒体与消费者讨论平台差异化定价的公共舆论热词，非地下黑灰产内部交易行话。",
+      "reason_en": "Mainstream media and consumer-rights phrase for algorithmic price discrimination rather than underground trade jargon."
+    },
+    {
+      "id": "donat_ru",
+      "term": "донат",
+      "lang": "ru",
+      "reviewed_on": "2026-12-18",
+      "reason": "俄语手游目录中付费充值购买游戏币的常规词汇，未产生黑灰产编码偏移。",
+      "reason_en": "Standard Russian mobile-gaming term for paid in-game currency top-ups without an underground coded sense."
+    },
+    {
       "id": "duche_processing",
       "term": "堵车",
       "lang": "zh",
@@ -80,6 +184,30 @@
       "reviewed_on": "2026-11-01",
       "reason": "第三方托管/担保是原有金融安排，黑市交易并未改变其含义。",
       "reason_en": "The documented sense retains the ordinary arrangement of third-party custody or guarantee. It is background trading terminology."
+    },
+    {
+      "id": "esi_battery",
+      "term": "饿死",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "数码电池维修领域对锂电池深度亏电无法开机的常规维修俗称，非黑灰产黑话。",
+      "reason_en": "Routine electronics-repair colloquialism for a deeply discharged battery rather than device-tampering cybercrime slang."
+    },
+    {
+      "id": "esp_cheat",
+      "term": "ESP",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "射击电子游戏透视功能的通用游戏作弊缩写，与企业业务风控、平台抢单作弊或欺诈链路无关。",
+      "reason_en": "Standard FPS video-game wallhack abbreviation unrelated to enterprise business risk, platform fraud, or account abuse."
+    },
+    {
+      "id": "facebook_jail",
+      "term": "Facebook jail",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "英语普通网民对社交账号被限流或禁言的大众戏称，不属于地下黑灰产交易术语。",
+      "reason_en": "Mainstream English internet colloquialism for temporary social-media posting restrictions rather than underground trade slang."
     },
     {
       "id": "forrent",
@@ -114,6 +242,62 @@
       "reason_en": "The current sense abbreviates ordinary group chat. Other meanings of GC require their own context and do not establish this sense as slang."
     },
     {
+      "id": "gongbing",
+      "term": "工兵",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "性交易消费圈下位隐语，不涉及诈骗引流、敲诈勒索或洗钱通道；按词典规范不收录露骨色情下位消费黑话。",
+      "reason_en": "Escort-client review slang within adult-service circles without fraud, sextortion, or laundering nexus; excluded under the mechanisms-only policy."
+    },
+    {
+      "id": "haiwaicang",
+      "term": "海外仓",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "跨境电商正规国际仓储物流模式的标准行业术语，无黑灰产隐语含义。",
+      "reason_en": "Standard cross-border e-commerce logistics term for overseas warehouses without any coded underground meaning."
+    },
+    {
+      "id": "hejia",
+      "term": "核价",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "跨境电商平台官方供货核价机制的标准运营术语，非黑灰产黑话。",
+      "reason_en": "Standard cross-border platform pricing-review mechanism term rather than underground fraud terminology."
+    },
+    {
+      "id": "hongdian",
+      "term": "红电",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "二手手机交易中对电池健康度过低提示状态的常规数码俗称，非黑灰产黑话。",
+      "reason_en": "Ordinary used-phone retail colloquialism for a low-battery-health warning indicator rather than fraud slang."
+    },
+    {
+      "id": "huhang_game",
+      "term": "护航",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "网络游戏陪玩带打服务的常规玩家交易用语，无黑灰产欺诈或账号洗钱语义。",
+      "reason_en": "Ordinary multiplayer gaming carry/escort service terminology lacking fraud or illicit supply-chain semantics."
+    },
+    {
+      "id": "huqu_weibo",
+      "term": "互取",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "社交平台普通用户互相取消关注的日常口语简称，不属于水军作弊或引流黑话。",
+      "reason_en": "Everyday social-media user shorthand for mutual unfollowing rather than coordinated traffic manipulation jargon."
+    },
+    {
+      "id": "huyi_weibo",
+      "term": "互移",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "社交平台普通用户互相移除粉丝的日常口语简称，无黑灰产交易语义。",
+      "reason_en": "Ordinary social-media user shorthand for mutually removing followers with no illicit-trade meaning."
+    },
+    {
       "id": "insider",
       "term": "insider",
       "lang": "en",
@@ -122,12 +306,124 @@
       "reason_en": "The current sense is an internal person offering services. The available admission basis does not establish a separate meaning beyond the ordinary role."
     },
     {
+      "id": "jichang_proxy",
+      "term": "机场",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "网络用户对通用代理订阅服务的大众俗称，不属于企业反欺诈或黑灰产专属行话。",
+      "reason_en": "A mainstream colloquialism for general proxy subscription services rather than enterprise fraud or cybercrime slang."
+    },
+    {
+      "id": "kami_bootloop",
+      "term": "卡米",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "手机用户对设备开机卡在品牌启动画面的日常故障俗称，非黑灰产破解术语。",
+      "reason_en": "Everyday smartphone troubleshooting slang for being stuck on the boot logo rather than cybercrime terminology."
+    },
+    {
+      "id": "kepao",
+      "term": "磕炮",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "成人语聊互动的大众俗称，无独立欺诈或黑产交易机制，按规范不予收录。",
+      "reason_en": "Colloquial slang for adult voice or video chat without an independent fraud or illicit-trade mechanism."
+    },
+    {
+      "id": "kexue_shangwang",
+      "term": "科学上网",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "中文互联网对使用 VPN 或代理跨境访问的大众通用委婉语，不构成黑灰产专属术语。",
+      "reason_en": "A common Chinese internet euphemism for general VPN or proxy access rather than underground cybercrime jargon."
+    },
+    {
+      "id": "kongjiang",
+      "term": "空降",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "色情陪侍跨城上门的下位服务黑话，不属于企业业务安全与黑灰产供应链词条范围。",
+      "reason_en": "Adult escort travel jargon outside enterprise fraud and cybercrime supply-chain scope."
+    },
+    {
+      "id": "kongshao_ads",
+      "term": "空烧",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "正规广告投放优化师对预算消耗未产生转化的常规行业口语，非黑灰产黑话。",
+      "reason_en": "Routine digital-advertising operations slang for ad spend without conversions rather than underground fraud jargon."
+    },
+    {
+      "id": "leida_game",
+      "term": "雷达",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "电子游戏角色位置显示辅助的消费级游戏圈用语，不涉及业务平台风控对抗或黑产套利。",
+      "reason_en": "Consumer gaming radar-overlay jargon without enterprise platform-risk or financial-fraud relevance."
+    },
+    {
+      "id": "maizi",
+      "term": "麦子",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "原条目系多段传统线下扒窃江湖春典盘点长文拼贴（混杂十余个不同甚至反义词头），不符合单词条规范且非现代网络黑灰产术语。",
+      "reason_en": "Corrupted multi-term listicle of traditional offline street-pickpocket cant rather than a single verified digital cybercrime headword."
+    },
+    {
       "id": "method",
       "term": "method",
       "lang": "en",
       "reviewed_on": "2026-11-01",
       "reason": "手法/方法被售卖仍是method的字面义；平台漏洞情报价值来自具体方法内容。",
       "reason_en": "The current sense is a method or technique offered for sale. Its specific contents may matter, but the generic noun does not establish a slang sense."
+    },
+    {
+      "id": "nanpin",
+      "term": "男频",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "网络文学平台对男性向小说频道的官方通用分类名，非黑灰产黑话。",
+      "reason_en": "Standard web-literature platform category name for male-oriented fiction rather than underground slang."
+    },
+    {
+      "id": "neitou",
+      "term": "内透",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "射击手游人物轮廓透视功能的消费级游戏外挂词，不属于企业反欺诈与黑灰产情报范围。",
+      "reason_en": "Consumer FPS game wallhack term outside enterprise fraud and cybercrime intelligence scope."
+    },
+    {
+      "id": "ngebid_driver",
+      "term": "ngebid",
+      "lang": "id",
+      "reviewed_on": "2026-12-18",
+      "reason": "印尼网约摩托骑手正常上线候单跑活的日常行业口语，本身不指代作弊工具或虚假订单。",
+      "reason_en": "Everyday Indonesian ride-hailing driver vernacular for going online to take trips rather than cheating or fraud."
+    },
+    {
+      "id": "nvpin",
+      "term": "女频",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "网络文学平台对女性向小说频道的官方通用分类名，非黑灰产黑话。",
+      "reason_en": "Standard web-literature platform category name for female-oriented fiction rather than underground slang."
+    },
+    {
+      "id": "pew_firearm",
+      "term": "pew",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "英语大众短视频平台以拟声词指代枪支的通用审核委婉语，不属于反欺诈与黑灰产供应链术语。",
+      "reason_en": "A general social-media moderation euphemism for firearms rather than an underground fraud or cybercrime supply-chain term."
+    },
+    {
+      "id": "pincha_adult_service",
+      "term": "品茶",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "上门性服务的常见委婉语，不涉及诈骗引流或资金通道对抗，按色情下位黑话不收录原则归档。",
+      "reason_en": "Common euphemism for commercial sexual services with no fraud-funnel or payment-laundering mechanism."
     },
     {
       "id": "pts_tl",
@@ -144,6 +440,14 @@
       "reviewed_on": "2026-11-01",
       "reason": "毛/全活的对比没有提供新的独立业务指称、统一判定规则或额外约定义；翻译质量档不等于识别新黑话。",
       "reason_en": "The current entry describes a seller claiming that an entire batch is usable. This ordinary quality attribute does not establish a distinct standalone slang sense."
+    },
+    {
+      "id": "quantuoguan",
+      "term": "全托管",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "跨境电商平台官方全托管经营模式的标准业务名称，非黑灰产黑话。",
+      "reason_en": "Official cross-border e-commerce platform fully-managed operating model term rather than underground slang."
     },
     {
       "id": "r_yuan",
@@ -194,6 +498,14 @@
       "reason_en": "Refund if frozen is a compositional after-sales promise. The documented abbreviation does not establish a separate slang meaning."
     },
     {
+      "id": "ruchi_traffic",
+      "term": "入池",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "正规电商运营对商品进入平台推荐流量池的常规行业术语，无黑灰产词义偏移。",
+      "reason_en": "Standard e-commerce operations term for entering a recommendation traffic pool with no underground sense shift."
+    },
+    {
       "id": "sayd_username",
       "term": "صيد",
       "lang": "ar",
@@ -226,12 +538,36 @@
       "reason_en": "The role label in one signup promotion is ordinary mentor or referrer terminology, without sufficient evidence of an independent specialist slang sense."
     },
     {
+      "id": "shougong_shangcai_menu",
+      "term": "手工上菜",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "外卖代运营服务中人工录入上架菜品菜单的字面常规业务描述，无黑灰产暗语义。",
+      "reason_en": "Literal food-delivery store operation phrase for manually uploading menu items without coded illicit meaning."
+    },
+    {
+      "id": "shuang_unfollow",
+      "term": "双",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "社交平台日常关系管理中双向取关移粉的用户口语，非地下黑灰产术语。",
+      "reason_en": "Colloquial social-media shorthand for removing both follow directions rather than cybercrime slang."
+    },
+    {
       "id": "sl_solo_tier",
       "term": "sl",
       "lang": "en",
       "reviewed_on": "2026-11-01",
       "reason": "没有把sl重新编码为圈内专门业务对象，仅缩短了原有商品属性。",
       "reason_en": "The current sense is ordinary shorthand for a solo-use product tier. It does not establish a distinct coded or conventional specialist meaning."
+    },
+    {
+      "id": "softloop_en",
+      "term": "softloop",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "移动设备刷机与故障排查中对软件启动死循环的通用技术俗称，无黑灰产欺诈语义。",
+      "reason_en": "General mobile troubleshooting term for a software bootloop without illicit device-tampering or fraud semantics."
     },
     {
       "id": "sureprocessing_tl",
@@ -250,12 +586,28 @@
       "reason_en": "The current phrase is an advertisement promising a successful refund. Such a guarantee does not establish an independent slang sense."
     },
     {
+      "id": "tizi_proxy",
+      "term": "梯子",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "中文网络对通用翻墙代理工具的大众日常比喻，不具备独立的黑灰产欺诈机制。",
+      "reason_en": "A general colloquial metaphor for circumvention proxies rather than dedicated cybercrime or fraud-chain terminology."
+    },
+    {
       "id": "trustee",
       "term": "trustee",
       "lang": "en",
       "reviewed_on": "2026-11-01",
       "reason": "受托人/担保人是原有角色义，换成账号交易对象仍不产生暗语。",
       "reason_en": "The documented sense retains an ordinary entrusted intermediary role. Its use in a trading group does not establish a separate slang meaning."
+    },
+    {
+      "id": "unalive_euphemism",
+      "term": "unalive",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "英语大众社交媒体为规避内容审核对死亡/自杀使用的通用委婉词，非地下黑灰产行话。",
+      "reason_en": "A mainstream English social-media moderation euphemism for death or suicide rather than underground cybercrime slang."
     },
     {
       "id": "utr",
@@ -274,12 +626,68 @@
       "reason_en": "WTS and related buy-or-sell abbreviations are common trading intentions. The traded object supplies the risk context, not an independent coded sense."
     },
     {
+      "id": "wuhen_unblock",
+      "term": "无痕",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "社交平台用户先拉黑再解除以移除粉丝的日常操作技巧用语，非黑灰产行话。",
+      "reason_en": "Routine social-media user expression for block-then-unblock follower removal rather than underground fraud jargon."
+    },
+    {
+      "id": "xiahai_adult",
+      "term": "下海",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "转向参与成人内容制作的泛娱乐口语，不属于网络欺诈与黑灰产攻防术语。",
+      "reason_en": "General colloquialism for entering adult-content production rather than cybercrime or fraud terminology."
+    },
+    {
       "id": "xianbang_phone",
       "term": "现绑",
       "lang": "zh",
       "reviewed_on": "2026-11-01",
       "reason": "这是查询结果的关系/时态字段，不是新的反查对象或机制。能解释字段不应直接增加独立黑话头。",
       "reason_en": "The current sense transparently shortens currently linked phone number. It is a lookup attribute rather than an independent slang headword."
+    },
+    {
+      "id": "xiaoyanjing_views",
+      "term": "小眼睛",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "内容社区创作者对浏览量图标与阅读数的日常口语俗称，无欺诈或黑产偏移。",
+      "reason_en": "Creators' everyday nickname for the view-count icon on social platforms without a fraud-related sense shift."
+    },
+    {
+      "id": "xiaoyusan",
+      "term": "小雨伞",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "成人用品电商文案中对避孕套的常规委婉称呼，不具备黑灰产欺诈或对抗风控机制。",
+      "reason_en": "An ordinary e-commerce euphemism for condoms in adult-product retail copy, lacking any fraud or risk-evasion mechanism."
+    },
+    {
+      "id": "xiuche",
+      "term": "修车",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "嫖娼消费的通用下位隐语，无欺诈剧本、资金洗钱或平台风控对抗机制，按规范归档。",
+      "reason_en": "Colloquial prostitution slang lacking fraud, laundering, or platform-abuse mechanisms; excluded under scope rules."
+    },
+    {
+      "id": "xuanfei",
+      "term": "选妃",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "色情陪侍招揽的下位隐语，不构成反欺诈或地下金融技术环节术语。",
+      "reason_en": "Adult-escort solicitation slang without a distinct fraud-chain or financial-crime mechanism; retired under scope policy."
+    },
+    {
+      "id": "xuxie",
+      "term": "续写",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "对既有小说续写内容的字面常规表述，不具备黑灰产隐语特征。",
+      "reason_en": "Literal publishing expression for writing fiction sequels with no coded underground meaning."
     },
     {
       "id": "zhitongche_pay",
