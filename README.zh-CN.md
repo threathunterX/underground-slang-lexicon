@@ -20,7 +20,7 @@
 [![词条数](https://img.shields.io/badge/词条-870-blue)](https://lexicon.threathunter.com/?lang=zh#browse)
 [![分类](https://img.shields.io/badge/分类-9-green)](https://lexicon.threathunter.com/?lang=zh#panorama)
 [![语种](https://img.shields.io/badge/语种-9-yellow)](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)
-[![关联边](https://img.shields.io/badge/关联边-5198-orange)](https://lexicon.threathunter.com/?lang=zh#network)
+[![关联边](https://img.shields.io/badge/关联边-5200-orange)](https://lexicon.threathunter.com/?lang=zh#network)
 [![许可](https://img.shields.io/badge/数据-CC%20BY%204.0-lightgrey)](LICENSE)
 
 **👉 [直接查看词典](https://lexicon.threathunter.com/?lang=zh#browse)** ｜ **[词条关系图谱](https://lexicon.threathunter.com/?lang=zh#network)** ｜ [Markdown 版](dict/黑话词典.md) ｜ [CSV 下载](dict/terms.csv) ｜ [结构化数据](data/entries/) ｜ [字段规范](data/schema.json)
@@ -92,7 +92,7 @@
 - "模糊"大多是数据库的 **LIKE 模糊查询**
 - 提及"刷单"的人，很多是**受害者**而不是加害者
 
-> **v0.2 批次仍在补字段。** 本版新增的 <!--n_v2-->340<!--/n_v2--> 条来自另一批整理，其中 <!--n_tv_v2-->340<!--/n_tv_v2--> 条的 `confidence` 仍为 `to-verify`；
+> **v0.2 批次仍在补字段。** 本版新增的 <!--n_v2-->340<!--/n_v2--> 条来自另一批整理，其中 <!--n_tv_v2-->339<!--/n_tv_v2--> 条的 `confidence` 仍为 `to-verify`；
 > `mechanism` 已补 <!--n_mech_v2-->155<!--/n_mech_v2--> 条（<!--p_mech_v2-->46<!--/p_mech_v2-->%），歧义说明覆盖 <!--p_amb_v2-->37<!--/p_amb_v2-->%，
 > 都低于 v0.1 那 <!--n_v1-->333<!--/n_v1--> 条（`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%、歧义说明 <!--p_amb_v1-->87<!--/p_amb_v1-->%），
 > 所以全库歧义覆盖率暂时被摊薄到 <!--p_amb-->70<!--/p_amb-->%。按 `first_seen` 字段可以区分两批：
@@ -151,7 +151,7 @@ graph LR
 
 **按语种**（[非中文词条索引](https://lexicon.threathunter.com/?lang=zh#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)）：<!--langs-->中文 763 ｜ 英文 31 ｜ 葡萄牙语 36 ｜ 印尼语 21 ｜ 越南语 7 ｜ 他加禄语 3 ｜ 俄语 7 ｜ 法语 1 ｜ 意大利语 1<!--/langs-->。非中文词条并入同一套分类，用 `lang` 与 `region` 字段标注语种与流通生态。
 
-<!--n_edge-->5198<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1736<!--/n_cross--> 条跨越分类，尚无关联词的条目仍可按分类查阅。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**协议号**、**人头**、**公群**<!--/hubs-->。
+<!--n_edge-->5200<!--/n_edge--> 条关联边（全部双向）中有 <!--n_cross-->1736<!--/n_cross--> 条跨越分类，尚无关联词的条目仍可按分类查阅。关联度最高的枢纽词是<!--hubs-->**跑分**、**成品号**、**料**、**协议号**、**人头**、**公群**<!--/hubs-->。
 
 同一套行话横跨电商、金融、本地生活、社交多个行业，也横跨语言——担保交易在中文叫"走担保"、英文叫 escrow、越南语叫 trung gian；落地账户在中文叫"公户/车队"、英文叫 drop、越南语叫 cho thuê bank、印尼语叫 jasa rekening。
 
@@ -229,7 +229,7 @@ python3 tools/build_viz.py     # 重建 docs/ 下的词条图谱
   - `medium`（中）：词义基本确定，但用法较多或边界不清，使用时要结合语境
   - `to-verify`（待核实）：证据不足或尚未逐条复核；v0.2 并入的词条统一在这一档，仍在逐条复核
 
-  目前 <!--n_tv-->560<!--/n_tv--> 条标为待核实。
+  目前 <!--n_tv-->556<!--/n_tv--> 条标为待核实。
 - **拿不准就标出来，不给一个看起来确定的错误释义。** 证据不足以判断词义的词，宁可不收也不硬写。
 - **用例一律脱敏**：<!--n_ex-->721<!--/n_ex--> 条带真实用例；另有
   <!--n_note-->138<!--/n_note--> 条取不到可发布用例，用 `example_note` 写明原因（如「空包」的命中几乎全是「真空包装」，即其误报来源本身）。
