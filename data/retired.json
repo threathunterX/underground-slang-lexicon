@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "id": "1b_id",
+      "term": "1B",
+      "lang": "id",
+      "reviewed_on": "2026-12-18",
+      "reason": "印尼语数字订阅合租报价中的普通时长缩写（1 bulan = 1个月），不构成黑灰产专属黑话。",
+      "reason_en": "Ordinary duration shorthand (1 bulan = 1 month) in Indonesian digital subscription resale listings rather than cybercrime slang."
+    },
+    {
       "id": "aisi",
       "term": "爱思",
       "lang": "zh",
@@ -64,6 +72,15 @@
       "reviewed_on": "2026-11-01",
       "reason": "批量与零售直接对举，定义就是批量供货；商品改为账号不会产生词义偏移。",
       "reason_en": "Bulk retains its ordinary quantity or wholesale meaning in the reviewed listings; changing the traded item to accounts does not create a slang sense."
+    },
+    {
+      "id": "butie_coupon_variant",
+      "term": "补萜卷",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（补萜卷），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (补萜卷) without standalone slang semantics; consolidated into xiepin aliases."
     },
     {
       "id": "capped_tl",
@@ -138,6 +155,15 @@
       "reason_en": "The current expansion is checkout fee, a transparent service-charge label. No additional coded or specialist sense is established."
     },
     {
+      "id": "daifu_rare_form",
+      "term": "玳伐",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（玳伐），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (玳伐) without standalone slang semantics; consolidated into xiepin aliases."
+    },
+    {
       "id": "daigan_game",
       "term": "代肝",
       "lang": "zh",
@@ -160,6 +186,14 @@
       "reviewed_on": "2026-12-18",
       "reason": "大众媒体与消费者讨论平台差异化定价的公共舆论热词，非地下黑灰产内部交易行话。",
       "reason_en": "Mainstream media and consumer-rights phrase for algorithmic price discrimination rather than underground trade jargon."
+    },
+    {
+      "id": "dianchi_jiesuo",
+      "term": "电池解锁",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "reason": "消费级无人机与遥控器第三方电池电芯维修及解锁改装服务用语，不属于企业风控与网络黑灰产欺诈范畴。",
+      "reason_en": "Third-party consumer drone battery repair and BMS-unlock service term outside enterprise fraud and cybercrime scope."
     },
     {
       "id": "donat_ru",
@@ -210,6 +244,14 @@
       "reason_en": "Mainstream English internet colloquialism for temporary social-media posting restrictions rather than underground trade slang."
     },
     {
+      "id": "famhead_en",
+      "term": "famhead",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "流媒体与软件家庭订阅合租中的主账号档位简称（family head），属消费级拼车用语而非黑灰产黑话。",
+      "reason_en": "Consumer subscription-sharing shorthand for a family-plan owner slot (family head) rather than underground fraud slang."
+    },
+    {
       "id": "forrent",
       "term": "for rent",
       "lang": "en",
@@ -232,6 +274,14 @@
       "reviewed_on": "2026-11-01",
       "reason": "原文Refund if frozen/verified只是在说冻结状态，仍是常规账号业务词。",
       "reason_en": "The current sense is the ordinary frozen or restricted state of an account, rather than a distinct slang meaning."
+    },
+    {
+      "id": "fullgar_id",
+      "term": "fullgar",
+      "lang": "id",
+      "reviewed_on": "2026-12-18",
+      "reason": "印尼语数字订阅与二手数码转售中的常规质保缩写（full garansi），不具黑灰产专属交易边界。",
+      "reason_en": "Routine warranty shorthand (full garansi) in Indonesian digital subscription and resale listings without cybercrime trade boundaries."
     },
     {
       "id": "gc_tl",
@@ -306,12 +356,30 @@
       "reason_en": "The current sense is an internal person offering services. The available admission basis does not establish a separate meaning beyond the ordinary role."
     },
     {
+      "id": "jia_rare_form",
+      "term": "忦",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（忦），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (忦) without standalone slang semantics; consolidated into xiepin aliases."
+    },
+    {
       "id": "jichang_proxy",
       "term": "机场",
       "lang": "zh",
       "reviewed_on": "2026-12-18",
       "reason": "网络用户对通用代理订阅服务的大众俗称，不属于企业反欺诈或黑灰产专属行话。",
       "reason_en": "A mainstream colloquialism for general proxy subscription services rather than enterprise fraud or cybercrime slang."
+    },
+    {
+      "id": "jin_rare_form",
+      "term": "琻",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（琻），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (琻) without standalone slang semantics; consolidated into xiepin aliases."
     },
     {
       "id": "kami_bootloop",
@@ -362,6 +430,15 @@
       "reason_en": "Consumer gaming radar-overlay jargon without enterprise platform-risk or financial-fraud relevance."
     },
     {
+      "id": "ling_coupon_form",
+      "term": "翎",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（翎），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (翎) without standalone slang semantics; consolidated into xiepin aliases."
+    },
+    {
       "id": "maizi",
       "term": "麦子",
       "lang": "zh",
@@ -402,12 +479,28 @@
       "reason_en": "Everyday Indonesian ride-hailing driver vernacular for going online to take trips rather than cheating or fraud."
     },
     {
+      "id": "nogar_id",
+      "term": "nogar",
+      "lang": "id",
+      "reviewed_on": "2026-12-18",
+      "reason": "印尼语数字订阅与二手转售中的常规无质保缩写（no garansi），不具黑灰产专属交易边界。",
+      "reason_en": "Routine no-warranty shorthand (no garansi) in Indonesian digital subscription and resale listings without cybercrime trade boundaries."
+    },
+    {
       "id": "nvpin",
       "term": "女频",
       "lang": "zh",
       "reviewed_on": "2026-12-18",
       "reason": "网络文学平台对女性向小说频道的官方通用分类名，非黑灰产黑话。",
       "reason_en": "Standard web-literature platform category name for female-oriented fiction rather than underground slang."
+    },
+    {
+      "id": "one_profile_one_user",
+      "term": "1P1U",
+      "lang": "id",
+      "reviewed_on": "2026-12-18",
+      "reason": "印尼语流媒体家庭账号合租广告中的套餐席位缩写（1 profile 1 user），属于消费级订阅拼车行话，缺乏企业反欺诈链路。",
+      "reason_en": "Consumer streaming account-sharing tier shorthand (1 profile 1 user) in Indonesian subscription resale ads without an enterprise fraud nexus."
     },
     {
       "id": "pew_firearm",
@@ -490,6 +583,14 @@
       "reason_en": "The generic headword is broader than the observed ASIN Remapping service phrase. The available evidence does not justify the full published mechanism or a standalone slang entry."
     },
     {
+      "id": "reps_en",
+      "term": "reps",
+      "lang": "en",
+      "reviewed_on": "2026-12-18",
+      "reason": "英文鞋服二手与仿品消费社群对高仿复刻品的泛化日常口语（replicas），缺乏网络黑灰产专属链路。",
+      "reason_en": "General consumer sneaker and apparel community slang for replica goods (replicas) without an underground cybercrime nexus."
+    },
+    {
       "id": "rffrozen_tl",
       "term": "RF if frozen",
       "lang": "tl",
@@ -554,6 +655,15 @@
       "reason_en": "Colloquial social-media shorthand for removing both follow directions rather than cybercrime slang."
     },
     {
+      "id": "siwo_mixed_form",
+      "term": "S窝",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（S窝），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (S窝) without standalone slang semantics; consolidated into xiepin aliases."
+    },
+    {
       "id": "sl_solo_tier",
       "term": "sl",
       "lang": "en",
@@ -584,6 +694,15 @@
       "reviewed_on": "2026-11-01",
       "reason": "必成退款只是保证成功的广告修饰语，暂无固定隐义或独立交易约定的证据。",
       "reason_en": "The current phrase is an advertisement promising a successful refund. Such a guarantee does not establish an independent slang sense."
+    },
+    {
+      "id": "taojinbi_hidden_form",
+      "term": "桃凎芘",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（桃凎芘），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (桃凎芘) without standalone slang semantics; consolidated into xiepin aliases."
     },
     {
       "id": "tizi_proxy",
@@ -650,6 +769,24 @@
       "reason_en": "The current sense transparently shortens currently linked phone number. It is a lookup attribute rather than an independent slang headword."
     },
     {
+      "id": "xiaofeiquan_hidden_form",
+      "term": "哨曊巻",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（哨曊巻），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (哨曊巻) without standalone slang semantics; consolidated into xiepin aliases."
+    },
+    {
+      "id": "xiaoliang_sales_variant",
+      "term": "肖亮",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（肖亮），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (肖亮) without standalone slang semantics; consolidated into xiepin aliases."
+    },
+    {
       "id": "xiaoyanjing_views",
       "term": "小眼睛",
       "lang": "zh",
@@ -680,6 +817,15 @@
       "reviewed_on": "2026-12-18",
       "reason": "色情陪侍招揽的下位隐语，不构成反欺诈或地下金融技术环节术语。",
       "reason_en": "Adult-escort solicitation slang without a distinct fraud-chain or financial-crime mechanism; retired under scope policy."
+    },
+    {
+      "id": "xudai_variant",
+      "term": "续袋",
+      "lang": "zh",
+      "reviewed_on": "2026-12-18",
+      "replaced_by": "xiepin",
+      "reason": "单一优惠或日常词的同音/形近替写变体（续袋），不具独立黑话机制，已归并入「谐拼 / 形近代字」（xiepin）词形表。",
+      "reason_en": "Single-word homophone or look-alike spelling variant (续袋) without standalone slang semantics; consolidated into xiepin aliases."
     },
     {
       "id": "xuxie",
