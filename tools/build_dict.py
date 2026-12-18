@@ -208,16 +208,55 @@ def load():
     return entries
 
 DEF_MIN = 15          # 释义字数下限
+DEF_HARD_MIN = 4      # 释义硬阻断下限（防裸同义词桩）
+
+LISTICLE_CORRUPTION_RE = re.compile(r'(?:^|\n)\s*[一二三四五六七八九十]+、|[\r\n]|(?:👥|📌|📍|🚶|🧊)')
+PURE_ESCORT_CONSUMER_RE = re.compile(r'嫖娼|嫖客|陪侍人员|上门性服务|远程性互动|性交易圈')
+PURE_GAME_SERVICE_LEAD_RE = re.compile(r'^(?:游戏作弊|游戏辅助|游戏服务|俄语手游商品)')
+ENTERPRISE_FRAUD_NEXUS_RE = re.compile(
+    r'诈骗|欺诈|敲诈|勒索|引流|洗钱|跑分|通道|盗刷|盗号|杀猪盘|风控|抢单|刷单|薅羊毛|套利|黑灰产'
+)
+
+
+def _norm_headword(text):
+    return re.sub(r'[（(].*?[)）]', '', unicodedata.normalize('NFKC', text)).strip()
+
+
+def check_domain_admission(entries):
+    """企业级反欺诈词典硬准入门禁：拦截无欺诈链路的招嫖/游戏词、多词盘点拼贴与裸词桩。"""
+    errs = []
+    for e in entries:
+        eid = e.get('id') or e.get('term') or '<unknown>'
+        d = (e.get('definition') or '').strip()
+        if 0 < len(d) < DEF_HARD_MIN:
+            errs.append(f"{eid}: 释义过短（{len(d)} 字 < {DEF_HARD_MIN} 字），须写出明确黑灰产指代")
+        if LISTICLE_CORRUPTION_RE.search(e.get('definition') or ''):
+            errs.append(f"{eid}: definition 含多词盘点编号、换行分段或抓取列表符号污染")
+        ctx = ' '.join([
+            d,
+            (e.get('mechanism') or '').strip(),
+            (e.get('ambiguity') or '').strip(),
+        ])
+        if PURE_ESCORT_CONSUMER_RE.search(d) and not ENTERPRISE_FRAUD_NEXUS_RE.search(ctx):
+            errs.append(f"{eid}: 命中无欺诈/洗钱链路的纯色情招嫖消费下位隐语，不属企业风控收录范围")
+        if PURE_GAME_SERVICE_LEAD_RE.search(d) and not ENTERPRISE_FRAUD_NEXUS_RE.search(ctx):
+            errs.append(f"{eid}: 命中无企业风控/洗钱链路的消费级游戏外挂代练术语，不属企业风控收录范围")
+    return errs
 
 
 def validate_retired(entries, payload):
-    """Reserve withdrawn ids without including them in dictionary contents."""
+    """Reserve withdrawn ids and headwords without including them in dictionary contents."""
     if (not isinstance(payload, dict) or set(payload) != {'schema_version', 'entries'}
             or type(payload.get('schema_version')) is not int or payload['schema_version'] != 1
             or not isinstance(payload.get('entries'), list)):
         return ['retired.json: 必须为 schema_version=1 与 entries 数组的登记对象']
     errors, seen = [], set()
     active = {entry.get('id') for entry in entries if isinstance(entry.get('id'), str)}
+    active_headwords = {
+        (entry.get('lang', 'zh'), _norm_headword(entry['term'])): entry.get('id')
+        for entry in entries
+        if isinstance(entry.get('term'), str) and entry['term'].strip()
+    }
     fields = {'id', 'term', 'lang', 'reviewed_on', 'reason', 'reason_en'}
     for index, row in enumerate(payload['entries']):
         label = f'retired.json.entries[{index}]'
@@ -238,6 +277,13 @@ def validate_retired(entries, payload):
                 errors.append(f'{label}.{field}: 必须为非空字符串')
         if not isinstance(row['lang'], str) or row['lang'] not in LANGS:
             errors.append(f'{label}.lang: 未知语种')
+        elif isinstance(row.get('term'), str) and row['term'].strip():
+            hw_key = (row['lang'], _norm_headword(row['term']))
+            owner_id = active_headwords.get(hw_key)
+            if owner_id and owner_id != key:
+                errors.append(
+                    f"{label}: 已撤回词头「{row['term']}」[{row['lang']}]（原 id={key}）不得更换为 {owner_id} 重新收录"
+                )
         try:
             value = row['reviewed_on']
             if not isinstance(value, str) or date.fromisoformat(value).isoformat() != value:
@@ -335,6 +381,9 @@ def validate(entries, warns=None):
     # ④ 脱敏门禁 —— 这是本项目的红线，放行一次就等于把清理过的泄露又带回来
     for eid, f, why, frag in check_masking(entries):
         errs.append(f"{eid}: 字段 {f} 未脱敏（{why}）——命中「{frag}」")
+
+    # ④b 企业级风控收录边界与列表拼贴硬门禁
+    errs.extend(check_domain_admission(entries))
 
     # ⑤ 质量下限
     for e in entries:

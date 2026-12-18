@@ -81,12 +81,34 @@ class BuildTests(unittest.TestCase):
         reclaimed = self.entry('retired_sample', 'A different new meaning')
         errors = build_dict.validate_retired(self.entries + [reclaimed], payload)
         self.assertTrue(any('重新使用 retired_sample' in error for error in errors))
+        reclaimed_headword = self.entry('retired_sample_v2', 'ordinary sample', 'en')
+        errors_hw = build_dict.validate_retired(self.entries + [reclaimed_headword], payload)
+        self.assertTrue(any('已撤回词头' in error for error in errors_hw))
         # Renaming the old headword cannot make the stable withdrawn id reusable.
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / 'data' / 'retired.json'
             path.parent.mkdir(); path.write_text(json.dumps(payload, ensure_ascii=False))
             with patch.object(build_dict, 'ROOT', folder):
                 self.assertTrue(any('已撤回 id' in error for error in build_dict.validate([reclaimed])))
+
+    def test_domain_admission_gate_blocks_off_topic_listicle_and_stub_entries(self):
+        escort = dict(self.entry('escort_slang', '某暗语', 'zh'), definition='性交易圈对上门性服务陪侍人员的黑话暗称。')
+        self.assertTrue(any('纯色情招嫖消费' in e for e in build_dict.validate([escort])))
+        # Legitimate fraud/laundering nexus (e.g., sextortion or payment channel) must pass.
+        fraud_nexus = dict(
+            self.entry('sextortion_slang', '某敲诈词', 'zh'),
+            definition='性交易圈引流为诱饵实施裸聊敲诈勒索与跑分洗钱的团伙话术。',
+        )
+        self.assertEqual(build_dict.validate([fraud_nexus]), [])
+
+        gaming = dict(self.entry('fps_wallhack', '某透视', 'zh'), definition='游戏作弊圈指射击游戏透视外挂功能。')
+        self.assertTrue(any('消费级游戏外挂代练' in e for e in build_dict.validate([gaming])))
+
+        listicle = dict(self.entry('scraped_list', '某盘点', 'zh'), definition='第一段介绍。\n一、第一个词条说明')
+        self.assertTrue(any('多词盘点编号' in e for e in build_dict.validate([listicle])))
+
+        stub = dict(self.entry('bare_stub', '某短词', 'zh'), definition='上卡')
+        self.assertTrue(any('释义过短' in e for e in build_dict.validate([stub])))
 
     def test_retired_registry_requires_unique_ids_valid_dates_and_bilingual_reasons(self):
         payload = self.retired()
