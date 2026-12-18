@@ -125,6 +125,37 @@ class BuildTests(unittest.TestCase):
         self.assertTrue(any('未知语种' in error for error in
                             build_dict.validate_retired([], self.retired(lang='unknown'))))
 
+    def test_retired_registry_validates_optional_replaced_by_target(self):
+        target = self.entry('xiepin', '谐拼 / 形近代字', 'zh')
+        self.assertEqual(
+            build_dict.validate_retired([target], self.retired(replaced_by='xiepin'), require_active_targets=True),
+            [],
+        )
+        self.assertTrue(any(
+            '必须为当前活跃词条' in error
+            for error in build_dict.validate_retired(
+                [target], self.retired(replaced_by='missing_target'), require_active_targets=True
+            )
+        ))
+        other_retired = dict(
+            id='other_retired', term='other old', lang='en', reviewed_on='2026-11-01',
+            reason='旧词', reason_en='Old term.',
+        )
+        chained_payload = self.retired(replaced_by='other_retired')
+        chained_payload['entries'].append(other_retired)
+        self.assertTrue(any(
+            '不得指向已撤回词条' in error
+            for error in build_dict.validate_retired([target], chained_payload)
+        ))
+        self.assertTrue(any(
+            '不得指向自身' in error
+            for error in build_dict.validate_retired([target], self.retired(replaced_by='retired_sample'))
+        ))
+        self.assertTrue(any(
+            '必须为非空字符串' in error
+            for error in build_dict.validate_retired([target], self.retired(replaced_by=' '))
+        ))
+
     def test_retired_registry_fails_closed_when_missing_or_malformed(self):
         for payload in ({}, [], dict(schema_version=True, entries=[]),
                         dict(schema_version=1, entries={}),

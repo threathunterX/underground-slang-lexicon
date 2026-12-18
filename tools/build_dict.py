@@ -244,24 +244,33 @@ def check_domain_admission(entries):
     return errs
 
 
-def validate_retired(entries, payload):
+def validate_retired(entries, payload, require_active_targets=None):
     """Reserve withdrawn ids and headwords without including them in dictionary contents."""
     if (not isinstance(payload, dict) or set(payload) != {'schema_version', 'entries'}
             or type(payload.get('schema_version')) is not int or payload['schema_version'] != 1
             or not isinstance(payload.get('entries'), list)):
         return ['retired.json: 必须为 schema_version=1 与 entries 数组的登记对象']
+    if require_active_targets is None:
+        require_active_targets = bool(entries) and all(isinstance(e, dict) and '_file' in e for e in entries)
     errors, seen = [], set()
+    all_retired_ids = {
+        row.get('id') for row in payload['entries']
+        if isinstance(row, dict) and isinstance(row.get('id'), str)
+    }
     active = {entry.get('id') for entry in entries if isinstance(entry.get('id'), str)}
     active_headwords = {
         (entry.get('lang', 'zh'), _norm_headword(entry['term'])): entry.get('id')
         for entry in entries
         if isinstance(entry.get('term'), str) and entry['term'].strip()
     }
-    fields = {'id', 'term', 'lang', 'reviewed_on', 'reason', 'reason_en'}
+    required_fields = {'id', 'term', 'lang', 'reviewed_on', 'reason', 'reason_en'}
+    allowed_fields = required_fields | {'replaced_by'}
     for index, row in enumerate(payload['entries']):
         label = f'retired.json.entries[{index}]'
-        if not isinstance(row, dict) or set(row) != fields:
-            errors.append(f'{label}: 字段必须为 id/term/lang/reviewed_on/reason/reason_en')
+        if (not isinstance(row, dict)
+                or not required_fields.issubset(row)
+                or not set(row).issubset(allowed_fields)):
+            errors.append(f'{label}: 字段必须为 id/term/lang/reviewed_on/reason/reason_en（可选 replaced_by）')
             continue
         key = row['id']
         if not isinstance(key, str) or not re.fullmatch(r'[a-z0-9]+(?:[-_][a-z0-9]+)*', key):
@@ -272,6 +281,18 @@ def validate_retired(entries, payload):
             seen.add(key)
             if key in active:
                 errors.append(f'{label}: 已撤回 id 不得仍在核心词条中或被重新使用 {key}')
+        if 'replaced_by' in row:
+            target = row['replaced_by']
+            if not isinstance(target, str) or not target.strip():
+                errors.append(f'{label}.replaced_by: 必须为非空字符串')
+            elif not re.fullmatch(r'[a-z0-9]+(?:[-_][a-z0-9]+)*', target):
+                errors.append(f'{label}.replaced_by: 目标 id 格式非法')
+            elif target == key:
+                errors.append(f'{label}.replaced_by: 不得指向自身 {key}')
+            elif target in all_retired_ids:
+                errors.append(f'{label}.replaced_by: 不得指向已撤回词条 {target}')
+            elif require_active_targets and target not in active:
+                errors.append(f'{label}.replaced_by: 目标词条 {target} 必须为当前活跃词条')
         for field in ('term', 'reason', 'reason_en'):
             if not isinstance(row[field], str) or not row[field].strip():
                 errors.append(f'{label}.{field}: 必须为非空字符串')
