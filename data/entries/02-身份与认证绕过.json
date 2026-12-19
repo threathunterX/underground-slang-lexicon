@@ -43,6 +43,7 @@
    "siyaosu",
    "subindoconta",
    "vcam",
+   "videoverif_ru",
    "xieyisan",
    "xuni",
    "yanzhenghao"
@@ -113,6 +114,7 @@
    "saolian",
    "shualian",
    "vcam",
+   "videoverif_ru",
    "xieyisan",
    "xuka"
   ],
@@ -207,6 +209,7 @@
    "jixiao",
    "kashang",
    "kyc",
+   "mianshiming",
    "qiangla",
    "rentou",
    "selfieverif",
@@ -254,6 +257,7 @@
    "laras",
    "loginnovo",
    "mesclo",
+   "mianshiming",
    "puxada",
    "selfieverif",
    "semrastro",
@@ -262,6 +266,7 @@
    "siyaosu",
    "subindoconta",
    "vcam",
+   "videoverif_ru",
    "xieyisan",
    "yanzhenghao"
   ],
@@ -339,6 +344,7 @@
    "fragment",
    "gangka",
    "gaohuima",
+   "guoka",
    "huima",
    "huimalv",
    "jiama",
@@ -357,6 +363,7 @@
    "seliao",
    "shiminka",
    "shouma",
+   "sifangjiema",
    "smmpanel",
    "tongdao",
    "xieyihao",
@@ -365,6 +372,7 @@
    "yikayilianjie",
    "yima",
    "yukoufei",
+   "yunjihao",
    "yuyinma",
    "zhucema"
   ],
@@ -1052,6 +1060,7 @@
    "kycvendor",
    "shualian",
    "vcam",
+   "videoverif_ru",
    "xieyisan",
    "xuni"
   ],
@@ -1493,6 +1502,7 @@
    "gangka",
    "ganglao",
    "guangdian",
+   "guoka",
    "heihu",
    "jiancexinlao",
    "jiema",
@@ -1504,6 +1514,7 @@
    "mannian",
    "manyue",
    "maochi",
+   "mianshiming",
    "naiyonghao",
    "qishou",
    "ruwang",
@@ -2039,6 +2050,7 @@
    "sanwangshouma",
    "shangma",
    "shouma",
+   "sifangjiema",
    "yihaoyilianjie",
    "yikayilianjie",
    "yima",
@@ -5545,5 +5557,95 @@
   "related": [
    "beifenbao"
   ]
+ },
+ {
+  "id": "mianshiming",
+  "term": "免实名",
+  "aka": [
+   "免实名认证",
+   "免绑卡"
+  ],
+  "category": "身份与认证绕过",
+  "definition": "黑灰产平台、博彩盘口或号商广告中宣称无需实名认证、无需提交身份证明或绑定本人银行卡即可开户与交易的规避 KYC 卖点表述。",
+  "mechanism": "涉赌涉诈平台及地下通信/账号渠道通过提供免实名开户、免绑卡与虚拟币结算，帮助参与方规避金融与实名制监管追踪；常与「不限 IP」「U存U提」等话术打包引流。",
+  "example": "某平台招商广告 / 关键词：不限 IP 免实名免绑卡，U存U提无上限",
+  "ambiguity": "部分合规海外应用、匿名调研或仅提供游客浏览模式的普通软件也可能标注“免实名体验”，需结合是否涉及资金充值、提现或赌诈引流综合判定。",
+  "related": [
+   "dailshiming",
+   "shiminka",
+   "kyc",
+   "ucunuti"
+  ],
+  "confidence": "medium",
+  "frequency": "常见",
+  "first_seen": "2026-12"
+ },
+ {
+  "id": "guoka",
+  "term": "国卡",
+  "aka": [
+   "国内卡",
+   "国卡号"
+  ],
+  "category": "身份与认证绕过",
+  "definition": "号商与接码交易中对中国大陆运营商实体手机卡，或使用大陆实体手机卡注册而成的社交与电商账号的简称。",
+  "mechanism": "相比虚拟号段或海外卡，中国大陆三大运营商实体卡注册的账号在境内平台风控体系中信任权重更高、封禁率更低；号商常将其与「实名卡」「满月老号」「云机号」分级定价出售，用于批量养号、引流或套利。",
+  "example": "号商出货清单 / 关键词：出国卡、满月三无号、云机号",
+  "ambiguity": "在正规通信、跨境旅游或留学讨论中，“国卡”亦可单纯指国内办的普通手机卡或国内银行卡，需结合号商报价、批量出货或账号档位语境判断。",
+  "related": [
+   "shiminka",
+   "jiema",
+   "yunjihao",
+   "kashang"
+  ],
+  "confidence": "medium",
+  "frequency": "常见",
+  "first_seen": "2026-12"
+ },
+ {
+  "id": "sifangjiema",
+  "term": "四方接码",
+  "aka": [
+   "聚合接码",
+   "四方三同接码"
+  ],
+  "category": "身份与认证绕过",
+  "definition": "聚合多路卡商与下游通道、面向灰产注册、刷量或第四方支付等场景提供短信验证码代收的接码代理服务或平台。",
+  "mechanism": "上游由分散卡商提供实体卡或猫池号源，中游“四方接码”平台按业务类型和目标应用分流调度验证码，下游批量注册工具通过接口自动取码完成账号注册与二次核验绕过。",
+  "example": "频道推广列表 / 关键词：全球接码、四方接码平台、账号接码",
+  "ambiguity": "正常企业短信聚合网关（云通信 CPaaS）服务于合法业务验证通知，不会以“四方接码”“代收特定平台注册码”名义面向匿名买家售卖手机号验证服务。",
+  "related": [
+   "jiema",
+   "duijiema",
+   "sifang"
+  ],
+  "confidence": "medium",
+  "frequency": "常见",
+  "first_seen": "2026-12"
+ },
+ {
+  "id": "videoverif_ru",
+  "term": "Видеовериф",
+  "aka": [
+   "видеовериф",
+   "видеоверифы",
+   "видеоверификация"
+  ],
+  "category": "身份与认证绕过",
+  "lang": "ru",
+  "region": "俄语黑灰产解封与 KYC 绕过生态",
+  "definition": "俄语黑灰产解封与认证绕过广告中对“视频核验/真人视频 KYC 活体认证代过”的缩略称呼。",
+  "mechanism": "在俄语 Telegram 地下市场中，认证服务商常将「Видеовериф」（视频核验代过）与伪造账单（Инвойсы）、水电地址证明（Утилити）及账号解封（Разбан）打包售卖，通过雇佣真人出镜、换脸或虚拟摄像头绕过银行、支付机构、电商与加密交易所的二次风控复核。",
+  "example": "俄语解封服务广告 / 关键词：Разбаны любой сложности, Видеовериф, Инвойсы, Утилити",
+  "ambiguity": "俄语正规金融与远程开户客服也会使用“видеоверификация”指代正常的视频身份核验流程；需结合账号解封（Разбан）、伪造单据或代过 KYC 等交易语境判定。",
+  "related": [
+   "kyc",
+   "guorenlian",
+   "xuni",
+   "chufashipin"
+  ],
+  "confidence": "medium",
+  "frequency": "常见",
+  "first_seen": "2026-12"
  }
 ]

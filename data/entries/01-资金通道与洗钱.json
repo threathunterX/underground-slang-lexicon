@@ -39,6 +39,7 @@
    "heiu",
    "huilv",
    "huilvcha",
+   "huiseu",
    "jasarekening",
    "jiabai",
    "jiesuanka",
@@ -62,6 +63,7 @@
    "poe",
    "qiyexiqian",
    "rentou",
+   "rentoufei",
    "rijie",
    "sanhei",
    "shenghuojiaofei",
@@ -72,6 +74,7 @@
    "sihu",
    "sihua",
    "songxian",
+   "ucunuti",
    "ushangnaxian",
    "wushi",
    "wuxuyanjing",
@@ -152,11 +155,13 @@
    "gonghu",
    "heizi",
    "huilv",
+   "huiseu",
    "huiu",
    "jianjie",
    "paofen",
    "shangan",
    "shuifang",
+   "ucunuti",
    "ushang",
    "zoudanbao"
   ],
@@ -225,6 +230,7 @@
    "huilv",
    "huilvcha",
    "huima",
+   "huiseu",
    "huishou",
    "huixiang",
    "jingwaikakou",
@@ -237,6 +243,7 @@
    "shouu",
    "songxian",
    "taoxian",
+   "ucunuti",
    "ushang",
    "ushangnaxian",
    "zhaomache"
@@ -584,6 +591,7 @@
    "difangyinhang",
    "dingjihaoshang",
    "gangka",
+   "guoka",
    "hangtao",
    "heihu",
    "jiema",
@@ -592,6 +600,7 @@
    "maochi",
    "mashang",
    "rentou",
+   "rentoufei",
    "shanghao",
    "shiminka",
    "shouka",
@@ -1462,6 +1471,7 @@
    "neiceng",
    "paofen",
    "puxada",
+   "rentoufei",
    "semrastro",
    "shenghuojiaofei",
    "shouchi",
@@ -1772,6 +1782,7 @@
    "mashang",
    "paofen",
    "shouxin",
+   "sifangjiema",
    "xianyudailiao"
   ],
   "confidence": "high",
@@ -6022,5 +6033,50 @@
   "frequency": "常见",
   "mechanism": "原文把色料招收款码代收与收款工具、纯色播料和冻结责任并列，支持按收款资金或承接业务的来源分类理解，不能只按图片、视频或话术包解释。本条修正的是这一支付语境；广告未证明来源纯度、交易真实或资金已经流转。 “se料”及大小写写法“Se料”是此类收款用法中的拼音替写；同一招募文本会同时使用“se料”和“色料”。 跑分收款广告也写作「纯色料」，与已收的「纯博彩料」同列（“纯博彩料/纯色料/贴码/小额跑分”），“纯”强调单一来源，仍指色情业务来源的资金或业务量。",
   "ambiguity": "普通颜料、染料等色彩材料可使用相同词形。其他色情引流素材语境是否使用色料，需有对应原文另行确认，不能由本例全域否定，也不能继续把素材义强套到收款广告。近形词涩料需按各自原文判断，不能在所有语境直接互换；词形不证明违法来源或保证无风险。 「纯色料」在美术、印染语境指单一颜色的颜料，只有与跑分、收款或博彩料等资金分类同现时才按本条理解；卖方标注“纯”不证明资金来源确实单一。"
+ },
+ {
+  "id": "ucunuti",
+  "term": "U存U提",
+  "aka": [
+   "U存U取",
+   "USDT存提"
+  ],
+  "category": "资金通道与洗钱",
+  "definition": "跨境博彩、诈骗盘口及灰产平台宣称全程使用 USDT 稳定币完成充值存款与提现结算的资金进出方式。",
+  "mechanism": "传统银行卡与第三方支付通道面临严密的反洗钱止付和冻卡风险，黑灰产平台遂以“U存U提”引导用户和代理直接使用稳定币上下分，脱离银行体系以降低资金拦截与司法追踪成本。",
+  "example": "盘口引流文案 / 关键词：免实名、不限 IP、U存U提无上限",
+  "ambiguity": "正规合规加密资产交易所同样支持 USDT 充提，但在博彩投注、资金盘或明确宣称免实名、无风控的招揽语境下属于典型地下资金通道特征。",
+  "related": [
+   "heiu",
+   "huiu",
+   "paofen",
+   "mianshiming",
+   "huiseu"
+  ],
+  "confidence": "medium",
+  "frequency": "常见",
+  "first_seen": "2026-12"
+ },
+ {
+  "id": "huiseu",
+  "term": "灰U",
+  "aka": [
+   "灰色U",
+   "灰产U"
+  ],
+  "category": "资金通道与洗钱",
+  "definition": "虚拟币黑灰产场外承兑与搬砖交易中，指来源于博彩、灰产通道或非法换汇、尚未被链上公开标注或司法冻结的灰色 USDT。",
+  "mechanism": "在地下币商的资金分级中，灰U 风险介于完全合法的“白U”与已涉电诈案源的“黑U”之间；上游团伙常以高额差价、混币分流或“先打U后回款”等方式招募承兑人拆单消化，实则向接盘方转嫁洗钱与冻卡风险。",
+  "example": "场外搬砖广告 / 关键词：国外盘口灰U搬砖、混币分流、承兑赚差价",
+  "ambiguity": "正规加密合规分析主要区分已制裁/涉案地址与普通地址，并无“灰U”官方术语；该词几乎仅见于地下承兑、跑分与高息搬砖招揽语境。",
+  "related": [
+   "heiu",
+   "huiu",
+   "ucunuti",
+   "paofen"
+  ],
+  "confidence": "medium",
+  "frequency": "常见",
+  "first_seen": "2026-12"
  }
 ]

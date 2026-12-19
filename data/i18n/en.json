@@ -750,7 +750,7 @@
       "mechanism": "Video verification is a targeted check on suspicious accounts. Once triggered, the buyer must be able to pass it to keep using the account, so sellers disclose it and lower the price accordingly. This also creates an established demand for virtual-video and virtual-camera services alongside account trading.",
       "example": "Video triggered on the 15th: clean performance record; data submitted, no orders yet, comes with cart functionality.",
       "region": "Cross-border e-commerce seller account trading",
-      "source_sha256": "e737df62a525972d17747b18d372f396e918b785334dac1c12c8faeed1a868fc"
+      "source_sha256": "28c540cae22103fb4ad56d2de2f3756830c088a47a8992e904ac896f34f86b00"
     },
     "chujin": {
       "gloss": "Withdrawal of funds",
@@ -983,7 +983,7 @@
       "mechanism": "It supplies the identity-verification requirement for bulk accounts, usually using purchased or rented genuine documents. Quotes are per platform or verification, often with separate tiers for first-time verification, completed accounts and unbanning.",
       "ambiguity": "Similar wording occurs in legitimate agency services, such as company-registration assistance.",
       "example": "Proxy real-name verification for various accounts / Project: various first-time verifications, completed accounts and proxy real-name verification.",
-      "source_sha256": "f4d621141e20294c00ebf17a62164c2ed500a2b11575dcb7d9715de91c00cbe8"
+      "source_sha256": "8691b26327140742723a64090c7612e7bf037dc7c9fae49e3d00d1e99ae1fda7"
     },
     "daiqianfen": {
       "gloss": "Account with a thousand followers",
@@ -1326,7 +1326,7 @@
       "definition": "An SMS-receiving credential or identifier for a dedicated coordination channel.",
       "mechanism": "Contrasts with public SMS-receiving platforms: buyers deal directly with the number supplier, removing an intermediary but requiring an established trust relationship.",
       "example_note": "No publishable example containing this term has yet been obtained.",
-      "source_sha256": "01ebd3319eb374b27c744cd1c6584a87d90e0f714634cd3266974fffe1ef241a"
+      "source_sha256": "97ffd88afd557b49ce7921dfece54feea2fc9c7b60f276a5bbdf67e535919780"
     },
     "duishouxinxi": {
       "gloss": "Transfer-counterparty information",
@@ -2100,7 +2100,7 @@
       "mechanism": "In account or payment service offers and requests, 破脸 corresponds to 过人脸 or 过脸技术 and refers to an attempt to bypass or defeat face verification. It states the advertised objective; it does not establish that the technology works, identify its implementation or account provenance, or prove unlawful conduct.",
       "ambiguity": "Ordinary users discussing whether they passed face verification are not necessarily seeking a bypass service. 破脸 can also refer to facial injury or, in 撕破脸, an open personal falling-out. Disambiguate it using verification, account and service-request context.",
       "example": "[E-commerce platform] face-verified accounts available / [community platform] face verification, two/three/four identity elements.",
-      "source_sha256": "9d38388adfac8c6a448ccf962abdad42c7b80969cd620a6265e02d294011c0ca"
+      "source_sha256": "2ff24b0a235b29f9d830a0c1af2f9e246ba7e352d194ff5a799492c928068f53"
     },
     "guou": {
       "gloss": "Delivering USDT to the counterparty",
@@ -2231,7 +2231,7 @@
       "mechanism": "Cross-border gambling and scam funds commonly settle in stablecoins. Illicit USDT circulates at a discount and passes through layers of splitting and exchange to appear clean. Recruitment pitches offer high daily returns for holding or routing funds.",
       "ambiguity": "U normally abbreviates USDT but may also mean a USB drive or a unit. Check for co-occurring exchange, USDT repayment or escrow language.",
       "example": "Guaranteed tens of thousands a day; see the disguised introduction for arrangements (illicit-USDT recruitment pitch)",
-      "source_sha256": "384c8a88bd132c4b34bc754cc2eaaa87f787876608d63c69a00d23ada18b8597"
+      "source_sha256": "da2a7c33c806260e838cbe1ef364dffd1fd176daaec7df6b3be8448143d7d77f"
     },
     "heizi": {
       "gloss": "Illicit-source funds",
@@ -2395,7 +2395,7 @@
       "mechanism": "At the end of a cash-out chain, goods, gift cards or phone credit obtained through stolen-card use or low-price acquisition are converted into stablecoins and transferred out, severing links to the original transaction.",
       "ambiguity": "Distinguish this from ordinary digital-asset exchange by checking for physical goods, cards or payment codes as cash-out assets.",
       "example": "Search terms: physical goods to USDT / [Collection services]: payment-code receipts to USDT",
-      "source_sha256": "9e5fcebc75d65e143d22ca9c498821f4a3f6ccf29db6fccd2b1d4100a421c03c"
+      "source_sha256": "bfd5954a4581fd8c28fbd230290eb2a3cae4795cf632c4151ed7280e16661daa"
     },
     "huixiang": {
       "gloss": "Home-return-permit verified account",
@@ -2670,7 +2670,7 @@
       "mechanism": "An initial stage in bulk account production: card sellers supply numbers, a code platform distributes access, and downstream clients obtain codes per message. Quotes often specify unbanning, physical SIMs or country.",
       "ambiguity": "Developers testing SMS channels can use similar services; assess whether the offer targets bulk registration. The spelling 码接 also occurs alongside 卡接 in advertisements soliciting funds-related business. Such text does not describe the use of SMS verification codes, so the spelling alone does not establish that SMS-code reception is intended; the specific business meaning requires further contextual review.",
       "example": "SMS verification-code platform / Physical SIMs, code-based registration, unbanning.",
-      "source_sha256": "b6607fc50dbe4fe68ca15fb37ead79ce14364e3dfcee32ecb98638bd02524d33"
+      "source_sha256": "6b8e11f74fe292451287447687cdaa454d3e3ebf84f62b825bf67232700b7803"
     },
     "jiesuanka": {
       "gloss": "Cash-out receiving account",
@@ -2931,7 +2931,7 @@
       "mechanism": "Upstream supply for SMS registration, illicit fund receiving and bulk account cultivation, priced by country, card type and identity-verification status.",
       "ambiguity": "Similar characters occur in legitimate card-distribution shops. Look for emphasis on real-name status, SMS reception or unbanning.",
       "example": "SIM/account-supplier intermediary group / mainly mobile SIM cards.",
-      "source_sha256": "269ff00f11a17eeba8b6680850c58ccf8febfa69332970e7c29c625d24ded037"
+      "source_sha256": "f449001ed57a481ddb80e0f04389a448df9b3a485c14e52dba75efbdaae5d383"
     },
     "kawang": {
       "gloss": "Online SIM or SMS marketplace",
@@ -3065,7 +3065,7 @@
       "mechanism": "Exchanges, cloud services and cross-border payment providers widely require KYC, making verified accounts a commodity. KYC services and proxy verification are priced by platform and country.",
       "ambiguity": "Compliance practitioners and product documentation use this neutral professional term extensively.",
       "example": "KYC service / Global verification; domestic and overseas proxy real-name verification.",
-      "source_sha256": "9ff60294e926ba9d11433d968143800ee97ee5ac48f39d19366630e64855b5c7"
+      "source_sha256": "8214ea50c01cfda24424aba331b69706ce49674f87c17508fd47b6fcf2f53e81"
     },
     "kycvendor": {
       "gloss": "Identity-verification provider specification",
@@ -3861,7 +3861,7 @@
       "mechanism": "Gambling and scam platforms need aggregated collections, supplied by recruited personal accounts and QR codes. Operators quote a fee rate per transaction; participants bear payment-stop and account-freeze risks.",
       "ambiguity": "Legitimate payment and marketing contexts also discuss revenue sharing and transaction volume. Assess emphasis on fee rates, channels and instant settlement.",
       "example": "Paofen · merchant lobby / keyword: fund-routing channel.",
-      "source_sha256": "d99d3f5817b432d033cce792c9afff5acd467bbaa2a1b1cf6b526232cb9605c2",
+      "source_sha256": "a34965c81720496a09cf1ffab06e91e72105e762b4b0dae6e4c3e2c53d3524b2",
       "pinyin": "pǎo fēn"
     },
     "paoliang": {
@@ -4251,7 +4251,7 @@
       "mechanism": "The human foundation for account opening, registration, receipts and parcel collection, all requiring real identities. Organizers recruit per person and filter eligibility. Excluding indebted or assistance-listed nominees while seeking informed, obedient participants reveals preferences intended to reduce scrutiny or withdrawal. The term reduces recruits to interchangeable units.",
       "ambiguity": "Very high false-positive risk: the characters occur in a liquor brand, portraits, media names and headcounts. Require combinations with account, card, service or recruitment. In some recruitment texts involving payment accounts, 牛户 is paired with 人头 and described through calls for people, age requirements, and conditions for cooperation. This alias is limited to that explicit recruitment of a person. It must not turn every account or payment-QR-code label containing 牛户 into a reference to its holder, nor establish actual limits, account usability, the person's knowledge, or a completed transaction.",
       "example": "Parcel receipt and nominee services available / No loan nominees or poverty-assistance nominees; only informed, compliant participants.",
-      "source_sha256": "c6a2a3e1826b29dd268d284cd26cdb2c008221bea9bdf98608212c6a5b682271"
+      "source_sha256": "64237a209ac24f1d4da799ca7598c60b1e2b995f8644709483025ff8390ac142"
     },
     "renzaijiumiao": {
       "gloss": "Instant lookup while the insider is online",
@@ -4677,7 +4677,7 @@
       "mechanism": "Identity verification is required for registrations and services, turning verified SIMs into commodities. Telemarketing cards target outbound calling and tolerate higher call frequency. Sold alongside accounts and identity-verified accounts as basic identity resources.",
       "ambiguity": "Legitimate carrier identity registration and business telemarketing-card purchases use the same terms.",
       "example": "Verified accounts, verified SIMs, [region] SIMs, telemarketing SIMs | Account vendor, verified accounts, verified SIMs",
-      "source_sha256": "689cf26f8f961910470f64bcdf01af10104f8676971d24ec99e1c9aaaf90dde6"
+      "source_sha256": "d6b354b9d5ef90e50e818b5ca23ccbaf52bada6f7158b762ec450e814a50ee15"
     },
     "shishijiesuan": {
       "gloss": "Immediate commission settlement",
@@ -4798,7 +4798,7 @@
       "mechanism": "Both e-commerce cheating and a common scam lure: small initial rebates establish trust, then larger advances are demanded before contact disappears. The two senses coexist and require contextual distinction.",
       "ambiguity": "Victim requests for help and media reports mention it extensively; the poster cannot be assumed to be a perpetrator.",
       "example": "Order tasks / I directly said I had been scammed doing order tasks.",
-      "source_sha256": "83c4e87be3995af3de0222bf6ace01a805c25752127f1f80eb9b738be66a74d9"
+      "source_sha256": "5bb61205541637e700cdcfe44aff4c45877c1f1e902ae525e0aabba1a2cb330c"
     },
     "shuaji": {
       "gloss": "Device firmware flashing",
@@ -4951,7 +4951,7 @@
       "mechanism": "Licensed institutions are called third parties; operators subcontracting their channels and directly onboarding merchants are called fourth parties. Outside direct regulatory constraints, they provide routes for noncompliant merchants. No-sign-up access means connecting without contractual registration or reporting, a selling point of these systems.",
       "ambiguity": "Payment aggregation is a legitimate industry and third-party payment a neutral term. Require no-sign-up, rental or funds-routing context.",
       "example": "Third-/fourth-party collection and payout systems for rent | Third-/fourth-party no-sign-up payment systems.",
-      "source_sha256": "9087c24415cdc937f59ed3926f0d8b48c74e366f66b2efa0973d7ee6cf3aa24d"
+      "source_sha256": "e81b0d2bf29be096cf85b773e4a16efab3682c89187d49193d67252a444d8e5f"
     },
     "sifen_inactive": {
       "gloss": "Inactive follower inventory",
@@ -5770,7 +5770,7 @@
       "mechanism": "Virtual-camera drivers or device injection supply prepared material to the verification flow. Proxy heartbeat means completing a check requiring real-time interaction for someone else.",
       "ambiguity": "Virtual cameras are common legitimate tools for streaming and meetings.",
       "example": "Protocol-three virtual-video verification passed.",
-      "source_sha256": "8d5cce7bc8889e21886927619ac92484249e227b0d639f3c4ebd1d3baf269d77"
+      "source_sha256": "b7b1b7639c29c3ee272335ee5e490a793e4e18ac4ffca60d29c960feb691d6cb"
     },
     "xunicang": {
       "gloss": "False local shipping warehouse",
@@ -5822,7 +5822,7 @@
       "definition": "A promotion awarding benefits by invitation count, completed in bulk using secondary accounts.",
       "mechanism": "Referral rewards assume genuinely new users. An account network can invite itself to claim rewards, costing the platform acquisition spending without real users. Reward volume directly drives demand for secondary accounts.",
       "example": "Invite three people for a 20.01-off-20 water-cup coupon",
-      "source_sha256": "e2f92d3822c3bf2fa870dba9e7f70ad1dd75b07b84d0952fb6a7a08d7907a91b"
+      "source_sha256": "4936afa7bfe6c72dfd13d16eb4250d769f1521a60a01ebb5b8751e93fa0c40f0"
     },
     "yewuyuan": {
       "gloss": "Frontline scam or gambling chat operator",
@@ -6446,6 +6446,78 @@
       "ambiguity": "混币 also has legitimate privacy-enhancing uses in cryptocurrency. Only when it appears in money-mule or laundering contexts alongside 搬U, 分流, 回U or 上押 should it be read as obscuring fund flows; isolated occurrences should not be replaced mechanically.",
       "source_sha256": "25735f0ce7702ea2e0c821e46a453ff6e57839f6c42d581d19d15ea46858fda1",
       "pinyin": "hùn bì"
+    },
+    "mianshiming": {
+      "gloss": "No-KYC / unverified-identity onboarding",
+      "definition": "A selling point in underground gambling, fraud, or account-trading ads promising account registration and transactions without real-name verification or personal bank-card binding.",
+      "mechanism": "Illicit platforms and underground account vendors advertise KYC-free access alongside crypto settlement to evade regulatory identity checks and fund tracing, often bundled with unrestricted-IP and USDT deposit/withdrawal claims.",
+      "ambiguity": "Legitimate guest-mode demos or privacy-preserving apps may also allow non-verified browsing; evaluate alongside real-money deposits, withdrawals, or gambling/fraud solicitation.",
+      "example": "Platform promo / keywords: unrestricted IP, no real-name verification, no card binding, USDT deposit and withdrawal.",
+      "pinyin": "miǎn shí míng",
+      "source_sha256": "cff7b16b19bf519422ef94360e9367a38048a7fd8f0cc86cac0107598b08afde"
+    },
+    "guoka": {
+      "gloss": "Domestic mainland SIM card / SIM-registered account",
+      "definition": "Account-broker shorthand for physical mainland China carrier SIM cards or social/e-commerce accounts registered with them.",
+      "mechanism": "Accounts backed by domestic physical carrier SIMs carry higher trust scores and lower ban rates under Chinese platform risk controls than virtual or overseas numbers; brokers tier and sell them for bulk farming, traffic generation, or promo abuse.",
+      "ambiguity": "In ordinary travel or telecom discussions, the phrase can simply mean a domestic phone SIM or local bank card; verify against bulk account-listing or OTP-broker context.",
+      "example": "Account-broker catalog / keywords: domestic-SIM accounts, aged blank accounts, cloud-phone accounts.",
+      "pinyin": "guó kǎ",
+      "source_sha256": "339681ba4ec9434c9b06bd61c32bb280cc255ae942535fc934fe95a1fa8a6e2c"
+    },
+    "ucunuti": {
+      "gloss": "USDT-only deposit and withdrawal rail",
+      "definition": "A settlement mode promoted by illicit gambling, scam, and grey-market platforms where both deposits and withdrawals are conducted strictly in USDT.",
+      "mechanism": "Because fiat bank cards and payment gateways face strict anti-money-laundering freezes, illicit operators shift players and agents to stablecoin-only rails to bypass banking controls and hinder financial tracing.",
+      "ambiguity": "Licensed cryptocurrency exchanges also support USDT deposits and withdrawals; treat as an illicit-rail indicator when paired with gambling, no-KYC, or anti-risk-control marketing.",
+      "example": "Gambling promo / keywords: no-KYC, unrestricted IP, unlimited USDT deposits and withdrawals.",
+      "pinyin": "U cún U tí",
+      "source_sha256": "7c25b927aaf97e26afa7db81e33c11431febea1906f21b50b0bd42d4b4a6118a"
+    },
+    "rentoufei": {
+      "gloss": "Per-head recruitment bounty",
+      "definition": "A fixed per-person commission paid in underground gambling affiliate programs or illicit recruitment networks for each active referred depositor or recruited money mule.",
+      "mechanism": "Operators pair revenue-share on player losses with fixed per-head bounties to incentivize affiliate networks to funnel new victims or recruit identity-verified participants at scale.",
+      "ambiguity": "Legitimate recruiting agencies, referral promotions, and sales incentives also informally refer to per-head bonuses; assess alongside gambling loss-share, mule recruitment, or illicit platform ads.",
+      "example": "Affiliate recruitment ad / keywords: loss-share commission plus monthly per-head bounty for agents.",
+      "pinyin": "rén tóu fèi",
+      "source_sha256": "dc968530e2d9b7400933aab35ce498d5d74baac613d58f23e91515ae6d8627c3"
+    },
+    "yunjihao": {
+      "gloss": "Cloud-phone farmed account",
+      "definition": "Social or e-commerce accounts bulk-registered, logged in, and warmed up inside cloud-phone or virtualized mobile device farms.",
+      "mechanism": "Account studios run hundreds of virtual Android instances on cloud servers to automate account warming, spam, promo abuse, or fake-order campaigns at low hardware cost, often leaving clustered datacenter IPs and synthetic device-fingerprint artifacts.",
+      "ambiguity": "QA engineers, mobile gamers, and enterprise ops teams also use commercial cloud phones legitimately; correlate with bulk farming, scripted automation, or abuse patterns.",
+      "example": "Account-broker listing / keywords: domestic-SIM aged accounts and cloud-phone accounts in bulk.",
+      "pinyin": "yún jī hào",
+      "source_sha256": "760a32bdfcf2f25d3773dcbc55ab9cf45d96f2d0923b0bc2d9f3bdd0cd2054bb"
+    },
+    "sifangjiema": {
+      "gloss": "Aggregated fourth-party SMS OTP proxy",
+      "definition": "An underground SMS-verification brokerage aggregating multiple SIM-card suppliers to relay OTP codes for bulk account registration and illicit payment workflows.",
+      "mechanism": "SIM farms supply phone numbers upstream while brokerage platforms route target-app verification codes via API to automated registration bots, enabling scalable bypass of SMS identity checks.",
+      "ambiguity": "Legitimate enterprise CPaaS messaging gateways deliver outbound OTPs for businesses and do not sell anonymous inbound verification reception for third-party app signups.",
+      "example": "Channel directory / keywords: global OTP reception, aggregated fourth-party SMS verification platform.",
+      "pinyin": "sì fāng jiē mǎ",
+      "source_sha256": "70bfec799fcad619b95563e020c637d7c324ae067f341058e70a45311416293c"
+    },
+    "huiseu": {
+      "gloss": "Grey-source USDT",
+      "definition": "In underground OTC crypto trading, USDT originating from illicit gambling, grey-market payment rails, or unlicensed FX that has not yet been publicly flagged or frozen on-chain.",
+      "mechanism": "Positioned between clean funds and known scam-linked 'black USDT', grey USDT is offloaded through OTC arbitrage ads promising steep spreads or mixer-split routing, transferring AML and account-freeze liability onto retail couriers.",
+      "ambiguity": "Compliance analytics classify addresses by sanctions or verified illicit exposure rather than 'grey U'; the term appears almost exclusively in underground OTC arbitrage and laundering promos.",
+      "example": "OTC arbitrage ad / keywords: offshore gambling grey USDT arbitrage, mixer splitting, high-spread settlement.",
+      "pinyin": "huī U",
+      "source_sha256": "185caf1c1a14b751e66713bc8c77544052d49e8f4f0c7fd4b0bfd3409306ebd0"
+    },
+    "videoverif_ru": {
+      "gloss": "Video KYC verification bypass (Russian)",
+      "region": "Russian-speaking unban and KYC-bypass underground ecosystem",
+      "definition": "Russian underground-market shorthand for paid video-verification or live-video KYC bypass services.",
+      "mechanism": "Russian-speaking unban and verification vendors bundle video-verification bypasses with forged invoices and utility bills, using hired look-alikes, deepfakes, or virtual cameras to defeat secondary liveness checks on banks, marketplaces, and exchanges.",
+      "ambiguity": "In legitimate Russian banking and onboarding, video verification refers to standard remote identity checks; assess alongside account-unbanning, forged documents, or paid KYC-passing offers.",
+      "example": "Russian unban service ad / keywords: unbans of any complexity, video verification, invoices, utility bills.",
+      "source_sha256": "4d6e0ffc9e86c28a7bd4f9965737df67a3cb104be8bb0e0759fbb5a55e633674"
     }
   },
   "families": {
