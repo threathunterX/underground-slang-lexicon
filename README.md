@@ -87,7 +87,7 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 - 模糊 (fuzzy person lookup) is mostly the database **LIKE fuzzy query**
 - Many people who mention 刷单 (order brushing) are **victims**, not perpetrators
 
-> **The v0.2 batch is still being filled in.** Of the <!--n_v2-->340<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->335<!--/n_tv_v2--> are still `confidence: to-verify`.
+> **The v0.2 batch is still being filled in.** Of the <!--n_v2-->340<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->334<!--/n_tv_v2--> are still `confidence: to-verify`.
 > `mechanism` is filled in for <!--n_mech_v2-->158<!--/n_mech_v2--> of them (<!--p_mech_v2-->46<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->38<!--/p_amb_v2-->%,
 > both below the <!--n_v1-->333<!--/n_v1--> v0.1 entries (`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%, false-positive notes <!--p_amb_v1-->87<!--/p_amb_v1-->%),
 > which is why coverage across the whole lexicon is diluted to <!--p_amb-->70<!--/p_amb-->% for now. Use the `first_seen` field to tell the batches apart:
@@ -224,7 +224,7 @@ No third-party dependencies.
   - `medium`: the meaning is largely settled, but usage varies or the boundaries are unclear — interpret it in context
   - `to-verify`: insufficient evidence, or not yet reviewed entry by entry; everything merged in v0.2 sits here while review continues
 
-  <!--n_tv-->535<!--/n_tv--> entries are currently marked to-verify.
+  <!--n_tv-->534<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
 - **Every example is sanitized**: <!--n_ex-->709<!--/n_ex--> entries carry real usage, and
   <!--n_note-->133<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
