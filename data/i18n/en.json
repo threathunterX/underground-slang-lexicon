@@ -900,10 +900,10 @@
     "dafen": {
       "gloss": "Targeted lead acquisition",
       "definition": "Acquiring leads for a target audience through particular channels; jiehu means intercepting people before a competitor or platform reaches them.",
-      "mechanism": "The production end of the commodity called fen, or leads: recruitment, social or property accounts pose as relevant identities, add members of the target audience or leave contact details, then move them into private channels for resale by audience type or for their own use. Listings saying an account can dafen or dafen jiehu claim this acquisition capability.\n\nIt sits upstream of lead-quality grading: acquisition produces leads, grading sets prices, and one-to-one conversation converts them.",
-      "ambiguity": "Dafen is ordinary language for applying face powder or producing industrial powder. Jiehu comes from mahjong and commonly means getting there first.",
+      "mechanism": "The production end of the commodity called fen, or leads: recruitment, social or property accounts pose as relevant identities, add members of the target audience or leave contact details, then move them into private channels for resale by audience type or for their own use. Listings saying an account can dafen or dafen jiehu claim this acquisition capability.\n\nIt sits upstream of lead-quality grading: acquisition produces leads, grading sets prices, and one-to-one conversation converts them.\n\nLead dealers use 「出粉」 and 「收粉」 for selling and buying leads respectively; group and marketplace names read “出粉收粉粉商盘口” (lead-selling and lead-buying dealer market), and a guarantee group's service catalogue lists “收粉收量” (buying leads and volume) alongside “引流出粉” (traffic diversion and lead selling) as traffic-diversion services. Buyers acquire leads by audience at high prices and resell or use them.",
+      "ambiguity": "Dafen is ordinary language for applying face powder or producing industrial powder. Jiehu comes from mahjong and commonly means getting there first. In self-media operations 「收粉」 also commonly means gaining followers; read it this way only alongside 出粉, lead-dealer markets or buying leads by audience.",
       "example": "Local recruitment accounts available, suitable for acquiring leads / Social accounts: lead acquisition and interception",
-      "source_sha256": "ba2e315526defd292cc090d01766ec7e9fcb3b435ee5e4c611001be65c69925b"
+      "source_sha256": "c18b44d6552549838de787e62cd21adb435839b70afc3030cfc642d49993fdb0"
     },
     "dafu": {
       "gloss": "Senior refund dispute operator",
@@ -1347,7 +1347,7 @@
       "mechanism": "Adds exclusivity to reusable number access. The buyer renews the number periodically, preventing another buyer from using it on the same platform and triggering controls. It is a premium tier of reusable access. Standalone 复接 refers only to receiving verification codes again or repeatedly, and advertisements may list it alongside registration and number rebinding. It alone promises neither exclusive number use, renewable long-term retention nor receipt of every code.",
       "example": "US/UK/Indonesia and other countries: exclusive repeat reception + renewal retention; stable WS registration.",
       "ambiguity": "Signal multiplexing in communications engineering is a different sense. Repeat code receipt in an SMS service is not automatically exclusive reusable access. Exclusivity and number-retention duration require context; the label guarantees neither code delivery nor verification success.",
-      "source_sha256": "99e48f55643c7383ac96ebf0a4e9ad5216f27c2b119d850a6fe728b466a59758"
+      "source_sha256": "0a67cdd6e6a3ac6bd930a39fc23024131b158311477ce2b9976fff08c1bc11cc"
     },
     "editveis": {
       "gloss": "Editable document templates",
@@ -2646,7 +2646,7 @@
       "mechanism": "It handles accounts banned for violations through appeal scripts, fabricated materials or changed identity holders, forming a service chain with proxy identity verification and face checks.",
       "ambiguity": "Self-service appeals and official customer-support guidance are legitimate. Third parties charging per case are the relevant service signal.",
       "example": "Account unbanning | Any ban short of permanent can be lifted.",
-      "source_sha256": "1b6ca8a0b6097f5b5ac6e3ea87c7fd6757e882ab97f41e192184f94cc189cd37"
+      "source_sha256": "83b7ef48da7a5b52f08d32ef2bc6c520ec2097adcc3f96971f55632d50e4bb47"
     },
     "jiekou": {
       "gloss": "Abused business API",
@@ -2670,7 +2670,7 @@
       "mechanism": "An initial stage in bulk account production: card sellers supply numbers, a code platform distributes access, and downstream clients obtain codes per message. Quotes often specify unbanning, physical SIMs or country.",
       "ambiguity": "Developers testing SMS channels can use similar services; assess whether the offer targets bulk registration. The spelling 码接 also occurs alongside 卡接 in advertisements soliciting funds-related business. Such text does not describe the use of SMS verification codes, so the spelling alone does not establish that SMS-code reception is intended; the specific business meaning requires further contextual review.",
       "example": "SMS verification-code platform / Physical SIMs, code-based registration, unbanning.",
-      "source_sha256": "6b8e11f74fe292451287447687cdaa454d3e3ebf84f62b825bf67232700b7803"
+      "source_sha256": "adf1637b914c427f76393271044e12e68d6b37c7d17d5719e3d3b6460c96886d"
     },
     "jiesuanka": {
       "gloss": "Cash-out receiving account",
@@ -5845,7 +5845,7 @@
       "definition": "Each phone number receives a separate verification-code access link.",
       "mechanism": "Separate links avoid interference between buyers sharing an entry point and make order output and settlement traceable by link.",
       "example_note": "Visible examples are long solicitation advertisements, and extracted fragments do not form meaningful standalone sentences, so no example is included.",
-      "source_sha256": "9befde72d4f60fa024990af302035772fbea0a5332106ba49a0dfd7edf9fb862"
+      "source_sha256": "eb626e2ee60af4cd27ee2d0aece6840662e7708599071b6fffdf9a07175de082"
     },
     "yijiwangdian": {
       "gloss": "First-tier courier agency outlet",
@@ -5867,7 +5867,7 @@
       "definition": "Synonymous with 'one number, one link': an OTP vendor assigns a dedicated web retrieval URL to each SIM card so buyers can poll incoming verification codes in real time.",
       "mechanism": "Equivalent to one number, one link; emphasizes a separate entrance for every card as an exclusive-supply format.",
       "example": "One card, one link; IP ignored.",
-      "source_sha256": "c60d25943e2168ede7e16c5a1ddafad2dfd47668ae72ca1afe404c3ed367815f"
+      "source_sha256": "509448e61d3c4e5eb8641848c09de437b7f9b47a2db7c5753acc0f7a5a72a8d9"
     },
     "yileika": {
       "gloss": "Full-function personal bank account",
@@ -6518,6 +6518,22 @@
       "ambiguity": "In legitimate Russian banking and onboarding, video verification refers to standard remote identity checks; assess alongside account-unbanning, forged documents, or paid KYC-passing offers.",
       "example": "Russian unban service ad / keywords: unbans of any complexity, video verification, invoices, utility bills.",
       "source_sha256": "4d6e0ffc9e86c28a7bd4f9965737df67a3cb104be8bb0e0759fbb5a55e633674"
+    },
+    "jiemalianjie": {
+      "gloss": "Code-retrieval link delivered with an account",
+      "definition": "A web address that an account seller delivers together with a ready-made account; opening it lets the buyer read the verification codes sent to the phone number or mailbox bound to that account, for first login, a device change or two-factor verification.",
+      "mechanism": "Account shops often write the delivery format as “账号----密码----接码链接” (account----password----code link), and some attach separate two-factor (2FA) code links for the account and its mailbox. One shop's instructions tell the buyer to enter the number on the login page, request a code, then “访问接码链接（就是下单发货的一个链接）” (open the code link, i.e. the link delivered with the order) and refresh the page until the code appears. The buyer therefore never needs the SIM card: verification runs through a code-receiving channel managed by the seller, which separates a phone-bound account from its original holder so it can be resold and logged into. 「一号一链接」 and 「一卡一链接」 further label such links as exclusive. For defenders, a verification code received through a managed code channel at a new-device first login is a typical step when bulk ready-made accounts change hands.",
+      "ambiguity": "Legitimate SMS providers and enterprise testing platforms also offer web pages or callback URLs for viewing messages. Read the term this way only in account wholesale, delivery formats or code-receiving services, where the buyer retrieves codes sent to someone else's number. The link is only the seller's stated delivery method; it does not establish an account's origin or guarantee that a code will arrive.",
+      "example": "Account format: account―-password----code link",
+      "source_sha256": "9842a56b90aecf3e4600ab904bda80d7f8338c2b87658e3cd23e365579b16ae1"
+    },
+    "baohao": {
+      "gloss": "Keeping a number or account alive / unrecovered",
+      "definition": "In number and account trading, the upkeep requirement that a bought or delivered number or account stay usable for a period without being reclaimed or recovered: virtual and overseas numbers are kept active by periodic calls, and in account buy-outs the seller must not recover the account or change its password for an agreed time.",
+      "mechanism": "Shops selling overseas virtual phone numbers warn that a number with no calls or messages for a long time will be reclaimed, and list “保号方法” (ways to keep the number). Another shop explains that you must send a message or make a call every two months to keep the number active, “这就是保号” (that is 保号), and recommends calling free public numbers because sending messages easily triggers risk controls. Code-receiving vendors also advertise “接码保号无忧” and “续费保号” to buyers who want to hold numbers long term (see 「独享复接」). Account-buying recruitment posts write “买断售后需要保号三天” (after a buy-out, keep the account for three days), “保号5天配合解封” (keep it five days and help with unbanning) and “结算要求:保号20分钟，等业务员反馈” (settlement requires keeping it for 20 minutes until the agent confirms): the seller must not recover or re-password the account during that window, must help unban it if it is restricted, and is paid only afterwards. For defenders, the first usage lets overseas virtual numbers used for bulk registration be reused long term, and the second keeps purchased accounts from being recovered by their original owners before resale; both are upkeep steps in the number and account resale chain.",
+      "ambiguity": "Carrier “保号套餐” plans (a low monthly fee to retain a phone number) and travellers or students topping up overseas SIM cards to keep them are ordinary consumer usage and are very common in news, tutorials and complaints. Read the term this way only in number or account trading, account-buying settlement or code-receiving services. The periods and methods are claims by sellers or buyers; they do not establish the status of a given number or account, or that any trade took place.",
+      "example": "Settlement requirement: keep the account for 20 minutes until the agent confirms",
+      "source_sha256": "e7b57a925416eee4e3c006ad78b30b2364d0f240256513555f67c73ef743ade1"
     }
   },
   "families": {
