@@ -19,7 +19,7 @@
 [![Entries](https://img.shields.io/badge/entries-853-blue)](https://lexicon.threathunter.com/?lang=en#browse)
 [![Categories](https://img.shields.io/badge/categories-9-green)](https://lexicon.threathunter.com/?lang=en#panorama)
 [![Languages](https://img.shields.io/badge/languages-9-yellow)](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)
-[![Relations](https://img.shields.io/badge/relations-5200-orange)](https://lexicon.threathunter.com/?lang=en#network)
+[![Relations](https://img.shields.io/badge/relations-5201-orange)](https://lexicon.threathunter.com/?lang=en#network)
 [![License](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 **👉 [Browse the lexicon](https://lexicon.threathunter.com/?lang=en#browse)** ｜ **[Relation graph](https://lexicon.threathunter.com/?lang=en#network)** ｜ [Markdown](dict/黑话词典.md) ｜ [CSV](dict/terms.csv) ｜ [Structured data](data/entries/) ｜ [Schema](data/schema.json)
@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->595<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->597<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->595<!--/n_amb--> of the <!--n_all-->853<!--/n_all--> entries carry one (<!--p_amb-->70<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->597<!--/n_amb--> of the <!--n_all-->853<!--/n_all--> entries carry one (<!--p_amb-->70<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**
@@ -87,8 +87,8 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 - 模糊 (fuzzy person lookup) is mostly the database **LIKE fuzzy query**
 - Many people who mention 刷单 (order brushing) are **victims**, not perpetrators
 
-> **The v0.2 batch is still being filled in.** Of the <!--n_v2-->340<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->338<!--/n_tv_v2--> are still `confidence: to-verify`.
-> `mechanism` is filled in for <!--n_mech_v2-->155<!--/n_mech_v2--> of them (<!--p_mech_v2-->46<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->37<!--/p_amb_v2-->%,
+> **The v0.2 batch is still being filled in.** Of the <!--n_v2-->340<!--/n_v2--> entries that release added from a separate collection, <!--n_tv_v2-->335<!--/n_tv_v2--> are still `confidence: to-verify`.
+> `mechanism` is filled in for <!--n_mech_v2-->158<!--/n_mech_v2--> of them (<!--p_mech_v2-->46<!--/p_mech_v2-->%) and false-positive notes cover <!--p_amb_v2-->38<!--/p_amb_v2-->%,
 > both below the <!--n_v1-->333<!--/n_v1--> v0.1 entries (`mechanism` <!--p_mech_v1-->100<!--/p_mech_v1-->%, false-positive notes <!--p_amb_v1-->87<!--/p_amb_v1-->%),
 > which is why coverage across the whole lexicon is diluted to <!--p_amb-->70<!--/p_amb-->% for now. Use the `first_seen` field to tell the batches apart:
 > v0.1 has been reviewed, v0.2 is pending review. Help filling the gaps is welcome — see [Updates and contributing](#updates-and-contributing).
@@ -146,7 +146,7 @@ There is also a **[morphological family index](https://lexicon.threathunter.com/
 
 **By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)): <!--langs-->Chinese 752 · English 29 · Brazilian Portuguese 36 · Indonesian 17 · Vietnamese 7 · Tagalog 3 · Russian 7 · French 1 · Italian 1<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
 
-Of the <!--n_edge-->5200<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1736<!--/n_cross--> cross categories, and entries without related-term links remain available by category. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **协议号**, **人头**, **公群**<!--/hubs-->.
+Of the <!--n_edge-->5201<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1736<!--/n_cross--> cross categories, and entries without related-term links remain available by category. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **协议号**, **人头**, **公群**<!--/hubs-->.
 
 The same jargon spans e-commerce, finance, local services and social platforms, and it spans languages too. Escrow is 走担保 in Chinese, escrow in English and trung gian in Vietnamese. Accounts that receive the money are 公户 / 车队 in Chinese, drop in English, cho thuê bank in Vietnamese and jasa rekening in Indonesian.
 
@@ -224,7 +224,7 @@ No third-party dependencies.
   - `medium`: the meaning is largely settled, but usage varies or the boundaries are unclear — interpret it in context
   - `to-verify`: insufficient evidence, or not yet reviewed entry by entry; everything merged in v0.2 sits here while review continues
 
-  <!--n_tv-->538<!--/n_tv--> entries are currently marked to-verify.
+  <!--n_tv-->535<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
 - **Every example is sanitized**: <!--n_ex-->709<!--/n_ex--> entries carry real usage, and
   <!--n_note-->133<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
