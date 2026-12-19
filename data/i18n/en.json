@@ -4710,9 +4710,11 @@
     },
     "shoucihao": {
       "gloss": "First-registration clean account",
-      "definition": "A clean account registered and identity-verified for the first time, often intended for one-time use.",
+      "definition": "A newly registered account, registered or real-name verified for the first time, sold by dealers as an account grade alongside aged, ready-made and rebound accounts.",
       "example": "[Social platform]/[social platform] accounts from countries worldwide; first-registration, hijacked, protocol and direct-login accounts; new and old accounts",
-      "source_sha256": "5e6f990b42d6c9ca37b82f22ae3cb41dd8f3a66de42ef9f6aabaa8e7b077d1c6"
+      "source_sha256": "a91d66c33dd7218d6d722b784331196cb3f06aaa14df7b3d66ef5685e5a1fba0",
+      "mechanism": "Dealers grade accounts by registration and real-name status: one dealer list separates “首次实名、二次换改、带账单” (first real-name verification, second-time rebinding or changes, with billing history), and another lists “小红书首次号注册” (Xiaohongshu first-registration accounts) alongside real-name aged clean accounts and thousand-follower accounts; a ground-promotion dealer's notification group lists “抖音首次” (Douyin first-time) and “小红书首次” (Xiaohongshu first-time) alongside “新老” (new and aged), “成品” (ready-made) and “代实” (verification on your behalf); another dealer list in a supply-and-demand channel reads “快手首次     年老号     百粉千粉万粉” (Kuaishou first-time, year-old aged accounts, hundred/thousand/ten-thousand followers). A first-registration account stands in contrast to “二次换改” (an account whose binding or real-name has already been changed) and refers to an account that has just been registered or verified for the first time with a new SIM card. Code-receiving platforms also list “小红书首次 抖音首次 快手首次” as projects for receiving verification codes for first-time registration on those platforms, which sit upstream of ready-made accounts in the same supply chain.",
+      "ambiguity": "“First registration” and “first real-name verification” are common in normal platform instructions and new-user offers. Read the term in this sense only in account sales or code-receiving project lists where it appears alongside grades such as aged, ready-made and rebound. A code-receiving platform's “X首次” is a registration-code project, not a ready-made account, and the two should be read separately. The term alone does not prove that an account used someone else's identity or was registered in violation of platform rules."
     },
     "shoucuo": {
       "gloss": "Manual account registration",
@@ -5003,15 +5005,18 @@
     "sm": {
       "gloss": "Disguised identity-verification abbreviation",
       "definition": "Pinyin initials for identity verification, used to avoid keyword detection of the full Chinese expression.",
-      "ambiguity": "Almost all available examples are unrelated adult-content labels. Require account and verification context; do not trigger on the abbreviation alone.",
+      "ambiguity": "SM is more often an unrelated adult-content label, and also an abbreviation for brands, models and job titles (such as Scrum Master). Read it in this sense only in account sales, real-name verification or code-receiving lists where it co-occurs with words such as aged account, first login or real-name. The term alone does not prove that an account was verified using someone else's identity; check the transaction and the verified identity holder.",
       "example_note": "No publishable example containing this term has yet been obtained.",
-      "source_sha256": "6e1e2f3486a36b260f0cfe50dd5b75e48cf867cf733a63d775592bcc3a2d0678"
+      "source_sha256": "551b49fb20a3666684801d3fa9e3ad37e0c604649840a532695dfd589451504d",
+      "mechanism": "Account dealers and card shops write SM in place of 实名 (real-name verification) in product titles and after-sales notes: one shop's listing reads “快手SM实名老号…已实名认证：完成实名认证” (Kuaishou SM real-name aged account… real-name verified: verification completed), tying SM directly to real-name verification; another shop's product title reads “私人回流实詺SM号” (private returned 实詺 SM account), pairing the homophone spelling 实詺 with SM; a set of after-sales notes shared by several shops reads “SM号所有问题只包首登录 实名显示异常无包” (for SM accounts we only cover the first login; abnormal real-name status is not covered); and a dealer list also writes “全SM美老” (all SM, aged US accounts), meaning all real-name verified. Using the abbreviation instead of the two characters 实名 shortens titles and also avoids platform keyword detection of 实名 and phrases such as “real-name accounts for sale” (see 「SM号」 / smhao). This explains only how sellers word their listings; it does not establish whose identity the account is verified with or whether that identity is genuine."
     },
     "smhao": {
       "gloss": "Real-name-verified ready account",
       "definition": "A ready-made account with real-name verification; SM abbreviates the pinyin for 实名.",
       "example": "Account supplier selling popular/niche accounts, physical/virtual SIMs, registration, new/aged/real-name accounts for [social platforms]; store address [link], notification group.",
-      "source_sha256": "2cb3bb6d0c2724640f45bdef0a42457392c9958505adb9edfdda8cfbc209a662"
+      "source_sha256": "d458ec44fd23cd2de44ed3e8d38ab5a793bc1e2f2f7b1a5be6e72e065e9f28b8",
+      "mechanism": "SM号 is a product name dealers use to grade accounts by real-name status: one set of Kuaishou after-sales notes shared by several shops reads “Sm号注册时间不在售后范围” (registration date of SM accounts is not covered by after-sales), and another reads “SM号所有问题只包首登录 实名显示异常无包” (for SM accounts we only cover the first login; abnormal real-name status is not covered); another shop uses “私人回流实詺SM号” (private returned 实詺 SM account) as the title of a Xiaohongshu account listing; and a TG dealer writes “+86实名私人国号 新老号 sm号” (+86 real-name private domestic accounts, new and aged accounts, SM accounts), listing it alongside new and aged accounts. Sellers do not take after-sales responsibility for abnormal real-name status, and the account the buyer receives has completed real-name verification under someone else's identity (see 「SM」 / sm).",
+      "ambiguity": "In adult-content contexts “SM号” can refer to unrelated content accounts or labels. Read it in this sense only in account sales lists and after-sales notes where it co-occurs with real-name, aged account, first login and similar terms. The term alone does not establish where the verified identity came from; judge by the verified identity holder and the facts of the transaction."
     },
     "smmpanel": {
       "gloss": "Self-service bulk digital-service panel",
