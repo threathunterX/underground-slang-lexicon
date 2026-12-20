@@ -6472,7 +6472,7 @@
       "ambiguity": "Licensed cryptocurrency exchanges also support USDT deposits and withdrawals; treat as an illicit-rail indicator when paired with gambling, no-KYC, or anti-risk-control marketing.",
       "example": "Gambling promo / keywords: no-KYC, unrestricted IP, unlimited USDT deposits and withdrawals.",
       "pinyin": "U cún U tí",
-      "source_sha256": "7c25b927aaf97e26afa7db81e33c11431febea1906f21b50b0bd42d4b4a6118a"
+      "source_sha256": "7d96fa82204121d7a32a5b113cc21ea754fd5cfe70cd73939437421ceed614d5"
     },
     "rentoufei": {
       "gloss": "Per-head recruitment bounty",
@@ -6558,6 +6558,14 @@
       "ambiguity": "“负盈利” in financial reporting just means a company’s loss, and “客损” in logistics, insurance and retail means customers’ goods damage or complaint compensation. Read them this way only alongside gambling agents, commission rates, per-head fees or turnover rebates. What derived forms such as “负盈利号” refer to has not been verified, and they are not merged into this entry. The rates and settlement promises in ads are the recruiter’s own claims and do not show real payouts.",
       "example": "7,000 per 10,000 of net player loss, plus per-head fees",
       "source_sha256": "cb4715329f060fa81bae027583fa323fd6249a92461a0767cfe483c0e256d527"
+    },
+    "haxiyouxi": {
+      "gloss": "Blockchain-hash gambling games",
+      "definition": "An umbrella term for online gambling games that use the hash value of a blockchain transaction or block to decide results, usually packaged as odd/even, big/small, banker/player, niuniu or minute-lottery formats, with bets and payouts mostly in cryptocurrencies such as USDT; recruitment ads also use “哈希” (hash) alone for such gambling platforms.",
+      "mechanism": "Gambling sponsors attract players and agents with lines such as “哈希娱乐_区块链开奖_链上公开透明_3秒回款” (hash entertainment, blockchain draw, transparent on-chain, 3-second payout), “唐朝哈希转账游戏【1.98赔率】” (hash transfer game, odds 1.98), “哈希彩票招商、热门哈希游戏…U存U取” (hash lottery recruitment, popular hash games, USDT deposit and withdrawal), “哈希彩 幸运哈希 幸运庄闲” and “哈希分分彩”; betting-platform builders also list “哈希竞猜” next to card games, fishing games and dice niuniu as customisable game modules. Platforms sell “on-chain draws, open and transparent” to make players believe results cannot be manipulated, and a “transfer game” means that sending cryptocurrency to the platform’s wallet address counts as a bet, with winnings paid back automatically, skipping registration and real-name checks. For defenders, hash games move gambling funds directly between on-chain wallets and often appear with USDT deposit/withdrawal (U存U提), collection-account (跑分) services and dirty-USDT washing; they are a typical form of crypto-based traffic diversion and fund pooling by offshore gambling platforms.",
+      "ambiguity": "“哈希” (hash) is a standard computing and cryptography term (hash values, hash algorithms, hash tables) and is very common in block explorers, technical documents and developer discussions. Read it this way only alongside gambling signals such as “游戏”, “竞猜”, “彩”, “转账游戏”, odds, draws, recruitment or U存U取. Claims such as “transparent on-chain” or “cannot be manipulated” are the platform’s own statements; they do not establish fair draws or that the platform will pay.",
+      "example": "Hash entertainment: blockchain draw, transparent on-chain, 3-second payout",
+      "source_sha256": "afd2cf6b99fd444e014b4c102eca86b84427ba3d28a2ea0a55661d43e6384b34"
     }
   },
   "families": {
