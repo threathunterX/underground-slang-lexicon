@@ -6481,7 +6481,7 @@
       "ambiguity": "Legitimate recruiting agencies, referral promotions, and sales incentives also informally refer to per-head bonuses; assess alongside gambling loss-share, mule recruitment, or illicit platform ads.",
       "example": "Affiliate recruitment ad / keywords: loss-share commission plus monthly per-head bounty for agents.",
       "pinyin": "rén tóu fèi",
-      "source_sha256": "dc968530e2d9b7400933aab35ce498d5d74baac613d58f23e91515ae6d8627c3"
+      "source_sha256": "62571dce6fb47334cb9d2f93f866c38a26c26f24db7044bf26aa1842935890ae"
     },
     "yunjihao": {
       "gloss": "Cloud-phone farmed account",
@@ -6542,6 +6542,22 @@
       "ambiguity": "Shared power-bank companies and their agents also call installing cabinets and restocking units “充电宝投放” (power-bank placement); this is very common in franchising, recruitment and operations news. Read the term this way only in guarantee-group job reports, per-unit job payment, or “collection device” contexts. What data the devices can collect, or whether they can steal funds, is only what recruiters and group broadcasts claim; the entry does not establish any device’s technical capability, data flows, or that any transaction took place.",
       "example": "We ship you the power banks; once you receive them … go there and insert the power bank as a return",
       "source_sha256": "918fb7aa93196c187efd15e72937fa2eec543857d330dbe784b8151154f5ee88"
+    },
+    "heying": {
+      "gloss": "Gambling “joint operation” agent recruitment",
+      "definition": "In gambling-platform recruitment ads, an agent model in which the platform “jointly operates” with outside agents or traffic channels: the channel brings in and refers players, and the platform pays it a large share of its players’ net losses (负盈利, 客损) or turnover, often plus per-head fees and prepaid commission.",
+      "mechanism": "Gambling sponsors’ ads and search-page rotation slots repeatedly carry lines such as “正规信誉台，合营招募55佣金” (reputable platform, joint-operation recruitment, 55 commission), “1万负盈利提成7000+额外人头费封顶8万+可以预付合营模式” (7,000 per 10,000 of net player loss, plus per-head fees up to 80,000, prepaid joint-operation model) and “70%佣金+8w人头费诚邀各流量渠道合营支持预付” (70% commission plus 80k per-head fees, inviting traffic channels to joint-operate, prepayment supported). Instead of hiring staff, the platform uses “合营” to attract channel owners who control chat groups, short-video accounts or private traffic, gives them an agent back office and referral links, and splits the net losses or turnover of the players they bring, using prepaid commission and per-head fees to get channels to start promoting. For defenders, “合营” recruitment is how offshore gambling platforms outsource customer acquisition to community and traffic-diversion crews; it often appears in the same ad slots as collection-account (跑分) services, traffic accounts and fake-engagement services.",
+      "ambiguity": "In ordinary business “合营” means a joint venture (中外合营, 合营企业), and ad channels also use “流量合营” to solicit ad placements or cross-promotion. Read it this way only alongside gambling platforms, commission rates, net-loss (负盈利/客损) shares, per-head fees or “prepaid” offers. The commission rates and claims such as “reputable platform” are the recruiter’s own statements; they do not establish that the platform exists or will pay.",
+      "example": "Reputable platform, joint-operation recruitment, 55 commission, plenty of perks",
+      "source_sha256": "ce3ed8c0b753dabe67343490fef27462330ded0e3c4db76804559c9613ea013b"
+    },
+    "fuyingli": {
+      "gloss": "Players’ net loss as the basis of gambling-agent commission",
+      "definition": "In gambling-agent commission terms, the net amount lost by the players under an agent, i.e. the platform’s profit from them, recorded from the players’ side as “negative profit” (负盈利), also called “客损” (customer loss). Agent commission is a percentage of this net loss, as in “70%客损” or “1万负盈利提成7000” (7,000 per 10,000 of net loss).",
+      "mechanism": "Offshore gambling platforms and betting operators set agent commission by net-loss share in their recruitment ads: “1万负盈利提成7000” means the agent gets 7,000 for every 10,000 its players lose; “70%客损佣金+8万人头费” and “客损70%分红，流水返点1-2%” list the net-loss share next to turnover rebates and per-head fees; guarantee-group listings compete with high rates and instant settlement such as “负盈利返佣95%秒结”. Because the payout is tied directly to players losing money, agents and traffic crews are pushed to keep bringing in new gamblers and to encourage them to bet more. For defenders, 负盈利 and 客损 are typical commission terms for spotting gambling-agent recruitment and gambling-funds traffic chains, and they often appear together with 「合营」 and 「人头费」.",
+      "ambiguity": "“负盈利” in financial reporting just means a company’s loss, and “客损” in logistics, insurance and retail means customers’ goods damage or complaint compensation. Read them this way only alongside gambling agents, commission rates, per-head fees or turnover rebates. What derived forms such as “负盈利号” refer to has not been verified, and they are not merged into this entry. The rates and settlement promises in ads are the recruiter’s own claims and do not show real payouts.",
+      "example": "7,000 per 10,000 of net player loss, plus per-head fees",
+      "source_sha256": "cb4715329f060fa81bae027583fa323fd6249a92461a0767cfe483c0e256d527"
     }
   },
   "families": {
