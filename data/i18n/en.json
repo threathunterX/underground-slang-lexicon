@@ -2112,7 +2112,7 @@
       "gloss": "Stock-lead conversion (scheme-advertising usage)",
       "definition": "In the observed investment-scheme advertising, a label for converting or handing off stock-related customer leads to a scheme.",
       "mechanism": "The advertisement offers to receive Hong Kong or US stock-related volume and says it suits guzhuan customers who could not be converted to a scheme. The usage concerns customer conversion and subsequent handling, rather than merely a transfer between securities accounts. Its claims about genuine stocks and purchases through a customer’s own broker remain advertiser statements; they verify neither transactions, fund provenance, platform identity, nor compliance.",
-      "source_sha256": "a40ffccef1bd380d7604bf37f6807c1930d792359d815857bb1ad117b65513ea",
+      "source_sha256": "a3e73fbd463c6b7a2a89cfe409cbe9b013bab88e646f06a14426abf59cd6bb8c",
       "example": "Suitable for guzhuan customers; customers who could not be converted to a scheme can be handed over [advertisement excerpt].",
       "ambiguity": "In ordinary finance, guzhuan may also abbreviate equity or securities transfers or refer to related systems. Distinguish lead conversion from money transfer. The word alone proves neither securities-based fund routing, money laundering nor fraud, and a meaning in one context is not a universal definition."
     },
@@ -4654,10 +4654,10 @@
     "shika": {
       "gloss": "Physical-carrier SIM resource",
       "definition": "A real SIM number issued by one of the three major carriers, contrasted with virtual-number ranges.",
-      "mechanism": "A high-priced number-resource tier because many platforms block virtual-number registrations. Physical-SIM code receipt is a key vendor selling point, often bundled with delegated identity verification or retail-outlet SIMs.",
-      "ambiguity": "Physical card is an ordinary general term for services requiring a real card. Here it means a carrier-issued SIM rather than a virtual range, usually with code receipt or delegated verification.",
+      "mechanism": "A high-priced number-resource tier because many platforms block virtual-number registrations. Physical-SIM code receipt is a key vendor selling point, often bundled with delegated identity verification or retail-outlet SIMs. Code-receiving SIM vendors also replace 「实」 with the same-sounding 「石」 to write 「石卡」: “更新全国一手百万散石卡{快手}{抖音}{陌陌}…等100多种项目” (updated: a million first-hand loose physical SIMs nationwide for Kuaishou, Douyin, Momo … over 100 projects). The same vendor’s channel is named “首次石卡K卡商” (first-use physical-SIM card vendor), alongside “首次” (first use), “跑量” (running volume) and “API对接” (API integration).",
+      "ambiguity": "Physical card is an ordinary general term for services requiring a real card. Here it means a carrier-issued SIM rather than a virtual range, usually with code receipt or delegated verification. 「石卡」 also appears inside unrelated strings such as “钻石卡” (a bank-card tier) or “炉石卡包” (game card packs); restore it to 「实卡」 only when it appears with code-receiving projects, account vendors or running volume.",
       "example": "Account vendor, q-account vendor, card vendor, physical-SIM code receipt",
-      "source_sha256": "d15345d0e69eca96679d66f02f9cd14533f37342439b61bb69014240b94e94d4"
+      "source_sha256": "a470dff0e6f4cfb32121680d08e95f3663b92631e5d181550b113803da4aa58c"
     },
     "shikaxuka": {
       "gloss": "Physical versus virtual SIM resources",
@@ -5229,9 +5229,10 @@
     "tuobang": {
       "gloss": "Unlinking an account's phone number",
       "definition": "Removing the link between an account and its phone number.",
-      "mechanism": "Unlinking allows an account to be passed to a new buyer and linked again. It enables secondary resale, and listings specify responsibility for unlinking failures.",
+      "mechanism": "Unlinking allows an account to be passed to a new buyer and linked again. It enables secondary resale, and listings specify responsibility for unlinking failures. Account-vendor posts also replace 「绑」 with the same-sounding 「邦」 to write 「脱邦」: “出私人老号 已经脱邦手机放置半年以上” (selling private aged accounts, already unlinked from the phone and left for over six months). Another vendor lists “台湾脱邦/带绑line” (Taiwan LINE accounts, unlinked / linked), contrasting it with 带绑 (daibang, linked), and an account-rental ad writes “脱邦原设备也一直在” (even after unlinking, the original device stays).",
       "example": "Unlinking; linked/unlinked warranty tier 1, tier 2.",
-      "source_sha256": "360e3aee12e12c00b547eec72803c4c923f9c9d82550fac0e6cfea1e05cf14d8"
+      "source_sha256": "f21d20175bfb811278464fc672225400f3d742c51c8bbc07bb7d9464ca282a85",
+      "ambiguity": "Ordinary users removing the phone link in their own settings is also called 脱绑/解绑 and is a normal account operation; only in account sale or rental contexts, alongside 带绑 (linked), aged accounts or the original device, does it mean unlinking for resale. The characters 「脱邦」 can also sit next to each other in unrelated text; restore them to 「脱绑」 only in the trading contexts above. A seller’s claim that an account is unlinked is self-description and does not prove that its ties to the original phone number or real-name identity have actually been removed."
     },
     "uche": {
       "gloss": "USDT handling crew",
@@ -6598,6 +6599,14 @@
       "ambiguity": "“直扫” and “扫码付款” in ordinary retail and acquiring simply mean customers scanning a merchant code to pay, and banks also market “银行直扫”. Read it this way only alongside collection-account signals such as crews, betting operators, adult-service funds, intake paid back in USDT, or exchange rates. A bare “直扫码” is usually an ordinary payment term and needs context.",
       "example": "Recruiting all kinds of direct bank-scan channels",
       "source_sha256": "6382063d681d80b422dc464a980a045eaa42d1b69973bf8e6e297eb663304433"
+    },
+    "ganggujiepan": {
+      "gloss": "HK/US stock “bag-holding” recruitment (taking over a dump)",
+      "definition": "In observed Hong Kong/US stock recruitment ads, a business in which a party claiming direct ties to Hong Kong market makers or share holders (“票方”, the stock side) recruits teams that bring clients, channels those clients’ funds into designated Hong Kong or US stocks to take over the other side’s sell-off (“接盘”, holding the bag), and pays commission on the volume brought in, settled the same day.",
+      "mechanism": "Several independent channels and cross-promotion pages use the same set of phrases: “港美股接盘招商-直对香港实力庄家货主-历史可查” (HK/US stock bag-holding recruitment, direct line to strong Hong Kong market makers and share holders, track record available), “港股接盘-美股接盘全网收量-0损耗-所做所得-同台当日清” (HK/US stock bag-holding, buying volume across the network, zero loss, you keep what you make, same-platform same-day settlement), “港股接盘港股招商一手票方当天结清” (HK stock bag-holding recruitment, first-hand stock side, settled the same day) and “港股接盘-美股接盘-香港货主直营大区对接中心-票方源头” (HK/US stock bag-holding, Hong Kong share holder direct regional desk, source of the stock side). Here the market maker, share holder and stock side (票方) are the party holding the shares to be offloaded; 收量 (shouliang) means pricing by the volume of money brought in, and “同台当日清” / “当天结清” are promises about commission settlement. These ads also appear alongside recruitment for other scheme platforms such as “交易所盘|秒合约盘|外汇币盘” (exchange, second-contract and forex/crypto schemes). The ads seen for the 股转 (guzhuan) entry likewise say that HK/US stocks can take over volume and absorb stock customers that could not be converted. For defenders, many clients being steered within a short period into the same illiquid Hong Kong or US stock, followed by a sharp price drop, is a common sign of this kind of fund channelling; it can be combined with source-of-funds checks and the recruitment wording.",
+      "ambiguity": "In ordinary stock-market talk, 「接盘」 means buying shares that others are selling (a “接盘侠” is someone who buys at the top), and Hong Kong or US stock investment and brokers’ “港股招商” account-opening promotions are normal usage. Read it as described here only in recruitment ads that also mention market makers, share holders, the stock side (票方), volume buying (收量) or same-day settlement. Claims such as “0损耗” (zero loss) and “历史可查” (track record available) are the advertiser’s own statements; they do not establish that any particular stock was manipulated, where the money came from, or that any transaction took place.",
+      "example": "HK/US stock bag-holding, buying volume across the network, zero loss, you keep what you make, same-platform same-day settlement.",
+      "source_sha256": "0c3ee64590cf5e681e4a0f17c4cef3f25713eacbc7249e291e989e409f6376b8"
     }
   },
   "families": {
