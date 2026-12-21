@@ -1147,10 +1147,10 @@
     "dianhao_account": {
       "gloss": "Account-ban service label",
       "definition": "In account-targeting service advertisements, a label for a service claiming to have a specified platform account banned.",
-      "mechanism": "The observed advertisement says an account identifier is sufficient and places 点号 alongside 封号 (account banning). This explains the advertised label without inferring reporting abuse, an attack, insider access or actual success.",
+      "mechanism": "The observed advertisement says an account identifier is sufficient and places 点号 alongside 封号 (account banning). This explains the advertised label without inferring reporting abuse, an attack, insider access or actual success. Advertisements for the same service also write it as 打号 (literally “hit an account”): account-ban channel names on a search page read “微信打号 抖音打号 各大平台点号” (WeChat 打号, Douyin 打号, 点号 on all major platforms), and another channel calls itself a “信誉打号商家” (reputable 打号 merchant) offering “微信封号/抖音封号/QQ封号/全平台封号业务” (WeChat, Douyin, QQ and all-platform account banning). An unrelated service list puts “点号、封号、下号、打号” item by item side by side, and social-engineering tool menus list “快手打号” and “微信打号” next to SMS bombing and phone-lookup tools. Like 点号, these are only names for the advertised service; they do not show the method used or the actual effect.",
       "example": "Platform account-banning services, called 封号 or 点号 [sanitized paraphrase].",
-      "ambiguity": "In ordinary contexts, 点号 can involve selecting a number, numbering or punctuation. Require explicit account-ban service context. A generic account-risk-control article pasted nearby does not support this specialized sense.",
-      "source_sha256": "53b904d6e26bbc35180f9041e3c5c8d8fc20d27883725bc4b7237d8dacccd4fe"
+      "ambiguity": "In ordinary contexts, 点号 can involve selecting a number, numbering or punctuation. Require explicit account-ban service context. A generic account-risk-control article pasted nearby does not support this specialized sense. In e-commerce and content operations, 打号 more often means building up or nurturing an account (for example “打号团队”, an account-building team, or “打出来号损比”, reaching an acceptable account-loss ratio), and gamers also use it for levelling accounts. Read 打号 in this entry’s sense only when it appears next to 点号 or 封号, or in account-banning service ads and social-engineering tool lists.",
+      "source_sha256": "03526c0ebe33efdb64cb972005f6beecb40927fb78925a9ccf6140b81d0cc1ad"
     },
     "dianpuguige": {
       "gloss": "Seller-account specification syntax",
