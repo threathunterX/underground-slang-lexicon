@@ -1851,7 +1851,7 @@
       "mechanism": "Payment advertisements list personal codes alongside business and merchant codes. Another offer uses “微信杀手” (literally “WeChat killer”) for a type of fixed-amount personal collection code and claims that the codes belong to personal accounts with transaction histories. This alternative label is limited to the observed offer; it does not establish the access method, availability, or effectiveness against payment controls. A money-mule team recruitment post lists “码车：个人码 商家码 平台码 扫街码” and then “需：平台码 网商 个码 扫街”; 个码 is the short form of 个人码.",
       "ambiguity": "Personal collection codes also serve ordinary payment needs. The label alone does not establish the source of funds or unlawful activity. “微信杀手” may also refer to a game character or a general marketing expression; interpret it in the context of fixed amounts, personal collection codes, and payment channels. Not every personal code uses this alternative label. In ordinary text 个码 may simply be adjacent characters across words, as in 一个码 (one code) or 每个码 (each code); read it as a personal collection code only when it is listed alongside merchant codes, platform codes, street-scan codes or similar code types.",
       "example": "“[messaging platform] killer” fixed-amount code",
-      "source_sha256": "7f814f87987eddf24799e6df2b079fe9de4979f79080c0735eefb8060097499b"
+      "source_sha256": "48ff2280ef07ff0768e7b37efe0cab4019dda00a29563d934aaed75f41c4cd5d"
     },
     "geshuizhiru": {
       "gloss": "Fabricated income-tax record insertion",
@@ -2845,7 +2845,7 @@
       "definition": "A business model that receives funds through bank-card channels and returns U afterward.",
       "mechanism": "Card-channel receipts are converted to USDT, a two-stage fiat-in/crypto-out model. Separating the stages is intended to break traceability between the fiat and crypto sides.",
       "example": "Public-group K-team service [number]; deposit [amount] U; routine se material; [payment platform]/direct scan/group receipts/card-to-U; public group, monthly settlement. Follow before trading; identify the group owner and salesperson by their titles.",
-      "source_sha256": "c159f04a61d898ea6da7884a33ca138e16a1be110788eabcfd92dd435a3ea689"
+      "source_sha256": "6c5ff01ce1950f03ce4b3ac71d8a56e6d36509ef31535050971ef458e1af0129"
     },
     "kaibai": {
       "gloss": "Creating qualifying clean-file access",
@@ -6590,6 +6590,14 @@
       "ambiguity": "Legal sports-lottery players and betting-tip hobbyists also say “红单” or “全红” for winning tickets or correct predictions, and finance groups sometimes use “红” for a gain; these alone do not involve traffic diversion or fraud. Read it this way only alongside traffic-diversion signals such as tip pushing, tip selling, guaranteed wins, refunds if lost, joining groups, or signing up on a platform. Hit rates in ads are the tipster’s own claims and do not establish that they are real.",
       "example": "Daily red-slip picks, tips never changed",
       "source_sha256": "f292031a7d4bad7c6b667b4b4251119f4beb4cc170c93752cab160550bb1d306"
+    },
+    "yinhangzhisao": {
+      "gloss": "Direct bank-QR scan collection channel",
+      "definition": "In collection-account (跑分) and code-intake (码接) jargon, a type of collection channel where the payer scans a bank-issued collection QR code directly with a mobile-banking or UnionPay-type app; crews use such codes to take in gambling funds, adult-service payments (色料) and other money passed on by betting operators, and list it next to aggregated QR codes, personal QR codes and configured codes.",
+      "mechanism": "Betting operators’ and collection crews’ recruitment posts and guarantee-group listings repeatedly list “银行直扫码/国税码/外贸码/换汇码/企业码/各类银联聚合码” (direct bank-scan codes / tax codes / foreign-trade codes / FX codes / business codes / all kinds of UnionPay aggregated codes), “空降色需银行直扫码 银联商务码…汇率拉满” (adult-service funds need direct bank-scan codes, UnionPay merchant codes… top exchange rate), “一道银联直扫/支付宝/银行直扫码接回U公群” (first-layer UnionPay direct scan / Alipay / direct bank-scan codes, intake paid back in USDT, public group) and “招各种银行直扫 24小时空降色料” (recruiting all kinds of direct bank-scan channels, 24-hour adult-service funds). Betting operators sort and dispatch funds by payment method; collection crews supply bank collection codes opened in the name of individuals or merchants, payers scan them so the money lands straight in that account, and the crew then moves it out or converts it into USDT for the operator (码接回U). Compared with third-party-payment personal codes, these codes run through bank rails, and crews often use them to sidestep third-party payment risk controls. For defenders, banks and acquirers can watch for newly opened merchant codes or personal collection codes that receive many small, out-of-area or late-night scan payments in a short time and then quickly transfer the money out.",
+      "ambiguity": "“直扫” and “扫码付款” in ordinary retail and acquiring simply mean customers scanning a merchant code to pay, and banks also market “银行直扫”. Read it this way only alongside collection-account signals such as crews, betting operators, adult-service funds, intake paid back in USDT, or exchange rates. A bare “直扫码” is usually an ordinary payment term and needs context.",
+      "example": "Recruiting all kinds of direct bank-scan channels",
+      "source_sha256": "6382063d681d80b422dc464a980a045eaa42d1b69973bf8e6e297eb663304433"
     }
   },
   "families": {
