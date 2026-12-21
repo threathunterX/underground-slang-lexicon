@@ -1189,7 +1189,10 @@
   "example": "各大联赛协议球，一手内幕消息〔广告用语节选〕",
   "ambiguity": "体育新闻、纪律规则和反假球讨论中也会使用这个称谓，不属于地下圈专有。需区分对协议或操纵比赛的讨论、卖方的内幕宣称与已查实的事实；泛称内幕料不必都涉及事先约定赛果。",
   "confidence": "to-verify",
-  "first_seen": "v0.4"
+  "first_seen": "v0.4",
+  "related": [
+   "hongdan"
+  ]
  },
  {
   "id": "joy_miner_en",

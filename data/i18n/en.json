@@ -202,7 +202,7 @@
       "mechanism": "The game sense compares repeated resource accumulation with moving bricks. The observed text contrasts holding one’s own accounts and resources, with the associated output and price risks, with paid work on another player’s requested tasks. This explains the terms without verifying market size, earnings, platform guarantees or whether the advertised items can actually be traded. Recruitment pitches can also use the label for other projects; examine the actual tasks and money flows rather than inferring illicit transfers from the name alone. Sneaker-resale advertisements also use banzhuan for buying products through discount tips and then reselling them, linking purchase records, sales records, and earnings. This explains the usage for physical goods without verifying prices, completed transactions, or promised profits, and without conflating it with producing game resources or moving funds.",
       "ambiguity": "The expression can concern ordinary manual work, workplace jokes, game-resource production or legitimate arbitrage. It does not itself establish scripts, cheating, money laundering or high earnings. Check the object traded, actual conduct and platform rules; game-resource income is distinct from cryptocurrency price-spread trading. In sneaker and other product contexts, the actual item and resale language must be checked. Ordinary trading can use the same expression; banzhuan alone establishes neither illicit sourcing, cheating, nor achievable earnings.",
       "example": "Resource farming means holding one’s own accounts and resources; task grinding provides services requested by the account holder.",
-      "source_sha256": "02135ea0e741689350dc9b6efe7e33ce5448843a4934019055a017ad057d7219"
+      "source_sha256": "1df38c718a896dbffb8d3a994d1dd7056257b03fc11e5ccb64334a01a05f475b"
     },
     "baobai": {
       "gloss": "Marketplace whitelisting application service",
@@ -4775,7 +4775,7 @@
       "gloss": "Buying USDT for cash conversion",
       "definition": "An exchanger’s ongoing purchase of USDT, converting it into claimed clean funds, cash or other payment methods.",
       "example": "[Public group] H team 160, posted collateral 33333U (claimed white funds), buying USDT at par for third-party payments all day, monthly settlement 600U. Follow before trading; escrow procedure: verify the group owner and busi…",
-      "source_sha256": "d33f2c681793bffd16f0e39ee61c96d6f857b7449561697649bbf4a53130be63"
+      "source_sha256": "45b301e921857df86167113928d25ec7bc44edf9735a372cf71d2aad5569f908"
     },
     "shouxin": {
       "gloss": "New accounts for sale",
@@ -5695,7 +5695,7 @@
       "mechanism": "Sellers use claims of match inside information to market betting tips or recommendations under this label. The entry records advertising language; it does not establish that a match was manipulated, that the information is genuine, or that following it is profitable.",
       "example": "Fixed matches across leagues, with first-hand inside information [excerpt from advertising language].",
       "ambiguity": "The term also occurs in sports reporting, disciplinary rules, and discussions of match-fixing; it is not exclusive to underground communities. Distinguish discussion of prearranged or manipulated matches, seller claims, and verified facts. General inside-information tips do not necessarily imply a prearranged result.",
-      "source_sha256": "5ede28a33a4a42169398df4ee48362f3e2a5b03dc0d04cd7d41d8ca8f1c8ea5f"
+      "source_sha256": "9dcac7836aa5d4c6aaa56f11e0d4825747b4c89a0e1b007c9b8df889fd43f101"
     },
     "xieyisan": {
       "gloss": "Seller-onboarding video verification stage",
@@ -6444,7 +6444,7 @@
       "mechanism": "In the advertisement \"no deposit required, U is sent to you first, and you return it after receipt... after mixing, funds are split\", 混币 means routing funds through a mixer before splitting them to different addresses; participants bear channel and fund risk. This reading is limited to the observed context and does not verify actual fund movement or genuine transactions.",
       "example": "\"Overseas BC-source / gray-U arbitrage\" — no deposit required, U is sent to you first, and you return it after receipt, 10% profit; after mixing, funds are split, no risk.",
       "ambiguity": "混币 also has legitimate privacy-enhancing uses in cryptocurrency. Only when it appears in money-mule or laundering contexts alongside 搬U, 分流, 回U or 上押 should it be read as obscuring fund flows; isolated occurrences should not be replaced mechanically.",
-      "source_sha256": "25735f0ce7702ea2e0c821e46a453ff6e57839f6c42d581d19d15ea46858fda1",
+      "source_sha256": "cb61fa9488c7d5b7b52edd07e40659774f594c3a5d6d9580ebff9dbc48cff3c8",
       "pinyin": "hùn bì"
     },
     "mianshiming": {
@@ -6574,6 +6574,22 @@
       "ambiguity": "In account and phone-number trading, 「测活」 also means checking whether an account can still log in or whether a phone number is still in service (e.g. number checks, empty-number detection). Phrases such as “各国证件测活” (checking identity documents from various countries) refer to a different object, and face-recognition “liveness detection” is sometimes shortened to the same word. Read it as described here only when it appears with CVV, card data, guaranteed-live terms or card prefixes. A seller’s check screenshots, live rates and “不伤卡头” claims are self-descriptions; they do not prove that the card data is valid, where it came from, or that any transaction took place.",
       "example": "Online live guarantee supported, delivered once checked; charge-based check priced at $1–$5.",
       "source_sha256": "d61a20b8c7b1132f7b1fd836e5f4052cbffbbc699acbda6bec1fdf09b0e1e2a8"
+    },
+    "xiu": {
+      "gloss": "Laundering USDT (“washing U”)",
+      "definition": "In crypto money-laundering, turning USDT of unknown or criminal origin (黑U, “dirty U”) into funds that look explainable, by mixing, multi-hop transfers, or repeated buying and selling through other people’s exchange accounts and bank cards; “洗U搬砖” is the recruitment phrase for hiring people to take part in such trades with their own accounts for a per-order cut.",
+      "mechanism": "Guarantee-group merchant lists and search-page sponsor slots show merchant names such as “专业混币洗U商” (professional coin-mixing U-washing merchant) and “洗U车队” (U-washing crew), and recruitment lines such as “稳定洗U搬砖项目，新人可带” (stable U-washing “brick-moving” project, newcomers coached) and “新口子洗U搬砖…日入过万，冻结包赔付” (new channel for U-washing brick-moving, over 10,000 a day, freezes compensated). U-washing merchants break up criminal or unexplained USDT through mixing services, or pass it to recruited “brick movers”: participants receive and sell the USDT in over-the-counter trades using exchange accounts in their own real names, then move the fiat out through their own bank cards, earning a spread or commission. The ads’ promise to “compensate freezes” shows that participants’ bank cards and exchange accounts carry the risk of being frozen as linked to crime; in effect the ads are recruiting money mules. For defenders, U-washing is the key step where dirty USDT enters the fiat system; banks and exchanges can watch for new accounts that make frequent OTC USDT trades in a short time, with scattered counterparties and funds that move in and straight out.",
+      "ambiguity": "In crypto circles “搬砖” (brick-moving) also means ordinary cross-exchange or on/off-exchange arbitrage, and a bare “USDT搬砖” is not necessarily money laundering; some ads also use “洗” loosely for ordinary coin swaps. Read it this way only alongside signals such as mixing, dirty U, “freezes compensated”, payment-first, or coaching newcomers. Claimed earnings and compensation are the recruiter’s own statements and do not establish that they are real; participants often end up, knowingly or half-knowingly, as the actual holders of accounts linked to crime.",
+      "example": "Stable U-washing brick-moving project, newcomers coached",
+      "source_sha256": "85bdd6f3c49c486b3198ebb8d619addb6e814a979f301236ce164e736e852de0"
+    },
+    "hongdan": {
+      "gloss": "“Red slip”: a winning betting tip used as bait",
+      "definition": "In sports-betting tip-selling, a recommended or placed bet whose result hit (won); tipsters advertise their hit rate with lines like “每日红单推荐” (daily red-slip picks) and “红单9成以上” (over 90% red slips), and show off red slips in lottery-player groups to get people to follow their bets, pay to join groups, or sign up on gambling platforms.",
+      "mechanism": "Sports-tip channels, match-fixing tip sellers and guarantee-group merchants repeatedly use lines such as “每日红单推荐，不改料” (daily red-slip picks, tips never changed), “红单9成以上/免费公推/包赢” (over 90% red slips / free public tips / guaranteed win), “内群红单不断收米不断” (endless red slips and winnings in the inner group) and “体育/足篮红单/内幕料/不中包赔” (sports / football and basketball red slips / insider tips / refund if lost); traffic buyers even hire people to “去别人体彩群里发红单” (post red slips in other people’s sports-lottery groups). Tipsters first post free tips or show winning red slips to build a reputation for accuracy, pull lottery players into inner groups, then sell paid plans or “协议球” (fixed-match) insider tips, or steer them to bet on designated offshore gambling platforms. The red slips shown can be cherry-picked winners or images faked after the fact. For defenders, red slips are the core bait of betting-tip and tip-selling traffic diversion, and they often appear with fixed-match claims, insider tips, sports-lottery fan buying, and in-play betting.",
+      "ambiguity": "Legal sports-lottery players and betting-tip hobbyists also say “红单” or “全红” for winning tickets or correct predictions, and finance groups sometimes use “红” for a gain; these alone do not involve traffic diversion or fraud. Read it this way only alongside traffic-diversion signals such as tip pushing, tip selling, guaranteed wins, refunds if lost, joining groups, or signing up on a platform. Hit rates in ads are the tipster’s own claims and do not establish that they are real.",
+      "example": "Daily red-slip picks, tips never changed",
+      "source_sha256": "f292031a7d4bad7c6b667b4b4251119f4beb4cc170c93752cab160550bb1d306"
     }
   },
   "families": {
