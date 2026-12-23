@@ -465,7 +465,7 @@
       "mechanism": "The observed recruitment post pairs cash orders and dispatches from operators with never being left idle. Another post groups the related wording with assurances about empty trips and volume. Standing as punishment is an idle-waiting metaphor here; the wording does not establish forfeiture or commission-reduction rules.",
       "example": "Cash orders of different sizes are available; teams will never be left waiting idle.",
       "ambiguity": "Ordinarily this can mean exemption from a standing punishment. This entry is limited to the workload assurance in the observed recruitment context. The posts neither verify delivery nor establish immunity from deposit forfeiture, commission cuts or a right to compensation. Any separate punitive sense requires its own evidence.",
-      "source_sha256": "241749cb5948a973029dc0dc6952d5bf3edf88653e23cff22e2bcfcb6b85f967"
+      "source_sha256": "7214e808c26b8ea682f7ad51546a44bb91733e52788d7d055de96661b069e4f7"
     },
     "bufenghao": {
       "gloss": "Account-ban-free claim",
@@ -1775,10 +1775,11 @@
     },
     "ganglao": {
       "gloss": "Aged Hong Kong account",
-      "definition": "Short for an aged account registered in Hong Kong.",
-      "mechanism": "A separate tier because registration jurisdiction and identity-verification systems differ; often used in contexts seeking to avoid mainland real-name checks.",
+      "definition": "Account-broker shorthand for an aged account on a domestic social or short-video platform registered or bound with a Hong Kong phone number (港卡), sold as a tier alongside “美老” (aged US-number accounts) and mainland-SIM (国卡) accounts.",
+      "mechanism": "A separate tier because registration jurisdiction and identity-verification systems differ; often used in contexts seeking to avoid mainland real-name checks. A broker sponsor slot reads “first-hand [short-video platform] fully real-name (SM) aged US and Hong Kong accounts, no violations, IP ignored”, another price list reads “aged Hong Kong/US accounts with a hundred followers”, and another broker writes “Hong Kong-number private real-name accounts, no violations… SIM kept for a month”; all tier aged accounts by the number they were registered with (港卡, 美卡, 国卡), by age and by follower count. The US-number counterpart is 美老 (meilao).",
       "example": "Fully real-name-verified aged US and Hong Kong accounts.",
-      "source_sha256": "06d868f1fab3994fccef89e61078fc924a4bacfb7bbf55864f970909c6239d8f"
+      "source_sha256": "f9218e10865e73427500844de724e23e232b9be0795f5a352d6de9f444b2937c",
+      "ambiguity": "“港老” may also be a miswriting of “港佬” (a colloquial term for a Hong Kong person), or a truncation of strings such as “香港老字号” (a long-established Hong Kong brand) or “港老板” (a Hong Kong boss); read it this way only alongside account-tier words such as brokers, real-name (SM), no violations, SIM keeping, 美老 or 国卡. Claims in listings such as “no violations” and “IP ignored” are the seller’s own statements and do not establish that a given account was in fact registered with a Hong Kong number."
     },
     "gaohuima": {
       "gloss": "High code-return-rate resources",
@@ -1935,7 +1936,7 @@
       "mechanism": "A tiered structure: public groups attract traffic and carry advertisements, while private groups conduct trades and sensitive exchanges. Public groups are more visible but offer less substantive information. The directory also uses 公裙 alongside the ordinary 公群 label: 裙 replaces 群 in a homophonic spelling, rather than naming a different group category.",
       "ambiguity": "Aliases include extremely common words such as channel, large group and private group, creating wide false-positive exposure. The specific term “公群” is more characteristic of this ecosystem; generic forms require escrow, deposits or directory context. Some escrow platforms also use gongqun for trading groups listed in their own directory and recognized by the platform. They state that coverage is limited to trades reported in advance within the group, rather than the group owner’s personal reputation or private-message trades. Such public groups can also host actual trades and should not all be treated as traffic-acquisition venues only. An ordinary public group does not automatically receive platform coverage, and a platform’s statement does not establish that it can honor the guarantee.",
       "example": "Exchange-service public groups / this group’s business.",
-      "source_sha256": "d8e42777a270f9d8ab11931ff91836ac07f0ecfa2e12aaa83c306bcce411504c"
+      "source_sha256": "148b194c5d5ce1411ad4aeb254ee12e3ee273e6dedb5cfb186196708d5262381"
     },
     "gongqunbaobei": {
       "gloss": "Public-group transaction registration",
@@ -3321,7 +3322,7 @@
       "definition": "A vendor retaining a SIM in a modem-pool device so a customer can repeatedly receive verification codes.",
       "mechanism": "Keeping the card installed long term is the physical prerequisite for repeat code receipt. Listings specify how many days it can remain, directly affecting price.",
       "example_note": "No publishable example containing this term has yet been obtained.",
-      "source_sha256": "f8ba0580f05312c6616e7fab3e1b1fbbb5987824d1ba98a069b3b5155f54ca2b"
+      "source_sha256": "28b576634664a33a7df807149c25ad21077d02a73acb4920a9a3932393b901d2"
     },
     "liuping": {
       "gloss": "Paid review or removal manipulation",
@@ -3439,7 +3440,7 @@
       "gloss": "QR-code payment mule crew",
       "definition": "A participant or crew handling code-based resources. In payment recruitment, it is listed alongside card crews for the party supplying or operating payment codes.",
       "example": "Mobile code crew; passphrase; ATM withdrawal.",
-      "source_sha256": "c28990333aa84022f93c3e31451f8931559cd2db7c8ef7a711ec099e52562ec0",
+      "source_sha256": "4f98521d265e17968fb9889d5ca534628b0fed21809a0fd86194e56161b6ce5c",
       "mechanism": "Here, the element for vehicle refers to a participant or organization rather than transport. One payment directory writes 马车卡车 and refers to supplying codes and cards, then explicitly uses 卡车码车 later in the same body. This directly maps 马车 to 码车. Codes and cards are parallel resources, so a code crew should not simply be defined as a card crew. The text does not show payment implementation, fund provenance or completed transactions. Runner-recruitment ads also use the traditional-character form 「碼車」: one ad reads “直 盤 直 招|實 物 車|碼 車|賠 U” (direct sources hiring directly | physical-goods crews | code crews | compensation in U), with spaces and zero-width characters inserted between the characters, while the same advertiser's simplified-character version posted the same day reads “直盘直招：实物车，滴滴，货拉拉，丝滑码车…罚站赔U”; the items correspond one to one, so 碼車 is 码车. Several unrelated recruiters list code cars alongside card cars: one gambling-operator sponsor ad says “长期招_卡车_码车_个人车队都要” (long-term recruiting: card cars, code cars and individual crews all wanted), a payment-channel ad says “招收卡车_码车代付” (recruiting card cars and code cars for payouts), and another advertiser writes “直盘直招：实物车，滴滴，货拉拉，丝滑码车” (direct operator recruiting: physical-goods cars, Didi, Huolala, smooth code cars). These recruitments classify “cars” by the resource they handle (bank cards, payment QR codes, physical goods); a code car is the kind that supplies or operates payment QR codes.",
       "ambiguity": "马车 ordinarily means a horse-drawn carriage. Code can mean a verification, ticket or redemption code, so identify the actual resource and business. This variant is supported in payment recruitment by a same-body 码车 comparison; it does not automatically cover all code services or establish actual fund handling or illegality. 「碼車」 may also simply be the normal traditional-character spelling of 码车 in Traditional Chinese text, or be joined with ordinary uses such as barcodes or odometers; read it in this sense only in runner, crew-recruitment or payment-resource lists, and it does not establish that participants actually handled funds or acted illegally."
     },
@@ -6465,7 +6466,7 @@
       "ambiguity": "In ordinary travel or telecom discussions, the phrase can simply mean a domestic phone SIM or local bank card; verify against bulk account-listing or OTP-broker context.",
       "example": "Account-broker catalog / keywords: domestic-SIM accounts, aged blank accounts, cloud-phone accounts.",
       "pinyin": "guó kǎ",
-      "source_sha256": "339681ba4ec9434c9b06bd61c32bb280cc255ae942535fc934fe95a1fa8a6e2c"
+      "source_sha256": "ecce5d8a52387da5426a2a173c6209df2c532c0576ff64b315af24a4dfea740d"
     },
     "ucunuti": {
       "gloss": "USDT-only deposit and withdrawal rail",
@@ -6640,6 +6641,22 @@
       "ambiguity": "In legitimate e-commerce, customer-service and cross-border independent-store contexts, 「抗投诉」 can also mean a merchant’s ability to handle consumer complaints or platform reviews; one article writes “抗投诉（应对FDA投诉、PMTA许可及AUP清退）” (handling complaints: dealing with FDA complaints, PMTA licensing and AUP removals). “防投诉” (guarding against complaints) and “投诉无果” (complaints went nowhere) are also everyday phrases. Read it as described here only in collection-channel rules, score-running or hosting ads, alongside concurrency handling, no real-name registration, fund-source admission or order-lookup windows. The complaint-proof capability and promises such as “不惧任何挑战” (fears no challenge) in the ads are the seller’s own claims; they do not establish that a given channel or host is actually unaffected by complaints, and the term alone does not show that its user is engaged in illegal business.",
       "example": "[Channel rules] Complaint-proof, handles concurrency, instant redemption and callback.",
       "source_sha256": "a3be5830b9aaf3626c49b47b63b0dd8f76e83bfc13fac106bca41dec1c0c90cc"
+    },
+    "tiema": {
+      "gloss": "Posting a collection code (into a guarantee group)",
+      "definition": "In the order flow of code-intake and card-intake guarantee groups, the supplier side (code merchants, collection crews) posts a collection QR code or receiving account into the group for the amount the demand side has called, so the payer can pay exactly that amount in; the demand side calling an amount and asking for a code is “报金喊码” or “叫码”, and one code taking only one payment is “一码一笔”.",
+      "mechanism": "Several unrelated guarantee-group trading rules write 贴码 as a fixed step: “the supplier posts the code, sending the account with the amount, or the demand side calls the amount and asks for a code and the supplier posts a code with the specified amount; payment must be exactly that amount, and wrong payments are the demand side’s loss”; another group writes “after the customer asks for a code, when the group posts the code it must tell the customer whether to pay from a money-market balance or the wallet balance… if the group has told the customer and the customer pays otherwise, the customer bears full responsibility”. Posted codes are time-limited: one rule says “any code not paid within 10 minutes of being posted is cancelled”, after which the code may already have been “posted to another betting operator” or the code owner may have left; channel price lists read “individual merchant codes, up to 8,000 per payment, one code one payment, amount called then code posted” and “1,000–3,000 per payment… order reported then code posted, one code one payment”. Another rule asks suppliers to “mark the code when posting it if it cannot take payments under transaction protection”, i.e. to note whether the code can accept protected payments. Each payer therefore receives a temporarily assigned personal collection code that takes a single payment, and the money lands straight in an account controlled by the code merchant before being settled back in USDT as agreed, the same money-mule chain handled by 码商 (mashang) and 码车 (mache). In money-mule recruitment lists where “贴码” sits next to betting funds and adult-content funds, it most likely means mule work done by posting codes this way, though those lists do not spell it out. For payment institutions, a personal collection code that receives several transfers of round or specified amounts from unrelated payers within a short time, each code being used for one payment and then dropped, is a common sign of this kind of code posting.",
+      "ambiguity": "In warehousing, logistics and cross-border e-commerce, 贴码 is the ordinary job of sticking barcodes or labels on goods or parcels (overseas warehouses advertising “labelling and shipping out”, or “relabelling, kitting, labelling, quality checks”), office printing has “label machines” (贴码机), and strings such as “补贴码” or “优惠贴码” can also produce truncated matches. Read it this way only alongside words such as guarantee group, supplier/demand side, calling amounts, asking for codes, paying in, one code one payment, or paying back in USDT. Rules and price lists are the poster’s own statements and do not establish that a given collection code was actually used for money-mule activity.",
+      "example": "The demand side calls the amount and asks for a code; the supplier posts a code with the specified amount, and payment must be exactly that amount",
+      "source_sha256": "7c9630cad928171909ddf083c41c01ebcba5ea6821cf72486d69347e98b43f34"
+    },
+    "meilao": {
+      "gloss": "Aged US-number account",
+      "definition": "Account-broker shorthand for an aged account on a domestic social or short-video platform registered or bound with a US phone number (“美卡”), i.e. “美卡老号”; sold as a tier alongside “港老” (aged Hong Kong-number accounts) and “国卡” (mainland SIM) accounts, with “美老1-9年” giving the registration age.",
+      "mechanism": "Broker listings put 美老 next to 港老 and mainland-SIM accounts: “first-hand [short-video platform] fully real-name (SM) aged US and Hong Kong accounts, no violations, IP ignored”, and price lists tier by number origin and follower count, e.g. “US-number thousand-day quality content accounts, aged Hong Kong/US accounts with a hundred followers, US-number self-boosted private aged accounts, real-name… mainland-SIM private aged accounts, real-name”; another broker lists “mainland-SIM [short-video platform] accounts 1–6 months old, fully real-name, SIM kept 3–5 days” next to “aged US-number accounts 1–9 years, SIM kept 25 days, login guaranteed, recovery covered while the SIM is kept”, and a third writes “aged US-number accounts 1–9 years with good data”. So 美老 is a tier defined by the number the account was registered with (a US number range) and by account age, sold on being old, violation-free and real-name verified, with the seller keeping the registration SIM for a while (留卡) so the buyer can receive login codes; the US number is not tied to the buyer’s own phone number or identity. The sources do not say why US-number accounts are priced separately, and this entry does not guess. Such accounts are mostly used for intercepting private messages, traffic diversion and bulk operations, and form one broker tiering system with 港老 (ganglao), 国卡 (guoka) and 留卡 (liuka). For platforms, an aged account that logs in from a new device and IP after a long dormancy, is bound to an overseas number range, and then quickly changes its profile and sends mass private messages is a common sign of a traded aged account.",
+      "ambiguity": "“美老” is often a truncation of strings such as “中美老挝” (China–US–Laos), “北美老牌” (an established North American brand) or “美国老字号” (a long-established US brand), none of which is this sense; read it this way only alongside account brokers, account age, real-name (SM), SIM keeping, OTP receiving, 港老, 国卡 or follower tiers. Claims in broker listings such as “no violations”, “login guaranteed” and “recovery covered” are the seller’s own statements and do not establish that a given account was in fact registered with a US number or came from a broker.",
+      "example": "[short-video platform] aged US-number accounts 1–9 years, SIM kept 25 days, login guaranteed",
+      "source_sha256": "45862a8daf687d0d2c4656352e749ddc290a8682d69584891cc009be2935cfbd"
     }
   },
   "families": {
