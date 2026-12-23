@@ -805,7 +805,8 @@ japri,japri,jalur pribadi|inbox,id,,交易与担保行话,"印尼语""走私人�
 jiagongqun,假公群,官方群|导航|不担保群,zh,,交易与担保行话,"冒用知名交易群名义建立的仿冒群，用于骗取买方货款；与之对抗的是实时维护的""导航""名录。","""官方群""""导航""在正常社群与产品中极常用，必须结合""假公群""""担保""等共现词判定。",gongqun|hutui|jiaya|jingyanghao|mailei|paolu|penipuan|shangya|wuyakece|xianbaobei|zoudanbao,high,较常见
 jiaya,假押,,zh,,交易与担保行话,以假押金、假担保名义实施的骗局,,jiagongqun|mailei|mianche|paolu|shangya|wuyakece|zoudanbao,to-verify,少见
 joy_miner_en,joy miner,joyjoy|joyjoy miner,en,,交易与担保行话,菲律宾社交媒体的评论认领交易中，卖家对认领商品后不付款或不完成购买的买家的称呼。,这个称呼反映卖家对未履约情况的归类。它不证明买家故意欺诈，也不适用于正常取消、付款延迟争议或字面上的采矿者。 「joyjoy」也可作用户名、商品名或普通的欢快叠词；只有在评论认领、付款提醒或“will be posted”公示等交易语境中才按此理解，被点名也不证明买家有欺诈意图。,,to-verify,
-kangtou_bukangzha,抗投不抗炸,,zh,,交易与担保行话,支付通道广告中，卖方声称可应对投诉，但将涉诈业务排除并要求追责的业务边界说法。,“炸”在这里结合支付与涉诈规则理解，不泛指所有封号、资金损失或技术攻击；也不能仅凭这一自述判断通道合规。当前为单源用法，未验证广告承诺。,,to-verify,
+kangtou_bukangzha,抗投不抗炸,,zh,,交易与担保行话,支付通道广告中，卖方声称可应对投诉，但将涉诈业务排除并要求追责的业务边界说法。,“炸”在这里结合支付与涉诈规则理解，不泛指所有封号、资金损失或技术攻击；也不能仅凭这一自述判断通道合规。当前为单源用法，未验证广告承诺。,kangtousu,to-verify,
+kangtousu,抗投诉,扛投诉|抗投,zh,,交易与担保行话,支付通道与服务器、CDN 托管广告中的卖点，指收款通道或主机在被付款人、受害者或上游平台投诉后，仍不被冻结、拦截或下架，可以继续收款或运行。,正规电商、客服与跨境独立站语境里，「抗投诉」也指商家应对消费者投诉或平台审核的能力，例如有文章写“抗投诉（应对FDA投诉、PMTA许可及AUP清退）”；“防投诉”“投诉无果”等也是日常用语。只有出现在收款通道规则、跑分或托管主机广告中，与抗并发、免实名、料子准入或查单时效同现时，才按这里理解。广告中的抗投诉能力和“不惧任何挑战”等承诺都是卖方自述，不能据此认定某个通道或主机实际不受投诉影响，也不能仅凭该词认定使用者从事违法业务。,kangtou_bukangzha,to-verify,
 klad_ru,клад,,ru,,交易与担保行话,俄语线下交易交接中，指把物品留在约定的隐蔽地点供对方另行取走的交付方式。,俄语普通义可指埋藏的财物或宝藏。只有在交付和取件语境中才作此处解释。,,to-verify,
 liaoshang,料商,一手料商|料源|出料,zh,,交易与担保行话,专门经营个人信息与账号数据的供货方。,"""原料商""""面料商""等正常商贸称谓会命中相同字面。",baozhenbubaolou|caiji|caishang|ccv_vi|dingjihaoshang|fakawang|fenzhi|gongxu|gufen|kashang|liao|maoliao|mashang|shegongku|yishou|yuliao,high,少见
 mailei,埋雷,埋雷测试|埋雷打假,zh,,交易与担保行话,买方故意下一笔测试单或提出索赔，以验证卖方是否真能履约、担保是否真会赔付。,"""埋雷""在军事、游戏与比喻用法（埋下隐患）中常见；绝大多数提及属正常用法。须结合""测试""""打假""""保真""等交易验证语境判定。",anto|baox|garansi|heipingtai|jiagongqun|jiaya|majiaodan|mianche|paolu|shangya|shuangya|wuyakece|yipeishi|zhuanzhangmoniqi|zoudanbao,high,少见
