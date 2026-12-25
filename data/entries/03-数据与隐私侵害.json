@@ -520,6 +520,7 @@
    "otp",
    "pingzheng",
    "rouji",
+   "scampage",
    "yuliao",
    "zhaoxuetu",
    "zhuangku",
@@ -3835,6 +3836,9 @@
   "mechanism": "所见广告把scamma作为可以单独购买或附带托管的网页工具出售，返回的原始摘录包含仿某视频订阅页面及支付、验证字段。这里只解释交易对象，不补写后台功能、投放手段或收集成功情况。",
   "example": "Les scamma sont dispo Host ou non",
   "ambiguity": "须结合网页套件售卖、托管和仿冒页面等语境；不能把普通英文scam的诈骗警示用法都解释为工具商品。本条依据返回的文字与原始摘录，未读取预览图片，也不验证任何攻击或交易成功。",
+  "related": [
+   "scampage"
+  ],
   "confidence": "to-verify",
   "first_seen": "v0.4"
  },
@@ -3942,6 +3946,26 @@
    "chk",
    "cvv",
    "liaozhan_card_data"
+  ],
+  "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "scampage",
+  "term": "scampage",
+  "aka": [
+   "scam page",
+   "scampages"
+  ],
+  "category": "数据与隐私侵害",
+  "lang": "en",
+  "definition": "英语网络诈骗工具交易中，对成套出售的钓鱼仿冒页面的称呼：仿照银行、支付、网盘或办公邮箱登录页制作的网页模板，用来骗取受害者输入账号、密码、银行卡或验证码，与群发邮件、短信工具配套售卖。",
+  "mechanism": "所见英文广告把 scampage 与 SMTP、群发短信、OTP bot、bank leads 等列在同一张服务清单里：“SMTPs / Scampages / Data / Numbers / Otp bots”“I build all kind of scampages and inbox letter”，另有卖家按冒充对象分列“One drive Scampage”“PayPal Scampage”“Office365 Scampage”，或写“Customized Scampage And Other Services On Request”“Scampages With Antibot Available”。教程类频道把它当作可学的制作技能：“How to make your own scampage course”“SCAMPAGE CODING SECTION”，并以“Best scampages runs 10 days… no red until one week”宣传页面在被浏览器标红拦截前能存活多久。可见它是钓鱼（diaoyu）链条中的页面一环：群发工具和 inbox letter 负责把链接送到受害者面前，scampage 负责收集输入，antibot 用于躲避安全扫描；法语交易中的同类说法为 scamma（scamma_fr）。对邮件网关、品牌保护和支付风控而言，仿冒登录页的域名、托管与短期大量更换，是识别这类页面的线索。",
+  "example": "I build all kind of scampages and inbox letter ｜ How to make your own scampage course",
+  "ambiguity": "普通英文 scam page 也可指揭露或举报骗局的网页、反诈科普页面，或社媒上“这是个骗局页面”的警示说法；只有在与 SMTP、群发、leads、antibot、托管或按品牌分列的出售清单同现时，才按钓鱼页面模板理解。卖家所称的存活天数、免拦截效果都是广告说法，不能据此认定某个网站就是 scampage；本条只解释交易对象，不说明页面制作或投放方法。",
+  "related": [
+   "diaoyu",
+   "scamma_fr"
   ],
   "confidence": "to-verify",
   "first_seen": "v0.4"
