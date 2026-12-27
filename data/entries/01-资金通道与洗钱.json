@@ -6217,7 +6217,8 @@
   "ambiguity": "「假U」字面也可指假冒的 U 盘等实物，“真假U”在普通讨论中也可指辨别真伪；“高仿”在服装、奢侈品语境泛指仿品，“瘕”在正常语境是中医病名用字（癥瘕）。只有与 USDT、钱包、显余额/显图标、互转、链名（TRX/ETH/SOL）同现时才按这里理解；“防假U”“查假U”是防守工具的功能描述，不是售卖。卖家宣称的“真假完美融合”“可互转”是招揽话术，不能据此认定其效果；不同链上仿冒代币的具体做法（同名代币、测试网币等）原文未逐一说明。",
   "related": [
    "heiu",
-   "wugandaou"
+   "wugandaou",
+   "flashusdt"
   ],
   "confidence": "to-verify",
   "first_seen": "v0.4"
@@ -6273,6 +6274,26 @@
    "xiankuanhouu"
   ],
   "confidence": "to-verify",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "flashusdt",
+  "term": "Flash USDT",
+  "aka": [
+   "Flasht usdt",
+   "USDT Flash"
+  ],
+  "category": "资金通道与洗钱",
+  "lang": "en",
+  "definition": "英语加密货币黑市对一类伪造 USDT 的称呼（flash 取“闪入、短暂显示”之意）：卖方声称能向指定钱包“闪入”一笔显示为 USDT 的余额，可在钱包中显示甚至转账一段时间，但并非真实、可兑付的 USDT；按面额的极小比例标价，买方用它冒充付款，在场外换汇、担保交易或网购中诱使对方先放出法币、货物或真币。",
+  "mechanism": "所见英文卖家清单把它与盗用卡资料、克隆卡、代转账等服务并列出售：“FLASH USDT💎TRC20💎ERC20/💎BEP20💎FLASH BTC…Get your coin SOFTWARE FLASHING”“3. FLASH USDT 4. BANK NOTES AVAILABLE…6. CLONE CARDS SERVICES”，代充、代下单卖家写“Charge cc available…Flasht usdt available”，求购帖也写“CC needed / Flash usdt needed”。报价按面额的极小比例计算：“USDT FLASH PRICE: For 10k usdt is $100”，并宣称“Transferable and convertible”“Last 380days In all wallet”，可用于外汇、博彩和网店付款；另一卖家在“FLASH USDT | OTC DEAL”广告末尾自注“Simulation only. Not real or redeemable USDT.”（仅为模拟，并非真实或可兑付的 USDT）。可见买方花小钱买到的是一笔看似到账、实际不能兑付的余额，用途是在场外交易（OTC/P2P）、担保交易或购物中充当“已付款”凭据，让对方先放出法币、货物或真币；这与中文语境的「假U」（jiau）属同一类骗局工具，后者侧重与 USDT 同名同图标的仿冒代币。“Flasht usdt”是同一说法的拼写变体，卖家也以同样方式兜售“FLASH BTC”。原文没有说明“闪入”的具体技术，卖方宣称的可转账、可兑换和存续天数都是广告说法。对交易所、OTC 商户和电商风控而言，收款时核对代币合约地址与链上确认、不以钱包界面显示的余额作为放款依据，是防范这类付款的关键。",
+  "example": "USDT FLASH PRICE: For 10k usdt is $100 ｜ Simulation only. Not real or redeemable USDT.",
+  "ambiguity": "flash 在英文刷机语境（flash a ROM、kernel、recovery）里极为常见；区块链语境还有合法的“闪电贷”（flash loan）和交易所的“闪兑”（flash swap/convert）功能，Flashcoin 也是一种加密货币的名称。只有在出售或求购“flash USDT/BTC”、按面额比例报价，或与盗用卡资料、克隆卡、代转账等服务并列时，才按本条理解。卖家宣称的可转账、可兑换、存续天数和多钱包兼容都是招揽话术，不能据此认定其效果，也不能排除出售方本身就是骗局、买方付款后一无所得；本条只解释交易对象，不说明制作或使用方法。",
+  "related": [
+   "jiau"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
   "first_seen": "v0.4"
  }
 ]
