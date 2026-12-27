@@ -5472,7 +5472,7 @@
       "definition": "A homophonic spelling of 'testable without deposit' (无押可测): in underground data or payment-channel trades, a seller's promise that buyers may test a small sample batch before posting an escrow deposit.",
       "mechanism": "A no-deposit sample reduces first-transaction trust costs. Sellers concede this benefit to secure business where contracts are absent.",
       "example": "[Consumer-finance institution], loans, mothers, insurance and three-illicit-category data; no-deposit testing, minimum test 3k",
-      "source_sha256": "7438da66bda5f4bc96c04398306240801b3d8427fff79713e03df0b7d8de9b1d"
+      "source_sha256": "dd019e05edd8b710b60515530daf0a49f9abcd9c4ca480bec08c6f1fefa843a7"
     },
     "xiache_offer": {
       "gloss": "Finishing a round of deal participation",
@@ -6740,6 +6740,15 @@
       "example": "GM扫雷2倍赔率无抽水 ｜ 控尾红包挂扫雷埋雷避雷",
       "example_note": "English: “GM minesweeper at 2x odds, no house cut | tail-control red-packet cheat for minesweeper, mine-setting and mine-avoiding”.",
       "source_sha256": "bd80a1d36ab9038516a981adb9a635afd916bea69ab4f8301cd7749ff9888bc8"
+    },
+    "wuya": {
+      "gloss": "\"No deposit\": a recruiting pitch in money-mule (跑分), collection, USDT-arbitrage and \"fleet\" job ads, promising newcomers they need not put up a deposit to take orders",
+      "definition": "A fixed selling point in recruitment ads for collection-account running (跑分), payment collection, USDT “brick-moving” arbitrage and “fleets” (车队), short for “无押金” (no deposit): the ad claims a newcomer can take orders or start work without first paying a deposit or bond to the platform or fleet. It is also written with the homophone 「无压」 or 「无压金」, and often run together as 「无押跑分」/「无压跑分」 (no-deposit collection running).",
+      "mechanism": "Collection-account running, payment collection and USDT arbitrage channels usually require the order-taking code merchant or card holder to “post a deposit” (上押) first, a sum in USDT or cash that guarantees they will not run off with the funds passing through their hands (see 「上押」 shangya and 「供押」 gongya). By advertising “无押”, recruiters remove that barrier to draw in newcomers, students and part-timers who have no capital: channel names read “跑分，无押金” (collection running, no deposit), “小额洗（无押金）24小时跑分专线” (small-amount washing, no deposit, 24-hour collection line) and “小额色料无压跑分卡接回支”; USDT arbitrage ads read “交易所U搬砖赚差价日赚5k+无押金，有U即可做” (move USDT between exchanges for the spread, 5k+ a day, no deposit, anyone with USDT can do it); posts hiring managers and support staff read “招线上群管理员(无押)_70U一天” (hiring online group admins, no deposit, 70 USDT a day) and “实力车队招线上居家可以无押” (strong fleet hiring work-from-home, no deposit), and search keywords read “招个懂跑芬的线上管理无压” and “无套路｜无压金”. Recruits who pay no deposit usually have to supply their own payment QR codes, bank cards or wallet accounts to receive the funds, and the account holder bears the consequences when funds are frozen or traced; the same kind of search directory also carries titles such as “揭秘无押跑分骗局” (exposing the no-deposit collection-running scam), showing that “no deposit” is itself discussed as a lure. For banks, payment providers and platform risk teams, “无押” appearing together with daily settlement, high daily pay, “beginners welcome” and work-from-home is one signal of money-mule and payment-channel recruitment; newly opened or long-dormant accounts that suddenly show high-frequency, small, fast in-and-out flows after contact with such recruitment deserve priority review.",
+      "ambiguity": "“免押” and “无押金” are normal terms in car rental, housing rental, shared mobility and credit-based deposit-free services, and “无压” in everyday language is usually short for “无压力” (no pressure), as in “稳定无压力” or “无压力入手”. Read it this way only when it appears with recruiting terms such as 跑分, collection, brick-moving, fleet, money room (水房), group admin or daily pay in USDT. This entry means the recruiter waives the order-taker’s deposit; it runs in a different direction from 「无押可测」 (wuyakece), where a seller lets a buyer test samples without a deposit, and from the deposits sellers lodge with guarantee groups (shangya, gongya). “No deposit”, “zero risk” and daily-income figures in the ads are the recruiters’ own claims and do not show that there are no other deductions or financial risks.",
+      "example": "交易所U搬砖赚差价日赚5k+无押金，有U即可做 ｜ 招线上群管理员(无押)_70U一天",
+      "example_note": "English: “Move USDT between exchanges for the spread, 5k+ a day, no deposit, anyone with USDT can do it | Hiring online group admins (no deposit), 70 USDT a day”.",
+      "source_sha256": "565c810db69db57d7c951d49a74b926a0e71e79ef41ddad31cabfec87e481664"
     }
   },
   "families": {
