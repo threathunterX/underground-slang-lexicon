@@ -5779,5 +5779,25 @@
   "related": [],
   "confidence": "to-verify",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "otpbot",
+  "term": "OTP bot",
+  "aka": [
+   "OTPbot",
+   "OTP bots"
+  ],
+  "category": "身份与认证绕过",
+  "lang": "en",
+  "definition": "英语暗网与 Telegram 黑市出售的一类自动外呼机器人：冒充银行、支付平台或网站客服给账户持有人打电话，按预设话术诱导对方读出或按键输入刚收到的一次性验证码（OTP）或 PIN，再实时回传给使用者，用来通过网银、支付和账户登录的二次验证。",
+  "mechanism": "所见卖家清单把它和盗用卡资料、fullz、无 VBV 卡、scam page、垃圾短信工具、bank leads 并列出售：“OTP BOT 🤖 (BYPASS OTP)”，“2FA BYPASS / OTP BOT”下面紧跟“Bank OTP (Any Bank)”“PayPal OTP/2FA”。另一卖家写“OTP BOT 🤖 (intercept codes land or mobile )”，还有“BEST OTP BOT - SPOOFER (Call)”“OTP BOT 🤳 Call France”。一则印尼语广告写“OPEN OTP BOT”，功能是“AI Call Agent – Otomatisasi panggilan”（自动化通话）。一份机器人命令帮助把功能列为“Calling Modules”，按场景提供不同话术，例如以更换手机号或陌生设备登录为由索要验证码，或索要 4 位 PIN；也有卖家提供“OTP Bot Creation”定制。可见它把“打电话骗验证码”这一步自动化、批量化。使用者手里已有被盗的账号密码或卡资料，触发登录或支付后，由机器人冒充官方来电，诱使持有人交出验证码，所以常和 scam page（scampage）、盗卡资料一起出售。对银行、支付和电商风控而言，登录、改绑手机或大额支付的验证码下发后，用户短时间内接到“官方”来电，验证通过后紧接着出现改绑、新设备登录或盗刷，是这类攻击的典型信号。验证码短信里应写明用途，并提示官方不会来电索要验证码。",
+  "example": "OTP BOT 🤖 (BYPASS OTP) ｜ 2FA BYPASS / OTP BOT",
+  "ambiguity": "“OTP bot”在正常语境里也可以指合法的验证码发送服务、通过聊天机器人推送一次性密码的企业客服机器人，或开发者用来在自动化测试中接收验证码的脚本。只有出现在暗市卖家清单里、与盗卡资料、fullz、scam page、spoofer 并列，或写明 bypass、intercept、call 等用途时，才按本条理解。卖家宣称的“任何银行”“绕过”效果都是广告说法；本条只解释工具名称，不说明制作或使用方法。",
+  "related": [
+   "scampage"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
+  "first_seen": "v0.4"
  }
 ]

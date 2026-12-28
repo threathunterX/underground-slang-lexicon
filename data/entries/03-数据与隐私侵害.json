@@ -3384,7 +3384,8 @@
    "paodan",
    "paofen",
    "paoliang",
-   "paolu"
+   "paolu",
+   "weijizhan"
   ],
   "frequency": "少见"
  },
@@ -3968,7 +3969,8 @@
   "ambiguity": "普通英文 scam page 也可指揭露或举报骗局的网页、反诈科普页面，或社媒上“这是个骗局页面”的警示说法；只有在与 SMTP、群发、leads、antibot、托管或按品牌分列的出售清单同现时，才按钓鱼页面模板理解。卖家所称的存活天数、免拦截效果都是广告说法，不能据此认定某个网站就是 scampage；本条只解释交易对象，不说明页面制作或投放方法。",
   "related": [
    "diaoyu",
-   "scamma_fr"
+   "scamma_fr",
+   "otpbot"
   ],
   "confidence": "to-verify",
   "first_seen": "v0.4"
