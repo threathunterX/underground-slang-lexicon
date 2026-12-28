@@ -1767,5 +1767,25 @@
   "confidence": "to-verify",
   "frequency": "少见",
   "first_seen": "v0.4"
+ },
+ {
+  "id": "pingguotuixin",
+  "term": "苹果推信",
+  "aka": [
+   "iPhone推信",
+   "imessage推"
+  ],
+  "category": "流量与引流",
+  "lang": "zh",
+  "definition": "借苹果 iMessage 渠道向 iPhone 等苹果设备用户批量推送广告、引流或诈骗消息的群发服务；卖家常把它与“苹果群发”“苹果代发”“imessage推”并列售卖。",
+  "mechanism": "所见用例都是 TG 导航与索引页上的频道名和服务清单：“苹果推信,苹果推信.苹果…”“苹果推信.短信群发.海外…”“DG苹果推信 苹果代发 imessage推”“苹果推信 苹果群发 imessage推 国际短信群发”“苹果推信-苹果代发-imessage推-苹果邮箱”“【蓝信】AppleMessages苹果推信”；多个群的服务清单也写“iMessage信息、苹果推信、苹果群发”“IOS无感料、苹果推信、IPHONE推信、IPHONE短信”，与 106 短信通道、WS 群发、收U、实名代办并列。iMessage 消息经苹果服务器投递，不走运营商短信网关，卖家因此把它和“106短信通道”“国际短信群发”分开报价；频道名里的“苹果邮箱”说明发信方用的是 Apple ID 邮箱账号。推送对象通常是预先筛出的已开通 iMessage 的号码（见「苹果IM专用料」pingguoimzhuanyongliao）。原文只列服务名，没有写明投放内容和价格；对防守方而言，用户收到陌生 Apple ID 邮箱发来的博彩、兼职或贷款 iMessage，是这类服务的典型落地形态。",
+  "example": "苹果推信 苹果代发 imessage推 国际短信群发",
+  "ambiguity": "iMessage 本身是苹果设备的正常通信功能，用户之间互发消息、企业经官方商务渠道与客户沟通都属正常；「推信」在别处也可泛指推送消息。只有作为群发、代发服务出售，与短信群发、106 通道、引流项目并列时才按本条理解。“蓝信”另是一款政企即时通讯软件的品牌名，单独出现的“蓝信”不能还原为本条。本条指发送服务，与筛选目标号码的数据（「苹果IM专用料」）不同；广告里的通道“稳定”“秒到”等都是招揽说法，不说明真实送达率。",
+  "related": [
+   "pingguoimzhuanyongliao"
+  ],
+  "confidence": "to-verify",
+  "frequency": "较常见",
+  "first_seen": "v0.4"
  }
 ]
