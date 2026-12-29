@@ -879,7 +879,7 @@
       "mechanism": "The primary post names the goods as Selling Ccs / Cvv and lists carding alongside online shopping, online payment and booking as intended uses. A separate sales menu uses CVV FULLS as a product description. Keep the verification code, the card-data merchandise and the fraudulent activity distinct. Neither the label nor a seller's claim proves a complete field set, usable balance, account access or a completed unauthorized transaction.",
       "ambiguity": "CVV also occurs in legitimate payments, security and fraud-awareness discussions. A mention alone does not establish illicit trade. The security code commonly requested for online card payments is normally a three- or four-digit code on the card; it is not an SMS code, PIN or CK/cookie. Carding names payment-card fraud activity rather than a code or data record. The historical alias fullz, also spelled fulls, can overlap with CVV data packages in some card-selling contexts; this does not equate every identity-data package with CVV or with a legitimate card security code. Read the trading sense with sales, pricing, card-data and intended-use context, and do not import unlisted fields from a translation.",
       "example": "Selling Ccs / Cvv ... Online payment,Carding,Booking",
-      "source_sha256": "a4712882e7a279a33cfb646aef8a9b440a488b0dbcaeb4b963d49df893825966"
+      "source_sha256": "422d62e52cc657413e61daded5661e554928d4c8acd9f93f203abdf114b52302"
     },
     "d": {
       "gloss": "Message me privately",
@@ -4598,7 +4598,7 @@
       "mechanism": "A cultivation stage uses real-person conversation to build attachment and trust; an extraction stage directs victims to fake investment or gambling platforms.\n\nIt also appears as a prohibited category for payment channels. Explicit exclusions of relationship scams, telecom fraud and investment schemes show other underground operators rejecting these high-value, heavily investigated cases.\n\nIndustry commentary also uses “TRO pig-butchering scheme” for an alleged arrangement that lures sellers into stocking supposedly popular goods and later seeks payments through infringement disputes. In this use, apparent commercial credibility attracts investment without requiring romance or a prior personal relationship. The label records the commentator’s assessment and verifies neither a particular case nor collusion.",
       "ambiguity": "Raising pigs and slaughtering pigs have literal agricultural and food meanings, which predominate in the observed material. Industry commentary may extend the metaphor to seller-targeted purchase inducement and payment demands rather than romance-investment fraud. A TRO or intellectual-property case is not inherently fraudulent. Examine the dispute, evidence and conduct separately; the label alone does not establish a sham case.",
       "example": "No relationship-investment scams, no investment schemes, no fraud | Deliberately passing relationship-scam material to a payment crew",
-      "source_sha256": "aa60354d8fa0fbd44702bacec73d9fcfb19b00bb1f5e7c3c527a02a2d4b29a91"
+      "source_sha256": "33d17bdf9a83aa3c85e34d006d1530ce0b9a797379bd084f196e0015f985f4c4"
     },
     "shebaoshuju": {
       "gloss": "Social and medical insurance records",
@@ -5908,7 +5908,7 @@
       "gloss": "Bank POS terminal resource",
       "definition": "Bank POS or acquiring-terminal resources used for card payments, processing credit limits and rapid cash-out.",
       "example_note": "No publishable example containing this term has yet been obtained.",
-      "source_sha256": "03dacf39871a22a4c92fbfb4fd9c75186d65e1206cb3cb22b408f32157dba97a"
+      "source_sha256": "21f0e1526dd71029f71f09171b08b533a2349d4fde435e297917fcd6113acb05"
     },
     "yinhangjuliang": {
       "gloss": "Bank-rejected loan applicant data",
@@ -6864,6 +6864,24 @@
       "example": "搭建红包外挂【某社交平台】红包透视扫雷避雷控制尾数自动抢 ｜ 红包扫雷--理雷--排雷--避雷--控制尾数挂",
       "example_note": "English: “Building red-packet cheats for 【某社交平台】: see-through, minesweeper, mine avoidance, tail-digit control, auto-grab | Red-packet minesweeper — arrange mines, clear mines, avoid mines — tail-digit control cheat”.",
       "source_sha256": "7598a0862b77ac122c2c6647f6efc9f0a4e846c5cdd09cb723d91c63e28747fe"
+    },
+    "shoushuji": {
+      "gloss": "\"Manual-entry machine\": a POS terminal that takes keyed-in card details, used to cash out stolen card data",
+      "definition": "In the carding and cash-out trade, a POS acquiring terminal that needs no card swipe or insertion and lets the operator key in the card number, expiry date and other details by hand to complete a charge; black-market users use it to turn stolen card data such as CVV records directly into transactions for cash-out.",
+      "mechanism": "The observed uses come from carding navigation pages and search results. One search snippet states it directly: “手输POS机无需刷卡或插卡，用户通过键盘手动输入卡号、有效期…” (a manual-entry POS machine needs no swipe or insertion; the user keys in the card number and expiry date on the keypad…). Carding navigation pages list it alongside card data, with channel names such as “CVV$手输机＃网银料$DUMP#PAY” (CVV, manual-entry machine, online-banking data, dumps, pay), “手输机CVV/101/2D3D料机通道” (manual-entry machine, CVV, 101, 2D/3D data-machine channels), “全球CVV美国CVV鱼料同步鱼代钓/通道/PAY/手输机/POS机” (global CVV, US CVV, phished data, real-time phishing, phishing-for-hire, channels, pay, manual-entry machine, POS machine), “四要素裸扣通道、手输机” (four-factor direct-debit channels, manual-entry machine) and “手输机_碰碰机_POS机_谷歌pay/苹果pay” (manual-entry machine, tap machine, POS machine, Google Pay/Apple Pay); there are also teaching groups such as “红太阳轨道101CVV同步鱼emv201手输机技术教学” (Red Sun track-101, CVV, real-time phishing, EMV-201, manual-entry machine technique lessons) and videos titled “信用卡盗刷技术…手输机轨道料站carding” (credit-card fraud techniques … manual-entry machine, track-data shop, carding). In other words, a party holding the card number, expiry date and CVV but no physical card uses such a terminal to start transactions as “manual entry” and turn the card data into money. For acquirers and bank risk control, a cluster of keyed-in (card-not-present) transactions on one terminal within a short time, with card numbers from many issuers or foreign BINs, is the risk signal that matches this entry.",
+      "ambiguity": "Legitimate mail- and telephone-order (MOTO) acceptance and the manual-entry fallback used when a card read fails are normal acquiring business, and a POS machine with a keypad is not in itself a black-market tool; read it this way only when it is sold or taught alongside CVV, dumps, card data (料), real-time phishing (同步鱼), channels or cash-out. In strings such as “卖家助手输入…” (enter into the seller assistant…), “手输” is just two adjacent characters and has nothing to do with this entry. This entry only explains which class of terminal the jargon refers to and what it is used for; it does not describe how to operate one, and words like “稳定” (stable) or “包教” (teaching guaranteed) in the ads are sales talk.",
+      "example": "CVV$手输机＃网银料$DUMP#PAY",
+      "example_note": "CVV $ manual-entry machine # online-banking data $ dumps # pay",
+      "source_sha256": "3c4377a808d2ad74dc596ca113a28c17335ded5c62a19db681c66b0383624e1b"
+    },
+    "shayangpan": {
+      "gloss": "\"Killing the foreign market\": pig-butchering-style fraud aimed at victims abroad",
+      "definition": "In telecom and online fraud, a scam operation whose victims are people outside the country (foreigners): the scammers first chat with them on overseas social apps to build trust and then lead them to top up or put in money; that is, a pig-butchering-style scam aimed at victims abroad.",
+      "mechanism": "The observed uses include court-case reports, police news and insider posts. A legal-news report says a gang first “针对印度民众实施虚假刷单诈骗” (ran fake click-farming scams against people in India) and then “升级作案模式，转而针对境外民众实施“杀洋盘”诈骗” (upgraded its method and turned to “杀洋盘” fraud against people abroad), “利用香港电话卡接入境外网络，通过境外社交软件注册账号，与马来西亚民众聊天、建立信任关系” (using Hong Kong SIM cards to reach overseas networks, registering accounts on overseas social apps, and chatting with people in Malaysia to build trust), then leading the victims to open shops on a counterfeit online-shopping platform and pay for stock. Another news title reads “贵州警方捣毁“杀洋盘”电诈窝点” (Guizhou police smash a “杀洋盘” telecom-fraud den), an anonymous post says an office building is “全是做诈骗的，他们专做杀洋盘” (all scammers; they specialise in 杀洋盘), and a job post reads “求职杀洋盘炒群，会洗脑，可以分析用户心理” (seeking a 杀洋盘 group-hyping job; can brainwash and analyse user psychology). So “洋” (foreign) means the victims are abroad, and “盘” follows the usage for scam operations such as pig-butchering. For outbound platforms, cross-border payment and social-platform risk control, this entry matches a pattern in which domestic or compound-based gangs use overseas numbers and social accounts to contact foreign users in bulk and then steer them to top up on fake investment or shopping platforms.",
+      "ambiguity": "In some dialects 「洋盘」 has colloquial senses such as “stylish, trendy” or “a clueless outsider, a sucker”, which have nothing to do with fraud; read it this way only in the phrase “杀洋盘” together with scam dens, victims abroad, group hyping (炒群) or compound recruitment. This entry only explains the name of this type of fraud and who it targets; the specific scripts can be fake investment, click farming or online-shop schemes and are not described one by one, and the headcounts and sentences in the reports apply only to that case.",
+      "example": "国内搞杀洋盘被抓，江西萍乡3人获刑",
+      "example_note": "Caught running 杀洋盘 fraud at home: three people in Pingxiang, Jiangxi sentenced",
+      "source_sha256": "b469adae5d2177d33590099e70a66bca700d5ab9a1010935e181c58b372e4de8"
     }
   },
   "families": {
