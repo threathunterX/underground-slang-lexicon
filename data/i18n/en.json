@@ -392,9 +392,9 @@
       "gloss": "Bank identification number",
       "definition": "The issuer identification code at the beginning of a payment-card number, commonly six or eight digits; also called “卡头” in Chinese.",
       "mechanism": "In card-related discussion, “卡头” labels card-number prefixes that can be selected, compared, or tested. A shared prefix does not guarantee the same card type, risk-control result, or usability; a request for testing does not establish that a payment succeeded.",
-      "ambiguity": "BIN and its Chinese colloquial equivalent “卡头” are also used in legitimate card issuing, payment acceptance, and risk controls. The term alone does not establish illicit use. English searches may also match fragments of words such as binary or binding.",
+      "ambiguity": "BIN and its Chinese colloquial equivalent “卡头” are also used in legitimate card issuing, payment acceptance, and risk controls. The term alone does not establish illicit use. English searches may also match fragments of words such as binary or binding. In account, domain and vanity-handle trading posts, a 「BIN」 placed right after a price usually abbreviates Buy It Now (a fixed price) and has nothing to do with card prefixes: posts selling verified short-video accounts write “BIN: $800 — $1,500” and “💵 BIN: 390$ 🧳 MM Accepted” (MM: middleman accepted), a community vanity-handle price list marks some items “$7 BIN” while also saying prices are negotiable and offers are welcome, and a domain wholesale post writes “$13 each (BIN)”; an e-commerce operations article likewise uses “转为固定价格（Buy It Now）” (switch to a fixed price, Buy It Now) for a fixed-price listing. Read it as the issuer identification number only when it appears with card-number prefix digits, issuing banks, card types or card testing (for example “BIN:” followed by six digits and a merchant name); a fixed-price label on its own is only a way of pricing and does not show any link to stolen cards.",
       "example": "Usable BIN / Testing BIN ranges that go through.",
-      "source_sha256": "ea6d1ff74a1031762f48c32f698b7a804fd5f2a9d4a152c302c0ea2846f5de93"
+      "source_sha256": "efbd797e9bd3078d157f0db1453926ff395229d84a5480c53b36424b6449126d"
     },
     "biye": {
       "gloss": "Finished claiming an offer",
