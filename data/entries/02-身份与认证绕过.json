@@ -5800,7 +5800,8 @@
   "example": "OTP BOT 🤖 (BYPASS OTP) ｜ 2FA BYPASS / OTP BOT",
   "ambiguity": "“OTP bot”在正常语境里也可以指合法的验证码发送服务、通过聊天机器人推送一次性密码的企业客服机器人，或开发者用来在自动化测试中接收验证码的脚本。只有出现在暗市卖家清单里、与盗卡资料、fullz、scam page、spoofer 并列，或写明 bypass、intercept、call 等用途时，才按本条理解。卖家宣称的“任何银行”“绕过”效果都是广告说法；本条只解释工具名称，不说明制作或使用方法。",
   "related": [
-   "scampage"
+   "scampage",
+   "simswap"
   ],
   "confidence": "to-verify",
   "frequency": "少见",
@@ -5863,6 +5864,28 @@
   ],
   "confidence": "to-verify",
   "frequency": "较常见",
+  "first_seen": "v0.4"
+ },
+ {
+  "id": "simswap",
+  "term": "SIM swap",
+  "aka": [
+   "SIM swapping",
+   "sim-swapping",
+   "SIM swap fraud",
+   "SIM卡劫持"
+  ],
+  "category": "身份与认证绕过",
+  "lang": "en",
+  "definition": "英语黑市与安全资料中的说法，指受害者的手机号码被转移到攻击者控制的 SIM 卡上，攻击者借此接收本应发给受害者的短信验证码与来电，用来登录、重置密码、改绑和转走账户资金；中文报道多译作「SIM卡劫持」。",
+  "mechanism": "所见黑市清单把它当作一项可代办的服务，与其他入侵服务并列出售：“Sim Swap,OTP bypass”“SIM SWAP/HACK”后紧跟“OTP/2FA BYPASS”，另一卖家写“DDOS and SS7 ATTACK AND SIM SWAP”，短信群发商把“C-PANEL/ SIM SWAP”与短信路由、群发面板同列；一则 2FA 绕过/OTP bot 广告还列出“Carrier (Codes for sim-swapping)”，即面向运营商环节、与换卡配套的验证码获取；一个机器人店铺把“Sim Swap”与自注册银行账户、加密钱包并列出售，威胁情报频道也以“known for sim swapping”描述勒索团伙。防守方资料从另一面说明了它的作用：安全博客提醒手机丢失后“Call your mobile provider to block the SIM and protect against SIM swap fraud”，视频讲解“why text message codes fail against a SIM swap”，求助帖建议“call the carrier and add a SIM-swap/port-out PIN”；一名用户自述丢失手机后“struggling with a sim swap, so I can't get the verification code”，可见号码一旦不在本人手里，绑定该号码的短信验证码就随之失效。号码被转走后，攻击者可以收到验证码、通过短信找回密码并改绑账户，因此常与 OTP bot（otpbot）、盗卡资料和 bank logs 同列出售。对银行、支付与电商风控而言，号码近期发生补卡、换卡或携号转出后，紧接着出现短信验证码登录、改绑手机与大额转账，是这类攻击的典型信号；只以短信验证码作为第二因素的账户风险最高。",
+  "example": "Sim Swap,OTP bypass",
+  "ambiguity": "SIM swap 在普通语境里常指用户自己更换 SIM 卡、换机或换号，例如刷机论坛说手机“no longer gets stuck on one after a SIM swap”，运营商正常办理的补卡、换卡与 eSIM 转移也可这样称呼；只有出现在黑市服务清单中、与 OTP bypass、SS7、hack 等并列，或在安全提醒与受害描述中指号码被他人转走时，才按本条理解。卖家宣称可以代办换卡多是广告说法，本身也可能是骗局；本条只解释名称与风险信号，不说明实施方法。",
+  "related": [
+   "otpbot"
+  ],
+  "confidence": "to-verify",
+  "frequency": "少见",
   "first_seen": "v0.4"
  }
 ]
