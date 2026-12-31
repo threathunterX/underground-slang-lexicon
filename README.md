@@ -16,10 +16,10 @@
   <sub><a href="https://www.threathunter.com">English</a> ｜ <a href="https://www.threathunter.cn">中文站</a></sub>
 </p>
 
-[![Entries](https://img.shields.io/badge/entries-909-blue)](https://lexicon.threathunter.com/?lang=en#browse)
+[![Entries](https://img.shields.io/badge/entries-910-blue)](https://lexicon.threathunter.com/?lang=en#browse)
 [![Categories](https://img.shields.io/badge/categories-9-green)](https://lexicon.threathunter.com/?lang=en#panorama)
 [![Languages](https://img.shields.io/badge/languages-9-yellow)](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)
-[![Relations](https://img.shields.io/badge/relations-5310-orange)](https://lexicon.threathunter.com/?lang=en#network)
+[![Relations](https://img.shields.io/badge/relations-5311-orange)](https://lexicon.threathunter.com/?lang=en#network)
 [![License](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE)
 
 **👉 [Browse the lexicon](https://lexicon.threathunter.com/?lang=en#browse)** ｜ **[Relation graph](https://lexicon.threathunter.com/?lang=en#network)** ｜ [Markdown](dict/黑话词典.md) ｜ [CSV](dict/terms.csv) ｜ [Structured data](data/entries/) ｜ [Schema](data/schema.json)
@@ -74,11 +74,11 @@ None of this is gibberish. It is precise, efficient trade language with clear re
 | --- | --- | --- |
 | Content | Word + risk level | Word + definition + mechanism + real usage + **false-positive notes** + related terms |
 | Organization | Flat | Nine categories by supply-chain position, plus 18 morphological families by word root |
-| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->657<!--/n_amb--> entries so far) |
+| Ambiguity | Not handled | Ordinary-context meanings and observed false-positive sources (<!--n_amb-->658<!--/n_amb--> entries so far) |
 | Obfuscated spellings | Usually left out | **A category of their own** — the most discriminative features there are |
 | Usage | Alert on any hit | Separates high-precision rules from low-discrimination words that need combined signals |
 
-**The key difference is the false-positive notes.** <!--n_amb-->657<!--/n_amb--> of the <!--n_all-->909<!--/n_all--> entries carry one (<!--p_amb-->72<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
+**The key difference is the false-positive notes.** <!--n_amb-->658<!--/n_amb--> of the <!--n_all-->910<!--/n_all--> entries carry one (<!--p_amb-->72<!--/p_amb-->%), because a great deal of slang is written exactly like everyday language:
 
 - 养卡 is overwhelmingly a car **maintenance card**
 - 空包 hits come mainly from **vacuum packaging**
@@ -133,7 +133,7 @@ graph LR
 | Category | Entries | Position in the chain |
 | --- | --- | --- |
 | [Data & privacy abuse](https://lexicon.threathunter.com/?lang=en#cat=0) | <!--cat:数据与隐私侵害-->129<!--/cat:数据与隐私侵害--> | Upstream: raw identity and communications data |
-| [Identity & verification bypass](https://lexicon.threathunter.com/?lang=en#cat=1) | <!--cat:身份与认证绕过-->195<!--/cat:身份与认证绕过--> | Turns data into usable accounts |
+| [Identity & verification bypass](https://lexicon.threathunter.com/?lang=en#cat=1) | <!--cat:身份与认证绕过-->196<!--/cat:身份与认证绕过--> | Turns data into usable accounts |
 | [Device & endpoint cracking](https://lexicon.threathunter.com/?lang=en#cat=2) | <!--cat:终端与设备破解-->31<!--/cat:终端与设备破解--> | Gives accounts a trusted device environment |
 | [E-commerce & promotion arbitrage](https://lexicon.threathunter.com/?lang=en#cat=3) | <!--cat:电商与营销套利-->179<!--/cat:电商与营销套利--> | Monetization: platform subsidies and perks |
 | [Traffic & lead diversion](https://lexicon.threathunter.com/?lang=en#cat=4) | <!--cat:流量与引流-->70<!--/cat:流量与引流--> | Monetization: steering traffic to gambling, fraud and porn |
@@ -144,9 +144,9 @@ graph LR
 
 There is also a **[morphological family index](https://lexicon.threathunter.com/?lang=en#families)** organized by word root (18 roots: `料`/`鱼`/`码`/`号`/`卡`/`车`/`粉`/`盘`/`户`/`单`/`商`/`群`/`水`/`口`/`代X`/`保X／包X`/`无视X`/`反X`). Categories show where a word sits in the supply chain; roots show how the language generates words. The roots are more useful over time: new words tend to follow the same patterns, so knowing which root a word belongs to tells you roughly where it sits in the chain.
 
-**By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)): <!--langs-->Chinese 804 · English 32 · Brazilian Portuguese 36 · Indonesian 17 · Vietnamese 7 · Tagalog 3 · Russian 8 · French 1 · Italian 1<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
+**By language** ([non-Chinese index](https://lexicon.threathunter.com/?lang=en#lang=en,pt,id,tl,vi,ru,th,hi,ar,fr,it)): <!--langs-->Chinese 805 · English 32 · Brazilian Portuguese 36 · Indonesian 17 · Vietnamese 7 · Tagalog 3 · Russian 8 · French 1 · Italian 1<!--/langs-->. Non-Chinese entries share the same categories, with `lang` and `region` marking the language and the ecosystem where the word circulates.
 
-Of the <!--n_edge-->5310<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1772<!--/n_cross--> cross categories, and entries without related-term links remain available by category. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **接码**, **人头**, **协议号**<!--/hubs-->.
+Of the <!--n_edge-->5311<!--/n_edge--> relations (all bidirectional), <!--n_cross-->1772<!--/n_cross--> cross categories, and entries without related-term links remain available by category. The most connected hubs are <!--hubs-->**跑分**, **成品号**, **料**, **接码**, **人头**, **协议号**<!--/hubs-->.
 
 The same jargon spans e-commerce, finance, local services and social platforms, and it spans languages too. Escrow is 走担保 in Chinese, escrow in English and trung gian in Vietnamese. Accounts that receive the money are 公户 / 车队 in Chinese, drop in English, cho thuê bank in Vietnamese and jasa rekening in Indonesian.
 
@@ -224,9 +224,9 @@ No third-party dependencies.
   - `medium`: the meaning is largely settled, but usage varies or the boundaries are unclear — interpret it in context
   - `to-verify`: insufficient evidence, or not yet reviewed entry by entry; everything merged in v0.2 sits here while review continues
 
-  <!--n_tv-->577<!--/n_tv--> entries are currently marked to-verify.
+  <!--n_tv-->578<!--/n_tv--> entries are currently marked to-verify.
 - **When unsure, we say so instead of giving a confident-looking wrong definition.** A word whose meaning the evidence can't settle is better left out than forced.
-- **Every example is sanitized**: <!--n_ex-->765<!--/n_ex--> entries carry real usage, and
+- **Every example is sanitized**: <!--n_ex-->766<!--/n_ex--> entries carry real usage, and
   <!--n_note-->133<!--/n_note--> entries without a publishable example explain why in `example_note` (nearly every hit on 空包, for instance, is 真空包装 — vacuum packaging — which is itself the false-positive source).
 - **Automatic checks at build time** — the lexicon won't build if any of them fails:
   - Structure: well-formed, unique ids and unique titles, no alias conflicts, symmetric relations, no dangling references
