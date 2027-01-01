@@ -2571,10 +2571,10 @@
     "jianjie": {
       "gloss": "Obfuscated profile reference",
       "definition": "A homophonic alteration of “简介” (profile/bio), directing contacts to the profile page rather than putting them in the post.",
-      "mechanism": "Posts say “see my 简届/简阶,” with contact details kept in the bio. Replacing the final character also avoids direct matching of “简介.” It combines keyword alteration with moving the contact path elsewhere.",
-      "ambiguity": "These spellings are not standard Chinese words, making matches highly suspicious and comparatively discriminating.",
+      "mechanism": "Posts say “see my 简届/简阶,” with contact details kept in the bio. Replacing the final character also avoids direct matching of “简介.” It combines keyword alteration with moving the contact path elsewhere. The same trick also appears as 「简接」, which sounds even closer to 简介: money-running and “brick-moving” recruitment posts write “过来给我跑欧元€老外的钱，看简接了解” (come run foreigners’ euro money for me; see my bio to learn more) and “一天随便几百几千，看简接了解” (easily hundreds or thousands a day; see my bio to learn more), search keywords promoting cheap phones write “全新正品水果机，拿货价格看简接” (brand-new genuine “fruit phones”; see my bio for wholesale prices), “想看免税苹果机？欢迎看简接看价格表” (want tax-free iPhones? check my bio for the price list) and “苹果现货群内交易，欢迎看简接咨询” (iPhones in stock, traded in the group; see my bio to ask), and repeated group spam reads “低价出全新正品水果机_看我简接” (selling brand-new genuine fruit phones cheap, see my bio); a search bot’s suggested tags list “#简介 #简单 #简中 #简接” side by side, which shows the correspondence.",
+      "ambiguity": "These spellings are not standard Chinese words, making matches highly suspicious and comparatively discriminating. 「简接」 differs from the two spellings above: its two characters can run together across word boundaries in normal phrases (such as “极简接入”, minimal integration, in a technical article), so the characters alone are not conclusive; read it as 简介 only in phrases that point to an account’s profile page, such as “看简接”, “看我简接” or “简接里可看”. This reading only shows that the contact details are hidden in the profile page; it does not show that the project or goods being promoted are real.",
       "example": "Guaranteed tens of thousands a day; see my profile for arrangements.",
-      "source_sha256": "558840ec1d3dfd382024b356398f25883073f0d3a1166ad7aebff142b1f1a8c0"
+      "source_sha256": "fe460ac821bd1e52793f8b3ff84abbae5b1ddb8d8e513a4a62693be099ad786e"
     },
     "jianlou": {
       "gloss": "Snapping up underpriced bargains",
