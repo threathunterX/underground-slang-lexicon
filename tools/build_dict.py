@@ -815,7 +815,7 @@ FAMILIES = [('料',
    'paoshui']),
  ('口',
   '"口"指通道与入口，派生出多条互不相干的线',
-  ['kouzi', 'pankou', 'jiekou', 'rukouzhiyin', 'dangkou', 'shoujikou', 'kouling', 'xingkouying', 'jietingkou']),
+  ['kouzi', 'pankou', 'jiekou', 'rukouzhiyin', 'dangkou', 'shoujikou', 'kouling', 'xingkouying', 'jietingkou', 'cuishoukou']),
  ('反X', '由一项已知信息倒查另一项，"A反B"是可售商品', ['fancha', 'mohu', 'gongwangbuqi', 'mingxia', 'fancuishou', 'doufan'])]
 
 # 词形只能提醒人工复核，不能证明词族归属。早期两批保留原有人工索引；
